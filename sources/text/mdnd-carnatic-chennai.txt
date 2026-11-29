@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-11-28T22:54Z
+# fetched 2026-11-29T19:31Z
 Select Language
 English
 Tamil
@@ -10,9 +10,6 @@ Malayalam
 Select Location
 0
 Filter
-Carnatic Vocal Concert by Trivandrum Dr Baby Sreeram
-Sat, 28th Nov 2026 | 6:15 PM
-Free | Offline
 Raga & Rhythm | IndoSoul by Karthick Iyer | Gems of Margazhi
 Sun, 29th Nov 2026 | 6:00 PM
 Ticketed | Offline
@@ -31,10 +28,10 @@ Free | Offline
 Carnatic Vocal Concert by Kunnakudi M Balamuralikrishna
 Tue, 1st Dec 2026 | 6:30 PM
 Free | Offline
-Carnatic Vocal by Gayathri Venkatraghavan
+Carnatic Vocal Concert by Amritha Murali
 Tue, 1st Dec 2026 | 6:45 PM
 Free | Offline
-Carnatic Vocal Concert by Amritha Murali
+Carnatic Vocal by Gayathri Venkatraghavan
 Tue, 1st Dec 2026 | 6:45 PM
 Free | Offline
 4.30 PM Carnatic Vocal by R. Ashwath Narayanan | 6.45 PM Carnatic Vocal by N Vijay Siva | Kartik Fine Arts
@@ -367,10 +364,10 @@ Ticketed | Offline
 Carnatic Vocal Concert by Vishruthi Girish
 Sat, 19th Dec 2026 | 7:30 PM
 Free | Offline
-Carnatic Vocal Concert by Anahita & Apoorva
+Carnatic Violin Concert by Anushree Iyer for Anandha Margazhi
 Sun, 20th Dec 2026 | 10:00 AM
 Free | Offline
-Carnatic Violin Concert by Anushree Iyer for Anandha Margazhi
+Carnatic Vocal Concert by Anahita & Apoorva
 Sun, 20th Dec 2026 | 10:00 AM
 Free | Offline
 R K Shriramkumar - Lec Dem | Charsur Arts Foundation
