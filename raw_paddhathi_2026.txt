@@ -1,0 +1,149 @@
+# Paddhathi Music Fest 2026–27 – "Carnatica and Sri Parthasarathy Swami Sabha present ... in association with Sri Vedantha Desikar Devasthanam", 23 Dec 2026 – 10 Jan 2027
+#   (no programme on 1 Jan), Desiga Vidya Bhavanam, 27 Venkatesa Agraharam Road, Mylapore. "Admission is free." (Carnatic music only.)
+# Source: the festival's schedule PDF https://season.mylaporetimes.com/schedules-2026/Paddhathi-music-fest.pdf (first readable 30 Nov 2026; read three times independently –
+#   date, time and artist agreed for every row). The PDF prints date headings two to a row above the day blocks (24/25, 28/29, 30/31 Dec; 2/3, 4/5, 6/7, 8/9 Jan); blocks were
+#   assigned by order – confirmed by Jayalakshmi Sekhar 29 Dec (Yathra e-magazine) and R. Suryaprakash 26 Dec 7 pm (ragarasa.in). Instrument abbreviations expanded.
+# Not included: 23 Dec 8 am keyboard ensemble (M.S. Martin & disciples), 9 Jan 9.15 am keyboard duo, 3 Jan 10.30 am "Vibrations" (ensemble with keyboard); namasankeertanam,
+#   bhajans, katha/harikatha, the 23 Dec 4.30 pm inauguration and the 7.15 pm film-themed "Cinemavum Singaravelanum".
+# 2026-11-30: Jayalakshmi Sekhar 29 Dec moved here from raw_artist_sites_2026.txt (was 10 am, "Padhathi, Mylapore"; the PDF prints 10.30 am).
+# date|start|end|entry|main artist(s)|accompanists|note
+2026-12-23|09:00||Free|Siddhartha J. (Vocal)|Sameth Sitaraman (Violin), Anirudh Suresh (Mridangam)|
+2026-12-23|10:30||Free|Shankar Ramani (Vocal)|V.V. Srinivasa Rao (Violin), Guru Raghavendra (Mridangam), R. Ramakrishnan (Morsing)|
+2026-12-23|12:00||Free|Rohan Musti (Flute)|Navaneedha Krishnan (Violin), Prabhav Nadella (Mridangam)|
+2026-12-23|13:00||Free|Nachikethan Srinivasan (Vocal)|Padmini Gopi (Violin), Abhinav Ganesan (Mridangam)|
+2026-12-23|14:00||Free|Vasanth Ranganathan (Vocal)|Sudarshan Prasanna (Violin), Arnav Sudarshan (Mridangam)|
+2026-12-23|17:30||Free|Vanitha Suresh (Vocal)|Srihari Vittal (Violin), K.V. Prasad (Mridangam)|
+2026-12-24|09:00||Free|Sowmya Acharya (Vocal)|Saketh Pantula (Violin), Akshay Venkatesan (Mridangam), Uttham Santharaju (Ghatam)|
+2026-12-24|10:30||Free|Bhargavi Venkataram (Vocal)|Madan Mohan (Violin), B.S. Prashanth (Mridangam), Samyukta Sreeram (Ghatam)|
+2026-12-24|12:15||Free|Smera Subramanian (Vocal)|Srinivas Vadiraj (Violin), Sanjeev Subramanian (Mridangam)|
+2026-12-24|13:15||Free|Vishwesh Kasi (Vocal)|Gyandev Pappu (Violin), Akshanan Mayuran (Mridangam)|
+2026-12-24|14:15||Free|Vasundhara Pappu (Veena)|Tarun Balasubramanian (Mridangam), Pradyumna Datta (Ghatam)|
+2026-12-24|15:30||Free|Rohith Chandrasekhar (Vocal)|Visesh Uppoor (Violin), Aryan Ramesh (Mridangam)|
+2026-12-24|17:00||Free|Dr. Suma Sudhindra (Veena)|Vaibhav Ramani (Violin), B.C. Manjunath (Mridangam), Skanda Manjunath (Ghatam)|
+2026-12-24|19:00||Free|Sruti Sagar (Flute)|Keshav Mohan (Violin), S. Hariharan (Mridangam)|
+2026-12-25|08:00||Free|Sanjey Varan Singh (Vocal)|Laasya Siddaye (Violin), Vinyas Ramu (Mridangam)|
+2026-12-25|09:00||Free|Paviena Pubalan (Vocal)|Laasya Siddaye (Violin), Vinyas Ramu (Mridangam)|
+2026-12-25|10:00||Free|Vishwaambara Baskar (Vocal)|V.S.K. Raghava (Violin), Rahul Musti (Mridangam)|
+2026-12-25|11:05||Free|Aghalya Mani Mohan (Vocal)|V.S.K. Raghava (Violin), Madhav Manikandan (Mridangam)|
+2026-12-25|12:10||Free|Thurgasini (Vocal)|Shreya Kalyanaraman (Violin), Harish Venkataraman (Mridangam)|
+2026-12-25|13:15||Free|Aditi Anand (Vocal)|Rathika Balaji (Violin), Umesh Gopi (Mridangam)|
+2026-12-25|14:15||Free|Tejasvi Subramanya (Vocal)|Urmika Balaji (Violin), Prahlad Varahaswamy (Mridangam)|
+2026-12-25|15:30||Free|Akshara Samskriti (Vocal)|Sivateja Mallajosyula (Violin), Ashrith Aravind (Mridangam)|
+2026-12-25|17:00||Free|V. Shankar Narayanan (Vocal)|A.G. Venkatasubramaniam (Violin), Trivandrum V. Balaji (Mridangam), Vellatanjoor Sreejith (Ghatam)|
+2026-12-25|19:00||Free|T.N.S. Krishna (Vocal)|H.K. Venkatram (Violin), B. Sivaraman (Mridangam), Udupi S. Srikanth (Kanjira)|
+2026-12-26|08:00||Free|Janani Sriram (Vocal)|R. Naveen (Violin), Saketh Prabha (Mridangam)|
+2026-12-26|09:15||Free|Saravanapriyan & Prahlad Saravanapriyan (Violin duet)|Ajay Gopi (Mridangam), Sai Bharath (Kanjira)|
+2026-12-26|10:30||Free|Ashvin D.B. (Vocal)|Sandhya Anand (Violin), Sridhar Chari (Mridangam), Balaji Chandran (Ghatam)|
+2026-12-26|12:15||Free|Mahanyas Rudravaram (Vocal)|Laasya Siddaye (Violin), Anirudh Srinivasan (Mridangam)|
+2026-12-26|13:15||Free|Sia Nagasri Jayakumar (Vocal)|Samyukta Sreeram (Violin), Rishabh Kalyan (Mridangam)|
+2026-12-26|14:15||Free|Shashank Ganeshan (Vocal)|Tejas Murali (Violin), Trivandrum P. Harisankar (Mridangam)|
+2026-12-26|15:30||Free|Anirudh Raja (Vocal)|Karthik Iyer (Violin), Praseed Balaji (Mridangam), Srikrishna Prasannan (Ghatam)|
+2026-12-26|19:00||Free|Dr. R. Suryaprakash (Vocal)|S.R. Mahadeva Sarma (Violin), Nanjil Arul (Mridangam), J. Sowmiya Narayanan (Ghatam)|
+2026-12-27|08:00||Free|Chinmayi Palya (Flute)|Padmini Gopi (Violin), Rahul Musti (Mridangam)|
+2026-12-27|09:15||Free|Sowmya Subramanian (Vocal)|Shraddha Ravindran (Violin), Gopi Lakshminarayanan (Mridangam), Uttham Santharaju (Ghatam)|
+2026-12-27|10:30||Free|C.S. Sajeev (Vocal)|S.R. Rajashree (Violin), Ramesh Srinivasan (Mridangam), Papanasam Sethuraman (Kanjira)|
+2026-12-27|12:15||Free|Nidhi Hariharan (Mandolin)|Dhruv Vadiraj (Violin), Saketh Prabha (Mridangam)|
+2026-12-27|13:15||Free|Vignesh Sankaranarayanan (Vocal)|Prahlad Saravanapriyan (Violin), Krish Mohan (Mridangam)|
+2026-12-27|14:15||Free|Bhargavi Chandrasekhar (Vocal)|Karthik Subrmanian (Violin), Anirudh Ganesan (Mridangam)|
+2026-12-27|15:30||Free|Shardul Krishnakumar (Vocal)|Sameth Sitaraman (Violin), Navaneeth Gopinath (Mridangam)|
+2026-12-27|17:00||Free|Vittal Ramamurthy & Srihari Vittal (Violin duet)|Mannargudi A. Easwaran (Mridangam), J. Sowmiyanarayanan (Ghatam)|
+2026-12-27|19:00||Free|V.K. Manimaran (Vocal)|Mysore Srikanth (Violin), B. Sivaraman (Mridangam), Trivandrum R. Rajagopalan (Kanjira)|
+2026-12-28|09:00||Free|Aadhya Sridharan (Vocal)|Aparna Thyagarajan (Violin), Vageesh Nanduri (Mridangam), Sai Bharath (Kanjira)|
+2026-12-28|10:30||Free|Kasthuri Sivakumar (Vocal)|Vignesh Thyagarajan (Violin), Akshay Venkatesan (Mridangam), Pradyumna Datta (Ghatam)|
+2026-12-28|12:15||Free|Uma Ranganathan (Vocal)|Sanjith Narayanan (Violin), Srivatsan Srinivasan (Mridangam)|
+2026-12-28|13:15||Free|Mahathi Sudhakar (Vocal)|Sumedha Mahesh (Violin), Arvind Malladi (Mridangam)|
+2026-12-28|14:15||Free|Sanika Pande (Vocal)|Sriya Venkat (Violin), Arvind Raman (Mridangam)|
+2026-12-28|15:30||Free|Prithi Narasimhan (Vocal)|Visesh Uppoor (Violin), Nandan Kashyap (Mridangam)|
+2026-12-29|09:00||Free|Ranjani Ravindrabharathy (Vocal)|Haritha Narayanan (Violin), Malladi Sivanand (Mridangam)|
+2026-12-29|12:15||Free|Amogh Barath (Vocal)|R. Naveen (Violin), Prabhav Nadella (Mridangam)|
+2026-12-29|13:15||Free|Vidyut Prasad (Vocal)|Devanarayan (Violin), Srivatsan Srinivasan (Mridangam)|
+2026-12-29|14:15||Free|Krishna Palya (Veena)|Karthik Iyer (Violin), Siddharth Devarajan (Mridangam), Samarth Udupa (Ghatam)|
+2026-12-29|15:30||Free|Hari Ravi (Vocal)|Vishal Sowmyan (Violin), Myan Sudarshanan (Mridangam)|
+2026-12-29|17:00||Free|Dr. S. Sundar (Vocal)|Dr. M. Narmada (Violin), Mumbai Rohit Prasad (Mridangam), Ram Siva (Kanjira)|
+2026-12-29|19:00||Free|Prof. B. Balasubramaniyan (Vocal)|L. Ramakrishnan (Violin), Trivandrum V. Balaji (Mridangam), Dr. Ravi Balasubramanian (Ghatam)|Prof. T. Viswanathan Centenary Concert.
+2026-12-30|09:00||Free|Manasa Suresh (Vocal)|Sandhya Anand (Violin), Ajay Gopi (Mridangam)|
+2026-12-30|10:30||Free|Snigdha Venkataramani (Vocal)|Saketh Pantula (Violin), Ravindra Bharathi Sridharan (Mridangam), G. Ganapathy (Ghatam)|
+2026-12-30|12:15||Free|Alekhya Temuluru (Vocal)|V.S.K. Raghava (Violin), Prabhav Nadella (Mridangam)|
+2026-12-30|13:15||Free|Swara School of Veena - Sravya Bharathi & Lakshya Meiyappan (Veena duet)|Madhav Manikandan (Mridangam)|
+2026-12-30|14:15||Free|Shri Brothers (Vocal duet)|Sanjay Sharma (Violin), Jayendra Kumar (Mridangam), Sankarram V (Kanjira)|
+2026-12-30|15:30||Free|Pranav Kikkeri (Vocal)|Somanath Dandibhotla (Violin), S. Sidharth Ragavan (Mridangam)|
+2026-12-30|17:00||Free|Iyer Brothers (Veena duet)|R. Sankaranarayanan (Mridangam), Sathish Gowtham S. (Ghatam)|
+2026-12-30|19:00||Free|T.V.S. Mahadevan (Vocal)|R. Raghul (Violin), Sai Raghavan (Mridangam)|
+2026-12-31|09:00||Free|Prof. Somasundaram Venkateswaran (Vocal)|Arunachala Karthik (Violin), Aditya Rajkumar (Mridangam), G. Ganapathy (Ghatam)|
+2026-12-31|10:30||Free|Vasundhara Kikkeri (Veena)|Narasimha Kikkeri (Violin), Gopal Ravindran (Mridangam)|
+2026-12-31|12:15||Free|S.N. Sasanka (Vocal)|Sumedha Mahesh (Violin), Bhargav Kidambi (Mridangam)|
+2026-12-31|13:15||Free|N. Haripriya & Srinidhi Pucha (Veena duet)|Navaneeth Gopinath (Mridangam)|
+2026-12-31|14:15||Free|Rasika Sivakumar (Vocal)|Kritik Koushik (Violin), Umesh Gopi (Mridangam)|
+2026-12-31|15:30||Free|Dr. Sanjay Subramanian (Vocal)|Gyandev Pappu (Violin), Sai Raghavan (Mridangam)|
+2026-12-31|17:00||Free|N.J. Nandini (Vocal)|Bombay R. Madhavan (Violin), B. Ganapathyraman (Mridangam), Sathya Ganesan (Ghatam)|
+2027-01-02|08:00||Free|J.J. Brothers (Violin duet)|Mamillapalli Chandrakanth Sarma (Mridangam)|
+2027-01-02|09:00||Free|Lalit Subramanian (Vocal)|Arunachala Karthik (Violin), Praseed Balaji (Mridangam)|
+2027-01-02|10:30||Free|Subhadra Sridharan (Vocal)|Haritha Narayanan (Violin), Myan Sudharshanan (Mridangam)|
+2027-01-02|12:15||Free|Mythreyi Govindarajan (Vocal)|Prahlad Saravanapriyan (Violin), Ayushmaan Sairam (Mridangam)|
+2027-01-02|13:15||Free|Sahithya Sriram (Vocal)|Shreeya Ananth (Violin), Anirudh Suresh (Mridangam)|
+2027-01-02|14:15||Free|Ritvik Y.V. (Vocal)|Parur Ananthabalasubramanian (Violin), Sriram Srinivasan (Mridangam)|
+2027-01-02|15:30||Free|Vaibhav Ramu (Vocal)|Sahana Sreeram (Violin), Aswath Karunakaran (Mridangam)|
+2027-01-02|17:00||Free|Kruthi Vittal (Vocal)|Vittal Rangan (Violin), B. Ganapathyraman (Mridangam), Sai Subramaniam (Morsing)|
+2027-01-02|19:00||Free|V.V.S. Murari (Violin)|Sumedha Mahesh & Aditya Kalahasti (Violin), R. Shankaranarayanan (Mridangam)|
+2027-01-03|09:00||Free|Rasika Murali (Vocal)|Sanjay Sharma (Violin), Nandan Kashyap (Mridangam)|
+2027-01-03|12:15||Free|Sahana Ranganathan (Vocal)|Parur Ananthabalasubramanian (Violin), Anghiras (Mridangam)|
+2027-01-03|13:15||Free|Medha Anantulu (Vocal)|Kritik Koushik (Violin), Ayushmaan Sairam (Mridangam)|
+2027-01-03|14:15||Free|Sri Pradha Manikantan (Vocal)|Shreeya Ananth (Violin), Abhinav Arvind (Mridangam), Sankarram V (Kanjira)|
+2027-01-03|15:30||Free|Rishabh Kaushik (Vocal)|Parur Ananthalakshmi (Violin), Ajeet Sridhar (Mridangam)|
+2027-01-03|17:00||Free|Sangeeta Swaminathan (Vocal)|V.V. Srinivasa Rao (Violin), Nellai Balaji (Mridangam), Adambakkam Shankar (Ghatam)|
+2027-01-03|19:00||Free|Delhi P. Sunderrajan (Vocal)|Vittal Ramamurthy (Violin), Neyveli Narayanan (Mridangam), Sriram Ramesh (Kanjira)|
+2027-01-04|09:00||Free|Shreya Kollathaya (Vocal)|Gayathri Vibhavari (Violin), Nikshith Puttur (Mridangam)|
+2027-01-04|10:30||Free|Shishir Kumar (Saxophone)|Chetana Shekar (Violin), Akshay Ram (Mridangam), D.V. Venkatasubramaniam (Ghatam)|
+2027-01-04|12:15||Free|Dhwani Karthik (Vocal)|Laya Raghav (Violin), Varun Rao (Mridangam)|
+2027-01-04|13:15||Free|Aathmika Raghav (Vocal)|Laya Raghav (Violin), Ajeet Sridhar (Mridangam)|
+2027-01-04|14:15||Free|Manasa Subramanian (Vocal)|Mangalam Ramakrishnan (Violin), M.L. Vadiraj (Mridangam)|
+2027-01-04|15:30||Free|Hari Kishan (Vocal)|Sameth Sitaraman (Violin), J. Suriya Nambisan (Mridangam)|
+2027-01-04|17:00||Free|Subha Ganesan (Vocal)|Bhargava Vignesh (Violin), Guru Raghavendra (Mridangam), Ramya Ramesh (Ghatam)|
+2027-01-04|19:00||Free|Dr. Nithyasree Mahadevan (Vocal)|Dr. Jyothsna Srikanth (Violin), Neyveli Skanda Subramaniam (Mridangam), H. Sivaramakrishnan (Ghatam)|
+2027-01-05|09:00||Free|Malladi Sivanand (Vocal)|Sindu Rageswari (Violin), Mumbai Rohit Prasad (Mridangam)|
+2027-01-05|10:30||Free|Dharini Kalyanaraman (Vocal)|B. Ananthakrishnan (Violin), Madipakkam Suresh (Mridangam)|
+2027-01-05|12:15||Free|Anish Anand (Vocal)|Parur Ananthabalasubramanian (Violin), Varun Rao (Mridangam)|
+2027-01-05|13:15||Free|Aarya Suri (Vocal)|Srihari Vittal (Violin), Pichai Vinith (Mridangam)|
+2027-01-05|14:15||Free|Sindu Rageswari (Vocal)|Indalur Shyam Raghav (Violin), Malladi Sivanand (Mridangam)|
+2027-01-05|15:30||Free|Shruthi Ganesh (Vocal)|Bhargava Vignesh (Violin), Sarvajit Krishna (Mridangam)|
+2027-01-05|17:00||Free|Sai Sisters - Kiran & Nivi (Vocal duet)|Parur Ananthakrishnan (Violin), Sai Giridhar (Mridangam)|
+2027-01-05|19:00||Free|O.S. Arun (Vocal)|B.V. Raghavendra Rao (Violin), S.J. Arjun Ganesh (Mridangam), Madipakkam Murali (Ghatam)|
+2027-01-06|09:00||Free|N. Ramamurthy (Vocal)|V.V. Srinivasa Rao (Violin), Chennai Thyagarajan (Mridangam)|
+2027-01-06|10:30||Free|V.K. Arun Kumar (Vocal)|C.S. Chinmayi (Violin), B. Sivaraman (Mridangam), D.V. Venkatasubramaniam (Ghatam)|
+2027-01-06|12:15||Free|Lavanya Karthikeyan (Vocal)|Mangalam Ramakrishnan (Violin), Sabareesh Srinivas (Mridangam)|
+2027-01-06|13:15||Free|Aparna Thyagarajan (Vocal)|Vignesh Thyagarajan (Violin), Ajeet Sridhar (Mridangam)|
+2027-01-06|14:15||Free|Palghat Sisters - Shweta & Sowmya (Vocal duet)|Aparna Thyagarajan (Violin), Akshanan Mayuran (Mridangam)|
+2027-01-06|15:30||Free|Nanditha Kannan (Vocal)|Sivateja Mallajosyula (Violin), S. Kavichelvan (Mridangam)|
+2027-01-06|17:00||Free|Jayashree Vaidyanathan (Vocal)|Madurai T. Kishore (Violin), Thillaisthanam Suryanarayanan (Mridangam), Giridharaprasad (Kanjira)|
+2027-01-06|19:00||Free|Neyveli Santhanagopalan (Vocal)|M.A. Sundareswaran (Violin), Mannargudi A. Easwaran (Mridangam), S. Sunil Kumar (Kanjira)|
+2027-01-07|09:00||Free|Bharat Narayanan (Vocal)|Indalur Shyam Raghav (Violin), Adarsh Devarajan (Mridangam)|
+2027-01-07|10:30||Free|Archana & Aarathi (Vocal duet)|Madan Mohan (Violin), Kishore Ramesh (Mridangam), S. Sunil Kumar (Kanjira)|
+2027-01-07|12:15||Free|S. Mahanyasree (Vocal)|Navaneedha Krishna (Violin), A.P. Mahizhan (Mridangam)|
+2027-01-07|13:15||Free|Nandini Muralidharan (Vocal)|Pranavi Guruprasanna (Violin), K. Shabarish (Mridangam)|
+2027-01-07|14:15||Free|Kolkata S. Aishwarya (Vocal)|Parur Ananthalakshmi (Violin), Shyam Sundar (Mridangam)|
+2027-01-07|15:30||Free|Sri Sri Sisters - Sriya & Sreeja Srinivas (Vocal duet)|Karthik Iyer (Violin), Syamakrishna Mallajosyula (Mridangam)|
+2027-01-07|17:00||Free|Abilash Giriprasad (Vocal)|B. Ananthakrishnan (Violin), S.J. Arjun Ganesh (Mridangam), Trichy Dr. K. Murali (Ghatam)|
+2027-01-07|19:00||Free|Dr. Mysore Manjunath  Sumanth Manjunath & Malavi Manjunath (Violin trio)|Sai Giridhar (Mridangam), Guru Prasanna (Kanjira)|
+2027-01-08|09:00||Free|K. Giridharan (Vocal)|Shradha Ravindran (Violin), M.L. Vadiraj (Mridangam)|
+2027-01-08|10:30||Free|Rithuu Rajendran (Vocal)|V.V. Srinivasa Rao (Violin), Trichur C. Narendran (Mridangam)|
+2027-01-08|12:15||Free|Nikhil Shankar (Vocal)|Subhashree S. (Violin), Aravind Srikanth (Mridangam)|
+2027-01-08|13:15||Free|Ragasudha Balasubramaniam (Vocal)|Saketh Pantula (Violin), Sabareesh Srinivas (Mridangam)|
+2027-01-08|14:15||Free|Ranjani Radha (Vocal)|Srikrishnan (Violin), A. Rohith (Mridangam)|
+2027-01-08|15:30||Free|Supriya Raja (Vocal)|Gayathri Vibhavari (Violin), Karun Salvady (Mridangam)|
+2027-01-08|17:00||Free|Shruthi Shankar Kumar (Vocal)|C.S. Chinmayi (Violin), S.J. Arjun Ganesh (Mridangam), Shri Sainath (Ghatam)|
+2027-01-08|19:00||Free|Shertalley Dr. K.N. Renganatha Sharma (Vocal)|Vittal Ramamoorthy (Violin), Shertalai R. Ananthakrishnan (Mridangam), H. Sivaramakrishnan (Ghatam)|
+2027-01-09|08:00||Free|Vizag R.IL. Krishnapriya (Vocal)|Prithvi Bhaskar (Violin), Krishna Vamsi (Mridangam)|
+2027-01-09|10:30||Free|C.R. Vaidhyanathan (Vocal)|Bombay R. Madhavan (Violin), Burra Sriram (Mridangam), Vishnu B. Kammath (Kanjira)|
+2027-01-09|12:15||Free|Harish Venkatraman (Vocal)|Parur Ananthabalasubramaniam (Violin), Aravind Srikanth (Mridangam)|
+2027-01-09|13:15||Free|Srijith Poosarla (Mandolin)|Shreeth Ananth (Violin), Anghiras Mahadevan (Mridangam)|
+2027-01-09|14:15||Free|Himaja Samraj (Vocal)|Srihari Vittal (Violin), Krishna Shravan (Mridangam)|
+2027-01-09|15:30||Free|Y.G. Srilatha (Veena)|G.N. Bhuvan (Mridangam), K. Ranganathan (Ghatam)|
+2027-01-10|08:00||Free|Rani Addala (Veena)||also listed: Sai Shreya and Sarvajit Krishna (roles not printed).
+2027-01-10|10:30||Free|B.U. Ganesh Prasad (Vocal)|Sruti Sarathy (Violin), Poovalur Sriji (Mridangam), S. Sunil Kumar (Kanjira)|
+2027-01-10|12:15||Free|Shreeya Ananth (Vocal)|Srikrishnan (Violin), Anghiras Mahadevan (Mridangam)|
+2027-01-10|13:15||Free|Mukund Narayan (Vocal)|Parur Ananthabalasubramaniam (Violin), A.P. Mahizhan (Mridangam)|
+2027-01-10|14:15||Free|Raksha Mahalingam (Vocal)|Chetana Shekar (Violin), Thirucherai Kaushik (Mridangam)|
+2027-01-10|15:30||Free|N.S. Kamakshi (Vocal)|Subhashree Sivaramakrishnan (Violin), P.B.V. Krishnamachary (Mridangam), Nerkunam Dr. S. Sankar (Kanjira)|
+2027-01-10|17:00||Free|Shantala Subramanyam (Flute)|B. Ananthakrishnan (Violin), Anirudh Bhat (Mridangam)|
+2027-01-10|19:00||Free|Kiranavali Vidyasankar (Vocal)|Akshara Samskriti (Vocal support), Kamalakiran Vinjamuri (Violin), Melakaveri Balaji (Mridangam), Madipakkam Murali (Ghatam)|
+2026-12-29|10:30||Free|Jayalakshmi Sekhar (Veena)|B. Sivaraman (Mridangam), Trichy Dr. K. Murali (Ghatam)|Printed "Jayalakshmi Sekar – Veena". Also in Yathra e-magazine's list of her season concerts (24 Nov 2026: "29 Dec, 10:00 am – Padhathi, Mylapore").

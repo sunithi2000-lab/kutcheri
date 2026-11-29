@@ -3,6 +3,9 @@
 # Sri Parthasarathy Swami Sabha, December season 2026–27: each MDnD entry lists two concerts, "4.00 PM <artist> (<instrument>) | 6.30 PM <artist> (<instrument>)",
 #   17 Dec 2026 – 2 Jan 2027. No accompanists, end times, prices or venue printed. Venue set to the sabha's festival venue
 #   (Vidya Bharathi, Bheemasena Garden Road, Mylapore — per parthasarathyswamisabha.com for its 2024 and 2025–26 festivals); not printed in this listing.
+# 2026-10-27: the sabha's own MDnD festival page (https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304, watcher slug
+#   mdnd-parthasarathy-swami-sabha-2026) lists the same 33 + 1 entries, 17 Dec – 2 Jan, and prints the venue "Vidya Bharathi Kalyana Mandapam, Chennai"
+#   for every day — venue confirmed; source URL and venue name updated in build_data.py.
 # Excluded: 2 Jan 2027 4 pm U. Rajesh (mandolin) and Anil Srinivasan (piano) — mandolin–piano duo, not a Carnatic concert format (same rule as the
 #   Bharat Kalachar Anil Srinivasan piano item). The 1–7 Nov Carnatica Global co-presentations are before the season. Shashank & Abhishek Raghuram
 #   3 Jan (artist's site) is kept in raw_artist_sites_2026.txt (not in this listing).
@@ -33,10 +36,10 @@
 2026-12-28|16:00|Ticketed|Sriranjani Tapasya Santhanagopalan|Vocal|
 2026-12-28|18:30|Ticketed|S. Saketharaman|Vocal|
 2026-12-29|16:00|Ticketed|Amrutha Venkatesh|Vocal|
-2026-12-29|18:30|Ticketed|Sandeep Narayan|Vocal|
+2026-12-29|18:30|Ticketed|Sandeep Narayan|Vocal|Accompanists per the artist's site (30 Nov 2026): Vittal Rangan (violin), Sai Giridhar (mridangam), Chandrasekara Sharma (ghatam).
 2026-12-30|16:00|Ticketed|Dr. K. Gayatri|Vocal|
 2026-12-30|18:30|Ticketed|K. Bharat Sundar|Vocal|
-2026-12-31|16:00|Ticketed|Neyveli R. Santhanagopalan|Vocal|
+2026-12-31|16:00|Ticketed|Neyveli R. Santhanagopalan|Vocal|Accompanists per the sabha's schedule PDF (season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf, 30 Nov 2026): Nagai R. Muralidharan (violin), K.V. Prasad (mridangam); daily donor pass Rs 1000/500/200 on MDnD.
 2026-12-31|18:30|Ticketed|O.S. Arun|Vocal|
 2027-01-01|16:00|Ticketed|Dr. Gayathri Girish|Vocal|
 2027-01-01|18:30|Ticketed|Dr. Nithyasree Mahadevan|Vocal|

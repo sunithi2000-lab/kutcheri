@@ -497,7 +497,14 @@
    "kind": "news",
    "url": "https://www.yathraemagazine.com/jayalakshmi-sekhar-veena-concerts-margazhi-2026-six-chennai-december-season-performances/",
    "follow_pdfs": false
-  }
+  },
+   {"slug": "mylapore-times-paddhathi-2026", "kind": "sabha", "url": "https://season.mylaporetimes.com/schedules-2026/Paddhathi-music-fest.pdf", "follow_pdfs": false},
+   {"slug": "mylapore-times-brahma-gana-sabha-2026", "kind": "sabha", "url": "https://season.mylaporetimes.com/schedules-2026/Brahma-Gana-Sabha.pdf", "follow_pdfs": false},
+   {"slug": "mylapore-times-spss-2026", "kind": "sabha", "url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf", "follow_pdfs": false},
+   {"slug": "mylapore-times-narada-gana-sabha-2026", "kind": "sabha", "url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf", "follow_pdfs": false},
+   {"slug": "indian-heritage-2627-dir", "kind": "aggregator", "url": "https://www.indian-heritage.org/musicseason/2627/", "follow_pdfs": true},
+   {"slug": "ragarasa-suryaprakash-2026-27", "kind": "artist", "url": "https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27", "follow_pdfs": false},
+   {"slug": "madhuradhwani-concerts", "kind": "sabha", "url": "https://madhuradhwani.in/public/concerts.php", "follow_pdfs": false, "click": ["List View"]}
  ],
  "_blocked_note": "BookMyShow, District, Bandsintown and chennaidecemberseason.com refuse automated visits (403/429); the research job checks them by web search instead."
 }

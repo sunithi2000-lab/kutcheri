@@ -125,6 +125,23 @@ ORG = {
         name="Brahma Gana Sabha", festival="Brahma Gana Sabha December festival",
         venue="Rasika Ranjani Sabha, Mylapore", area="Mylapore",
         url="https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic"),
+    # 2026-11-30: four schedule PDFs on season.mylaporetimes.com read for the first time (full line-ups: raw line date|start|end|entry|mains|accompanists|note)
+    "paddhathi": dict(
+        name="Carnatica", festival="Paddhathi Music Fest 2026–27 (with Sri Parthasarathy Swami Sabha)",
+        venue="Desiga Vidya Bhavanam, 27 Venkatesa Agraharam Road, Mylapore", area="Mylapore",
+        url="https://season.mylaporetimes.com/schedules-2026/Paddhathi-music-fest.pdf"),
+    "spss-sanskrit-college": dict(
+        name="Sri Parthasarathy Swami Sabha", festival="126th Year December Music Festival (Madras Sanskrit College)",
+        venue="The Madras Sanskrit College, 84 Royapettah High Road, Mylapore", area="Mylapore",
+        url="https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf"),
+    "narada-gana-sabha-preseason": dict(
+        name="Narada Gana Sabha", festival="Pre-Season Concerts 2026",
+        venue="Narada Gana Sabha Mini Hall, 314 TTK Road, Alwarpet", area="Alwarpet / TTK Road",
+        url="https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf"),
+    "brahma-gana-sabha-mornings": dict(
+        name="Brahma Gana Sabha", festival="December Art Festival 2026–27 (morning concerts)",
+        venue="Rasika Ranjani Sabha, Mylapore", area="Mylapore",
+        url="https://season.mylaporetimes.com/schedules-2026/Brahma-Gana-Sabha.pdf"),
 }
 
 concerts = []
@@ -392,6 +409,40 @@ for line in (ROOT / "raw_nada_sudha_2026.txt").read_text().splitlines():
         source_url=o["url"], source_label="chennaievent.com listing",
         note=" ".join(x for x in (note, "Organiser not printed on the listing; the festival is Nada Sudha's (artists' own sources name Nada Sudha for its 25 Dec, 3, 9 and 12 Jan concerts)." ) if x),
         fetched="2026-11-21"))
+
+# 2026-11-30: full line-ups from organisers' schedule PDFs (mains and accompanists in separate columns)
+def lineup(raw, key, prefix, fetched, label, extra_note=""):
+    for line in (ROOT / raw).read_text().splitlines():
+        if not line or line.startswith("#"):
+            continue
+        date, start, end, entry, mains_s, accs_s, note = line.split("|")
+        mains, accs = split_people(mains_s), split_people(accs_s)
+        first = mains[0][1]
+        if "trio" in first.lower():
+            ctype, instrument = "Instrumental ensemble", re.sub(r"(?i)\s*trio", "", first).strip().title()
+        else:
+            ctype, instrument = classify(first)
+        if len(mains) == 2:
+            ctype = "Vocal duet" if all(i.lower() == "vocal" for _, i in mains) else ("Instrumental duet" if mains[0][1] == mains[1][1] else "Duet")
+        elif len(mains) > 2:
+            ctype = "Instrumental ensemble"
+        o = ORG[key]
+        concerts.append(dict(
+            id=f"{prefix}-{date}-{start.replace(':','')}", date=date, start=start, end=end, slot=slot(start),
+            main_artist=" & ".join(n for n, _ in mains), main_instrument=instrument, concert_type=ctype,
+            performers=[dict(name=n, instrument=i, role="main") for n, i in mains] +
+                       [dict(name=n, instrument=i, role="accompanist") for n, i in accs],
+            entry=entry, organisation=o["name"], festival=o["festival"], venue=o["venue"], area=o["area"],
+            source_url=o["url"], source_label=label, note=" ".join(x for x in (note, extra_note) if x), fetched=fetched))
+
+lineup("raw_paddhathi_2026.txt", "paddhathi", "pmf", "2026-11-30", "Organiser's schedule (PDF)",
+       "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"")
+lineup("raw_spss_sanskrit_college_2026.txt", "spss-sanskrit-college", "spmsc", "2026-11-30", "Organiser's schedule (PDF)",
+       "Sri Parthasarathy Swami Sabha's 126th Year December Music Festival at The Madras Sanskrit College (sabha's schedule PDF on season.mylaporetimes.com): \"All are Welcome\".")
+lineup("raw_narada_gana_sabha_preseason_2026.txt", "narada-gana-sabha-preseason", "ngsp", "2026-11-30", "Organiser's schedule (PDF)",
+       "Narada Gana Sabha's Pre-Season Concerts in the Mini Hall (sabha's schedule PDF on season.mylaporetimes.com). Entry not printed. Accompanists are printed but could not be matched to each concert.")
+lineup("raw_brahma_gana_sabha_mornings_2026.txt", "brahma-gana-sabha-mornings", "bgsm", "2026-11-30", "Organiser's schedule (PDF)",
+       "Free morning concert (\"Free – Open to all\") in Brahma Gana Sabha's December Art Festival, at RR Sabha (sabha's schedule PDF on season.mylaporetimes.com).")
 
 # Artists' own websites / listings: concerts not in any organiser schedule
 for line in (ROOT / "raw_artist_sites_2026.txt").read_text().splitlines():

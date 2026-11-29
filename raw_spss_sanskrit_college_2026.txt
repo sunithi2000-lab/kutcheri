@@ -1,0 +1,22 @@
+# Sri Parthasarathy Swami Sabha – "126th Year- December Music Festival (17.12.2026 to 26.12.2026)" at The Madras Sanskrit College, 84 Royapettah High Road, Mylapore (Carnatic music only).
+# Source: the sabha's own schedule PDF https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf (read 30 Nov 2026): 4.30 pm and 6.45 pm, "All are Welcome" (free).
+#   (The sabha's ticketed Isai Vizha at Vidya Bharathi is in raw_sri_parthasarathy_swami_sabha_2026.txt.)
+# Not included: 17 Dec bhajan sandhya and namasankeerthanam; 21 Dec 4.30 pm katha kutchery; 24 Dec 6.45 pm Rajhesh Vaidhya with tabla and keys (fusion-style, as for his 31 Dec Nada Sudha item).
+# 2026-11-30: Charumathi Raghuraman 21 Dec moved here from raw_artist_sites_2026.txt (artist's poster; the PDF prints 6.45 pm).
+# date|start|end|entry|main artist(s)|accompanists|note
+2026-12-18|16:30||Free|Dr. Nanditha Ravi (Vocal)|M.A. Krishnaswamy (Violin), Kallidakuruchi Sivakumar (Mridangam)|
+2026-12-18|18:45||Free|A.S. Murali (Vocal)|V.L. Kumar (Violin), M.S. Varadhan (Mridangam), N. Rajaraman (Ghatam)|
+2026-12-19|16:30||Free|Vasudha Ravi (Vocal)|Rishab Ranganathan (Violin), Arjun Ganesh (Mridangam), V. Sai Subramaniam (Morsing)|
+2026-12-19|18:45||Free|Malladi Suribabu (Vocal)|Dr. Nishant Chandran (Violin), Neyveli Narayanan (Mridangam), Trichy Krishnaswamy (Ghatam)|
+2026-12-20|16:30||Free|Gayathri Sathya (Vocal)|B.V. Raghavendra Rao (Violin), B. Ganapathyraman (Mridangam), Trivandrum Rajagopalan (Kanjira)|
+2026-12-20|18:45||Free|R.S. Jayalakshmi & Charulatha Chandrasekhar (Veena)|Nirmal Narayanan (Mridangam), Sowmiya Narayanan (Ghatam)|
+2026-12-22|16:30||Free|Vidya Kalyanaraman (Vocal)|M. Rajeev (Violin), B. Sivaraman (Mridangam), Trivandrum Rajagopal (Kanjira)|
+2026-12-22|18:45||Free|Nagai Muralidharan (Violin)|Dr. Badri Narayanan (Violin), Srimushnam Raja Rao (Mridangam), Alathur Raja Ganesh (Kanjira)|
+2026-12-23|16:30||Free|Aishwarya Shankar (Vocal)|Sruthi Sarathy (Violin), Ravindra Bharathy (Mridangam), Samyukta Sreeram (Ghatam)|
+2026-12-23|18:45||Free|Dr. Pantula Rama (Vocal)|M.S.N. Murthy (Violin), N.C. Bharadwaj (Mridangam), Guru Prasanna (Kanjira)|
+2026-12-24|16:30||Free|Vivek Sadasivam (Vocal)|Bombay R. Madhavan (Violin), Shertalai Ananthakrishnan (Mridangam)|
+2026-12-25|16:30||Free|Vanitha Suresh (Vocal)|Sindu Rageswari (Violin), Malladi Sivanand (Mridangam), Ram Siva (Kanjira)|
+2026-12-25|18:45||Free|D. Ragavachari (Hyderabad Brothers) (Vocal)|Dr. Keerthana Shankar (Violin), Ramesh Srinivasan (Mridangam), Alathur Raja Ganesh (Kanjira)|
+2026-12-26|16:30||Free|Dr. Brindha Manickavasakan (Vocal)|Shreya Devnath (Violin), Ranjani Venkatesh (Mridangam)|
+2026-12-26|18:45||Free|Tiruvarur Girish (Vocal)|Balu Raghuram (Violin), Neyveli Skanda Subramaniam (Mridangam), Nerkunam Dr. Sankar (Kanjira)|
+2026-12-21|18:45||Free|Charumathi Raghuraman (Violin)|Sai Giridhar (Mridangam), H. Prasanna (Ghatam)|Printed "Charumathi Raghuram-Violin, Sai Giridhar- Violin, H. Prasanna- Ghatam" (Sai Giridhar is a mridangam player; the artist's season poster lists K. Sai Giridhar, mridangam). First listed from her season poster (6.30 pm).

@@ -1,0 +1,11 @@
+# Brahma Gana Sabha – December Art Festival 2026–27, free 10 am morning concerts at Rasika Ranjani Sabha, Mylapore (Carnatic music only).
+# Source: the sabha's own schedule PDF https://season.mylaporetimes.com/schedules-2026/Brahma-Gana-Sabha.pdf (read 30 Nov 2026): "Morning Concert ... Free – Open to all".
+#   The PDF's header gives 9 Dec – 25 Jan, but its text shows only these morning concerts (no evening or January rows readable); the 6.15 pm ticketed concerts come from
+#   MDnD (raw_brahma_gana_sabha_2026.txt). Lecture-demonstrations, dramas and a puppet show are not included. Venue printed "RR Sabha".
+# date|start|end|entry|main artist(s)|accompanists|note
+2026-12-22|10:00||Free|H.K. Venkatram (Violin), B.U. Ganesh Prasad (Violin)|Jayachandra Rao (Mridangam), G. Guruprasanna (Kanjira)|Printed "Violin Duet – H.K.VENKATRAM & B.U.GANESH PRASAD".
+2026-12-23|10:00||Free|Palayaseevaram G. Kalidass (Nagaswaram), Kolleri G. Vinothkumar (Nagaswaram)|Idumbhavanam K.S.K. Manikandan (Thavil), Mayuram B. Muthukumar (Thavil), Vedaranyam V.L. Harish (Thavil), Alangadu A.N.P. Vijayakumar (Thavil)|
+2026-12-28|10:00||Free|Prasanna (Guitar)|Dr. Karthik (Ghatam), K.V. Gopalakrishnan (Kanjira)|
+2026-12-29|10:00||Free|M.S. Sheela (Vocal)|Charulatha Ramanujam (Violin), Arjun Ganesh (Mridangam)|
+2026-12-30|10:00||Free|Maharajapuram Ramachandran (Vocal)|M.R. Gopinath (Violin), Mannargudi Easwaran (Mridangam)|
+2026-12-31|10:00||Free|Malladi Suribabu (Vocal)|M.A. Sundareswaran (Violin), Mannargudi Easwaran (Mridangam)|
