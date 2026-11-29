@@ -1,5 +1,5 @@
 # https://www.chennaidecemberseason.com/p/season-2026-sabha-schedules-of-concerts.html
-# fetched 2026-11-26T19:31Z
+# fetched 2026-11-29T23:17Z
 (Move to ...)
 Home
 Season 2026 Sabha Schedules
@@ -17,7 +17,11 @@ Schedules:
 2. Nov 20 - Dec 12, 2026: Bhavan's Margazhi Mahotsav Pre-Season First Edition
 3. Nov 21 - Dec 6, 2026: ACC's 16th Anniversary Music Festival
 4. Dec 1 - Dec 27: Mudhra Fine Arts Festival
-5. Dec 15 - Dec 31, 2026: Charsur Arts Foundation
+5. Dec 1 - Dec 11: Margazhi Maha Utsavam
+6. Dec 1, 2026 - Jan 3, 2027 - Kartik Fine Arts
+7. Dec 11, 2026 - Jan 8, 2027 - Naada Inbam
+8. Dec 15 - Dec 31, 2026: Charsur Arts Foundation
+9. Dec 15, 2026 - Jan 1, 2027 - The Music Academy
 ------------------------------------------------------------
 No comments:
 New comments are not allowed.
