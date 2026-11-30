@@ -1,0 +1,23 @@
+# Narada Gana Sabha – Isai Natya Nataka Vizha 2026 (13 Dec – 1 Jan): the 9.30–11.30 am concerts (first column of the programme table), plus 22 Dec 3.30 pm (Carnatic music only).
+# Source: the sabha's own schedule PDF https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf (watcher snapshot mylapore-times-narada-gana-sabha-2026,
+#   run 2026-11-29 23:17Z; PDF read twice 1 Dec 2026). Column headers printed: 9:30–11.30 AM, 12 Noon–1:30 PM, 1:00–2:30 PM, 2:00–3:30 PM, 3:30–5:45 PM, 6:30–8:45 PM.
+#   The text keeps the order of each day's concerts but not the column boundaries; the first group of each day is taken as the 9.30 am slot – confirmed by
+#   K.S. Vishnudev 26 Dec (9.30–11.30 am, already listed) and R. Suryaprakash 31 Dec (9.30 am, ragarasa.in, already listed). The fourth group is the 3.30 pm slot (matches the
+#   sabha's MDnD 3.30 pm concerts on the other days). The 12 noon – 2 pm groups are NOT added (slot not determinable); 25 Dec, 28 Dec (quartet with electric violin) and 1 Jan
+#   (block boundaries unclear) not added. Instruments of accompanists not printed (names kept in the note). Hall ("MINI HALL" tags) and entry not printed per concert.
+# date|start|end|entry|main artist(s)|accompanists|note
+2026-12-14|09:30|11:30|Not stated|V. Shankaranarayanan (Vocal)||Listed with V.V.S. Murari, B. Sivaraman, N. Guruprasad.
+2026-12-15|09:30|11:30|Not stated|V.K. Manimaran (Vocal)||Listed with V.V.S. Murari, Trivandrum Balaji, N. Guruprasad.
+2026-12-16|09:30|11:30|Not stated|Bharathi Ramasubban (Vocal)||Listed with Sruthi Sarathy, Kishore Ramesh, Nerkunam Shankar.
+2026-12-17|09:30|11:30|Not stated|Bhargav Hariharan & Krupalakshmi (Vocal Duet)||Printed "Barghav Hariharan & Krupaa Lakshmi". Listed with B. Ananthakrishnan, K.V. Prasad, Vaikom Gopalakrishnan.
+2026-12-18|09:30|11:30|Not stated|Heramb & Hemanth (Flute Duet)||Printed "Heramb-Hemanth (Flute)". Listed with Sai Giridhar, Dr. S. Karthick.
+2026-12-19|09:30|11:30|Not stated|Dr. Brindha Manickavasakan (Vocal)||Listed with Sruti Sarathy, Praveen Sparsh.
+2026-12-20|09:30|11:30|Not stated|Girijashankar Sundaresan (Vocal)||Listed with B. Ananthakrishnan, B.S. Prashanth, B.S. Purushotham.
+2026-12-21|09:30|11:30|Not stated|Carnatica Brothers - K.N. Shashikiran & P. Ganesh (Vocal Duet)||Listed with H.K. Rohini Srinath, Navaneedha Krishnan, Nandhan Kashyap.
+2026-12-22|09:30|11:30|Not stated|Kalyanapuram S. Aravind (Vocal)||Listed with B. Ananthakrishnan, N.C. Bharadwaj, K.V. Gopalakrishnan.
+2026-12-22|15:30|17:45|Not stated|Anahita & Apoorva (Vocal Duet)||Fourth column (3.30–5.45 pm). Listed with Akshay Anantapadmanabhan, J. Sowmiyanarayanan. Not on the sabha's MDnD page – check before going.
+2026-12-23|09:30|11:30|Not stated|J.B. Sruthi Sagar (Flute)||Printed "Sruthi Sagar (Flute)". Listed with Kamalakiran Vinjamuri, R. Sankaranarayanan, Sunil Kumar.
+2026-12-24|09:30|11:30|Not stated|Kruthi Vittal (Vocal)||Listed with Vittal Rangan, Patri Satishkumar.
+2026-12-27|09:30|11:30|Not stated|Spoorthi Rao (Vocal)||Listed with VSP Gayatri Sivani, Akshay Ananthapadmanabhan.
+2026-12-29|09:30|11:30|Not stated|Sunil R. Gargyan (Vocal)||Listed with H.K. Venkatram, Srimushnam V. Raja Rao, S.V. Ramani.
+2026-12-30|09:30|11:30|Not stated|J.A. Jayant (Flute)||Listed with R.K. Shriramkumar, Sumesh Narayan, Giridhar Udupa, Guru Prasanna.

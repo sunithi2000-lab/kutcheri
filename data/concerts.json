@@ -2577,6 +2577,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "md-2026-12-07-1615",
+  "date": "2026-12-07",
+  "start": "16:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vivek Sadasivam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vivek Sadasivam",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Vivek Sadhasivam\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ni-2026-12-07-1615",
   "date": "2026-12-07",
   "start": "16:15",
@@ -2757,6 +2783,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Mathangi Chamber Music series (7–10 Dec). Listed with L. Ramakrishnan, Trivandrum V. Balaji, Sunil Kumar (instruments not printed). Naada Inbam's pre-music festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com). Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "md-2026-12-07-1830",
+  "date": "2026-12-07",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Delhi P. Sunder Rajan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Delhi P. Sunder Rajan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "hd-2026-12-07-1845",
@@ -2993,6 +3045,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "md-2026-12-08-1615",
+  "date": "2026-12-08",
+  "start": "16:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Archana & Aarathi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Archana & Aarathi",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ni-2026-12-08-1615",
   "date": "2026-12-08",
   "start": "16:15",
@@ -3199,6 +3277,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Mathangi Chamber Music series (7–10 Dec). Listed with Bombay Madhavan, B. Sivaraman, Shri Sainath (instruments not printed). Naada Inbam's pre-music festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com). Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "md-2026-12-08-1830",
+  "date": "2026-12-08",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. V. Balaji & B. Ananthakrishnan",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Dr. V. Balaji & B. Ananthakrishnan",
+    "instrument": "Violin Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Dr V Balaji & B Anantha Krishnan – Violin Duet\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-08-1830-gramanatha",
@@ -3502,6 +3606,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "md-2026-12-09-1615",
+  "date": "2026-12-09",
+  "start": "16:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Iyer Brothers (Ramnath & Gopinath)",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Iyer Brothers (Ramnath & Gopinath)",
+    "instrument": "Veena Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Iyer Brothers – Veena Duet\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ni-2026-12-09-1615",
   "date": "2026-12-09",
   "start": "16:15",
@@ -3684,7 +3814,7 @@
   "fetched": "2026-11-26"
  },
  {
-  "id": "as-2026-12-09-1830-amrithamur",
+  "id": "md-2026-12-09-1830",
   "date": "2026-12-09",
   "start": "18:30",
   "end": "",
@@ -3700,14 +3830,14 @@
    }
   ],
   "entry": "Free",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Amritha Murali\" (free, offline; watcher snapshot 26 Nov 2026, read 27 Nov 2026); organiser, venue and accompanists not printed in the listing – check before going.",
-  "fetched": "2026-10-12"
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Also listed on MDnD as \"Carnatic Vocal Concert by Amritha Murali\", free (organiser and venue were not printed there; that row was moved here 1 Dec 2026). Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "bvb-2026-12-09-1845",
@@ -3933,6 +4063,32 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "md-2026-12-10-1615",
+  "date": "2026-12-10",
+  "start": "16:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sangeetha Swaminathan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sangeetha Swaminathan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ni-2026-12-10-1615",
   "date": "2026-12-10",
   "start": "16:15",
@@ -4141,7 +4297,7 @@
   "fetched": "2026-11-26"
  },
  {
-  "id": "as-2026-12-10-1830-ksvishnude",
+  "id": "md-2026-12-10-1830",
   "date": "2026-12-10",
   "start": "18:30",
   "end": "",
@@ -4151,25 +4307,20 @@
   "concert_type": "Vocal duet",
   "performers": [
    {
-    "name": "K.S. Vishnudev",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Malladi Suribabu",
-    "instrument": "Vocal",
+    "name": "K.S. Vishnudev & Malladi Suribabu",
+    "instrument": "Vocal Duet",
     "role": "main"
    }
   ],
   "entry": "Not stated",
   "organisation": "Madhuradhwani",
-  "festival": "—",
-  "venue": "Arkay Convention Centre, Mylapore",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
   "area": "Mylapore",
-  "source_url": "https://sunithi2000-lab.github.io/kutcheri/sources/posters/ks-vishnudev-2026-27.png",
-  "source_label": "Artist's poster (Facebook)",
-  "note": "In collaboration with Malladi Suribabu. From the artist's season poster \"KS Vishnudev – Chennai Margazhi 2026–27\" (posted on his Facebook page, 4 Nov 2026; copy kept with the site's sources). Accompanists not listed.",
-  "fetched": "2026-10-12"
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Jugalbandi – Malladi Suri Babu & K S Vishnudev\". Also on K.S. Vishnudev's season poster (\"in collaboration with Malladi Suribabu\"); moved here 1 Dec 2026. Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-10-1830-bhargavive",
@@ -4442,6 +4593,32 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "md-2026-12-11-1615",
+  "date": "2026-12-11",
+  "start": "16:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "B.U. Ganesh Prasad",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "B.U. Ganesh Prasad",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"B U Ganesh Prasad – Vocal\" (as printed; he is usually a violinist – check). Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "cg-2026-12-11-1630",
   "date": "2026-12-11",
   "start": "16:30",
@@ -4570,6 +4747,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Nishanth Chandran, Neyveli Narayanan, Chandrasekara Sharma. No category printed (vocal assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "md-2026-12-11-1830",
+  "date": "2026-12-11",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. M. Chandrasekaran",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Dr. M. Chandrasekaran",
+    "instrument": "Violin",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Dr M Chandrashekaran – Violin\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-11-1830-sikkilguru",
@@ -4858,6 +5061,32 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "md-2026-12-12-1615",
+  "date": "2026-12-12",
+  "start": "16:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Abhishek Ravishankar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Abhishek Ravishankar",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Abhishek Ravi Shankar\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "bvb-2026-12-12-1630",
   "date": "2026-12-12",
   "start": "16:30",
@@ -5066,6 +5295,32 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "md-2026-12-12-1830",
+  "date": "2026-12-12",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. T.V. Gopalakrishnan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. T.V. Gopalakrishnan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "as-2026-12-12-1830-sandeepnar",
   "date": "2026-12-12",
   "start": "18:30",
@@ -5263,6 +5518,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "md-2026-12-13-1000",
+  "date": "2026-12-13",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Swathi Srikrishna",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Swathi Srikrishna",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ni-2026-12-13-1000",
   "date": "2026-12-13",
   "start": "10:00",
@@ -5351,7 +5632,7 @@
   "source_label": "Organiser's schedule"
  },
  {
-  "id": "as-2026-12-13-1130-jayalakshm",
+  "id": "md-2026-12-13-1130",
   "date": "2026-12-13",
   "start": "11:30",
   "end": "",
@@ -5367,14 +5648,14 @@
    }
   ],
   "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Arkay Convention Centre, Mylapore",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
   "area": "Mylapore",
-  "source_url": "https://www.yathraemagazine.com/jayalakshmi-sekhar-veena-concerts-margazhi-2026-six-chennai-december-season-performances/",
-  "source_label": "Yathra e-magazine article",
-  "note": "Printed \"13 Dec, 11:30 am – Arkay Convention Centre\"; organiser not named (probably the ACC December Season run by Madhuradhwani – not assumed). From Yathra e-magazine's article \"Jayalakshmi Sekhar veena concerts Margazhi 2026: six Chennai December season performances\" (24 Nov 2026), which prints date, time and venue only (no weekday, accompanists or tickets) – check before going.",
-  "fetched": "2026-10-12"
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Also in Yathra e-magazine's list of her season concerts (24 Nov 2026: \"13 Dec, 11:30 am – Arkay Convention Centre\"); organiser found 1 Dec 2026, moved here. Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "kfa-2026-12-13-1215",
@@ -5444,6 +5725,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "md-2026-12-13-1330",
+  "date": "2026-12-13",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Ahi Ajayan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Ahi Ajayan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "kfa-2026-12-13-1400",
   "date": "2026-12-13",
   "start": "14:00",
@@ -5494,6 +5801,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Amrutha Venkatesh – vocal\" in \"Soulfest 2026\" (ticketed, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed. Venue as printed for Soulfest 2026 on Charumathi Raghuraman's season poster (the 2025 edition was held there by the Asian College of Journalism – organiser not assumed) – check before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "md-2026-12-13-1500",
+  "date": "2026-12-13",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Rakshita Ramesh",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Rakshita Ramesh",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "kfa-2026-12-13-1600",
@@ -5572,6 +5905,32 @@
   "source_label": "MDnD listing",
   "note": "Listed as \"Carnatic Violin and Viola Concert\". Presented by Carnatica and Sri Parthasarathy Swami Sabha (MDnD listing); festival name and venue from indian-heritage.org's 2026–27 season page. Accompanists not listed.",
   "fetched": "2026-11-17"
+ },
+ {
+  "id": "md-2026-12-13-1630",
+  "date": "2026-12-13",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sunil R. Gargyan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sunil R. Gargyan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Sunil Gargyan\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "psg-2026-12-13-1630",
@@ -5771,6 +6130,32 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "md-2026-12-13-1830",
+  "date": "2026-12-13",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. Gayathri Girish",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. Gayathri Girish",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ngs-2026-12-13-1830",
   "date": "2026-12-13",
   "start": "18:30",
@@ -5875,6 +6260,58 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "ngsm-2026-12-14-0930",
+  "date": "2026-12-14",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "V. Shankaranarayanan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "V. Shankaranarayanan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Listed with V.V.S. Murari, B. Sivaraman, N. Guruprasad. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
+  "id": "md-2026-12-14-1000",
+  "date": "2026-12-14",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "S. Nithyashree",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "S. Nithyashree",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Nithyashree – Veena\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ni-2026-12-14-1000",
   "date": "2026-12-14",
   "start": "10:00",
@@ -5937,6 +6374,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "md-2026-12-14-1130",
+  "date": "2026-12-14",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Nanditha Kannan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Nanditha Kannan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Nandhitha Kannan\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "skgs-2026-12-14-1300",
   "date": "2026-12-14",
   "start": "13:00",
@@ -5978,6 +6441,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "md-2026-12-14-1330",
+  "date": "2026-12-14",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Vignesh Shankar",
+  "main_instrument": "Guitar",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Vignesh Shankar",
+    "instrument": "Guitar",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Vignesh Shankar – Carnatic Guitar\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "kfa-2026-12-14-1400",
   "date": "2026-12-14",
   "start": "14:00",
@@ -6002,6 +6491,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with R. Srikriti, Sarvesh Karthick (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "md-2026-12-14-1500",
+  "date": "2026-12-14",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Kanthi Swaroop",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kanthi Swaroop",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ngs-2026-12-14-1530",
@@ -6142,6 +6657,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "md-2026-12-14-1630",
+  "date": "2026-12-14",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Srirangam Venkatanagarajan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Srirangam Venkatanagarajan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "kfa-2026-12-14-1700",
@@ -6300,6 +6841,32 @@
   "fetched": "2026-11-17"
  },
  {
+  "id": "md-2026-12-14-1830",
+  "date": "2026-12-14",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. Baby Sreeram",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. Baby Sreeram",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ngs-2026-12-14-1830",
   "date": "2026-12-14",
   "start": "18:30",
@@ -6378,6 +6945,32 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "ngsm-2026-12-15-0930",
+  "date": "2026-12-15",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "V.K. Manimaran",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "V.K. Manimaran",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Listed with V.V.S. Murari, Trivandrum Balaji, N. Guruprasad. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "as-2026-12-15-1000-eranirudh",
   "date": "2026-12-15",
   "start": "10:00",
@@ -6402,6 +6995,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as a free 10 am Carnatic concert \"for Anandha Margazhi\" (MDnD's own morning series, 12–26 Dec; watcher snapshot 28 Nov 2026, read 29 Nov 2026). Venue and accompanists not printed (MDnD's own venue is the MDnD Performance Centre, Luz Church Road, Mylapore – not assumed) – check before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "md-2026-12-15-1000",
+  "date": "2026-12-15",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Dhanya Rudrapatna",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dhanya Rudrapatna",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Dhanya Rudrapatnam\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ni-2026-12-15-1000",
@@ -6466,6 +7085,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "md-2026-12-15-1130",
+  "date": "2026-12-15",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Raga Sudha",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Raga Sudha",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "skgs-2026-12-15-1300",
   "date": "2026-12-15",
   "start": "13:00",
@@ -6507,6 +7152,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "md-2026-12-15-1330",
+  "date": "2026-12-15",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sri Sri Sisters - Sriya Srinivas & Sreeja Srinivas",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Sri Sri Sisters - Sriya Srinivas & Sreeja Srinivas",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "kfa-2026-12-15-1400",
   "date": "2026-12-15",
   "start": "14:00",
@@ -6531,6 +7202,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with R.D. Shyam Raghav, Pazhani V. Balaji (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "md-2026-12-15-1500",
+  "date": "2026-12-15",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Vishwas Hari",
+  "main_instrument": "Mandolin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Vishwas Hari",
+    "instrument": "Mandolin",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ngs-2026-12-15-1530",
@@ -6766,6 +7463,32 @@
   "fetched": "2026-11-17"
  },
  {
+  "id": "md-2026-12-15-1630",
+  "date": "2026-12-15",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Archana & Samanvi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Archana & Samanvi",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "kfa-2026-12-15-1700",
   "date": "2026-12-15",
   "start": "17:00",
@@ -6920,6 +7643,32 @@
   "source_label": "MDnD listing",
   "note": "",
   "fetched": "2026-10-18"
+ },
+ {
+  "id": "md-2026-12-15-1830",
+  "date": "2026-12-15",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Nisha Rajagopalan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Nisha Rajagopalan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ngs-2026-12-15-1830",
@@ -7134,6 +7883,32 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "ngsm-2026-12-16-0930",
+  "date": "2026-12-16",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "Bharathi Ramasubban",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Bharathi Ramasubban",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Listed with Sruthi Sarathy, Kishore Ramesh, Nerkunam Shankar. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "as-2026-12-16-1000-medhaudupa",
   "date": "2026-12-16",
   "start": "10:00",
@@ -7158,6 +7933,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as a free 10 am Carnatic concert \"for Anandha Margazhi\" (MDnD's own morning series, 12–26 Dec; watcher snapshot 28 Nov 2026, read 29 Nov 2026). Venue and accompanists not printed (MDnD's own venue is the MDnD Performance Centre, Luz Church Road, Mylapore – not assumed) – check before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "md-2026-12-16-1000",
+  "date": "2026-12-16",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Madurai Sisters (Subasri & Jayasri)",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Madurai Sisters (Subasri & Jayasri)",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "skgs-2026-12-16-1100",
@@ -7194,6 +7995,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "md-2026-12-16-1130",
+  "date": "2026-12-16",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Samanvitha Sridharan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Samanvitha Sridharan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ma-2026-12-16-1145",
@@ -7273,6 +8100,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "md-2026-12-16-1330",
+  "date": "2026-12-16",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Bala Lavanya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Bala Lavanya",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ma-2026-12-16-1330",
   "date": "2026-12-16",
   "start": "13:30",
@@ -7338,6 +8191,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with R. Swadisri, Sannath Parameswaran (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "md-2026-12-16-1500",
+  "date": "2026-12-16",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Gayathri Sathya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Gayathri Sathya",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Gayatri Satya\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ngs-2026-12-16-1530",
@@ -7506,6 +8385,47 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "spss-2026-12-16-1600",
+  "date": "2026-12-16",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Thirumayilai P. Varamurthy & Kundrathur T. Venkatesan",
+  "main_instrument": "Nagaswaram",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Thirumayilai P. Varamurthy",
+    "instrument": "Nagaswaram",
+    "role": "main"
+   },
+   {
+    "name": "Kundrathur T. Venkatesan",
+    "instrument": "Nagaswaram",
+    "role": "main"
+   },
+   {
+    "name": "Adyar D. Senthilkumar",
+    "instrument": "Thavil",
+    "role": "accompanist"
+   },
+   {
+    "name": "Mandaveli S. Mohanraj",
+    "instrument": "Thavil",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Mangala isai on the opening day (before the 5 pm inauguration). Entry: daily donor pass (not one of the printed free slots). Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ma-2026-12-16-1600",
   "date": "2026-12-16",
   "start": "16:00",
@@ -7571,6 +8491,32 @@
   "source_label": "MDnD listing",
   "note": "Presented by Carnatica and Sri Parthasarathy Swami Sabha (MDnD listing); festival name and venue from indian-heritage.org's 2026–27 season page. Accompanists not listed.",
   "fetched": "2026-11-17"
+ },
+ {
+  "id": "md-2026-12-16-1630",
+  "date": "2026-12-16",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. S.V. Sahana",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Dr. S.V. Sahana",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "kfa-2026-12-16-1700",
@@ -7744,6 +8690,32 @@
   "fetched": "2026-10-18"
  },
  {
+  "id": "md-2026-12-16-1830",
+  "date": "2026-12-16",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. S. Sundar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. S. Sundar",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Dr S Sunder\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ngs-2026-12-16-1830",
   "date": "2026-12-16",
   "start": "18:30",
@@ -7822,6 +8794,47 @@
   "fetched": "2026-11-17"
  },
  {
+  "id": "spss-2026-12-16-1845",
+  "date": "2026-12-16",
+  "start": "18:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "N. Ravikiran",
+  "main_instrument": "Chitravina",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "N. Ravikiran",
+    "instrument": "Chitravina",
+    "role": "main"
+   },
+   {
+    "name": "Mysore Manjunath",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Yella Venkateshwara Rao",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "N. Amrit",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Opening-day concert after the inauguration. Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ma-2026-12-16-1845",
   "date": "2026-12-16",
   "start": "18:45",
@@ -7861,6 +8874,32 @@
   "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
   "note": ""
+ },
+ {
+  "id": "ngsm-2026-12-17-0930",
+  "date": "2026-12-17",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "Bhargav Hariharan & Krupalakshmi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Bhargav Hariharan & Krupalakshmi",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed \"Barghav Hariharan & Krupaa Lakshmi\". Listed with B. Ananthakrishnan, K.V. Prasad, Vaikom Gopalakrishnan. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "kfa-2026-12-17-1000",
@@ -7915,6 +8954,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "md-2026-12-17-1000",
+  "date": "2026-12-17",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Medha Manjunath",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Medha Manjunath",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ni-2026-12-17-1000",
   "date": "2026-12-17",
   "start": "10:00",
@@ -7939,6 +9004,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with B.U. Ganesh Prasad, Arun Prakash, Anirudh Athreya. No category printed (vocal duet assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "spss-2026-12-17-1000",
+  "date": "2026-12-17",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Sunil R. Gargyan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sunil R. Gargyan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "R. Raghul",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B. Sivaraman",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Krishna",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "skgs-2026-12-17-1100",
@@ -7975,6 +9081,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "md-2026-12-17-1130",
+  "date": "2026-12-17",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Balu Raghuraman",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Balu Raghuraman",
+    "instrument": "Violin",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ma-2026-12-17-1145",
@@ -8039,6 +9171,42 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-17-1230",
+  "date": "2026-12-17",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Padmashree Srinivasan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Padmashree Srinivasan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Aparna Thyagarajan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Gopal Ravindran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "skgs-2026-12-17-1300",
   "date": "2026-12-17",
   "start": "13:00",
@@ -8078,6 +9246,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "md-2026-12-17-1330",
+  "date": "2026-12-17",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Adithi Prahlad Banavadi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Adithi Prahlad Banavadi",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Aditi Prahalad\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ma-2026-12-17-1330",
@@ -8145,6 +9339,73 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with V. Bargava Vignesh, A. Rohith (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "spss-2026-12-17-1400",
+  "date": "2026-12-17",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Vivek Moozhikulam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vivek Moozhikulam",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Pappu Gyandev",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Burra Sriram",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "D.V. Venkatasubramanian",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
+  "id": "md-2026-12-17-1500",
+  "date": "2026-12-17",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Harikrishnan Moozhikulam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Harikrishnan Moozhikulam",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ngs-2026-12-17-1530",
@@ -8416,6 +9677,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "md-2026-12-17-1630",
+  "date": "2026-12-17",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "R. Prasanna",
+  "main_instrument": "Guitar",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "R. Prasanna",
+    "instrument": "Guitar",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "bgs-2026-12-17-1815",
   "date": "2026-12-17",
   "start": "18:15",
@@ -8544,6 +9831,32 @@
   "source_label": "MDnD listing",
   "note": "",
   "fetched": "2026-10-18"
+ },
+ {
+  "id": "md-2026-12-17-1830",
+  "date": "2026-12-17",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "O.S. Arun",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "O.S. Arun",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ngs-2026-12-17-1830",
@@ -8779,6 +10092,32 @@
   "note": ""
  },
  {
+  "id": "ngsm-2026-12-18-0930",
+  "date": "2026-12-18",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "Heramb & Hemanth",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Heramb & Hemanth",
+    "instrument": "Flute Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed \"Heramb-Hemanth (Flute)\". Listed with Sai Giridhar, Dr. S. Karthick. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "kfa-2026-12-18-1000",
   "date": "2026-12-18",
   "start": "10:00",
@@ -8831,6 +10170,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "md-2026-12-18-1000",
+  "date": "2026-12-18",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Palakkad Sisters",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Palakkad Sisters",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ni-2026-12-18-1000",
   "date": "2026-12-18",
   "start": "10:00",
@@ -8857,7 +10222,7 @@
   "fetched": "2026-11-28"
  },
  {
-  "id": "as-2026-12-18-1000-ksvishnude",
+  "id": "spss-2026-12-18-1000",
   "date": "2026-12-18",
   "start": "10:00",
   "end": "",
@@ -8890,12 +10255,12 @@
   "entry": "Free",
   "organisation": "Sri Parthasarathy Swami Sabha",
   "festival": "126th Year Isai Vizha (December Music Festival)",
-  "venue": "Vidya Bharathi Kalyana Mandapam, Bheemasena Garden Road, Mylapore",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
   "area": "Mylapore",
-  "source_url": "https://sunithi2000-lab.github.io/kutcheri/sources/posters/ks-vishnudev-2026-27.png",
-  "source_label": "Artist's poster (Facebook)",
-  "note": "Morning slot (not in the sabha's MDnD list of 4 pm and 6.30 pm concerts). From the artist's season poster \"KS Vishnudev – Chennai Margazhi 2026–27\" (posted on his Facebook page, 4 Nov 2026; copy kept with the site's sources). Accompanists not listed. Details updated 30 Nov 2026 from the sabha's own schedule PDF (https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf): \"K.S. Vishnudev (Vocal) - Sayee Rakshith (Violin) - Patri Satishkumar (Mridangam) - Aniruth Athreya (Kanjira)\"; \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\" (entry → Free, accompanists added).",
-  "fetched": "2026-10-12"
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Also on the artist's season poster (Facebook, 4 Nov 2026); moved here 1 Dec 2026 from the poster row. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-18-1015-sowmyaacha",
@@ -8960,6 +10325,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "md-2026-12-18-1130",
+  "date": "2026-12-18",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Cotah Sisters",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Cotah Sisters",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Purva Dhanashree and Paavani Cotah. Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ma-2026-12-18-1145",
   "date": "2026-12-18",
   "start": "11:45",
@@ -9022,6 +10413,42 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-18-1230",
+  "date": "2026-12-18",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Dr. R. Lakshmipriya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. R. Lakshmipriya",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sanjay Sharma",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Jayendra Kumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "skgs-2026-12-18-1300",
   "date": "2026-12-18",
   "start": "13:00",
@@ -9061,6 +10488,32 @@
   "note": "Mandolin and flute duet.",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "md-2026-12-18-1330",
+  "date": "2026-12-18",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sowmya Subramanian",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sowmya Subramanian",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Sowmya Subramaniam\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ma-2026-12-18-1330",
@@ -9130,6 +10583,47 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-18-1400",
+  "date": "2026-12-18",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Abilash Giriprasad",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Abilash Giriprasad",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Rishabh Ranganathan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Kishore Ramesh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Anil Parashara",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "as-2026-12-18-1430-sadithyana",
   "date": "2026-12-18",
   "start": "14:30",
@@ -9159,6 +10653,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Adithyanarayanan S and Anirudh Venkatesh – vocal\" in \"Soulfest 2026\" (ticketed, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed. Venue as printed for Soulfest 2026 on Charumathi Raghuraman's season poster (the 2025 edition was held there by the Asian College of Journalism – organiser not assumed) – check before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "md-2026-12-18-1500",
+  "date": "2026-12-18",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Subhadra Sridharan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Subhadra Sridharan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ngs-2026-12-18-1530",
@@ -9449,6 +10969,32 @@
   "source_label": "MDnD listing",
   "note": "Presented by Carnatica and Sri Parthasarathy Swami Sabha (MDnD listing); festival name and venue from indian-heritage.org's 2026–27 season page. Accompanists not listed.",
   "fetched": "2026-11-17"
+ },
+ {
+  "id": "md-2026-12-18-1630",
+  "date": "2026-12-18",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Aditya Madhavan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aditya Madhavan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Adithya Madhavan\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "spmsc-2026-12-18-1630",
@@ -9999,6 +11545,32 @@
   "note": ""
  },
  {
+  "id": "ngsm-2026-12-19-0930",
+  "date": "2026-12-19",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "Dr. Brindha Manickavasakan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. Brindha Manickavasakan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Listed with Sruti Sarathy, Praveen Sparsh. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "kfa-2026-12-19-1000",
   "date": "2026-12-19",
   "start": "10:00",
@@ -10051,6 +11623,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "md-2026-12-19-1000",
+  "date": "2026-12-19",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Smruthi Bhaskar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Smruthi Bhaskar",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ni-2026-12-19-1000",
   "date": "2026-12-19",
   "start": "10:00",
@@ -10077,7 +11675,7 @@
   "fetched": "2026-11-28"
  },
  {
-  "id": "as-2026-12-19-1000-drrsuryapr",
+  "id": "spss-2026-12-19-1000",
   "date": "2026-12-19",
   "start": "10:00",
   "end": "",
@@ -10090,17 +11688,32 @@
     "name": "Dr. R. Suryaprakash",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "V.V.S. Murari",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Thanjavur K. Murugaboopathi",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Tripunithura N. Radhakrishnan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
+  "entry": "Free",
   "organisation": "Sri Parthasarathy Swami Sabha",
   "festival": "126th Year Isai Vizha (December Music Festival)",
-  "venue": "Sri Parthasarathy Swami Sabha, Mylapore",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
   "area": "Mylapore",
-  "source_url": "https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27",
-  "source_label": "Ragarasa listing",
-  "note": "Printed \"10:00 AM R. Suryaprakash, Sri Parthasarathy Swami Sabha, Chennai\" (morning slot, not in the sabha's MDnD list; hall not printed). From ragarasa.in's \"R. Suryaprakash – Carnatic music concert schedule 2026–27\" page (read 30 Nov 2026); the page marks it \"Free\" but also says tickets are priced per day, so entry is not stated here. Accompanists not listed.",
-  "fetched": "2026-10-12"
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Also on ragarasa.in's R. Suryaprakash 2026–27 page; moved here 1 Dec 2026. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-19-1015-prithinara",
@@ -10191,6 +11804,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "md-2026-12-19-1130",
+  "date": "2026-12-19",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Gokul Chandramouli",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Gokul Chandramouli",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ma-2026-12-19-1145",
   "date": "2026-12-19",
   "start": "11:45",
@@ -10253,6 +11892,42 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-19-1230",
+  "date": "2026-12-19",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sri Sri Sisters - Sriya Srinivas & Sreeja Srinivas",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Sri Sri Sisters - Sriya Srinivas & Sreeja Srinivas",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "Sahana Sreeram",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Akshanan Mayuran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "skgs-2026-12-19-1300",
   "date": "2026-12-19",
   "start": "13:00",
@@ -10292,6 +11967,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "md-2026-12-19-1330",
+  "date": "2026-12-19",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Dhanush Anantharaman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dhanush Anantharaman",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ma-2026-12-19-1330",
@@ -10361,6 +12062,47 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-19-1400",
+  "date": "2026-12-19",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Rahul Vellal",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Rahul Vellal",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Keshav Mohankumar",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B.S. Prashanth",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Madipakkam Murali",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "as-2026-12-19-1400-spoorthira",
   "date": "2026-12-19",
   "start": "14:00",
@@ -10411,6 +12153,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Vignesh Ishwar – vocal\" in \"Soulfest 2026\" (ticketed, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed. Venue as printed for Soulfest 2026 on Charumathi Raghuraman's season poster (the 2025 edition was held there by the Asian College of Journalism – organiser not assumed) – check before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "md-2026-12-19-1500",
+  "date": "2026-12-19",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Akshara Samskriti",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Akshara Samskriti",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ngs-2026-12-19-1530",
@@ -10703,6 +12471,32 @@
   "note": ""
  },
  {
+  "id": "md-2026-12-19-1630",
+  "date": "2026-12-19",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Balu Masti",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Balu Masti",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "spmsc-2026-12-19-1630",
   "date": "2026-12-19",
   "start": "16:30",
@@ -10924,6 +12718,32 @@
   "source_label": "MDnD listing",
   "note": "",
   "fetched": "2026-10-18"
+ },
+ {
+  "id": "md-2026-12-19-1830",
+  "date": "2026-12-19",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Prince Rama Varma",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Prince Rama Varma",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "mfac-2026-12-19-1830",
@@ -11241,6 +13061,32 @@
   "note": ""
  },
  {
+  "id": "ngsm-2026-12-20-0930",
+  "date": "2026-12-20",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "Girijashankar Sundaresan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Girijashankar Sundaresan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Listed with B. Ananthakrishnan, B.S. Prashanth, B.S. Purushotham. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "kfa-2026-12-20-1000",
   "date": "2026-12-20",
   "start": "10:00",
@@ -11293,6 +13139,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "md-2026-12-20-1000",
+  "date": "2026-12-20",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Shashank Ganeshan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shashank Ganeshan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ni-2026-12-20-1000",
   "date": "2026-12-20",
   "start": "10:00",
@@ -11319,7 +13191,7 @@
   "fetched": "2026-11-28"
  },
  {
-  "id": "as-2026-12-20-1000-anahitaapo",
+  "id": "spss-2026-12-20-1000",
   "date": "2026-12-20",
   "start": "10:00",
   "end": "",
@@ -11332,17 +13204,32 @@
     "name": "Anahita & Apoorva",
     "instrument": "Vocal Duet",
     "role": "main"
+   },
+   {
+    "name": "Kamalakiran Vinjamuri",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Akshay Ananthapadmanabhan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "J. Sowmiya Narayanan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
    }
   ],
   "entry": "Free",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Anahita & Apoorva\" (free, offline; watcher snapshot 26 Nov 2026, read 27 Nov 2026); organiser, venue and accompanists not printed in the listing – check before going.",
-  "fetched": "2026-10-12"
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Also listed on MDnD as \"Carnatic Vocal Concert by Anahita & Apoorva\", free (organiser and venue were not printed there; that row was moved here 1 Dec 2026). Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-20-1015-vigneshthy",
@@ -11433,6 +13320,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "md-2026-12-20-1130",
+  "date": "2026-12-20",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Shankar Ramani",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shankar Ramani",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ma-2026-12-20-1145",
   "date": "2026-12-20",
   "start": "11:45",
@@ -11493,6 +13406,68 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Siddhanth Girish, R. Sai Bharath (kanjira) (instruments not printed except where shown). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "spss-2026-12-20-1230",
+  "date": "2026-12-20",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Dhanush Anantharaman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dhanush Anantharaman",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Parur Ananthalakshmi",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Suriya Nambisan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
+  "id": "md-2026-12-20-1330",
+  "date": "2026-12-20",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Preethi Sethuraman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Preethi Sethuraman",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ma-2026-12-20-1330",
@@ -11586,6 +13561,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Kalyanapuram S Aravind – vocal\" in \"Soulfest 2026\" (ticketed, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed. Venue as printed for Soulfest 2026 on Charumathi Raghuraman's season poster (the 2025 edition was held there by the Asian College of Journalism – organiser not assumed) – check before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "md-2026-12-20-1500",
+  "date": "2026-12-20",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Bhargavi Balasubramanian",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Bhargavi Balasubramanian",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ngs-2026-12-20-1530",
@@ -11930,6 +13931,32 @@
   "note": ""
  },
  {
+  "id": "md-2026-12-20-1630",
+  "date": "2026-12-20",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Chandana Bala Kalyan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Chandana Bala Kalyan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "spmsc-2026-12-20-1630",
   "date": "2026-12-20",
   "start": "16:30",
@@ -12194,6 +14221,32 @@
   "fetched": "2026-10-18"
  },
  {
+  "id": "md-2026-12-20-1830",
+  "date": "2026-12-20",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Charumathi Raghuraman",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Charumathi Raghuraman",
+    "instrument": "Violin",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "With K. Vishnuvardhana (mridangam) and Sumukh Karanth (kanjira) and \"Free Admission\" per the artist's season poster and charuraghu.com/events (20 Nov 2026); organiser found 1 Dec 2026 on Madhuradhwani's page, moved here from the poster row. Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "mfac-2026-12-20-1830",
   "date": "2026-12-20",
   "start": "18:30",
@@ -12218,42 +14271,6 @@
   "source_label": "MDnD listing",
   "note": "Ticketed (tickets and season pass on MDnD; no prices printed). Accompanists not listed.",
   "fetched": "2026-11-20"
- },
- {
-  "id": "as-2026-12-20-1830-charumathi",
-  "date": "2026-12-20",
-  "start": "18:30",
-  "end": "",
-  "slot": "Evening",
-  "main_artist": "Charumathi Raghuraman",
-  "main_instrument": "Violin",
-  "concert_type": "Instrumental",
-  "performers": [
-   {
-    "name": "Charumathi Raghuraman",
-    "instrument": "Violin",
-    "role": "main"
-   },
-   {
-    "name": "K. Vishnuvardhana",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   },
-   {
-    "name": "Sumukh Karanth",
-    "instrument": "Kanjira",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Arkay Convention Centre, Royapettah High Road, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://sunithi2000-lab.github.io/kutcheri/sources/posters/charumathi-raghuraman-2026-27.png",
-  "source_label": "Artist's poster",
-  "note": "Listed as \"Arkay Convention Centre\"; organiser not named (probably the ACC December Season, 7 Dec – 13 Jan, run by Madhuradhwani – not assumed). From the artist's season poster \"Margazhi Concert Schedule 2026-27 – Charumathi Raghuraman\" (Instagram, sent in by the site owner 19 Nov 2026; copy kept with the site's sources; tickets info at charuraghu.com). Details updated 20 Nov 2026 from charuraghu.com/events: \"Free Admission\"; organiser still not named.",
-  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-20-1830-shashanksu",
@@ -12478,6 +14495,32 @@
   "note": ""
  },
  {
+  "id": "ngsm-2026-12-21-0930",
+  "date": "2026-12-21",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "Carnatica Brothers - K.N. Shashikiran & P. Ganesh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Carnatica Brothers - K.N. Shashikiran & P. Ganesh",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Listed with H.K. Rohini Srinath, Navaneedha Krishnan, Nandhan Kashyap. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "as-2026-12-21-1000-vijayantip",
   "date": "2026-12-21",
   "start": "10:00",
@@ -12504,6 +14547,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "md-2026-12-21-1000",
+  "date": "2026-12-21",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Shakthi Muralidaran",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shakthi Muralidaran",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Sakthi Muralidharan\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ni-2026-12-21-1000",
   "date": "2026-12-21",
   "start": "10:00",
@@ -12528,6 +14597,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Madan Mohan, Balachandar, Alathur Rajaganesh. No category printed (vocal assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "spss-2026-12-21-1000",
+  "date": "2026-12-21",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "V.K. Manimaran",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "V.K. Manimaran",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Mysore Srikanth",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B. Sivaraman",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Sunil Kumar",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-21-1015-vaibhavpra",
@@ -12597,6 +14707,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "md-2026-12-21-1130",
+  "date": "2026-12-21",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Uma Ranganathan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Uma Ranganathan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ma-2026-12-21-1145",
   "date": "2026-12-21",
   "start": "11:45",
@@ -12631,6 +14767,42 @@
   "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
   "note": ""
+ },
+ {
+  "id": "spss-2026-12-21-1230",
+  "date": "2026-12-21",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Veena Venkatramani",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Veena Venkatramani",
+    "instrument": "Veena",
+    "role": "main"
+   },
+   {
+    "name": "Aduthurai Guruprasadh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "K.R. Sivaramakrishna",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "skgs-2026-12-21-1300",
@@ -12672,6 +14844,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "md-2026-12-21-1330",
+  "date": "2026-12-21",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Vidyut Prasad",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vidyut Prasad",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ma-2026-12-21-1330",
@@ -12741,6 +14939,47 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-21-1400",
+  "date": "2026-12-21",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "S. Adithyanarayanan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S. Adithyanarayanan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "C.S. Chinmayi",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Kaushik Sridhar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Shamith S. Gowda",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "as-2026-12-21-1430-ashwathnar",
   "date": "2026-12-21",
   "start": "14:30",
@@ -12765,6 +15004,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"A Carnatic Shot - Raga Saga by Ashwath Narayanan\" (2.30 pm, ticketed). Part of \"A Carnatic Shot\" (2nd edition, 21–26 Dec 2026), short themed Carnatic sets presented at Beachville Coffee Roasters; presenter and venue from indian-heritage.org's 2026–27 season page. Accompanists and end time not listed. Price from chennaievent.com's listing (watcher snapshot 28 Nov 2026): \"Limited Seats – Tickets/pass INR 600/- (includes Coffee & Cookie)\", on mdnd.in.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "md-2026-12-21-1500",
+  "date": "2026-12-21",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Madhuri Kaushik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Madhuri Kaushik",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ngs-2026-12-21-1530",
@@ -13016,6 +15281,32 @@
   "fetched": "2026-11-17"
  },
  {
+  "id": "md-2026-12-21-1630",
+  "date": "2026-12-21",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "D.B. Ashvin",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "D.B. Ashvin",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "bgs-2026-12-21-1815",
   "date": "2026-12-21",
   "start": "18:15",
@@ -13170,6 +15461,32 @@
   "source_label": "MDnD listing",
   "note": "Accompanists per chennaievent.com's artist page (30 Nov 2026): L. Ramakrishnan (violin), Vijay B. Natesan (mridangam), Vazhappally R. Krishnakumar (ghatam).",
   "fetched": "2026-10-18"
+ },
+ {
+  "id": "md-2026-12-21-1830",
+  "date": "2026-12-21",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "N. Ravikiran",
+  "main_instrument": "Chitravina",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "N. Ravikiran",
+    "instrument": "Chitravina",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "mfac-2026-12-21-1830",
@@ -13477,6 +15794,32 @@
   "note": ""
  },
  {
+  "id": "ngsm-2026-12-22-0930",
+  "date": "2026-12-22",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "Kalyanapuram S. Aravind",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kalyanapuram S. Aravind",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Listed with B. Ananthakrishnan, N.C. Bharadwaj, K.V. Gopalakrishnan. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "bgsm-2026-12-22-1000",
   "date": "2026-12-22",
   "start": "10:00",
@@ -13544,6 +15887,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "md-2026-12-22-1000",
+  "date": "2026-12-22",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Akshay Sridhar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Akshay Sridhar",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ni-2026-12-22-1000",
   "date": "2026-12-22",
   "start": "10:00",
@@ -13568,6 +15937,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with R. Raghul, Arjun Ganesh, Trivandrum Rajagopal. No category printed (vocal assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "spss-2026-12-22-1000",
+  "date": "2026-12-22",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "G. Ravikiran",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "G. Ravikiran",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Trivandrum Sampath",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Peravali Jayabhaskar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sunaad Anoor",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-22-1015-pranavkikk",
@@ -13632,6 +16042,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "md-2026-12-22-1130",
+  "date": "2026-12-22",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Sahana Sivakumar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sahana Sivakumar",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ma-2026-12-22-1145",
   "date": "2026-12-22",
   "start": "11:45",
@@ -13666,6 +16102,42 @@
   "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
   "note": ""
+ },
+ {
+  "id": "spss-2026-12-22-1230",
+  "date": "2026-12-22",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Abhishek Ravishankar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Abhishek Ravishankar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "R. Srikriti",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "A. Rohith",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "skgs-2026-12-22-1300",
@@ -13707,6 +16179,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "md-2026-12-22-1330",
+  "date": "2026-12-22",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Kanmony",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kanmony",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Kanmony – Vocal\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ma-2026-12-22-1330",
@@ -13802,6 +16300,47 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "spss-2026-12-22-1400",
+  "date": "2026-12-22",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Bhargavi Balasubramanian",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Bhargavi Balasubramanian",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "VSP Gayatri Sivani",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Avinash Anand",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sathya Ganesan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "as-2026-12-22-1430-sayeeraksh",
   "date": "2026-12-22",
   "start": "14:30",
@@ -13826,6 +16365,58 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"A Carnatic Shot - Soundscapes by Sayee Rakshith and Chandrasekara Sharma\" (2.30 pm, ticketed). Part of \"A Carnatic Shot\" (2nd edition, 21–26 Dec 2026), short themed Carnatic sets presented at Beachville Coffee Roasters; presenter and venue from indian-heritage.org's 2026–27 season page. Accompanists and end time not listed. Price from chennaievent.com's listing (watcher snapshot 28 Nov 2026): \"Limited Seats – Tickets/pass INR 600/- (includes Coffee & Cookie)\", on mdnd.in.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "md-2026-12-22-1500",
+  "date": "2026-12-22",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Savitha Namuduri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Savitha Namuduri",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
+  "id": "ngsm-2026-12-22-1530",
+  "date": "2026-12-22",
+  "start": "15:30",
+  "end": "17:45",
+  "slot": "Afternoon",
+  "main_artist": "Anahita & Apoorva",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Anahita & Apoorva",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Fourth column (3.30–5.45 pm). Listed with Akshay Anantapadmanabhan, J. Sowmiyanarayanan. Not on the sabha's MDnD page – check before going. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "abst-2026-12-22-1600",
@@ -14092,6 +16683,32 @@
   "fetched": "2026-11-17"
  },
  {
+  "id": "md-2026-12-22-1630",
+  "date": "2026-12-22",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. Brindha Manickavasakan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. Brindha Manickavasakan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "spmsc-2026-12-22-1630",
   "date": "2026-12-22",
   "start": "16:30",
@@ -14287,6 +16904,32 @@
   "source_label": "MDnD listing",
   "note": "",
   "fetched": "2026-10-18"
+ },
+ {
+  "id": "md-2026-12-22-1830",
+  "date": "2026-12-22",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. Sriram Parasuram",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Dr. Sriram Parasuram",
+    "instrument": "Violin",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Violin Solo\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ngs-2026-12-22-1830",
@@ -14682,6 +17325,32 @@
   "note": ""
  },
  {
+  "id": "ngsm-2026-12-23-0930",
+  "date": "2026-12-23",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "J.B. Sruthi Sagar",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "J.B. Sruthi Sagar",
+    "instrument": "Flute",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed \"Sruthi Sagar (Flute)\". Listed with Kamalakiran Vinjamuri, R. Sankaranarayanan, Sunil Kumar. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "bgsm-2026-12-23-1000",
   "date": "2026-12-23",
   "start": "10:00",
@@ -14759,6 +17428,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "md-2026-12-23-1000",
+  "date": "2026-12-23",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Lakshmi Surya Teja",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Lakshmi Surya Teja",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Lakshmi Teja Surya\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ni-2026-12-23-1000",
   "date": "2026-12-23",
   "start": "10:00",
@@ -14783,6 +17478,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "B. Doraiswamy centenary concerts. Listed with M. Vijay (violin), B. Sivaraman (mridangam), S. Venkataraman (kanjira). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "spss-2026-12-23-1000",
+  "date": "2026-12-23",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Nirmala Rajasekar",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Nirmala Rajasekar",
+    "instrument": "Veena",
+    "role": "main"
+   },
+   {
+    "name": "R. Raghul",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Vijay Natesan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "K.V. Gopalakrishnan",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-23-1015-saradakart",
@@ -14888,6 +17624,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "md-2026-12-23-1130",
+  "date": "2026-12-23",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Shruthi Raj",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shruthi Raj",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ma-2026-12-23-1145",
   "date": "2026-12-23",
   "start": "11:45",
@@ -14958,6 +17720,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "spss-2026-12-23-1230",
+  "date": "2026-12-23",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Dhanya Rudrapatna",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dhanya Rudrapatna",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Shreelakshmi Bhat",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Santhosh Ravindrabharathi",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "pmf-2026-12-23-1300",
@@ -15035,6 +17833,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "md-2026-12-23-1330",
+  "date": "2026-12-23",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Shivaani Komanduri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shivaani Komanduri",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ma-2026-12-23-1330",
@@ -15140,6 +17964,47 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-23-1400",
+  "date": "2026-12-23",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Spoorthi Rao",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Spoorthi Rao",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Alankode V.S. Gokul",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Hariharan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sriharsha Gowda",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "as-2026-12-23-1430-sumeshnara",
   "date": "2026-12-23",
   "start": "14:30",
@@ -15164,6 +18029,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"A Carnatic Shot - Echo Chamber by Sumesh Narayanan\" (2.30 pm, ticketed). Part of \"A Carnatic Shot\" (2nd edition, 21–26 Dec 2026), short themed Carnatic sets presented at Beachville Coffee Roasters; presenter and venue from indian-heritage.org's 2026–27 season page. Accompanists and end time not listed. Price from chennaievent.com's listing (watcher snapshot 28 Nov 2026): \"Limited Seats – Tickets/pass INR 600/- (includes Coffee & Cookie)\", on mdnd.in.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "md-2026-12-23-1500",
+  "date": "2026-12-23",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sruti Ravali Manda",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sruti Ravali Manda",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ngs-2026-12-23-1530",
@@ -15397,6 +18288,32 @@
   "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
   "note": ""
+ },
+ {
+  "id": "md-2026-12-23-1630",
+  "date": "2026-12-23",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "J.B. Keerthana",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "J.B. Keerthana",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "spmsc-2026-12-23-1630",
@@ -15682,6 +18599,32 @@
   "source_label": "MDnD listing",
   "note": "",
   "fetched": "2026-10-18"
+ },
+ {
+  "id": "md-2026-12-23-1830",
+  "date": "2026-12-23",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Madurai T.N.S. Krishna",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Madurai T.N.S. Krishna",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"T N S Krishna\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "mfac-2026-12-23-1830",
@@ -16035,6 +18978,32 @@
   "note": ""
  },
  {
+  "id": "ngsm-2026-12-24-0930",
+  "date": "2026-12-24",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "Kruthi Vittal",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kruthi Vittal",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Listed with Vittal Rangan, Patri Satishkumar. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "kfa-2026-12-24-1000",
   "date": "2026-12-24",
   "start": "10:00",
@@ -16090,6 +19059,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as a free 10 am Carnatic concert \"for Anandha Margazhi\" (MDnD's own morning series, 12–26 Dec; watcher snapshot 28 Nov 2026, read 29 Nov 2026). Venue and accompanists not printed (MDnD's own venue is the MDnD Performance Centre, Luz Church Road, Mylapore – not assumed) – check before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "md-2026-12-24-1000",
+  "date": "2026-12-24",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Sutikshna Veeravalli",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sutikshna Veeravalli",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ni-2026-12-24-1000",
@@ -16226,6 +19221,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "md-2026-12-24-1130",
+  "date": "2026-12-24",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Manickam Yogeswaran",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Manickam Yogeswaran",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ma-2026-12-24-1145",
   "date": "2026-12-24",
   "start": "11:45",
@@ -16324,6 +19345,42 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-24-1230",
+  "date": "2026-12-24",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Archana & Samanvi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Archana & Samanvi",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "Urmika Balaji",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Yashwant Hampiholi",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "skgs-2026-12-24-1300",
   "date": "2026-12-24",
   "start": "13:00",
@@ -16401,6 +19458,32 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "md-2026-12-24-1330",
+  "date": "2026-12-24",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Supriya Raja",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Supriya Raja",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "ma-2026-12-24-1330",
   "date": "2026-12-24",
   "start": "13:30",
@@ -16468,6 +19551,47 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-24-1400",
+  "date": "2026-12-24",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Bhargav Hariharan & Krupalakshmi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Bhargav Hariharan & Krupalakshmi",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "Vaibhav Ramani",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Akshay Ram",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "N. Phanindra",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "pmf-2026-12-24-1415",
   "date": "2026-12-24",
   "start": "14:15",
@@ -16528,6 +19652,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"A Carnatic Shot - Unscripted by G Ravikiran\" (2.30 pm, ticketed). Part of \"A Carnatic Shot\" (2nd edition, 21–26 Dec 2026), short themed Carnatic sets presented at Beachville Coffee Roasters; presenter and venue from indian-heritage.org's 2026–27 season page. Accompanists and end time not listed. Price from chennaievent.com's listing (watcher snapshot 28 Nov 2026): \"Limited Seats – Tickets/pass INR 600/- (includes Coffee & Cookie)\", on mdnd.in.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "md-2026-12-24-1500",
+  "date": "2026-12-24",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Srividya Vadlamani",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Srividya Vadlamani",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "pmf-2026-12-24-1530",
@@ -16830,6 +19980,32 @@
   "note": ""
  },
  {
+  "id": "md-2026-12-24-1630",
+  "date": "2026-12-24",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Kiranavali Vidyasankar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kiranavali Vidyasankar",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Kiranavali\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "spmsc-2026-12-24-1630",
   "date": "2026-12-24",
   "start": "16:30",
@@ -17061,6 +20237,32 @@
   "source_label": "MDnD listing",
   "note": "",
   "fetched": "2026-10-18"
+ },
+ {
+  "id": "md-2026-12-24-1830",
+  "date": "2026-12-24",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "D. Ragavachari",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "D. Ragavachari",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"D Raghavachari\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "mfac-2026-12-24-1830",
@@ -17890,6 +21092,47 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-25-1230",
+  "date": "2026-12-25",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Swarathmika Srikanth",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Swarathmika Srikanth",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Somanath Dandibhotla",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Srikar Chittari",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Vivek Chellappa",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "pmf-2026-12-25-1315",
   "date": "2026-12-25",
   "start": "13:15",
@@ -18017,6 +21260,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Srinidhi Pennathur, Malladi Sreearavind (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "spss-2026-12-25-1400",
+  "date": "2026-12-25",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "R.P. Shravan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "R.P. Shravan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Vignesh Thyagarajan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Akshay Venkatesan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Balaji Chandran",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-25-1415-vishruthig",
@@ -19364,6 +22648,47 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "spss-2026-12-26-1000",
+  "date": "2026-12-26",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Kalyanapuram S. Aravind",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kalyanapuram S. Aravind",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B. Ananthakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "N.C. Bharadwaj",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Krishna",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed \"Kalyanapuram Aravind Soundararajan\". Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "as-2026-12-26-1015-villianurg",
   "date": "2026-12-26",
   "start": "10:15",
@@ -19565,6 +22890,42 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "spss-2026-12-26-1230",
+  "date": "2026-12-26",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "S. Mahadevan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S. Mahadevan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sahana Vasudevan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B.N. Kasinadh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "pmf-2026-12-26-1315",
   "date": "2026-12-26",
   "start": "13:15",
@@ -19666,6 +23027,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Chetana Shekar, Anirudh S (Mumbai) (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "spss-2026-12-26-1400",
+  "date": "2026-12-26",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Shruthi Shankar Kumar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shruthi Shankar Kumar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Bhargav Tumkur",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Nanjil Arul",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sai Subramaniam",
+    "instrument": "Morsing",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "pmf-2026-12-26-1415",
@@ -20816,6 +24218,32 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "ngsm-2026-12-27-0930",
+  "date": "2026-12-27",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "Spoorthi Rao",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Spoorthi Rao",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Listed with VSP Gayatri Sivani, Akshay Ananthapadmanabhan. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "kfa-2026-12-27-1000",
   "date": "2026-12-27",
   "start": "10:00",
@@ -20866,6 +24294,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Printed \"G Ravi Kiran\". Listed with Sruti Sarathy, K. Arun Prakash, N. Guruprasad. No category printed (vocal assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "spss-2026-12-27-1000",
+  "date": "2026-12-27",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "J.A. Jayant",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "J.A. Jayant",
+    "instrument": "Flute",
+    "role": "main"
+   },
+   {
+    "name": "H.K. Venkatram",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Vijay Natesan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "K.V. Gopalakrishnan",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-27-1015-snithyashr",
@@ -21085,6 +24554,42 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-27-1230",
+  "date": "2026-12-27",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Anirudh Subramaniam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Anirudh Subramaniam",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sindhu Rageswari",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Adarsh Devarajan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "pmf-2026-12-27-1315",
   "date": "2026-12-27",
   "start": "13:15",
@@ -21207,6 +24712,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Srinidhi Pennathur, Anghiras Mahadevan (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "spss-2026-12-27-1400",
+  "date": "2026-12-27",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "S. Aishwarya & S. Soundarya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "S. Aishwarya & S. Soundarya",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "Gayathri Vibhavari",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Nikshith Puttur",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Bhagyalakshmi M. Krishna",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "pmf-2026-12-27-1415",
@@ -22382,6 +25928,47 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-28-1000",
+  "date": "2026-12-28",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Kruthi Bhat",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kruthi Bhat",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Vittal Rangan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "N.C. Bharadwaj",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Krishna",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "as-2026-12-28-1015-sindhurage",
   "date": "2026-12-28",
   "start": "10:15",
@@ -22552,6 +26139,47 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-28-1230",
+  "date": "2026-12-28",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Charulatha Chandrasekhar & Vishwas Hari",
+  "main_instrument": "Veena",
+  "concert_type": "Duet",
+  "performers": [
+   {
+    "name": "Charulatha Chandrasekhar",
+    "instrument": "Veena",
+    "role": "main"
+   },
+   {
+    "name": "Vishwas Hari",
+    "instrument": "Mandolin",
+    "role": "main"
+   },
+   {
+    "name": "Praseed Balaji",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Pradyumna Datta",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Veena–mandolin duet. Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "pmf-2026-12-28-1315",
   "date": "2026-12-28",
   "start": "13:15",
@@ -22679,6 +26307,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Arya Nagarajan, Puttur T. Nikshith (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "spss-2026-12-28-1400",
+  "date": "2026-12-28",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Aditya Madhavan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aditya Madhavan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sivateja Mallajosyula",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Trivandrum V. Balaji",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sumukh Karanth",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "pmf-2026-12-28-1415",
@@ -23577,6 +27246,32 @@
   "note": ""
  },
  {
+  "id": "ngsm-2026-12-29-0930",
+  "date": "2026-12-29",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "Sunil R. Gargyan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sunil R. Gargyan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Listed with H.K. Venkatram, Srimushnam V. Raja Rao, S.V. Ramani. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "bgsm-2026-12-29-1000",
   "date": "2026-12-29",
   "start": "10:00",
@@ -23663,6 +27358,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with B. Ananthakrishnan, Kaushik Sridhar, K.V. Gopalakrishnan. No category printed (vocal assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "spss-2026-12-29-1000",
+  "date": "2026-12-29",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Rithvik Raja",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Rithvik Raja",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "M. Rajeev",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "N.C. Bharadwaj",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "G. Chandrasekara Sharma",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-29-1015-thillaisth",
@@ -23887,6 +27623,42 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-29-1230",
+  "date": "2026-12-29",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Akshara Samskriti",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Akshara Samskriti",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Prahlad Saravanapriyan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Prajwal Bharadwaj",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "skgs-2026-12-29-1300",
   "date": "2026-12-29",
   "start": "13:00",
@@ -24050,6 +27822,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Chetana Shekar, Prahalaad Varahaswami (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "spss-2026-12-29-1400",
+  "date": "2026-12-29",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sai Vignesh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sai Vignesh",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Dr. Keerthana Shankar",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Rohit Prasad",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ram Siva",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "pmf-2026-12-29-1415",
@@ -25123,6 +28936,32 @@
   "note": ""
  },
  {
+  "id": "ngsm-2026-12-30-0930",
+  "date": "2026-12-30",
+  "start": "09:30",
+  "end": "11:30",
+  "slot": "Morning",
+  "main_artist": "J.A. Jayant",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "J.A. Jayant",
+    "instrument": "Flute",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Narada Gana Sabha",
+  "festival": "Isai Natya Nataka Vizha 2026",
+  "venue": "Narada Gana Sabha, 314 TTK Road, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Listed with R.K. Shriramkumar, Sumesh Narayan, Giridhar Udupa, Guru Prasanna. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "bgsm-2026-12-30-1000",
   "date": "2026-12-30",
   "start": "10:00",
@@ -25209,6 +29048,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with M. Vijay, Arjun Ganesh, Trichy Dr K. Murali. No category printed (vocal assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "spss-2026-12-30-1000",
+  "date": "2026-12-30",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Jayashri Vaidyanathan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Jayashri Vaidyanathan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Meera Sivaramakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Manikkudi S. Chandrasekaran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "H. Sivaramakrishnan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-30-1015-prajnaadig",
@@ -25433,6 +29313,47 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2026-12-30-1230",
+  "date": "2026-12-30",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Rishabh Kaushik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Rishabh Kaushik",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sameth Sitaraman",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Myan Sudarshan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Srikrishna Prasannan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "skgs-2026-12-30-1300",
   "date": "2026-12-30",
   "start": "13:00",
@@ -25591,6 +29512,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Dathre S. Pathangi & Dhruv S. Pathangi. Listed with Srihari Vittal, Ashwath Karunakaram (instruments not printed except where shown). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "spss-2026-12-30-1400",
+  "date": "2026-12-30",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "S. Srivathsan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S. Srivathsan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sanjay Suresh",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sunaada Krishna",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sai Bharath",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "pmf-2026-12-30-1415",
@@ -26721,6 +30683,47 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "spss-2026-12-31-1000",
+  "date": "2026-12-31",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "V. Shankaranarayanan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "V. Shankaranarayanan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "R. Raghul",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B. Ganapathyraman",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Udupi Srikanth",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "as-2026-12-31-1015-vaibhavram",
   "date": "2026-12-31",
   "start": "10:15",
@@ -26917,6 +30920,42 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "spss-2026-12-31-1230",
+  "date": "2026-12-31",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Shishir Kumar",
+  "main_instrument": "Saxophone",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Shishir Kumar",
+    "instrument": "Saxophone",
+    "role": "main"
+   },
+   {
+    "name": "R.S. Sudha Iyer",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Pazhani V. Balaji",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "kfa-2026-12-31-1300",
   "date": "2026-12-31",
   "start": "13:00",
@@ -27013,6 +31052,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "md-2026-12-31-1330",
+  "date": "2026-12-31",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Pavan Kikkeri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Pavan Kikkeri",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Printed \"Pavan Keikkeri\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "ma-2026-12-31-1330",
@@ -27168,6 +31233,32 @@
   "source_label": "chennaievent.com listing",
   "note": "Listed as \"Strings Concert – Violin & Chitravina\". Organiser not printed on the listing; the festival is Nada Sudha's (artists' own sources name Nada Sudha for its 25 Dec, 3, 9 and 12 Jan concerts).",
   "fetched": "2026-11-21"
+ },
+ {
+  "id": "md-2026-12-31-1500",
+  "date": "2026-12-31",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Madhu Iyer",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Madhu Iyer",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
  },
  {
   "id": "as-2026-12-31-1500-bhagyashre",
@@ -27543,6 +31634,32 @@
   "note": ""
  },
  {
+  "id": "md-2026-12-31-1630",
+  "date": "2026-12-31",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Ananya Ashok",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Ananya Ashok",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://madhuradhwani.in/public/concerts.php",
+  "source_label": "Organiser's website",
+  "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "pmf-2026-12-31-1700",
   "date": "2026-12-31",
   "start": "17:00",
@@ -27805,32 +31922,6 @@
   "source_label": "MDnD listing",
   "note": "",
   "fetched": "2026-11-12"
- },
- {
-  "id": "spss-2026-12-31-1830",
-  "date": "2026-12-31",
-  "start": "18:30",
-  "end": "",
-  "slot": "Evening",
-  "main_artist": "O.S. Arun",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "O.S. Arun",
-    "instrument": "Vocal",
-    "role": "main"
-   }
-  ],
-  "entry": "Ticketed",
-  "organisation": "Sri Parthasarathy Swami Sabha",
-  "festival": "126th Year Isai Vizha (December Music Festival)",
-  "venue": "Vidya Bharathi Kalyana Mandapam, Bheemasena Garden Road, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304",
-  "source_label": "MDnD listing",
-  "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
-  "fetched": "2026-10-25"
  },
  {
   "id": "as-2026-12-31-1830-abhishekra",
@@ -28170,6 +32261,42 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "spss-2027-01-01-1230",
+  "date": "2027-01-01",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Preethi Sethuraman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Preethi Sethuraman",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Haritha Narayanan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ashrith Aravind",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "skgs-2027-01-01-1300",
   "date": "2027-01-01",
   "start": "13:00",
@@ -28261,6 +32388,47 @@
   "source_label": "chennaievent.com listing",
   "note": "\"Nadha Laya Mahotsavam – 2026 – 2027\" (30 Dec – 3 Jan) at Sri Durga Lakshmi Saraswathi Temple, Madanandapuram, from chennaievent.com's season listing (watcher snapshot 26 Nov 2026; read 27 Nov 2026). Printed \"Vocal Event\". Listed with Parur M.K. Ananthalakshmi (instruments not printed). No organiser or ticket line printed.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "spss-2027-01-01-1400",
+  "date": "2027-01-01",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Akshay Padmanabhan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Akshay Padmanabhan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "M. Vijay",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ajay Gopi",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sathish Gowtham",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "nsu-2027-01-01-1430",
@@ -28869,6 +33037,47 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "spss-2027-01-02-1000",
+  "date": "2027-01-02",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Delhi P. Sunder Rajan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Delhi P. Sunder Rajan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Kamalakiran Vinjamuri",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Tiruvarur Vaidyanathan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Dr. V. Suresh",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "as-2027-01-02-1015-aathreyeek",
   "date": "2027-01-02",
   "start": "10:15",
@@ -29071,6 +33280,42 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "spss-2027-01-02-1230",
+  "date": "2027-01-02",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Prithvi Harish",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Prithvi Harish",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Chetana Shekar",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Aryan Ramesh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Daily donor pass on MDnD. Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
+ },
+ {
   "id": "kfa-2027-01-02-1300",
   "date": "2027-01-02",
   "start": "13:00",
@@ -29157,6 +33402,47 @@
   "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
   "note": ""
+ },
+ {
+  "id": "spss-2027-01-02-1400",
+  "date": "2027-01-02",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "J.B. Keerthana",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "J.B. Keerthana",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Madan Mohan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sai Raghavan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "G. Ganapathy",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Parthasarathy Swami Sabha",
+  "festival": "126th Year Isai Vizha (December Music Festival)",
+  "venue": "Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
+  "fetched": "2026-12-01"
  },
  {
   "id": "pmf-2027-01-02-1415",

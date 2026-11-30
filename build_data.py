@@ -142,6 +142,21 @@ ORG = {
         name="Brahma Gana Sabha", festival="December Art Festival 2026–27 (morning concerts)",
         venue="Rasika Ranjani Sabha, Mylapore", area="Mylapore",
         url="https://season.mylaporetimes.com/schedules-2026/Brahma-Gana-Sabha.pdf"),
+    # 2026-12-01: Madhuradhwani's Season Concert Series (7–31 Dec) at the Arkay Convention Center, from its own concerts page
+    "madhuradhwani": dict(
+        name="Madhuradhwani", festival="Madhuradhwani's Season Concert Series 2026",
+        venue="Arkay Convention Center, Luz, Mylapore", area="Mylapore",
+        url="https://madhuradhwani.in/public/concerts.php"),
+    # 2026-12-01: Sri Parthasarathy Swami Sabha's 10 am / 12.30 pm / 2 pm slots and opening day at Vidya Bharathi (own schedule PDF, full line-ups)
+    "spss-vidya-bharathi": dict(
+        name="Sri Parthasarathy Swami Sabha", festival="126th Year Isai Vizha (December Music Festival)",
+        venue="Vidya Bharathi Kalyana Mandapam, 55 Bheemasena Garden Road, Mylapore", area="Mylapore",
+        url="https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf"),
+    # 2026-12-01: Narada Gana Sabha's 9.30 am concerts in the Isai Natya Nataka Vizha (own schedule PDF; slot from column order)
+    "narada-gana-sabha-mornings": dict(
+        name="Narada Gana Sabha", festival="Isai Natya Nataka Vizha 2026",
+        venue="Narada Gana Sabha, 314 TTK Road, Alwarpet", area="Alwarpet / TTK Road",
+        url="https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf"),
 }
 
 concerts = []
@@ -443,6 +458,14 @@ lineup("raw_narada_gana_sabha_preseason_2026.txt", "narada-gana-sabha-preseason"
        "Narada Gana Sabha's Pre-Season Concerts in the Mini Hall (sabha's schedule PDF on season.mylaporetimes.com). Entry not printed. Accompanists are printed but could not be matched to each concert.")
 lineup("raw_brahma_gana_sabha_mornings_2026.txt", "brahma-gana-sabha-mornings", "bgsm", "2026-11-30", "Organiser's schedule (PDF)",
        "Free morning concert (\"Free – Open to all\") in Brahma Gana Sabha's December Art Festival, at RR Sabha (sabha's schedule PDF on season.mylaporetimes.com).")
+
+# 2026-12-01: three more organiser schedules
+main_only("raw_madhuradhwani_2026.txt", "madhuradhwani", "md", "2026-12-01", "Organiser's website",
+          "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.")
+lineup("raw_spss_vidya_bharathi_2026.txt", "spss-vidya-bharathi", "spss", "2026-12-01", "Organiser's schedule (PDF)",
+       "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).")
+lineup("raw_narada_gana_sabha_mornings_2026.txt", "narada-gana-sabha-mornings", "ngsm", "2026-12-01", "Organiser's schedule (PDF)",
+       "Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.")
 
 # Artists' own websites / listings: concerts not in any organiser schedule
 for line in (ROOT / "raw_artist_sites_2026.txt").read_text().splitlines():

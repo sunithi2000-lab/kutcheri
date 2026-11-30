@@ -1,0 +1,94 @@
+# Madhuradhwani – "Madhuradhwani's Season Concert Series 2026" at the Arkay Convention Center (ACC), Luz, Mylapore, 7–31 Dec 2026 (Carnatic music only).
+# Source: Madhuradhwani's own concerts page https://madhuradhwani.in/public/concerts.php (watcher snapshot madhuradhwani-concerts, run 2026-11-29 23:17Z; read 1 Dec 2026).
+#   Every entry at Arkay Convention Center; artist and form printed, no accompanists; no entry/ticket text printed (the page offers "Watch Live"). The 1–6 Dec ACC 16th anniversary
+#   concerts on the same page are already listed (raw_artist_sites_2026.txt). Nothing printed for 25–30 Dec or January yet.
+# 2026-12-01: moved here from raw_artist_sites_2026.txt – K.S. Vishnudev & Malladi Suribabu 10 Dec (artist's poster), Jayalakshmi Sekhar 13 Dec 11.30 am (Yathra e-magazine,
+#   organiser was not stated), Charumathi Raghuraman 20 Dec 6.30 pm (artist's poster, organiser was not stated; "Free Admission" on her site).
+# Not included: 18 Dec 6.30 pm "Jugalbandhi" (artists not printed); 31 Dec 6.30 pm "by Madhusudhanan Kalaiselvan" (form not printed).
+# date|start|entry|artist|form|note
+2026-12-07|16:15|Not stated|Vivek Sadasivam|Vocal|Printed "Vivek Sadhasivam".
+2026-12-07|18:30|Not stated|Delhi P. Sunder Rajan|Vocal|
+2026-12-08|16:15|Not stated|Archana & Aarathi|Vocal Duet|
+2026-12-08|18:30|Not stated|Dr. V. Balaji & B. Ananthakrishnan|Violin Duet|Printed "Dr V Balaji & B Anantha Krishnan – Violin Duet".
+2026-12-09|16:15|Not stated|Iyer Brothers (Ramnath & Gopinath)|Veena Duet|Printed "Iyer Brothers – Veena Duet".
+2026-12-09|18:30|Free|Amritha Murali|Vocal|Also listed on MDnD as "Carnatic Vocal Concert by Amritha Murali", free (organiser and venue were not printed there; that row was moved here 1 Dec 2026).
+2026-12-10|16:15|Not stated|Sangeetha Swaminathan|Vocal|
+2026-12-10|18:30|Not stated|K.S. Vishnudev & Malladi Suribabu|Vocal Duet|Printed "Jugalbandi – Malladi Suri Babu & K S Vishnudev". Also on K.S. Vishnudev's season poster ("in collaboration with Malladi Suribabu"); moved here 1 Dec 2026.
+2026-12-11|16:15|Not stated|B.U. Ganesh Prasad|Vocal|Printed "B U Ganesh Prasad – Vocal" (as printed; he is usually a violinist – check).
+2026-12-11|18:30|Not stated|Dr. M. Chandrasekaran|Violin|Printed "Dr M Chandrashekaran – Violin".
+2026-12-12|16:15|Not stated|Abhishek Ravishankar|Vocal|Printed "Abhishek Ravi Shankar".
+2026-12-12|18:30|Not stated|Dr. T.V. Gopalakrishnan|Vocal|
+2026-12-13|10:00|Not stated|Swathi Srikrishna|Vocal|
+2026-12-13|11:30|Not stated|Jayalakshmi Sekhar|Veena|Also in Yathra e-magazine's list of her season concerts (24 Nov 2026: "13 Dec, 11:30 am – Arkay Convention Centre"); organiser found 1 Dec 2026, moved here.
+2026-12-13|13:30|Not stated|Ahi Ajayan|Vocal|
+2026-12-13|15:00|Not stated|Rakshita Ramesh|Veena|
+2026-12-13|16:30|Not stated|Sunil R. Gargyan|Vocal|Printed "Sunil Gargyan".
+2026-12-13|18:30|Not stated|Dr. Gayathri Girish|Vocal|
+2026-12-14|10:00|Not stated|S. Nithyashree|Veena|Printed "Nithyashree – Veena".
+2026-12-14|11:30|Not stated|Nanditha Kannan|Vocal|Printed "Nandhitha Kannan".
+2026-12-14|13:30|Not stated|Vignesh Shankar|Guitar|Printed "Vignesh Shankar – Carnatic Guitar".
+2026-12-14|15:00|Not stated|Kanthi Swaroop|Vocal|
+2026-12-14|16:30|Not stated|Srirangam Venkatanagarajan|Vocal|
+2026-12-14|18:30|Not stated|Dr. Baby Sreeram|Vocal|
+2026-12-15|10:00|Not stated|Dhanya Rudrapatna|Vocal|Printed "Dhanya Rudrapatnam".
+2026-12-15|11:30|Not stated|Raga Sudha|Vocal|
+2026-12-15|13:30|Not stated|Sri Sri Sisters - Sriya Srinivas & Sreeja Srinivas|Vocal Duet|
+2026-12-15|15:00|Not stated|Vishwas Hari|Mandolin|
+2026-12-15|16:30|Not stated|Archana & Samanvi|Vocal Duet|
+2026-12-15|18:30|Not stated|Nisha Rajagopalan|Vocal|
+2026-12-16|10:00|Not stated|Madurai Sisters (Subasri & Jayasri)|Vocal Duet|
+2026-12-16|11:30|Not stated|Samanvitha Sridharan|Vocal|
+2026-12-16|13:30|Not stated|Bala Lavanya|Vocal|
+2026-12-16|15:00|Not stated|Gayathri Sathya|Vocal|Printed "Gayatri Satya".
+2026-12-16|16:30|Not stated|Dr. S.V. Sahana|Veena|
+2026-12-16|18:30|Not stated|Dr. S. Sundar|Vocal|Printed "Dr S Sunder".
+2026-12-17|10:00|Not stated|Medha Manjunath|Vocal|
+2026-12-17|11:30|Not stated|Balu Raghuraman|Violin|
+2026-12-17|13:30|Not stated|Adithi Prahlad Banavadi|Vocal|Printed "Aditi Prahalad".
+2026-12-17|15:00|Not stated|Harikrishnan Moozhikulam|Vocal|
+2026-12-17|16:30|Not stated|R. Prasanna|Guitar|
+2026-12-17|18:30|Not stated|O.S. Arun|Vocal|
+2026-12-18|10:00|Not stated|Palakkad Sisters|Vocal Duet|
+2026-12-18|11:30|Not stated|Cotah Sisters|Vocal Duet|Purva Dhanashree and Paavani Cotah.
+2026-12-18|13:30|Not stated|Sowmya Subramanian|Vocal|Printed "Sowmya Subramaniam".
+2026-12-18|15:00|Not stated|Subhadra Sridharan|Vocal|
+2026-12-18|16:30|Not stated|Aditya Madhavan|Vocal|Printed "Adithya Madhavan".
+2026-12-19|10:00|Not stated|Smruthi Bhaskar|Vocal|
+2026-12-19|11:30|Not stated|Gokul Chandramouli|Vocal|
+2026-12-19|13:30|Not stated|Dhanush Anantharaman|Vocal|
+2026-12-19|15:00|Not stated|Akshara Samskriti|Vocal|
+2026-12-19|16:30|Not stated|Balu Masti|Veena|
+2026-12-19|18:30|Not stated|Prince Rama Varma|Vocal|
+2026-12-20|10:00|Not stated|Shashank Ganeshan|Vocal|
+2026-12-20|11:30|Not stated|Shankar Ramani|Vocal|
+2026-12-20|13:30|Not stated|Preethi Sethuraman|Vocal|
+2026-12-20|15:00|Not stated|Bhargavi Balasubramanian|Vocal|
+2026-12-20|16:30|Not stated|Chandana Bala Kalyan|Vocal|
+2026-12-20|18:30|Free|Charumathi Raghuraman|Violin|With K. Vishnuvardhana (mridangam) and Sumukh Karanth (kanjira) and "Free Admission" per the artist's season poster and charuraghu.com/events (20 Nov 2026); organiser found 1 Dec 2026 on Madhuradhwani's page, moved here from the poster row.
+2026-12-21|10:00|Not stated|Shakthi Muralidaran|Vocal|Printed "Sakthi Muralidharan".
+2026-12-21|11:30|Not stated|Uma Ranganathan|Vocal|
+2026-12-21|13:30|Not stated|Vidyut Prasad|Vocal|
+2026-12-21|15:00|Not stated|Madhuri Kaushik|Vocal|
+2026-12-21|16:30|Not stated|D.B. Ashvin|Vocal|
+2026-12-21|18:30|Not stated|N. Ravikiran|Chitravina|
+2026-12-22|10:00|Not stated|Akshay Sridhar|Vocal|
+2026-12-22|11:30|Not stated|Sahana Sivakumar|Vocal|
+2026-12-22|13:30|Not stated|Kanmony|Vocal|Printed "Kanmony – Vocal".
+2026-12-22|15:00|Not stated|Savitha Namuduri|Vocal|
+2026-12-22|16:30|Not stated|Dr. Brindha Manickavasakan|Vocal|
+2026-12-22|18:30|Not stated|Dr. Sriram Parasuram|Violin|Printed "Violin Solo".
+2026-12-23|10:00|Not stated|Lakshmi Surya Teja|Vocal|Printed "Lakshmi Teja Surya".
+2026-12-23|11:30|Not stated|Shruthi Raj|Vocal|
+2026-12-23|13:30|Not stated|Shivaani Komanduri|Vocal|
+2026-12-23|15:00|Not stated|Sruti Ravali Manda|Vocal|
+2026-12-23|16:30|Not stated|J.B. Keerthana|Vocal|
+2026-12-23|18:30|Not stated|Madurai T.N.S. Krishna|Vocal|Printed "T N S Krishna".
+2026-12-24|10:00|Not stated|Sutikshna Veeravalli|Vocal|
+2026-12-24|11:30|Not stated|Manickam Yogeswaran|Vocal|
+2026-12-24|13:30|Not stated|Supriya Raja|Vocal|
+2026-12-24|15:00|Not stated|Srividya Vadlamani|Vocal|
+2026-12-24|16:30|Not stated|Kiranavali Vidyasankar|Vocal|Printed "Kiranavali".
+2026-12-24|18:30|Not stated|D. Ragavachari|Vocal|Printed "D Raghavachari".
+2026-12-31|13:30|Not stated|Pavan Kikkeri|Vocal|Printed "Pavan Keikkeri".
+2026-12-31|15:00|Not stated|Madhu Iyer|Vocal|
+2026-12-31|16:30|Not stated|Ananya Ashok|Vocal|

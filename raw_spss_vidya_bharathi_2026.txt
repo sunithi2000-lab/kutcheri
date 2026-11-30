@@ -1,0 +1,58 @@
+# Sri Parthasarathy Swami Sabha – 126th Year Isai Vizha, 16 Dec 2026 – 2 Jan 2027, Vidya Bharathi, 55 Bheemasena Garden Road, Mylapore: the morning and afternoon slots
+#   (10 am, 12.30 pm, 2 pm) and the opening day (16 Dec) – Carnatic music only. The ticketed 4 pm and 6.30 pm concerts come from the sabha's MDnD page (raw_sri_parthasarathy_swami_sabha_2026.txt).
+# Source: the sabha's own schedule PDF https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf (watcher snapshot mylapore-times-spss-2026, run 2026-11-29 23:17Z;
+#   read 1 Dec 2026). Printed: "Daily Donor Pass: Tickets available online MDND Rs. 1000/-, Rs. 500/-, Rs. 200/- (Depending on Programmes). Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m."
+#   – so 10 am and 2 pm are Free and the 12.30 pm and 16 Dec slots are ticketed (daily donor pass).
+# 2026-12-01: K.S. Vishnudev 18 Dec 10 am (artist's poster) and R. Suryaprakash 19 Dec 10 am (ragarasa.in) moved here from raw_artist_sites_2026.txt.
+# 2026-12-01: Anahita & Apoorva 20 Dec 10 am (MDnD free listing, "Organiser not stated") also moved here.
+# Not included: 8.30 am lecture-demonstrations (17–31 Dec), discourses/upanyasam (24, 25 Dec and 1 Jan at 10 am), 20 Dec 2 pm Bhakthi Sangeet, 31 Dec 2 pm harikatha,
+#   2 Jan 4 pm U. Rajesh (mandolin) & Anil Srinivasan (piano), the 16 Dec 5 pm inauguration. 31 Dec 6.30 pm "Bajan Sandhya" (O.S. Arun) is a bhajan programme – removed from the MDnD file.
+# date|start|end|entry|main artist(s)|accompanists|note
+2026-12-16|16:00||Ticketed|Thirumayilai P. Varamurthy (Nagaswaram), Kundrathur T. Venkatesan (Nagaswaram)|Adyar D. Senthilkumar (Thavil), Mandaveli S. Mohanraj (Thavil)|Mangala isai on the opening day (before the 5 pm inauguration). Entry: daily donor pass (not one of the printed free slots).
+2026-12-16|18:45||Ticketed|N. Ravikiran (Chitravina)|Mysore Manjunath (Violin), Yella Venkateshwara Rao (Mridangam), N. Amrit (Kanjira)|Opening-day concert after the inauguration. Daily donor pass on MDnD.
+2026-12-17|10:00||Free|Sunil R. Gargyan (Vocal)|R. Raghul (Violin), B. Sivaraman (Mridangam), S. Krishna (Ghatam)|
+2026-12-17|12:30||Ticketed|Padmashree Srinivasan (Vocal)|Aparna Thyagarajan (Violin), Gopal Ravindran (Mridangam)|Daily donor pass on MDnD.
+2026-12-17|14:00||Free|Vivek Moozhikulam (Vocal)|Pappu Gyandev (Violin), Burra Sriram (Mridangam), D.V. Venkatasubramanian (Ghatam)|
+2026-12-18|10:00||Free|K.S. Vishnudev (Vocal)|Sayee Rakshith (Violin), Patri Satishkumar (Mridangam), V. Anirudh Athreya (Kanjira)|Also on the artist's season poster (Facebook, 4 Nov 2026); moved here 1 Dec 2026 from the poster row.
+2026-12-18|12:30||Ticketed|Dr. R. Lakshmipriya (Vocal)|Sanjay Sharma (Violin), Jayendra Kumar (Mridangam)|Daily donor pass on MDnD.
+2026-12-18|14:00||Free|Abilash Giriprasad (Vocal)|Rishabh Ranganathan (Violin), Kishore Ramesh (Mridangam), Anil Parashara (Kanjira)|
+2026-12-19|10:00||Free|Dr. R. Suryaprakash (Vocal)|V.V.S. Murari (Violin), Thanjavur K. Murugaboopathi (Mridangam), Tripunithura N. Radhakrishnan (Ghatam)|Also on ragarasa.in's R. Suryaprakash 2026–27 page; moved here 1 Dec 2026.
+2026-12-19|12:30||Ticketed|Sri Sri Sisters - Sriya Srinivas & Sreeja Srinivas (Vocal Duet)|Sahana Sreeram (Violin), Akshanan Mayuran (Mridangam)|Daily donor pass on MDnD.
+2026-12-19|14:00||Free|Rahul Vellal (Vocal)|Keshav Mohankumar (Violin), B.S. Prashanth (Mridangam), Madipakkam Murali (Ghatam)|
+2026-12-20|10:00||Free|Anahita & Apoorva (Vocal Duet)|Kamalakiran Vinjamuri (Violin), Akshay Ananthapadmanabhan (Mridangam), J. Sowmiya Narayanan (Ghatam)|Also listed on MDnD as "Carnatic Vocal Concert by Anahita & Apoorva", free (organiser and venue were not printed there; that row was moved here 1 Dec 2026).
+2026-12-20|12:30||Ticketed|Dhanush Anantharaman (Vocal)|Parur Ananthalakshmi (Violin), Suriya Nambisan (Mridangam)|Daily donor pass on MDnD.
+2026-12-21|10:00||Free|V.K. Manimaran (Vocal)|Mysore Srikanth (Violin), B. Sivaraman (Mridangam), S. Sunil Kumar (Kanjira)|
+2026-12-21|12:30||Ticketed|Veena Venkatramani (Veena)|Aduthurai Guruprasadh (Mridangam), K.R. Sivaramakrishna (Kanjira)|Daily donor pass on MDnD.
+2026-12-21|14:00||Free|S. Adithyanarayanan (Vocal)|C.S. Chinmayi (Violin), Kaushik Sridhar (Mridangam), Shamith S. Gowda (Ghatam)|
+2026-12-22|10:00||Free|G. Ravikiran (Vocal)|Trivandrum Sampath (Violin), Peravali Jayabhaskar (Mridangam), Sunaad Anoor (Kanjira)|
+2026-12-22|12:30||Ticketed|Abhishek Ravishankar (Vocal)|R. Srikriti (Violin), A. Rohith (Mridangam)|Daily donor pass on MDnD.
+2026-12-22|14:00||Free|Bhargavi Balasubramanian (Vocal)|VSP Gayatri Sivani (Violin), Avinash Anand (Mridangam), Sathya Ganesan (Ghatam)|
+2026-12-23|10:00||Free|Nirmala Rajasekar (Veena)|R. Raghul (Violin), Vijay Natesan (Mridangam), K.V. Gopalakrishnan (Kanjira)|
+2026-12-23|12:30||Ticketed|Dhanya Rudrapatna (Vocal)|Shreelakshmi Bhat (Violin), Santhosh Ravindrabharathi (Mridangam)|Daily donor pass on MDnD.
+2026-12-23|14:00||Free|Spoorthi Rao (Vocal)|Alankode V.S. Gokul (Violin), S. Hariharan (Mridangam), Sriharsha Gowda (Kanjira)|
+2026-12-24|12:30||Ticketed|Archana & Samanvi (Vocal Duet)|Urmika Balaji (Violin), Yashwant Hampiholi (Mridangam)|Daily donor pass on MDnD.
+2026-12-24|14:00||Free|Bhargav Hariharan & Krupalakshmi (Vocal Duet)|Vaibhav Ramani (Violin), Akshay Ram (Mridangam), N. Phanindra (Ghatam)|
+2026-12-25|12:30||Ticketed|Swarathmika Srikanth (Vocal)|Somanath Dandibhotla (Violin), Srikar Chittari (Mridangam), Vivek Chellappa (Kanjira)|Daily donor pass on MDnD.
+2026-12-25|14:00||Free|R.P. Shravan (Vocal)|Vignesh Thyagarajan (Violin), Akshay Venkatesan (Mridangam), Balaji Chandran (Ghatam)|
+2026-12-26|10:00||Free|Kalyanapuram S. Aravind (Vocal)|B. Ananthakrishnan (Violin), N.C. Bharadwaj (Mridangam), S. Krishna (Ghatam)|Printed "Kalyanapuram Aravind Soundararajan".
+2026-12-26|12:30||Ticketed|S. Mahadevan (Vocal)|Sahana Vasudevan (Violin), B.N. Kasinadh (Mridangam)|Daily donor pass on MDnD.
+2026-12-26|14:00||Free|Shruthi Shankar Kumar (Vocal)|Bhargav Tumkur (Violin), Nanjil Arul (Mridangam), Sai Subramaniam (Morsing)|
+2026-12-27|10:00||Free|J.A. Jayant (Flute)|H.K. Venkatram (Violin), Vijay Natesan (Mridangam), K.V. Gopalakrishnan (Kanjira)|
+2026-12-27|12:30||Ticketed|Anirudh Subramaniam (Vocal)|Sindhu Rageswari (Violin), Adarsh Devarajan (Mridangam)|Daily donor pass on MDnD.
+2026-12-27|14:00||Free|S. Aishwarya & S. Soundarya (Vocal Duet)|Gayathri Vibhavari (Violin), Nikshith Puttur (Mridangam), Bhagyalakshmi M. Krishna (Ghatam)|
+2026-12-28|10:00||Free|Kruthi Bhat (Vocal)|Vittal Rangan (Violin), N.C. Bharadwaj (Mridangam), S. Krishna (Ghatam)|
+2026-12-28|12:30||Ticketed|Charulatha Chandrasekhar (Veena), Vishwas Hari (Mandolin)|Praseed Balaji (Mridangam), Pradyumna Datta (Ghatam)|Veena–mandolin duet. Daily donor pass on MDnD.
+2026-12-28|14:00||Free|Aditya Madhavan (Vocal)|Sivateja Mallajosyula (Violin), Trivandrum V. Balaji (Mridangam), Sumukh Karanth (Kanjira)|
+2026-12-29|10:00||Free|Rithvik Raja (Vocal)|M. Rajeev (Violin), N.C. Bharadwaj (Mridangam), G. Chandrasekara Sharma (Ghatam)|
+2026-12-29|12:30||Ticketed|Akshara Samskriti (Vocal)|Prahlad Saravanapriyan (Violin), Prajwal Bharadwaj (Mridangam)|Daily donor pass on MDnD.
+2026-12-29|14:00||Free|Sai Vignesh (Vocal)|Dr. Keerthana Shankar (Violin), Rohit Prasad (Mridangam), Ram Siva (Kanjira)|
+2026-12-30|10:00||Free|Jayashri Vaidyanathan (Vocal)|Meera Sivaramakrishnan (Violin), Manikkudi S. Chandrasekaran (Mridangam), H. Sivaramakrishnan (Ghatam)|
+2026-12-30|12:30||Ticketed|Rishabh Kaushik (Vocal)|Sameth Sitaraman (Violin), Myan Sudarshan (Mridangam), Srikrishna Prasannan (Ghatam)|Daily donor pass on MDnD.
+2026-12-30|14:00||Free|S. Srivathsan (Vocal)|Sanjay Suresh (Violin), Sunaada Krishna (Mridangam), Sai Bharath (Kanjira)|
+2026-12-31|10:00||Free|V. Shankaranarayanan (Vocal)|R. Raghul (Violin), B. Ganapathyraman (Mridangam), Udupi Srikanth (Kanjira)|
+2026-12-31|12:30||Ticketed|Shishir Kumar (Saxophone)|R.S. Sudha Iyer (Violin), Pazhani V. Balaji (Mridangam)|Daily donor pass on MDnD.
+2027-01-01|12:30||Ticketed|Preethi Sethuraman (Vocal)|Haritha Narayanan (Violin), Ashrith Aravind (Mridangam)|Daily donor pass on MDnD.
+2027-01-01|14:00||Free|Akshay Padmanabhan (Vocal)|M. Vijay (Violin), Ajay Gopi (Mridangam), Sathish Gowtham (Ghatam)|
+2027-01-02|10:00||Free|Delhi P. Sunder Rajan (Vocal)|Kamalakiran Vinjamuri (Violin), Tiruvarur Vaidyanathan (Mridangam), Dr. V. Suresh (Ghatam)|
+2027-01-02|12:30||Ticketed|Prithvi Harish (Vocal)|Chetana Shekar (Violin), Aryan Ramesh (Mridangam)|Daily donor pass on MDnD.
+2027-01-02|14:00||Free|J.B. Keerthana (Vocal)|Madan Mohan (Violin), Sai Raghavan (Mridangam), G. Ganapathy (Ghatam)|

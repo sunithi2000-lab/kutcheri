@@ -10,6 +10,7 @@
 #   Bharat Kalachar Anil Srinivasan piano item). The 1–7 Nov Carnatica Global co-presentations are before the season. Shashank & Abhishek Raghuram
 #   3 Jan (artist's site) is kept in raw_artist_sites_2026.txt (not in this listing).
 # Weekdays checked: 17 Dec 2026 = Thu, 31 Dec 2026 = Thu, 1 Jan 2027 = Fri, 2 Jan 2027 = Sat.
+# 2026-12-01: 31 Dec 6.30 pm O.S. Arun removed – the sabha's own schedule PDF prints it as "Bajan Sandhya" (bhajans, not listed). Morning/afternoon slots and 16 Dec: raw_spss_vidya_bharathi_2026.txt.
 # date|start|entry|artist|instrument|note
 2026-12-17|16:00|Ticketed|Dr. Renganatha Sharma|Vocal|
 2026-12-17|18:30|Ticketed|Gayathri Venkataraghavan|Vocal|
@@ -40,7 +41,6 @@
 2026-12-30|16:00|Ticketed|Dr. K. Gayatri|Vocal|
 2026-12-30|18:30|Ticketed|K. Bharat Sundar|Vocal|
 2026-12-31|16:00|Ticketed|Neyveli R. Santhanagopalan|Vocal|Accompanists per the sabha's schedule PDF (season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf, 30 Nov 2026): Nagai R. Muralidharan (violin), K.V. Prasad (mridangam); daily donor pass Rs 1000/500/200 on MDnD.
-2026-12-31|18:30|Ticketed|O.S. Arun|Vocal|
 2027-01-01|16:00|Ticketed|Dr. Gayathri Girish|Vocal|
 2027-01-01|18:30|Ticketed|Dr. Nithyasree Mahadevan|Vocal|
 2027-01-02|18:30|Ticketed|Kunnakudi M. Balamuralikrishna|Vocal|
