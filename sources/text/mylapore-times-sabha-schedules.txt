@@ -1,24 +1,27 @@
 # https://season.mylaporetimes.com/sabha-schedule/
-# fetched 2026-11-29T23:17Z
+# fetched 2026-11-30T19:31Z
 MARGAZHI 2026 IN MYLAPORE
 Sabha Schedule
 Sl.No Sabha
 1. Bharatiya Vidya Bhavan
-2. The Mylapore Fine Arts Club
-3. The Music Academy – concerts
-4. The Music Academy – Academic sessions
-5. The Music Academy – Dance
+2. Brahma Gana Sabha
+3. Charsur Arts Foundation
+4. Global Heritage Music Fest
+5. Margazhi Maha Utsavam
 6. Kalakshetra
 7. Kartik Fine Arts
 8. Naada Inbam
-9. Charsur Arts Foundation
-10. Global Heritage Music Fest
+9. Narada Gana Sabha
+10. Natya Kala Conference
 11. Paddhathi Music Fest
-12. Narada Gana Sabha
-13. Brahma Gana Sabha
+12. Sri Krishna Gana Sabha
+13. Sri Parthasarathi Swami Sabha
 14. Sri Thyaga Brahma Gana Sabha
-15. Hamsadwani
-16. Sri Parthasarathi Swami Sabha
+15. Sunaadalahari
+16. The Mylapore Fine Arts Club
+17. The Music Academy – Academic sessions
+18. The Music Academy – concerts
+19. The Music Academy – Dance
 Home
 News
 Music
@@ -118,228 +121,1519 @@ DATE DAY TIMEARTIST NAME PROGRAMME
 6.45 PMDr.Pantula Rama Vocal
 ALL ARE WELCOME
 2
-===== PDF: https://season.mylaporetimes.com/schedules-2026/Mylapore-Fine-Arts-Club.pdf =====
-THE MYLAPORE FINE ARTS CLUB (REGD.)
-45 MUSIRI SUBRAMANIAM ROAD, MYLAPORE, CHENNAI 600004. PHONE 24997755
-75th YEAR ART FESTIVAL (17.12.2026 TO 16.01.2027)
-17.12.2026 THURSDAY
-6.00 PM Inauguration and Conferment of Titles
-“SANGEETHA KALA NIPUNA” on
-Sri. NAGAI R. MURALIDHARAN
-And
-“NRITHYA KALA NIPUNA” on
-Dr. AMBIKA KAMESHWAR
-7.00 PM Bharathanatyam by Kum. V.G. PRANAUTHI
-Disciple of Smt. Urmila Sathyanarayana
-18.12.2026 FRIDAY
-9.00 AM NACHIKETHAN SRINIVASAN – Laya Raghav – Myan Sudarshanan
-10.15 AM SOWMYA ACHARYA – Prahlad Saravanapriya
-– Santhosh Ravindrabharathy
-4.00 PM Dr. B. VIJAYAGOPAL(Flute) – Rishabh Ranganathan – Palladam Ravi
-– S. Sunilkumar
-6.30 PM GAYATHRI VENKATARAGHAVAN – Mysore V. Srikanth
-- B. Sivaraman – B.S. Purushotham
-19.12.2026 SATURDAY
-9.00 AM SRINITHYA PARTHASARATHY – Tejas Murali – Abinav Arvind
-10.15 AM PRITHI NARASIMHAN – Saketh Pantula - Gopal Ravindran
-4.00 PM Mambalam Sisters(VIJAYALAKSHMI & CHITRA) - Dr. R. Hemalatha
-– Poongulam Subramaniam – D. Rajagopal
-6.30 PM Sikkil C. GURUCHARAN – S.R. Mahadeva Sharma
-– S.V. Ramani – S. Krishna
-20.12.2026 SUNDAY
-9.00 AM MANASA SUBRAMANIAM – Sanjith Narayanan – Rishabh Kalyan
-10.15 AM VIGNESH THYAGARAJAN & APARNA THYAGARAJAN
-(Violin Duet) – Srikar Chittari – Vivek Chellappa
-4.00 PM RAMNATH VENKAT BAGAVATH – Srinidhi Pennathur
-- Sarvajit Krishna
-6.30 PM Dr. JAYANTHI KUMARESH (Veena) – Himani Ananth (Veena
-Support) – K.U. Jayachandra Rao – Trichy S. Krishnaswamy
-21.12.2026 MONDAY
-9.00 AM VISHWESH KASI – Karthik Subramanian – Sanjeev Subramanian
-10.15 AM VAIBHAV PRAKASH – Sudarshan Prasanna – Srivatsan Srinivasan
-4.00 PM Dr. BRINDA MANICKAVASAGAN – V.V. Ravi -
-Poongulam Subramaniam
-6.30 PM NAGAI MURALIDHARAN & Dr. BADRINARAYANAN(Violin Duet)
-- K.V. Prasad – Vaikom R. Gopalakrishnan
-22.12.2026 TUESDAY
-9.00 AM MADHURA SHRIRAM – Sriya Venkat – Umesh Gopi
-10.15 AM PRANAV KIKKERI – Vishal Sowmyan – Praseed Balaji
-4.00 PM CARNATICA BROTHERS (K.N. Sashikiran & P. Ganesh)
-- V.V.S. Murari – Srimushnam V. Raja Rao – Alathur T. Rajaganesh
-6.30 PM BAKTHIRASAMRUTHAM – Sangeetha Upanyasam by
-Smt. VISAKA HARI - Chinmayi – S.J. Arjun Ganesh – S. Sunilkumar
-23.12.2026 WEDNESDAY
-9.00 AM SHRUTHI GANESH – Visesh Uppoor – Tarun Balasubramanian
-10.15 AM SARADA KARTHIK – Karthik Subramaniam – Santhosh Subramaniam
-4.00 PM ISAI PAYANAM – Classical meets Film – Dr. CHARULATHA MANI
-- Dr. Jyotsana Srikanth(Violin) – Thillaisthanam Suriyanarayanan
-(Mridangam) - Venkatraman(Keyboard) – Sarvajit Krishna(Percussion)
-- Alex Suresh(Guitar)
-6.30 PM MALLADI BROTHERS (Sriram Prasad & Ravikumar)
-– S. Varadarajan – Neyveli R. Narayanan – V. Anirudh Athreya
-24.12.2026 THURSDAY
-9.00 AM SURYA GANESAN & SATHYA GANESAN (Vocal Duet) –
-Sameth Sitaraman – Anirudh Ganesan
-10.15 AM SANJAY SURESH (Violin) – AKHILANDESWARI (Veena) –
-Ajay Gopi – Srikrishna Prasannan
-4.00 PM VIGNESH ISHWAR – M. Rajeev – N.C. Bharadwaj
-6.30 PM NISHA RAJAGOPALAN- Dr. R. Hemalatha – K. Arunprakash
-- S. Krishna
-25.12.2026 FRIDAY
-9.00 AM VIDARSHANA ANAND (Flute) – Padmini Gopi – Saketh Pantula
-10.15 AM AKSHAY SRIDHAR – Somanath Dandibhotla – Vageesh Nanduri
-4.00 PM S.M. VILASINI – Dr. Usha Rajagopalan – B. Ganapathiraman
-6.30 PM BHARAT SUNDAR – Sayee Rakshith – Tiruvarur Bhakthavatsalam
-– V. Anirudh Athreya
-26.12.2026 SATURDAY
-9.00 AM SAARANG ARUN – Karthik Subramaniam – Krish Mohan
-10.15 AM Villianur G. LALITHA (Veena) – Gopi Lakshminarayanan
-4.00 PM RITHVIK RAJA – H.N. Bhaskar – J. Vaidyanathan
-6.30 PM Dr. PANTULA RAMA – M.S.N. Murthy – Sai Giridhar
-– S. Sunilkumar
-27.12.2026 SUNDAY
-9.00 AM AMEYA KARTHIKEYAN – Shyam Ragav – Adarsh Devarajan
-10.15 AM S. NITHYASHREE (Veena) – Varun Rao
-4.00 PM JAYASHREE VAIDYANATHAN – Kovai Chandran
-- M.S. Venkatasubramaniam
-6.30 PM Palakkad Dr. R. RAMAPRASAD – R. Raghul
-– Tiruvarur Bhakthavatsalam – N. Guruprasad
-28.12.2026 MONDAY
-9.00 AM SNIGDHA DESIRAJU – Prithvi Bhaskar – Syamakrishna Mallajosyula
-10.15 AM SINDHU RAGESWARI – Shree Lakshmi Bhat –
-Malladi Sivanand Yasasvi
-4.00 PM R. SURYAPRAKASH – Balu Raghuram - R. Sankaranarayanan
-6.30 PM AMRITHA MURALI – R.K. Shriramkumar – K. Arunprakash
-– N. Guruprasad
-29.12.2026 TUESDAY
-9.00 AM MAHANYA SHREE. S – Bargava Vignesh – Abhinav Kailasam
-10.15 AM Thillaisthanam VARSHINI – H.Medha – Ajeet Sridhar
-4.00 PM Chinmaya Sisters (UMA & RADHIKA) – Shraddha Ravindran
-- J.P. Suriya Nambisan – N. Sundar
-6.30 PM S. SAKETHARAMAN – H.K. Venkatram – S.J. Arjun Ganesh
-– Sowmyanarayanan
-30.12.2026 WEDNESDAY
-9.00 AM VIGNESH SHANKAR (Carnatic Guitar) – Krishna Srikanth – Suresh
-Shankar
-10.15 AM PRAJNA ADIGA – Prithvi Bhaskar – Malladi Aravind
-4.00 PM Maharajapuram GANESH VISWANATHAN – V.L. Kumar
-- Sherthalai R. Ananthakrishnan
-6.30 PM Dr. NITHYASHREE MAHADEVAN – M.A. Krishnaswamy
-- Neyveli Skandasubramanian – Trichy S. Krishnaswamy
-31.12.2026 THURSDAY
-9.00 AM SANIKA PANDE – Visesh Uppoor – Krish Mohan
-10.15 AM VAIBHAV RAMU – Karthik Iyer - Krish
-4.00 PM KRUTHI VITTAL – H.M. Smitha – Praveen Sparsh
-6.30 PM Papanasam ASHOK RAMANI – R.K. Shriramkumar
-- S.J. Arjun Ganesh – Trichy S. Krishnaswamy
-01.12.2026 FRIDAY
-9.30 AM Lalgudi G.J.R. KRISHNAN & Lalgudi VIJAYALAKSHMI(Violin Duet)
-- Trichy S. Sankaran – V. Suresh
-4.00 PM R. ASHWATHNARAYANAN – Sruthi Sarathy – Adarsh Devarajan
-6.30 PM AKKARAI SISTERS (S. Subhalakshmi & S. Sornalatha)
-- Shruthi Sarathi – Delhi Sairam – Sai Subramaniam
-02.01.2027 SATURDAY
-5.00 PM Stage Creations Presents Kathadi Ramamurthy in
-YAATHIRAI by V. Sreevathson
-7.00 PM Mother Creations Presents JAGATHGURU a Tamil Play on the Life
-History of Adi Shankara Charya by C.V. Chandramohan
-03.01.2027 SUNDAY
-4.15 PM Bharathanatyam by Kum. MEDHINI SHYAM
-Disciple of Smt. Pooja Kumar, Smt. Nithyakalyani Vaidyanathan
-& Smt. Sayani Chakraborty
-5.45 PM Bharathanatyam by Kum. TEJASWINI NARAYANAN &
-Kum. NEHA VARSHINI .V.
-Disciples of Smt. Sujatha Mohan
-7.15 PM Bharathanatyam by Kum. MEGHA SURESH
-Disciple of Smt. Ashwini Viswanathan
-04.01.2027 MONDAY
-5.45 PM Bharathanatyam by Kum. LAVANYA KARTHIKEYAN
-Disciple of Smt. Radhamani Varadhachary & Sri. Shankar Kandasamy
-7.15 PM Bharathanatyam by Smt. CHRISTINA PRAKANTHAN(Australia)
-Disciple of Dr. Lakshmi Ramaswamy
-05.01.2027 TUEDAY
-5.45 PM Bharathanatyam by Kum. TULSI .S.
-Disciple of Smt. Anu Bhaskaran
-7.15 PM Bharathanatyam by Kum. G. SARADA
-Disciple of Smt. Padmalaksshmee Suresh
-06.01.2027 WEDNESDAY
-5.45 PM Bharathanatyam Kum MAYA SWAMINATHAN &
-Kum. SARVASHRI V. MADHAN
-Disciple of Dr. Sheela Unnikrishnan
-7.15 PM Bharathanatyam by Students of Smt. KAVITHA CHARLES
-07.01.2027 THURSDAY
-5.45 PM Bharathanatyam by Kum. SMRITHI SRIDHAR
-Disciple of Dr. Raksha Karthik
-7.15 PM BIMBA – PRATHIBIMBA by Nakshatra Ensemble of Natya
-Samarpanam, Chennai Guru: Smt. Vanishree Ravishankar
-08.01.2027 FRIDAY
-5.45 PM Bharathanatyam by Kum. MAITHREYI MEENAKSHI SUNDAR
-Disciple of Smt. Ashwini Sam Paul Viswanathan
-7.15 PM Bharathanatyam by Smt. ABHINAYA RAJ
-Disciple of Dr. Sumathi Sundar
-09.01.2027 SATURDAY
-4.15 PM Bharathanatyam by Kum. NEHA ASURI
-Disciple of Smt. Akila Subramanyam
-5.45 PM Bharathanatyam by Kum. RUKSHITA ELANCHEZHIAN
-Disciple of Smt. Priyadarshini Govind
-7.15 PM MARGAZHI MAHIMA – a dance theatre production by
-Dr. AMBIKA KAMESHWAR alongwith Artistes of Rasa Arpita &
-Rasa Kalaikkuzhu
-10.01.2027 SUNDAY
-4.15 PM Bharathanatyam by Kum. NIDHI RAMANATHAN &
-Kum. NEHA RAMANATHAN
-Disciple of Smt. Bhuvaneswari Ratnam
-5.45 PM Bharathanatyam by Kum. PRATIKSHA KIRAN WADMARE
-Disciple of Smt. Parvathy Mohanan & Smt. Chandralekha Rateesh
-7.15 PM Bharathanatyam by Students of KALADIKSHA
-Guru: Smt. Meenakshi Chitharanjan
-11.01.2027 MONDAY
-5.45 PM Bharathanatyam by Kum. SREESANDHYA
-Disciple of Smt. Latha Rajagopal
-7.15 PM SREE KRISHNARPANAM by Students of Natya Gurukul
-Guru: Smt. Deepa Anand
-12.01.2027 TUESDAY
-5.45 PM Bharathanatyam by Students of KALA UTSAVA
-Guru: Smt. Archana Chandrasekar
-7.15 PM Bharathanatyam by Students of Guru SARAYU SAI
-13.01.2027 WEDNESDAY
-5.45 PM Bharathanatyam by Students of SRI NOOPURLAYA SCHOOL OF
-PERFORMING ARTS – Guru: Smt. Lalitha Ganapathy
-7.15 PM Bharathanatyam by Students of SRI GURU KRUPA NATYA KALA
-MANDIR – Guru: Smt. Lakshmi Jayapriya
-14.01.2027 THUIRSDAY
-4.15 PM Bharathanatyam by Kum. SHRUTHI VIDYASHANKAR
-Disciple of Smt. Jayanthi Subramaniam
-5.45 PM Bharathanatyam by Kum. ANAGA GANESH
-Disciple of Smt. Revathy Srinivasraghavan
-7.15 PM GANAPATHYAM – Tales of Ganesa
-Artistic Direction and Visual Composition by Dr. DIYASENA
-Resource by Dr. S. Raghuraman - Music Composed by Sri. K. GANESAN
-Rhythm Composition by B.P. Haribabu
-15.01.2027 FRIDAY
-4.15 PM Bharathanatyam by Kum. DAKSHA
-Disciple of Smt. Sreekala Bharath
-5.45 PM Bharathanatyam by Kum. MEERA RAJARAMAN
-Disciple of Smt. Priya Murle
-7.15 PM JANANI JAGATH KARANI – Lyrics by Dr. Rukmani Ramani
-Music by Dr. Kuldeep M. Pai – Choreography Dr. Sheela Unnikrishnan
-16.01.2027 THUIRSDAY
-4.15 PM Bharathanatyam by Kum. ANANYA BHARADWAJ
-Disciple of Smt. Minal Prabhu
-5.45 PM Bharathanatyam by Kum. VIDYALAKSHMI VIDYANATH
-Disciple of Dr. S. Divyasena
-7.15 PM AGRE PASHYAMI – Concept and Narration Sri. Dushyant Sridhar
-- Music by Dr. Rajkumar Bharathi – Choreography Smt. ANITHA GUHA
-Sound Design Sri. Sai Shravanam
-ALL ARE WELCOME ONLY FOR 9.00 AM and 10.15 AM CONCERTS and
-All Dance Programmes except 7.15 PM Dance Ballets on January 14, 15 & 16
-CANTEEN FACILITIES AVAILABLE
-Season Tickets : Reserved – Rs.5,900 Unreserved – Rs.1,770 (per ticket)
-Season Tickets available from 07.12.2026 onwards at the Sabha Office
-For online season Tickets and Daily Tickets: www.mdnd.in
-Sabha Working Hours: 9.00 AM to 11.00 AM & 5.00 PM to 8.00 PM
-NALLI KUPPUSWAMY CHETTI D.N. VARADHARAJAN
-President Hony. Secretary
+===== PDF: https://season.mylaporetimes.com/schedules-2026/Brahma-Gana-Sabha.pdf =====
+Brahma Gana Sabha – December Art Festival 2026–27
+Full Schedule · 9 December 2026 – 25 January 2027 · RR Sabha, Mylapore & TAG Dakshinamurthy Hall, P.S. High
+School, Mylapore
+Ticketed: the 6:15 PM evening concerts, the three 10 AM dramas, and the Evening Dance Programme (RR
+Sabha – Main Hall). Everything else is free and open to all.
+DateDa yTimeVenue Series Programme Entry Hosted by
+11 Dec
+2026
+Fri10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Tiruvaiyāru to Tirumala - Sadguru
+Tyāgarājar's Sangīta Yātrā”
+by Srikrishnan, Bangalore
+with Smt. Neela Ramgopal's
+disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+12 Dec
+2026
+Sat10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Krtis in Rāgānga Rāgās”
+by Dr. Arvind Ranganathan
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+13 Dec
+2026
+Su
+n
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Muttusvāmi Dīkṣithar's Gaṉapati
+Kṛtis”
+by R K Shriramkumar
+with his disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+14 Dec
+2026
+Mo
+n
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Other vāggéyakārars (out of
+Dīkṣithar clan) in SSP”
+by Dr. R S Jayalakshmi
+with her disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+15 Dec
+2026
+Tu
+e
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Contributions of Shaha Maharājā's”
+by Dr. Nithya and Dr. Vidya
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+16 Dec
+2026
+We
+d
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Rāgānga rāgamālika of Subbarama
+Dīkṣithar”
+by Dr. Sumithra Vasudev
+with her disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+17 Dec
+2026
+Th
+u
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Pada Varnams in Bharatanātyam”
+by Prof. S Jayachandran
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+18 Dec
+2026
+Fri10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Kanakadāsa - his history and music”
+by Prof. Arvind Hebbar
+with his disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+19 Dec
+2026
+Sat10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Rāgam Gauri”
+by Gautham Desiraju
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+20 Dec
+2026
+Su
+n
+10:00
+am
+RR
+Sabha
+Morning
+Programme
+Melattur Bhagavatha Mela Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+21 Dec
+2026
+Mo
+n
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Ragamalikas of Harikesanallur
+Muthaiah Bhagavatar”
+by Dr. Prema Rangarajan
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+22 Dec
+2026
+Tu
+e
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Violin Duet – H.K.VENKATRAM &
+B.U.GANESH PRASAD
+Mridangam – Jayachandra Rao
+Kanjira – G.Guruprasanna
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+23 Dec
+2026
+We
+d
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Nagaswaram – PALAYASEEVARAM
+G.KALIDASS & KOLLERI
+G.VINOTHKUMAR
+Varr Thavil – Idumbhavanam KSK
+Manikandan, Mayuram
+B.Muthukumar, Vedaranyam VL
+Harish, Alangadu ANP Vijayakumar
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+24 Dec
+2026
+Th
+u
+10:00
+am
+RR
+Sabha
+Morning
+Programme
+"BAKTHA PRAHALADHA"
+(Narasimma Avatharam)
+Bommalattam (puppet show) by
+Bommalatta Kala Ratna
+T.S.MURUGAN
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+25 Dec
+2026
+Fri10:00
+am
+RR
+Sabha
+Drama Drama – "MARRIAGE MADE IN
+SALOON"
+Crazy Creation presents
+Ticketed Brahma Gana
+Sabha & RR
+Sabha
+26 Dec
+2026
+Sat10:00
+am
+RR
+Sabha
+Drama Drama – "AYYA AMMA AMMAMMA"
+by Crazy Mohan
+Stage Creations presents Nataka
+Padhmam Kathadi Ramamoorthy
+Ticketed Brahma Gana
+Sabha & RR
+Sabha
+27 Dec
+2026
+Su
+n
+10:00
+am
+RR
+Sabha
+Drama DUMMIES DRAMA presents–
+"FILTER COFFEE” (Drama)
+Ticketed Brahma Gana
+Sabha & RR
+Sabha
+28 Dec
+2026
+Mo
+n
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Guitar – PRASANNA
+Ghatam – Dr Karthik
+Kanjira – K.V.Gopalakrishnan
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+29 Dec
+2026
+Tu
+e
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Vocal – M.S.SHEELA
+Violin – Charulatha Ramanujam
+Mridangam – Arjun Ganesh
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+30 Dec
+2026
+We
+d
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Vocal – MAHARAJAPURAM
+RAMACHANDRAN
+Violin – M.R.Gopinath
+Mridangam – Vaadhya Padmam
+Mannargudi Easwaran
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+31 Dec
+2026
+Th
+u
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Vocal – MALLADI SURI BABU
+Violin – M.A.Sundareswaran
+Mridangam – Vaadhya Padmam
+Mannargudi Easwaran
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+Brahma Gana Sabha – December Art Festival 2026–27
+Full Schedule · 9 December 2026 – 25 January 2027 · RR Sabha, Mylapore & TAG Dakshinamurthy Hall, P.S. High
+School, Mylapore
+Ticketed: the 6:15 PM evening concerts, the three 10 AM dramas, and the Evening Dance Programme (RR
+Sabha – Main Hall). Everything else is free and open to all.
+DateDa yTimeVenue Series Programme Entry Hosted by
+11 Dec
+2026
+Fri10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Tiruvaiyāru to Tirumala - Sadguru
+Tyāgarājar's Sangīta Yātrā”
+by Srikrishnan, Bangalore
+with Smt. Neela Ramgopal's
+disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+12 Dec
+2026
+Sat10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Krtis in Rāgānga Rāgās”
+by Dr. Arvind Ranganathan
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+13 Dec
+2026
+Su
+n
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Muttusvāmi Dīkṣithar's Gaṉapati
+Kṛtis”
+by R K Shriramkumar
+with his disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+14 Dec
+2026
+Mo
+n
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Other vāggéyakārars (out of
+Dīkṣithar clan) in SSP”
+by Dr. R S Jayalakshmi
+with her disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+15 Dec
+2026
+Tu
+e
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Contributions of Shaha Maharājā's”
+by Dr. Nithya and Dr. Vidya
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+16 Dec
+2026
+We
+d
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Rāgānga rāgamālika of Subbarama
+Dīkṣithar”
+by Dr. Sumithra Vasudev
+with her disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+17 Dec
+2026
+Th
+u
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Pada Varnams in Bharatanātyam”
+by Prof. S Jayachandran
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+18 Dec
+2026
+Fri10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Kanakadāsa - his history and music”
+by Prof. Arvind Hebbar
+with his disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+19 Dec
+2026
+Sat10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Rāgam Gauri”
+by Gautham Desiraju
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+20 Dec
+2026
+Su
+n
+10:00
+am
+RR
+Sabha
+Morning
+Programme
+Melattur Bhagavatha Mela Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+21 Dec
+2026
+Mo
+n
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Ragamalikas of Harikesanallur
+Muthaiah Bhagavatar”
+by Dr. Prema Rangarajan
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+22 Dec
+2026
+Tu
+e
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Violin Duet – H.K.VENKATRAM &
+B.U.GANESH PRASAD
+Mridangam – Jayachandra Rao
+Kanjira – G.Guruprasanna
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+23 Dec
+2026
+We
+d
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Nagaswaram – PALAYASEEVARAM
+G.KALIDASS & KOLLERI
+G.VINOTHKUMAR
+Varr Thavil – Idumbhavanam KSK
+Manikandan, Mayuram
+B.Muthukumar, Vedaranyam VL
+Harish, Alangadu ANP Vijayakumar
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+24 Dec
+2026
+Th
+u
+10:00
+am
+RR
+Sabha
+Morning
+Programme
+"BAKTHA PRAHALADHA"
+(Narasimma Avatharam)
+Bommalattam (puppet show) by
+Bommalatta Kala Ratna
+T.S.MURUGAN
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+25 Dec
+2026
+Fri10:00
+am
+RR
+Sabha
+Drama Drama – "MARRIAGE MADE IN
+SALOON"
+Crazy Creation presents
+Ticketed Brahma Gana
+Sabha & RR
+Sabha
+26 Dec
+2026
+Sat10:00
+am
+RR
+Sabha
+Drama Drama – "AYYA AMMA AMMAMMA"
+by Crazy Mohan
+Stage Creations presents Nataka
+Padhmam Kathadi Ramamoorthy
+Ticketed Brahma Gana
+Sabha & RR
+Sabha
+27 Dec
+2026
+Su
+n
+10:00
+am
+RR
+Sabha
+Drama DUMMIES DRAMA presents–
+"FILTER COFFEE” (Drama)
+Ticketed Brahma Gana
+Sabha & RR
+Sabha
+28 Dec
+2026
+Mo
+n
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Guitar – PRASANNA
+Ghatam – Dr Karthik
+Kanjira – K.V.Gopalakrishnan
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+29 Dec
+2026
+Tu
+e
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Vocal – M.S.SHEELA
+Violin – Charulatha Ramanujam
+Mridangam – Arjun Ganesh
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+30 Dec
+2026
+We
+d
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Vocal – MAHARAJAPURAM
+RAMACHANDRAN
+Violin – M.R.Gopinath
+Mridangam – Vaadhya Padmam
+Mannargudi Easwaran
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+31 Dec
+2026
+Th
+u
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Vocal – MALLADI SURI BABU
+Violin – M.A.Sundareswaran
+Mridangam – Vaadhya Padmam
+Mannargudi Easwaran
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+Brahma Gana Sabha – December Art Festival 2026–27
+Full Schedule · 9 December 2026 – 25 January 2027 · RR Sabha, Mylapore & TAG Dakshinamurthy Hall, P.S. High
+School, Mylapore
+Ticketed: the 6:15 PM evening concerts, the three 10 AM dramas, and the Evening Dance Programme (RR
+Sabha – Main Hall). Everything else is free and open to all.
+DateDa yTimeVenue Series Programme Entry Hosted by
+11 Dec
+2026
+Fri10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Tiruvaiyāru to Tirumala - Sadguru
+Tyāgarājar's Sangīta Yātrā”
+by Srikrishnan, Bangalore
+with Smt. Neela Ramgopal's
+disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+12 Dec
+2026
+Sat10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Krtis in Rāgānga Rāgās”
+by Dr. Arvind Ranganathan
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+13 Dec
+2026
+Su
+n
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Muttusvāmi Dīkṣithar's Gaṉapati
+Kṛtis”
+by R K Shriramkumar
+with his disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+14 Dec
+2026
+Mo
+n
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Other vāggéyakārars (out of
+Dīkṣithar clan) in SSP”
+by Dr. R S Jayalakshmi
+with her disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+15 Dec
+2026
+Tu
+e
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Contributions of Shaha Maharājā's”
+by Dr. Nithya and Dr. Vidya
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+16 Dec
+2026
+We
+d
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Rāgānga rāgamālika of Subbarama
+Dīkṣithar”
+by Dr. Sumithra Vasudev
+with her disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+17 Dec
+2026
+Th
+u
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Pada Varnams in Bharatanātyam”
+by Prof. S Jayachandran
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+18 Dec
+2026
+Fri10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Kanakadāsa - his history and music”
+by Prof. Arvind Hebbar
+with his disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+19 Dec
+2026
+Sat10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Rāgam Gauri”
+by Gautham Desiraju
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+20 Dec
+2026
+Su
+n
+10:00
+am
+RR
+Sabha
+Morning
+Programme
+Melattur Bhagavatha Mela Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+21 Dec
+2026
+Mo
+n
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Ragamalikas of Harikesanallur
+Muthaiah Bhagavatar”
+by Dr. Prema Rangarajan
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+22 Dec
+2026
+Tu
+e
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Violin Duet – H.K.VENKATRAM &
+B.U.GANESH PRASAD
+Mridangam – Jayachandra Rao
+Kanjira – G.Guruprasanna
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+23 Dec
+2026
+We
+d
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Nagaswaram – PALAYASEEVARAM
+G.KALIDASS & KOLLERI
+G.VINOTHKUMAR
+Varr Thavil – Idumbhavanam KSK
+Manikandan, Mayuram
+B.Muthukumar, Vedaranyam VL
+Harish, Alangadu ANP Vijayakumar
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+24 Dec
+2026
+Th
+u
+10:00
+am
+RR
+Sabha
+Morning
+Programme
+"BAKTHA PRAHALADHA"
+(Narasimma Avatharam)
+Bommalattam (puppet show) by
+Bommalatta Kala Ratna
+T.S.MURUGAN
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+25 Dec
+2026
+Fri10:00
+am
+RR
+Sabha
+Drama Drama – "MARRIAGE MADE IN
+SALOON"
+Crazy Creation presents
+Ticketed Brahma Gana
+Sabha & RR
+Sabha
+26 Dec
+2026
+Sat10:00
+am
+RR
+Sabha
+Drama Drama – "AYYA AMMA AMMAMMA"
+by Crazy Mohan
+Stage Creations presents Nataka
+Padhmam Kathadi Ramamoorthy
+Ticketed Brahma Gana
+Sabha & RR
+Sabha
+27 Dec
+2026
+Su
+n
+10:00
+am
+RR
+Sabha
+Drama DUMMIES DRAMA presents–
+"FILTER COFFEE” (Drama)
+Ticketed Brahma Gana
+Sabha & RR
+Sabha
+28 Dec
+2026
+Mo
+n
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Guitar – PRASANNA
+Ghatam – Dr Karthik
+Kanjira – K.V.Gopalakrishnan
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+29 Dec
+2026
+Tu
+e
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Vocal – M.S.SHEELA
+Violin – Charulatha Ramanujam
+Mridangam – Arjun Ganesh
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+30 Dec
+2026
+We
+d
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Vocal – MAHARAJAPURAM
+RAMACHANDRAN
+Violin – M.R.Gopinath
+Mridangam – Vaadhya Padmam
+Mannargudi Easwaran
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+31 Dec
+2026
+Th
+u
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Vocal – MALLADI SURI BABU
+Violin – M.A.Sundareswaran
+Mridangam – Vaadhya Padmam
+Mannargudi Easwaran
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+Brahma Gana Sabha – December Art Festival 2026–27
+Full Schedule · 9 December 2026 – 25 January 2027 · RR Sabha, Mylapore & TAG Dakshinamurthy Hall, P.S. High
+School, Mylapore
+Ticketed: the 6:15 PM evening concerts, the three 10 AM dramas, and the Evening Dance Programme (RR
+Sabha – Main Hall). Everything else is free and open to all.
+DateDa yTimeVenue Series Programme Entry Hosted by
+11 Dec
+2026
+Fri10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Tiruvaiyāru to Tirumala - Sadguru
+Tyāgarājar's Sangīta Yātrā”
+by Srikrishnan, Bangalore
+with Smt. Neela Ramgopal's
+disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+12 Dec
+2026
+Sat10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Krtis in Rāgānga Rāgās”
+by Dr. Arvind Ranganathan
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+13 Dec
+2026
+Su
+n
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Muttusvāmi Dīkṣithar's Gaṉapati
+Kṛtis”
+by R K Shriramkumar
+with his disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+14 Dec
+2026
+Mo
+n
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Other vāggéyakārars (out of
+Dīkṣithar clan) in SSP”
+by Dr. R S Jayalakshmi
+with her disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+15 Dec
+2026
+Tu
+e
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Contributions of Shaha Maharājā's”
+by Dr. Nithya and Dr. Vidya
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+16 Dec
+2026
+We
+d
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Rāgānga rāgamālika of Subbarama
+Dīkṣithar”
+by Dr. Sumithra Vasudev
+with her disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+17 Dec
+2026
+Th
+u
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Pada Varnams in Bharatanātyam”
+by Prof. S Jayachandran
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+18 Dec
+2026
+Fri10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Kanakadāsa - his history and music”
+by Prof. Arvind Hebbar
+with his disciples
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+19 Dec
+2026
+Sat10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Rāgam Gauri”
+by Gautham Desiraju
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+20 Dec
+2026
+Su
+n
+10:00
+am
+RR
+Sabha
+Morning
+Programme
+Melattur Bhagavatha Mela Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+21 Dec
+2026
+Mo
+n
+10:00
+am
+RR
+Sabha
+Lecture
+Demonstratio
+n
+“Ragamalikas of Harikesanallur
+Muthaiah Bhagavatar”
+by Dr. Prema Rangarajan
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+22 Dec
+2026
+Tu
+e
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Violin Duet – H.K.VENKATRAM &
+B.U.GANESH PRASAD
+Mridangam – Jayachandra Rao
+Kanjira – G.Guruprasanna
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+23 Dec
+2026
+We
+d
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Nagaswaram – PALAYASEEVARAM
+G.KALIDASS & KOLLERI
+G.VINOTHKUMAR
+Varr Thavil – Idumbhavanam KSK
+Manikandan, Mayuram
+B.Muthukumar, Vedaranyam VL
+Harish, Alangadu ANP Vijayakumar
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+24 Dec
+2026
+Th
+u
+10:00
+am
+RR
+Sabha
+Morning
+Programme
+"BAKTHA PRAHALADHA"
+(Narasimma Avatharam)
+Bommalattam (puppet show) by
+Bommalatta Kala Ratna
+T.S.MURUGAN
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+25 Dec
+2026
+Fri10:00
+am
+RR
+Sabha
+Drama Drama – "MARRIAGE MADE IN
+SALOON"
+Crazy Creation presents
+Ticketed Brahma Gana
+Sabha & RR
+Sabha
+26 Dec
+2026
+Sat10:00
+am
+RR
+Sabha
+Drama Drama – "AYYA AMMA AMMAMMA"
+by Crazy Mohan
+Stage Creations presents Nataka
+Padhmam Kathadi Ramamoorthy
+Ticketed Brahma Gana
+Sabha & RR
+Sabha
+27 Dec
+2026
+Su
+n
+10:00
+am
+RR
+Sabha
+Drama DUMMIES DRAMA presents–
+"FILTER COFFEE” (Drama)
+Ticketed Brahma Gana
+Sabha & RR
+Sabha
+28 Dec
+2026
+Mo
+n
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Guitar – PRASANNA
+Ghatam – Dr Karthik
+Kanjira – K.V.Gopalakrishnan
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+29 Dec
+2026
+Tu
+e
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Vocal – M.S.SHEELA
+Violin – Charulatha Ramanujam
+Mridangam – Arjun Ganesh
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+30 Dec
+2026
+We
+d
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Vocal – MAHARAJAPURAM
+RAMACHANDRAN
+Violin – M.R.Gopinath
+Mridangam – Vaadhya Padmam
+Mannargudi Easwaran
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
+31 Dec
+2026
+Th
+u
+10:00
+am
+RR
+Sabha
+Morning
+Concert
+Vocal – MALLADI SURI BABU
+Violin – M.A.Sundareswaran
+Mridangam – Vaadhya Padmam
+Mannargudi Easwaran
+Free –
+Open to all
+Brahma Gana
+Sabha & RR
+Sabha
 ===== PDF: https://season.mylaporetimes.com/schedules-2026/Kartik-Fine-Arts.pdf =====
 1234567890123456789012345678901212345678901234567890123456789012123456789012345
 1 23456789012345678901234567890121234567890123456789012345678901212345678901234 5

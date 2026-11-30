@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=44564
-# fetched 2026-11-29T23:17Z
+# fetched 2026-11-30T19:31Z
 Select Language
 English
 Tamil
@@ -18,27 +18,8 @@ Dec 15, 2026 – Dec 31, 2026
 ❖
 Individual Tickets
 Events are grouped by date.
-FILTER BY DATE
-All dates
-15 December 2026 · Tuesday
-16 December 2026 · Wednesday
-17 December 2026 · Thursday
-18 December 2026 · Friday
-19 December 2026 · Saturday
-20 December 2026 · Sunday
-21 December 2026 · Monday
-22 December 2026 · Tuesday
-23 December 2026 · Wednesday
-24 December 2026 · Thursday
-25 December 2026 · Friday
-26 December 2026 · Saturday
-27 December 2026 · Sunday
-28 December 2026 · Monday
-29 December 2026 · Tuesday
-30 December 2026 · Wednesday
-31 December 2026 · Thursday
-SEARCH EVENTS
-Clear
+Filter & search events
+▼
 17 days shown
 15 December 2026
 Tuesday
@@ -138,6 +119,9 @@ Sri Ramanujar Millenium Hall, Mylapore, Chennai
 6:30 PM
 27 December 2026
 Sunday
+Maadhu Balaji and Team presents Chocolate Krishna | Anujan Broadcasts and Sri Dayaa Trust
+Sri Ramanujar Millenium Hall, Mylapore, Chennai
+10:00 AM
 Carnatic Vocal by Sai Vignesh | Anujan Broadcasts and Sri Dayaa Trust
 Sri Ramanujar Millenium Hall, Mylapore, Chennai
 4:00 PM

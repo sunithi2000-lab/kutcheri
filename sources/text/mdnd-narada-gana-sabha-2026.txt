@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400
-# fetched 2026-11-29T23:17Z
+# fetched 2026-11-30T19:31Z
 Select Language
 English
 Tamil
@@ -17,35 +17,14 @@ Dec 13, 2026 – Jan 1, 2027
 Core Season Pass | Narada Gana Sabha
 Dec 20, 2026 – Jan 1, 2027
 Multiple Passes
+Select Events and buy at one go
 Multiple Tickets | Narada Gana Sabha
 Dec 13, 2026 – Jan 1, 2027
 ❖
 Daily Passes & Concerts
 Each day shows the Day Pass first, followed by individual concert passes.
-FILTER BY DATE
-All dates
-13 December 2026 · Sunday
-14 December 2026 · Monday
-15 December 2026 · Tuesday
-16 December 2026 · Wednesday
-17 December 2026 · Thursday
-18 December 2026 · Friday
-19 December 2026 · Saturday
-20 December 2026 · Sunday
-21 December 2026 · Monday
-22 December 2026 · Tuesday
-23 December 2026 · Wednesday
-24 December 2026 · Thursday
-25 December 2026 · Friday
-26 December 2026 · Saturday
-27 December 2026 · Sunday
-28 December 2026 · Monday
-29 December 2026 · Tuesday
-30 December 2026 · Wednesday
-31 December 2026 · Thursday
-1 January 2027 · Friday
-SEARCH BY ARTIST
-Clear
+Filter & search artists
+▼
 20 days shown
 13 December 2026
 Sunday

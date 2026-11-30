@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=30992
-# fetched 2026-11-29T23:17Z
+# fetched 2026-11-30T19:31Z
 Select Language
 English
 Tamil
@@ -17,27 +17,14 @@ Season Tickets
 Season Pass | GLOBAL HERITAGE ARTS FEST 2026 | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
 Dec 11, 2026 – Dec 22, 2026
 Multiple Passes
+Select Events and buy at one go
 Multiple Tickets | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
 Dec 11, 2026 – Dec 22, 2026
 ❖
 Individual Tickets
 Events are grouped by date.
-FILTER BY DATE
-All dates
-11 December 2026 · Friday
-12 December 2026 · Saturday
-13 December 2026 · Sunday
-14 December 2026 · Monday
-15 December 2026 · Tuesday
-16 December 2026 · Wednesday
-17 December 2026 · Thursday
-18 December 2026 · Friday
-19 December 2026 · Saturday
-20 December 2026 · Sunday
-21 December 2026 · Monday
-22 December 2026 · Tuesday
-SEARCH EVENTS
-Clear
+Filter & search events
+▼
 12 days shown
 11 December 2026
 Friday

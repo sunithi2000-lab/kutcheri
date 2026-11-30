@@ -1,5 +1,5 @@
 # https://musicacademymadras.in/100th-annual-concerts-2026/
-# fetched 2026-11-29T23:17Z
+# fetched 2026-11-30T19:31Z
 100th Annual Concerts 2026
 Online Ticket Sales FAQ:
 After your payment, in case you don’t receive an email, please check your spam folder.
@@ -165,7 +165,7 @@ Time Musicians
 11:45 AM to 01:15 PM
 (Non-ticketed) Dr. R. Lakshmipriya (Vocal), Sreelakshmi S.Bhat (Violin), Aduthurai G.Guruprasadh (Mridangam)
 01:30 PM to 03:30 PM
-(Non-ticketed) Akshay Padmanabhan (Vocal), Vignesh Thyagarajan (Violin), L. Sudarsan Srinivas (Mridangam)
+(Non-ticketed) Akshay Padmanabhan (Vocal), Vignesh Thyagarajan (Violin), L. Sudarsan Srinivas (Mridangam), S.Hari Kishore (Kanjira)
 04:00 PM to 06:30 PM
 (Ticketed) Amrutha Venkatesh (Vocal), Bombay R. Madhavan (Violin), Nanjil A.R.Arul (Mridangam), Dr.S.Karthick (Ghatam)
 06:45 PM to 09:15 PM
@@ -191,7 +191,7 @@ Time Musicians
 11:45 AM to 01:15 PM
 (Non-ticketed) R.P.Shravan (Vocal), N.Madan Mohan (Violin), N. Anirudh Raj (Mridangam)
 01:30 PM to 03:30 PM
-(Non-ticketed) Ananya Ashok (Vocal), Chaganti Ramya Kiranmayi (Violin), Ranjani Siddanthi Venkatesh (Mridangam), Karthick Krishnaswamy (Ghatam)
+(Non-ticketed) Ananya Ashok (Vocal), V.S.Gokul (Violin), Ranjani Siddanthi Venkatesh (Mridangam), Karthick Krishnaswamy (Ghatam)
 04:00 PM to 06:30 PM
 (Ticketed) J.A.Jayant (Flute), L.Ramakrishnan (Violin), Sangita Kalanidhi Umayalpuram K.Sivaraman (Mridangam) , B.S. Purushotham (Kanjira)
 06:45 PM to 09:15 PM
