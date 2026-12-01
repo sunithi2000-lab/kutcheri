@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-11-30T19:31Z
+# fetched 2026-12-01T07:52Z
 Select Language
 English
 Tamil
@@ -10,9 +10,6 @@ Malayalam
 Select Location
 0
 Filter
-Carnatic Vocal Concert by Shreyas Gowrishankar
-Mon, 30th Nov 2026 | 6:15 PM
-Free | Offline
 Carnatic Vocal by Vishnudev | Carnatic Nadaswaram by Mylai Karthikeyan
 Tue, 1st Dec 2026 | 4:45 PM
 Free | Offline
@@ -58,24 +55,36 @@ Ticketed | Offline
 Carnatic Vocal by Balamuralikrishna & Sudha Ragunathan
 Sat, 5th Dec 2026 | 4:45 PM
 Free | Offline
+A Presentation by Sangitha Kalanidi Vid R.K. Shriram Kumar & Team - SUNAADALAHARI
+Sat, 5th Dec 2026 | 6:30 PM
+Ticketed | Offline
 4.00 PM Carnatic Vocal by Ranjani and Gayatri | 6.45 PM Abhangavalli Natya Ranjani A Devotional Journey of bhakthi through Natya and Marathi Abhangs | Kartik Fine Arts
 Sun, 6th Dec 2026 | 4:00 PM
 Ticketed | Offline
 Carnatic Vocal by Bharat Sundar & Dr S Sowmya
 Sun, 6th Dec 2026 | 4:45 PM
 Free | Offline
+A Presentation by Shruthi Sagar and Team - SUNAADALAHARI
+Sun, 6th Dec 2026 | 6:30 PM
+Ticketed | Offline
 4.30 PM Carnatic Vocal by K. Bharat Sundar | 6.45 PM Carnatic Vocal by Trichur Brothers | Kartik Fine Arts
 Mon, 7th Dec 2026 | 4:30 PM
 Ticketed | Offline
 Carnatic Vocal by Amrutha Venkatesh & N Vijay Siva
 Mon, 7th Dec 2026 | 4:45 PM
 Free | Offline
+A Presentation by Sumitra Vasudev and Team - SUNAADALAHARI
+Mon, 7th Dec 2026 | 6:30 PM
+Ticketed | Offline
 4.30 PM Carnatic Vocal by Sikkil C. Gurucharan | 6.45 PM Carnatic Vocal by Malladi Brothers | Kartik Fine Arts
 Tue, 8th Dec 2026 | 4:30 PM
 Ticketed | Offline
 Carnatic Vocal by Carnatica Brothers & Sriranjani Tapasya Santhanagopalan
 Tue, 8th Dec 2026 | 4:45 PM
 Free | Offline
+A Presentation by Amritha Murali and Team - SUNAADALAHARI
+Tue, 8th Dec 2026 | 6:30 PM
+Ticketed | Offline
 4.30 PM Carnatic Vocal by Dr.K. Gayatri | 6.45 PM Carnatic Vocal by Kunnakudi M. Balamuralikrishna | Kartik Fine Arts
 Wed, 9th Dec 2026 | 4:30 PM
 Ticketed | Offline
@@ -85,6 +94,9 @@ Free | Offline
 Carnatic Vocal Concert by Amritha Murali
 Wed, 9th Dec 2026 | 6:30 PM
 Free | Offline
+A Presentation by Amrutha Venkatesh and Team - SUNAADALAHARI
+Wed, 9th Dec 2026 | 6:30 PM
+Ticketed | Offline
 4.30 PM Carnatic Vocal by Vignesh Ishwar | 6.45 PM Carnatic Flute by Shashank Subrahmanyam | Kartik Fine Arts
 Thu, 10th Dec 2026 | 4:30 PM
 Ticketed | Offline
@@ -93,6 +105,9 @@ Thu, 10th Dec 2026 | 4:45 PM
 Free | Offline
 ABISHEK RAGHURAMAN - Vocal | Brahma Gana Sabha
 Thu, 10th Dec 2026 | 6:15 PM
+Ticketed | Offline
+A Presentation by K Gayathri and Team - SUNAADALAHARI
+Thu, 10th Dec 2026 | 6:30 PM
 Ticketed | Offline
 Carnatic Vocal by G. Ravikiran | Sri Thyaga Brahma Gana Sabha
 Thu, 10th Dec 2026 | 6:30 PM
@@ -111,6 +126,9 @@ Fri, 11th Dec 2026 | 4:45 PM
 Free | Offline
 K S VISHNUDEV - Vocal | Brahma Gana Sabha
 Fri, 11th Dec 2026 | 6:15 PM
+Ticketed | Offline
+A Presentation by Vignesh Ishwar and Team - SUNAADALAHARI
+Fri, 11th Dec 2026 | 6:30 PM
 Ticketed | Offline
 Carnatic Vocal by Sikkil C Gurucharan | Sri Thyaga Brahma Gana Sabha
 Fri, 11th Dec 2026 | 6:30 PM
@@ -136,6 +154,9 @@ Ticketed | Offline
 Saketharaman S - Vocal | Brahma Gana Sabha
 Sat, 12th Dec 2026 | 6:15 PM
 Ticketed | Offline
+A Presentation by Vijay Siva and Team - SUNAADALAHARI
+Sat, 12th Dec 2026 | 6:30 PM
+Ticketed | Offline
 Carnatic Vocal by Sandeep Narayan | Sri Thyaga Brahma Gana Sabha
 Sat, 12th Dec 2026 | 6:30 PM
 Ticketed | Offline
@@ -156,6 +177,9 @@ Sun, 13th Dec 2026 | 6:00 PM
 Ticketed | Offline
 Sanjay Subrahmanyan - Vocal | Brahma Gana Sabha
 Sun, 13th Dec 2026 | 6:15 PM
+Ticketed | Offline
+A Presentation by Bharath Sundar and Team - SUNAADALAHARI
+Sun, 13th Dec 2026 | 6:30 PM
 Ticketed | Offline
 Carnatic Violin by A. Kanyakumari | Narada Gana Sabha
 Sun, 13th Dec 2026 | 6:30 PM
@@ -877,12 +901,12 @@ Ticketed | Offline
 Carnatic Mandolin Concert by Saigovind Vijayaraghavan
 Wed, 30th Dec 2026 | 5:00 PM
 Free | Offline
-Ranjani and Gayatri - Vocal | Brahma Gana Sabha
-Wed, 30th Dec 2026 | 6:15 PM
-Ticketed | Offline
 Carnatic Vocal Concert by Amritha Murali
 Wed, 30th Dec 2026 | 6:15 PM
 Free | Offline
+Ranjani and Gayatri - Vocal | Brahma Gana Sabha
+Wed, 30th Dec 2026 | 6:15 PM
+Ticketed | Offline
 Carnatic Vocal Concert by Sanjay Subrahmanyan | Tamil Isai Sangam
 Wed, 30th Dec 2026 | 6:30 PM
 Ticketed | Offline

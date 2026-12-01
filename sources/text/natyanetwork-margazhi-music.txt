@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi?day=all&type=music
-# fetched 2026-11-30T19:31Z
+# fetched 2026-12-01T07:52Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -51,13 +51,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 823 concerts from 27 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 824 concerts from 27 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 166
 Music
-597
+598
 Everything
-823
+824
 Sabhas
 Artists
 Add your programme
@@ -147,7 +147,7 @@ Anusham Arts Academy
 Neighbourhood
 All areas
 Alwarpet (60)
-Chennai (181)
+Chennai (182)
 Chennai - 600004 (2)
 ECR (6)
 Egmore (10)
@@ -336,6 +336,7 @@ ER Anirudh
 Faculty & Students of Kalakshetra
 Flute J A Jayant
 G Narendra
+G Ramanathan
 G Ravikiran
 G. Narendra
 G. Ravikiran
@@ -792,19 +793,23 @@ Search
 Next up
 Free entry only
 4:00 pm
-in 14 h 45 min
+in 2 h 25 min
 R. Ashwathnarayanan - Vocal
 Mylapore Fine Arts Club (Regd) · Chennai
 4:00 pm
-in 14 h 45 min
+in 2 h 25 min
 4 :00 PM
 Mylapore Fine Arts Club (Regd) · Chennai
 4:00 pm
-in 14 h 45 min
+in 2 h 25 min
 Akkarai Sisters - Vocal
 Mylapore Fine Arts Club (Regd) · Chennai
+5:00 pm
+in 3 h 25 min
+Carnatic Saxophone
+Narada Gana Sabha · Chennai · Free
 6:45 pm
-in 17 h 30 min
+in 5 h 10 min
 Amritha Murali
 Kartik Fine Arts · Main Hall · Free
 Want a website of your own?
@@ -914,9 +919,9 @@ Sat
 Jan 16
 Sun
 Jan 17
-All music 597
+All music 598
 Vocal 342
-Instrumental 89
+Instrumental 90
 Harikatha & Namasankeerthanam 33
 Lec-dems & talks 2
 Light & Fusion 8
@@ -924,7 +929,7 @@ Concert (type not listed) 61
 Students' music performance 2
 Devotional music 2
 The whole season
-597 CONCERTS FOUND
+598 CONCERTS FOUND
 Free
 Ticketed
 SUN 15 NOV
@@ -981,6 +986,14 @@ VOCAL
 Mylapore Fine Arts Club (Regd)
 Chennai
 Ticketed
+TUE 1 DEC
+5:00 pm
+Music
+Carnatic Saxophone
+INSTRUMENTAL
+Narada Gana Sabha
+Narada Gana Sabha Mini Hall, ChennaiFree
+CS
 TUE 1 DEC
 6:45 pm
 Music

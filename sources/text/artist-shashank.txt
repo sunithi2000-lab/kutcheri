@@ -1,11 +1,7 @@
 # https://www.shashank.org/tours
-# fetched 2026-11-30T19:31Z
+# fetched 2026-12-01T07:52Z
 Skip to Main Content
 Upcoming Concerts
-Kakinada, Andhra Pradesh
-Mon, 30 Nov
-More info
-Details
 Chennai, India
 Tue, 01 Dec
 More info
@@ -51,6 +47,10 @@ Sun, 03 Jan
 More info
 Details
 Past Concerts
+Kakinada, Andhra Pradesh
+Mon, 30 Nov
+More info
+Details
 Baini Sahib, Punjab
 Sun, 22 Nov
 More info
@@ -117,10 +117,6 @@ More info
 Details
 Richmond, VA
 Fri, 29 May
-More info
-Details
-Chicago, IL
-Mon, 25 May
 More info
 Details
 Chicago, IL

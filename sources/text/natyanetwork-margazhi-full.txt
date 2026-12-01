@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi
-# fetched 2026-11-30T19:31Z
+# fetched 2026-12-01T07:52Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -47,13 +47,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 823 concerts from 27 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 824 concerts from 27 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 166
 Music
-597
+598
 Everything
-823
+824
 Sabhas
 Artists
 Add your programme
@@ -143,7 +143,7 @@ Anusham Arts Academy
 Neighbourhood
 All areas
 Alwarpet (60)
-Chennai (181)
+Chennai (182)
 Chennai - 600004 (2)
 ECR (6)
 Egmore (10)
@@ -332,6 +332,7 @@ ER Anirudh
 Faculty & Students of Kalakshetra
 Flute J A Jayant
 G Narendra
+G Ramanathan
 G Ravikiran
 G. Narendra
 G. Ravikiran
@@ -788,19 +789,23 @@ Search
 Next up
 Free entry only
 4:00 pm
-in 14 h 42 min
+in 2 h 22 min
 R. Ashwathnarayanan - Vocal
 Mylapore Fine Arts Club (Regd) · Chennai
 4:00 pm
-in 14 h 42 min
+in 2 h 22 min
 4 :00 PM
 Mylapore Fine Arts Club (Regd) · Chennai
 4:00 pm
-in 14 h 42 min
+in 2 h 22 min
 Akkarai Sisters - Vocal
 Mylapore Fine Arts Club (Regd) · Chennai
+5:00 pm
+in 3 h 22 min
+Carnatic Saxophone
+Narada Gana Sabha · Chennai · Free
 6:45 pm
-in 17 h 27 min
+in 5 h 7 min
 Amritha Murali
 Kartik Fine Arts · Main Hall · Free
 Want a website of your own?
@@ -911,7 +916,7 @@ Jan 16
 Sun
 Jan 17
 Tuesday, 1 December
-4 CONCERTS FOUND
+5 CONCERTS FOUND
 Free
 Ticketed
 4:00 pm
@@ -934,6 +939,13 @@ VOCAL
 Mylapore Fine Arts Club (Regd)
 Chennai
 Ticketed
+5:00 pm
+Music
+Carnatic Saxophone
+INSTRUMENTAL
+Narada Gana Sabha
+Narada Gana Sabha Mini Hall, ChennaiFree
+CS
 6:45 pm
 Music
 Amritha Murali
