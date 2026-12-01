@@ -1,5 +1,5 @@
 # https://www.bandsintown.com/c/chennai-india
-# fetched 2026-11-19T19:31Z
+# fetched 2026-12-01T19:31Z
 Get app
 Venues
 Cities
@@ -26,30 +26,30 @@ All dates
 Free shows
 All genres
 Popular concerts & live events in Chennai, India
-Perception Delta
-Sat, Nov 21 • 6:30 PM
+Rainburn
+Fri, Dec 4 • 8 PM
 Aura Studios
-Rahul Sharma
-Sun, Nov 29 • 6:30 PM
-Music Academy
+S. J. Jananiy
+Mon, Dec 7 • 4:30 PM
+Bharatiya Vidya Bhavan
 Veeramani Raju
 Tue, Dec 15 • 5 PM
 GKS Convention Centre
 Sid Sriram
 Sun, Dec 20 • 4 PM
 Bharat Kalachar
-Rajhesh Vaidhya
-Sat, Dec 26 • 10:30 AM
+Sivasri Skandaprasad
+Fri, Dec 25 • 4:30 PM
 Bharat Kalachar
 Flute Jayanth
+Sat, Dec 26 • 10:30 AM
+Bharat Kalachar
+Rajhesh Vaidhya
 Sat, Dec 26 • 10:30 AM
 Bharat Kalachar
 Lydian Nadhaswaram
 Sat, Dec 26 • 6 PM
 Sir Mutha Venkatasubba Rao Concert Hall
-S. J. Jananiy
-Sat, Dec 26 • 7 PM
-Bharatiya Vidya Bhavan
 Sanjay Subrahmanyan
 Mon, Dec 28 • 6:30 PM
 M. S. Subbulakshmi Auditorium
@@ -61,16 +61,19 @@ Sat, Feb 27, 2027 • 7 PM
 YMCA Ground
 Martin Garrix
 Sat, Mar 13, 2027 • 4 PM
-Chennai
+Four Points by Sheraton Chennai OMR
 Shreya Ghoshal
 Sat, Mar 20, 2027 • 6 PM
 YMCA Ground
 Recently announced
-Chitralekha Sen
-Sat, Nov 28 • 8 PM
-Secret Story Chennai
+Kanav
+Sun, Dec 20 • 5 PM
+Aura Studios
+Amit Tandon
+Sun, Dec 20 • 6 PM
+Sir Mutha Venkatasubba Rao Concert Hall
 Samay Raina
-Fri, Dec 4 • 8 PM
+Sun, Dec 6 • 8 PM
 M. S. Subbulakshmi Auditorium
 M. G. Sreekumar
 Sat, Jan 9, 2027 • 6:30 PM
@@ -81,25 +84,16 @@ Raja Annamalai Mandram
 Akaash Singh
 Fri, Jan 22, 2027 • 8:30 PM
 Sir Mutha Venkatasubba Rao Concert Hall
-Swagatha S. Krishnan
-Sat, Nov 28 • 6 PM
-Victoria Public Hall
 Chennai venue map
 View all
-Medai - The Stage Chennai
-1 events coming up
-438 followers
 YMCA Royapettah
 1 events coming up
 345 followers
-Music Academy
-1 events coming up
-331 followers
 YMCA Ground
 2 events coming up
-244 followers
+245 followers
 Sir Mutha Venkatasubba Rao Concert Hall
-4 events coming up
+5 events coming up
 236 followers
 Narada Gana Sabha
 2 events coming up
@@ -107,59 +101,43 @@ Narada Gana Sabha
 Bharat Kalachar
 18 events coming up
 83 followers
+Aura Studios
+2 events coming up
+80 followers
 Vani Mahal
 1 events coming up
 69 followers
 Muthamizh Peravai ,T.N Rajarathinam Kalai Arangam
 2 events coming up
-53 followers
+55 followers
 M. S. Subbulakshmi Auditorium
-2 events coming up
+4 events coming up
 31 followers
-Sri Krishna Gana Sabha Main Hall
-2 events coming up
-7 followers
 Sri Thyaga Brahma Gana Sabha
 1 events coming up
 7 followers
-Bay 146
-1 events coming up
-1 followers
+Sri Krishna Gana Sabha Main Hall
+2 events coming up
+7 followers
 GKS Convention Centre
 1 events coming up
 1 followers
-Secret Story Chennai
+Raja Annamalai Mandram
 1 events coming up
 0 followers
-Victoria Public Hall
-1 events coming up
-0 followers
-Valluvar Kottam
-1 events coming up
-0 followers
-Mirabilis
-1 events coming up
-0 followers
-Featured festivals
-Shillong Cherry Blossom Festival 2026
-November 20 – 21, 2026
-Madan Kurkalang Sports Complex, Lumdaitkhla, Bhoirymbong. - Shillong, India
-NCPA International Jazz Festival 2026
-November 20 – 22, 2026
-National Centre for Performing Arts (NCPA), Mumbai - Mumbai, India
 Chennai, India festivals near you
-Echoes of Earth 2026
-December 5 – 6, 2026
-The Foothills of Nandi - Sulthanpet, India
+Saarang 2027
+January 7 – 10, 2027
+Indian Institute Of Technology–Madras (IIT–Madras) - Chennai, India
 Circus Bangalore 2026
 December 18 – 19, 2026
 District Arena @ Terraform - Bengaluru, India
 Christmas Market 2026
 December 5 – 27, 2026
 Ranch at Big Banyan Vineyard & Resort - Bengaluru, India
-South Side Story 2026
-November 28, 2026
-Bhartiya Mall Of Bengaluru - Bengaluru, India
+Echoes of Earth 2026
+December 5 – 6, 2026
+The Foothills of Nandi - Sulthanpet, India
 Circus Bangalore 2026
 December 18 – 19, 2026
 District Arena @ Terraform - Bengaluru, India
@@ -191,34 +169,34 @@ All dates
 Free shows
 All genres
 All artists
-Blues Conscience
-Fri, Nov 20 • 8:45 PM
-Blues Conscience
-Akshay Anantapadmanabhan
-Sat, Nov 21 • 2:30 PM
-52, CP Ramaswamy Iyer Rd, Sriram Colony, Abiramapuram Chennai
-S. J. Jananiy
-Sat, Nov 21 • 5:15 PM
-Trinity Arts Festival - Carnatic Vocal Concert by Kalaimamani Ms S. J. Jananiy
-Perception Delta
-Sat, Nov 21 • 6:30 PM
-The Depths of Deceit Tour: Chennai: AltRising
-Henrique Camacho
-Sun, Nov 22 • 5:00 PM
-CAMACHO in Chennai 2026
-Akshay Anantapadmanabhan
-Fri, Nov 27 • 5:00 PM
-The Music Academy TT Krishnamachari Auditorium305/468, Pudupet, Royapettah, Chennai, 600014, Tamil Nadu, India
+Samay Raina
+Fri, Dec 4 • 8:00 PM
+Samay Raina | Chennai
+Rainburn
+Fri, Dec 4 • 8:00 PM
+Aura Studios
+Samay Raina
+Sat, Dec 5 • 4:00 PM
+Samay Raina | Chennai
+Samay Raina
+Sat, Dec 5 • 8:00 PM
+Samay Raina | Chennai
+Samay Raina
+Sun, Dec 6 • 4:00 PM
+Samay Raina | Chennai
+Samay Raina
+Sun, Dec 6 • 8:00 PM
+Samay Raina | Chennai
 View all
 Frequently asked questions about Chennai
 What are the most popular concert and event venues in Chennai?
 −
 Chennai is home to many different event venues and has something for everyone, no matter what you’re in the mood for. Here are some of the top venues to see live music in Chennai:
-Medai - The Stage Chennai
 YMCA Royapettah
-Music Academy
 YMCA Ground
 Sir Mutha Venkatasubba Rao Concert Hall
+Narada Gana Sabha
+Bharat Kalachar
 Which artists have tour dates in Chennai this year?
 +
 How many upcoming concerts are there happening in Chennai?

@@ -1,5 +1,5 @@
 # https://sandeepnarayan.in/concerts
-# fetched 2026-12-01T07:52Z
+# fetched 2026-12-01T19:31Z
 Skip to Main Content
 Upcoming
 Concerts
@@ -13,7 +13,7 @@ Accompanied by:
 Rajeev Mukundan (violin)
 KV Prasad (mrudangam)
 Vazhapally Krishnakumar (ghatam)
-Tickets TBA
+Tickets
 Dec 9
 6:45 PM
 Chennai
@@ -35,7 +35,7 @@ Accompanied by:
 L Ramakrishnan (violin)
 Trichy Sankaran (mrudangam)
 KV Gopalakrishnan (kanjira)
-Tickets TBA
+Tickets
 Dec 18
 7:00 PM
 Chennai
@@ -46,7 +46,7 @@ Accompanied by:
 VVS Murari (violin)
 Thanjavur Murugabhoopathy (mrudangam)
 N Guruprasad (ghatam)
-Tickets TBA
+Tickets
 Dec 20
 6:00 PM
 Chennai
@@ -79,7 +79,7 @@ Accompanied by:
 B Ananthakrishnan (violin)
 Arjun Ganesh (mrudangam)
 Sunil Kumar (kanjira)
-Tickets TBA
+Tickets
 Dec 27
 6:00 PM
 Chennai
@@ -112,7 +112,7 @@ Accompanied by:
 B Ananthakrishnan (violin)
 Thiruvarur Bhakthavatsalam (mrudangam)
 Anirudh Athreya (kanjira)
-Tickets TBA
+Tickets
 Jan 2
 6:00 AM
 Chennai

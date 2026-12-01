@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi?day=all&type=music
-# fetched 2026-12-01T07:52Z
+# fetched 2026-12-01T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -51,13 +51,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 824 concerts from 27 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 841 concerts from 29 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 166
 Music
-598
+615
 Everything
-824
+841
 Sabhas
 Artists
 Add your programme
@@ -135,6 +135,8 @@ INDIAN STAGE
 Kalakshetra
 Aalaap
 Live4You
+Sunaadalahari
+Roshini Fine Arts
 Beachville Coffee Roasters
 Chennaiyil Sangeeth Utsav
 Gems of Margazhi - From the House of Meenu Subbiah
@@ -146,8 +148,8 @@ Sri Thyaga Brahma Gana Sabha
 Anusham Arts Academy
 Neighbourhood
 All areas
-Alwarpet (60)
-Chennai (182)
+Alwarpet (69)
+Chennai (190)
 Chennai - 600004 (2)
 ECR (6)
 Egmore (10)
@@ -199,8 +201,10 @@ Ambika Buch & Jyotsna Buch
 Amrita Murali
 Amritha Murali
 Amritha Murali - Vocal
+Amritha Murali and Team
 Amrutha Venkatesh
 Amrutha Venkatesh - Vocal
+Amrutha Venkatesh and Team
 Amurtha Soundarya & Pavithrasai
 Anahita & Apoorva
 Anahita and Apoorva
@@ -245,6 +249,7 @@ Bharat Sundar
 Bharat Sundar - Vocal
 Bharatanatyam
 Bharath Sundar - Vocal
+Bharath Sundar and Team
 Bharathi Tirumagan and Yuva Kala Bharathi
 Bhargavi Venkatram
 Bhargavi Venkatram - Vocal
@@ -378,6 +383,7 @@ Jyotsna Vaidee
 K Arun Prakash
 K Bharat Sundar
 K Gayathri - Vocal
+K Gayathri and Team
 K Gayatri
 K Gayatri & Amritha Murali
 K P Nandini
@@ -599,6 +605,7 @@ S. Srivathsan
 S.Adithyanarayanan
 S.M. Vilasini - Vocal
 S.Mahathi
+S.Ve. Shekher
 Sai Vignesh & Kavya Muralidharan
 Saikripa Prasanna & Jayanthi Subramaniam
 Saila Sudha Dance Academy presents Azhagan Murugan
@@ -620,6 +627,7 @@ Sangita Kalanidhi Lalgudi G.J.R.Krishnan & Sangita Kalanidhi Lalgudi Vijayalaksh
 Sangita Kalanidhi Sanjay Subrahmanyan
 Sangita Kalanidhi Sudha Ragunathan
 Sangita Kalanidhi T.M. Krishna
+Sangitha Kalanidi Vid R.K. Shriram Kumar & Team
 Sanjana Chandrasekaran
 Sanjana Harikumar
 Sanjay Subrahmanyan
@@ -651,6 +659,7 @@ Shreya Devnath
 Shreya Murthy
 Shruthi Priya Ravi, Sowjanya Suresh, Sathvikaa Shankar, Vaishnavi Srinivasan & Ramya Priya Devarajan with Guru Bharadwaaj
 Shruthi S Bhat
+Shruthi Sagar and Team
 Shruthi Shankar Kumar
 Shruti Gopal
 Shweta Prachande
@@ -701,6 +710,7 @@ Sudha Raghunathan
 Sudha Ragunathan
 Sudha Ragunathan and Party
 Sumesh Narayanan
+Sumitra Vasudev and Team
 Supraja & Pooja
 Surya Gayatri and Party
 Swarathmika Srikanth
@@ -760,7 +770,9 @@ Vidya Kalyanaraman
 Vignesh Ishwar
 Vignesh Ishwar - Vocal
 Vignesh Ishwar & Ashwath Narayanan
+Vignesh Ishwar and Team
 Vignesh Shankar G for Anandha Margazhi
+Vijay Siva and Team
 Vijayalakshmi
 Vijayanti Pappu for Anandha Margazhi
 Vikram Sridhar
@@ -777,6 +789,7 @@ Vivek Sadasivam
 Vrindha Parthasarathy
 Weslyan B Balasubramanian and Tiruvarur Girish
 Winners in Devotional Music Competition
+Y G Madhuvanthi and S Sureshwar
 Y Gee Mahendra
 Y.Gee. Mahendra – United Amateur Artists
 Yuva Kala Vaibhavam
@@ -792,26 +805,18 @@ Dance
 Search
 Next up
 Free entry only
-4:00 pm
-in 2 h 25 min
-R. Ashwathnarayanan - Vocal
-Mylapore Fine Arts Club (Regd) · Chennai
-4:00 pm
-in 2 h 25 min
+4:30 pm
+in 15 h 16 min
+R. Ashwath Narayanan
+Kartik Fine Arts · Chennai
+5:00 pm
+in 15 h 46 min
 4 :00 PM
 Mylapore Fine Arts Club (Regd) · Chennai
-4:00 pm
-in 2 h 25 min
-Akkarai Sisters - Vocal
-Mylapore Fine Arts Club (Regd) · Chennai
-5:00 pm
-in 3 h 25 min
-Carnatic Saxophone
-Narada Gana Sabha · Chennai · Free
 6:45 pm
-in 5 h 10 min
-Amritha Murali
-Kartik Fine Arts · Main Hall · Free
+in 17 h 31 min
+N Vijay Siva
+Kartik Fine Arts · Chennai
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -919,7 +924,7 @@ Sat
 Jan 16
 Sun
 Jan 17
-All music 598
+All music 615
 Vocal 342
 Instrumental 90
 Harikatha & Namasankeerthanam 33
@@ -929,7 +934,7 @@ Concert (type not listed) 61
 Students' music performance 2
 Devotional music 2
 The whole season
-598 CONCERTS FOUND
+615 CONCERTS FOUND
 Free
 Ticketed
 SUN 15 NOV
@@ -1081,6 +1086,13 @@ Paadarivom Padipparivom
 Kavikko Mandram, Chennai - 600004
 Ticketed
 SAT 5 DEC
+6:30 pm
+Music
+A Presentation
+Sunaadalahari
+Indira Ranganathan Trust, Alwarpet
+Ticketed
+SAT 5 DEC
 6:45 pm
 Music
 Sandeep Narayan
@@ -1096,6 +1108,13 @@ VOCAL
 Kartik Fine Arts
 Narada Gana Sabha, Chennai
 Ticketed
+SUN 6 DEC
+6:30 pm
+Music
+A Presentation
+Sunaadalahari
+Indira Ranganathan Trust, Alwarpet
+Ticketed
 MON 7 DEC
 4:30 pm
 Music
@@ -1103,6 +1122,13 @@ K. Bharat Sundar
 VOCAL
 Kartik Fine Arts
 Narada Gana Sabha, Chennai
+Ticketed
+MON 7 DEC
+6:30 pm
+Music
+A Presentation
+Sunaadalahari
+Indira Ranganathan Trust, Alwarpet
 Ticketed
 MON 7 DEC
 6:45 pm
@@ -1121,6 +1147,13 @@ Kartik Fine Arts
 Narada Gana Sabha, Chennai
 Ticketed
 TUE 8 DEC
+6:30 pm
+Music
+A Presentation
+Sunaadalahari
+Indira Ranganathan Trust, Alwarpet
+Ticketed
+TUE 8 DEC
 6:45 pm
 Music
 Malladi Brothers
@@ -1135,6 +1168,13 @@ Dr.K. Gayatri
 VOCAL
 Kartik Fine Arts
 Narada Gana Sabha, Chennai
+Ticketed
+WED 9 DEC
+6:30 pm
+Music
+A Presentation
+Sunaadalahari
+Indira Ranganathan Trust, Alwarpet
 Ticketed
 WED 9 DEC
 6:45 pm
@@ -1167,6 +1207,13 @@ G. Ravikiran
 VOCAL
 Swaminathan
 Vani Mahal, Chennai
+Ticketed
+THU 10 DEC
+6:30 pm
+Music
+A Presentation
+Sunaadalahari
+Indira Ranganathan Trust, Alwarpet
 Ticketed
 THU 10 DEC
 6:45 pm
@@ -1215,6 +1262,13 @@ Sikkil C Gurucharan
 VOCAL
 Swaminathan
 Vani Mahal, Chennai
+Ticketed
+FRI 11 DEC
+6:30 pm
+Music
+A Presentation
+Sunaadalahari
+Indira Ranganathan Trust, Alwarpet
 Ticketed
 FRI 11 DEC
 6:45 pm
@@ -1287,6 +1341,13 @@ Sandeep Narayan
 VOCAL
 Swaminathan
 Vani Mahal, Chennai
+Ticketed
+SAT 12 DEC
+6:30 pm
+Music
+A Presentation
+Sunaadalahari
+Indira Ranganathan Trust, Alwarpet
 Ticketed
 SAT 12 DEC
 6:45 pm
@@ -1408,6 +1469,13 @@ Ranjani & Gayatri
 VOCAL
 Swaminathan
 Vani Mahal, Chennai
+Ticketed
+SUN 13 DEC
+6:30 pm
+Music
+A Presentation
+Sunaadalahari
+Indira Ranganathan Trust, Alwarpet
 Ticketed
 SUN 13 DEC
 6:45 pm
@@ -2557,6 +2625,13 @@ VOCAL
 The Indian Fine Arts Society
 Ethiraja Kalyana Vilayam, Chennai
 Ticketed
+SAT 19 DEC
+7:00 pm
+Music
+Idhu Nyayama Sir
+Roshini Fine Arts
+Dr.MGR Janki College Auditorium A/C. Adyar, Chennai
+Ticketed
 SUN 20 DEC
 7:00 am
 Music
@@ -2807,6 +2882,13 @@ Music
 Sivasri Tejasvi Surya - Namasankeerthanam
 The Indian Fine Arts Society
 Ethiraja Kalyana Nilayam, Chennai
+Ticketed
+SUN 20 DEC
+7:00 pm
+Music
+Thillangadi Mohanambal
+Roshini Fine Arts
+Dr.MGR Janki College Auditorium A/C. Adyar, Chennai
 Ticketed
 MON 21 DEC
 7:00 am
@@ -3954,6 +4036,13 @@ VOCAL
 The Indian Fine Arts Society
 Ethiraja Kalyana Nilayam Chennai
 Ticketed
+FRI 25 DEC
+7:00 pm
+Music
+Crazy Thieves in Palavakkam
+Roshini Fine Arts
+Dr.MGR Janki College Auditorium A/C. Adyar, Chennai
+Ticketed
 SAT 26 DEC
 7:00 am
 Music
@@ -4166,6 +4255,13 @@ Sid Sriram - Vocal
 VOCAL
 The Indian Fine Arts Society
 Ethiraja Kalyana Nilayam, Chennai
+Ticketed
+SAT 26 DEC
+7:00 pm
+Music
+Vaal Paiyan
+Roshini Fine Arts
+Dr.MGR Janki College Auditorium A/C. Adyar, Chennai
 Ticketed
 SUN 27 DEC
 7:00 am
@@ -4380,6 +4476,13 @@ K Gayathri - Vocal
 VOCAL
 The Indian Fine Arts Society
 Ethiraja Kalyana Nilayam, Chennai
+Ticketed
+SUN 27 DEC
+7:00 pm
+Music
+Kathula Poo
+Roshini Fine Arts
+Dr.MGR Janki College Auditorium A/C. Adyar, Chennai
 Ticketed
 MON 28 DEC
 7:00 am
@@ -5412,6 +5515,13 @@ INSTRUMENTAL
 Swaminathan
 Vani Mahal, Chennai
 Ticketed
+FRI 1 JAN
+7:00 pm
+Music
+Athirstakaran
+Roshini Fine Arts
+Dr.MGR Janki College Auditorium A/C. Adyar, Chennai
+Ticketed
 SAT 2 JAN
 10:30 am
 Music
@@ -5491,6 +5601,13 @@ Strings Attached
 Swaminathan
 Vani Mahal, Chennai
 Ticketed
+SAT 2 JAN
+7:00 pm
+Music
+Ellame Tamashudan
+Roshini Fine Arts
+Dr.MGR Janki College Auditorium A/C. Adyar, Chennai
+Ticketed
 SUN 3 JAN
 10:30 am
 Music
@@ -5563,6 +5680,13 @@ Ramana Balachandran
 VEENAI
 Bharat Kalachar
 Sri YGP Auditorium, T. Nagar
+Ticketed
+SUN 3 JAN
+7:00 pm
+Music
+Mahabharathatil Mankatha
+Roshini Fine Arts
+Dr.MGR Janki College Auditorium A/C. Adyar, Chennai
 Ticketed
 MON 4 JAN
 6:30 pm

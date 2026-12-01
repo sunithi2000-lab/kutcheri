@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi/sabhas
-# fetched 2026-12-01T07:52Z
+# fetched 2026-12-01T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -65,7 +65,7 @@ T. Nagar
 Teynampet
 Tharamani
 Thiruvanmiyur
-27 venues with schedules
+29 venues with schedules
 Search venues
 TM
 The Music Academy
@@ -118,6 +118,12 @@ Aalaap
 Alwarpet · 10 programmes
 Live4You
 Egmore · 10 programmes
+S
+Sunaadalahari
+Alwarpet · 9 programmes
+RF
+Roshini Fine Arts
+Chennai · 8 programmes
 BC
 Beachville Coffee Roasters
 Alwarpet · 6 programmes

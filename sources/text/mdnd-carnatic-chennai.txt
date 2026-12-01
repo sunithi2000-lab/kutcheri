@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-01T07:52Z
+# fetched 2026-12-01T19:31Z
 Select Language
 English
 Tamil
@@ -668,6 +668,9 @@ Carnatic Vocal Concert by Bhargav Hariharan & Krupalakshmi
 Fri, 25th Dec 2026 | 5:00 PM
 Free | Offline
 Carnatic Vocal by Ranjani Gayatri | Narada Gana Sabha
+Fri, 25th Dec 2026 | 6:00 PM
+Ticketed | Offline
+Thribinna - INDIA Tour 2026
 Fri, 25th Dec 2026 | 6:00 PM
 Ticketed | Offline
 GAYATHRI VENKATRAGHAVAN - Vocal | Brahma Gana Sabha

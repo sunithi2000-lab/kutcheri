@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi
-# fetched 2026-12-01T07:52Z
+# fetched 2026-12-01T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -47,13 +47,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 824 concerts from 27 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 841 concerts from 29 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 166
 Music
-598
+615
 Everything
-824
+841
 Sabhas
 Artists
 Add your programme
@@ -131,6 +131,8 @@ INDIAN STAGE
 Kalakshetra
 Aalaap
 Live4You
+Sunaadalahari
+Roshini Fine Arts
 Beachville Coffee Roasters
 Chennaiyil Sangeeth Utsav
 Gems of Margazhi - From the House of Meenu Subbiah
@@ -142,8 +144,8 @@ Sri Thyaga Brahma Gana Sabha
 Anusham Arts Academy
 Neighbourhood
 All areas
-Alwarpet (60)
-Chennai (182)
+Alwarpet (69)
+Chennai (190)
 Chennai - 600004 (2)
 ECR (6)
 Egmore (10)
@@ -195,8 +197,10 @@ Ambika Buch & Jyotsna Buch
 Amrita Murali
 Amritha Murali
 Amritha Murali - Vocal
+Amritha Murali and Team
 Amrutha Venkatesh
 Amrutha Venkatesh - Vocal
+Amrutha Venkatesh and Team
 Amurtha Soundarya & Pavithrasai
 Anahita & Apoorva
 Anahita and Apoorva
@@ -241,6 +245,7 @@ Bharat Sundar
 Bharat Sundar - Vocal
 Bharatanatyam
 Bharath Sundar - Vocal
+Bharath Sundar and Team
 Bharathi Tirumagan and Yuva Kala Bharathi
 Bhargavi Venkatram
 Bhargavi Venkatram - Vocal
@@ -374,6 +379,7 @@ Jyotsna Vaidee
 K Arun Prakash
 K Bharat Sundar
 K Gayathri - Vocal
+K Gayathri and Team
 K Gayatri
 K Gayatri & Amritha Murali
 K P Nandini
@@ -595,6 +601,7 @@ S. Srivathsan
 S.Adithyanarayanan
 S.M. Vilasini - Vocal
 S.Mahathi
+S.Ve. Shekher
 Sai Vignesh & Kavya Muralidharan
 Saikripa Prasanna & Jayanthi Subramaniam
 Saila Sudha Dance Academy presents Azhagan Murugan
@@ -616,6 +623,7 @@ Sangita Kalanidhi Lalgudi G.J.R.Krishnan & Sangita Kalanidhi Lalgudi Vijayalaksh
 Sangita Kalanidhi Sanjay Subrahmanyan
 Sangita Kalanidhi Sudha Ragunathan
 Sangita Kalanidhi T.M. Krishna
+Sangitha Kalanidi Vid R.K. Shriram Kumar & Team
 Sanjana Chandrasekaran
 Sanjana Harikumar
 Sanjay Subrahmanyan
@@ -647,6 +655,7 @@ Shreya Devnath
 Shreya Murthy
 Shruthi Priya Ravi, Sowjanya Suresh, Sathvikaa Shankar, Vaishnavi Srinivasan & Ramya Priya Devarajan with Guru Bharadwaaj
 Shruthi S Bhat
+Shruthi Sagar and Team
 Shruthi Shankar Kumar
 Shruti Gopal
 Shweta Prachande
@@ -697,6 +706,7 @@ Sudha Raghunathan
 Sudha Ragunathan
 Sudha Ragunathan and Party
 Sumesh Narayanan
+Sumitra Vasudev and Team
 Supraja & Pooja
 Surya Gayatri and Party
 Swarathmika Srikanth
@@ -756,7 +766,9 @@ Vidya Kalyanaraman
 Vignesh Ishwar
 Vignesh Ishwar - Vocal
 Vignesh Ishwar & Ashwath Narayanan
+Vignesh Ishwar and Team
 Vignesh Shankar G for Anandha Margazhi
+Vijay Siva and Team
 Vijayalakshmi
 Vijayanti Pappu for Anandha Margazhi
 Vikram Sridhar
@@ -773,6 +785,7 @@ Vivek Sadasivam
 Vrindha Parthasarathy
 Weslyan B Balasubramanian and Tiruvarur Girish
 Winners in Devotional Music Competition
+Y G Madhuvanthi and S Sureshwar
 Y Gee Mahendra
 Y.Gee. Mahendra – United Amateur Artists
 Yuva Kala Vaibhavam
@@ -788,26 +801,26 @@ Dance
 Search
 Next up
 Free entry only
-4:00 pm
-in 2 h 22 min
-R. Ashwathnarayanan - Vocal
-Mylapore Fine Arts Club (Regd) · Chennai
-4:00 pm
-in 2 h 22 min
-4 :00 PM
-Mylapore Fine Arts Club (Regd) · Chennai
-4:00 pm
-in 2 h 22 min
-Akkarai Sisters - Vocal
+4:30 pm
+in 15 h 12 min
+R. Ashwath Narayanan
+Kartik Fine Arts · Chennai
+5:00 pm
+in 15 h 42 min
+YAATHIRAI - Drama
 Mylapore Fine Arts Club (Regd) · Chennai
 5:00 pm
-in 3 h 22 min
-Carnatic Saxophone
-Narada Gana Sabha · Chennai · Free
+in 15 h 42 min
+4 :00 PM
+Mylapore Fine Arts Club (Regd) · Chennai
+5:00 pm
+in 15 h 42 min
+Presents JAGATHGURU - Drama
+Mylapore Fine Arts Club (Regd) · Chennai
 6:45 pm
-in 5 h 7 min
-Amritha Murali
-Kartik Fine Arts · Main Hall · Free
+in 17 h 27 min
+N Vijay Siva
+Kartik Fine Arts · Chennai
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -915,42 +928,42 @@ Sat
 Jan 16
 Sun
 Jan 17
-Tuesday, 1 December
+Wednesday, 2 December
 5 CONCERTS FOUND
 Free
 Ticketed
-4:00 pm
+4:30 pm
 Music
-R. Ashwathnarayanan - Vocal
+R. Ashwath Narayanan
 VOCAL
-Mylapore Fine Arts Club (Regd)
-Chennai
+Kartik Fine Arts
+Narada Gana Sabha, Chennai
 Ticketed
-4:00 pm
-Music
-4 :00 PM
-Mylapore Fine Arts Club (Regd)
-Chennai
-Ticketed
-4:00 pm
-Music
-Akkarai Sisters - Vocal
-VOCAL
+5:00 pm
+Other
+YAATHIRAI - Drama
+DRAMA
 Mylapore Fine Arts Club (Regd)
 Chennai
 Ticketed
 5:00 pm
 Music
-Carnatic Saxophone
-INSTRUMENTAL
-Narada Gana Sabha
-Narada Gana Sabha Mini Hall, ChennaiFree
-CS
+4 :00 PM
+Mylapore Fine Arts Club (Regd)
+Chennai
+Ticketed
+5:00 pm
+Other
+Presents JAGATHGURU - Drama
+DRAMA
+Mylapore Fine Arts Club (Regd)
+Chennai
+Ticketed
 6:45 pm
 Music
-Amritha Murali
+N Vijay Siva
 VOCAL
 Kartik Fine Arts
-Narada Gana Sabha, Main HallFree
-AM
+Narada Gana Sabha, Chennai
+Ticketed
 Ask about events

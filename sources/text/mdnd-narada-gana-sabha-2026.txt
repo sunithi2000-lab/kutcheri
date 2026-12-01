@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400
-# fetched 2026-12-01T07:52Z
+# fetched 2026-12-01T19:31Z
 Select Language
 English
 Tamil
@@ -116,6 +116,9 @@ Narada Gana Sabha, Chennai
 6:30 PM
 27 December 2026
 Sunday
+The Madras Players presents SLAVES | Narada Gana Sabha
+Narada Gana Sabha, Chennai
+10:00 AM
 Laya Chathura - Kanjira Quartet | Narada Gana Sabha
 Narada Gana Sabha, Chennai
 3:30 PM
