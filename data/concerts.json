@@ -1808,6 +1808,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "sun-2026-12-05-1830",
+  "date": "2026-12-05",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "R.K. Shriram Kumar",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "R.K. Shriram Kumar",
+    "instrument": "Violin",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sunaadalahari",
+  "festival": "Sunaadalahari December season 2026 (\"Lamp-Lit Silhouette\")",
+  "venue": "Sunaadalahari garden, 52 C.P. Ramaswamy Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
+  "source_label": "MDnD listing",
+  "note": "Printed \"A Presentation by Sangitha Kalanidi Vid R.K. Shriram Kumar & Team\". Instrument not printed (violin, his instrument). Listed on MDnD as \"A Presentation by … and Team – SUNAADALAHARI\" (6.30 pm, ticketed); venue from Sunaadalahari's own page (garden at 52 C.P. Ramaswamy Road; MDnD prints none). Accompanists not listed.",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "bvb-2026-12-05-1845",
   "date": "2026-12-05",
   "start": "18:45",
@@ -2317,6 +2343,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "sun-2026-12-06-1830",
+  "date": "2026-12-06",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "J.B. Sruthi Sagar",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "J.B. Sruthi Sagar",
+    "instrument": "Flute",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sunaadalahari",
+  "festival": "Sunaadalahari December season 2026 (\"Lamp-Lit Silhouette\")",
+  "venue": "Sunaadalahari garden, 52 C.P. Ramaswamy Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
+  "source_label": "MDnD listing",
+  "note": "Printed \"A Presentation by Shruthi Sagar and Team\". Instrument not printed (flute, his instrument). Listed on MDnD as \"A Presentation by … and Team – SUNAADALAHARI\" (6.30 pm, ticketed); venue from Sunaadalahari's own page (garden at 52 C.P. Ramaswamy Road; MDnD prints none). Accompanists not listed.",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "bvb-2026-12-06-1845",
   "date": "2026-12-06",
   "start": "18:45",
@@ -2809,6 +2861,32 @@
   "source_label": "Organiser's website",
   "note": "Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
   "fetched": "2026-12-01"
+ },
+ {
+  "id": "sun-2026-12-07-1830",
+  "date": "2026-12-07",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sumitra Vasudev",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sumitra Vasudev",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sunaadalahari",
+  "festival": "Sunaadalahari December season 2026 (\"Lamp-Lit Silhouette\")",
+  "venue": "Sunaadalahari garden, 52 C.P. Ramaswamy Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
+  "source_label": "MDnD listing",
+  "note": "Printed \"A Presentation by Sumitra Vasudev and Team\". No category printed (vocal assumed). Listed on MDnD as \"A Presentation by … and Team – SUNAADALAHARI\" (6.30 pm, ticketed); venue from Sunaadalahari's own page (garden at 52 C.P. Ramaswamy Road; MDnD prints none). Accompanists not listed.",
+  "fetched": "2026-12-02"
  },
  {
   "id": "hd-2026-12-07-1845",
@@ -3346,6 +3424,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "sun-2026-12-08-1830",
+  "date": "2026-12-08",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Amritha Murali",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Amritha Murali",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sunaadalahari",
+  "festival": "Sunaadalahari December season 2026 (\"Lamp-Lit Silhouette\")",
+  "venue": "Sunaadalahari garden, 52 C.P. Ramaswamy Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
+  "source_label": "MDnD listing",
+  "note": "Printed \"A Presentation by Amritha Murali and Team\". No category printed (vocal assumed). Listed on MDnD as \"A Presentation by … and Team – SUNAADALAHARI\" (6.30 pm, ticketed); venue from Sunaadalahari's own page (garden at 52 C.P. Ramaswamy Road; MDnD prints none). Accompanists not listed.",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "bvb-2026-12-08-1845",
   "date": "2026-12-08",
   "start": "18:45",
@@ -3840,6 +3944,32 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "sun-2026-12-09-1830",
+  "date": "2026-12-09",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Amrutha Venkatesh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Amrutha Venkatesh",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sunaadalahari",
+  "festival": "Sunaadalahari December season 2026 (\"Lamp-Lit Silhouette\")",
+  "venue": "Sunaadalahari garden, 52 C.P. Ramaswamy Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
+  "source_label": "MDnD listing",
+  "note": "Printed \"A Presentation by Amrutha Venkatesh and Team\". No category printed (vocal assumed). Listed on MDnD as \"A Presentation by … and Team – SUNAADALAHARI\" (6.30 pm, ticketed); venue from Sunaadalahari's own page (garden at 52 C.P. Ramaswamy Road; MDnD prints none). Accompanists not listed.",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "bvb-2026-12-09-1845",
   "date": "2026-12-09",
   "start": "18:45",
@@ -4037,6 +4167,83 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "stbgs-2026-12-10-1300",
+  "date": "2026-12-10",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Madhuvanthi Vijayaganesh & Sumedha Vijayaganesh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Madhuvanthi Vijayaganesh",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sumedha Vijayaganesh",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Niveditha Doraiswamy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "G. Pranav",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed \"'Shri Sisters' Madhuvanthi Vijayaganesh & Sumedha Vijayaganesh\". Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
+  "id": "stbgs-2026-12-10-1415",
+  "date": "2026-12-10",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "P. Vikram",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "P. Vikram",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sreeranjani Muthusubramanian",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Aduthurai G. Guruprasadh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "ni-2026-12-10-1500",
   "date": "2026-12-10",
   "start": "15:00",
@@ -4061,6 +4268,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Mathangi Chamber Music series (7–10 Dec). Listed with Shreelakshmi Bhat, Anirudh Raj (instruments not printed). Naada Inbam's pre-music festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com). Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "stbgs-2026-12-10-1600",
+  "date": "2026-12-10",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "R.P. Shravan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "R.P. Shravan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Chidambaram G. Badrinath",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Melakaveri R. Balaji",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Trichy S. Krishnaswamy",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "md-2026-12-10-1615",
@@ -4375,6 +4623,32 @@
   "fetched": "2026-11-27"
  },
  {
+  "id": "sun-2026-12-10-1830",
+  "date": "2026-12-10",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. K. Gayatri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. K. Gayatri",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sunaadalahari",
+  "festival": "Sunaadalahari December season 2026 (\"Lamp-Lit Silhouette\")",
+  "venue": "Sunaadalahari garden, 52 C.P. Ramaswamy Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
+  "source_label": "MDnD listing",
+  "note": "Printed \"A Presentation by K Gayathri and Team\". No category printed (vocal assumed). Listed on MDnD as \"A Presentation by … and Team – SUNAADALAHARI\" (6.30 pm, ticketed); venue from Sunaadalahari's own page (garden at 52 C.P. Ramaswamy Road; MDnD prints none). Accompanists not listed.",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "bvb-2026-12-10-1845",
   "date": "2026-12-10",
   "start": "18:45",
@@ -4489,6 +4763,47 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "stbgs-2026-12-11-1000",
+  "date": "2026-12-11",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "J.B. Keerthana",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "J.B. Keerthana",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Keshav Mohankumar",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sai Raghavan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Payyanur T. Govind Prasad",
+    "instrument": "Morsing",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "ni-2026-12-11-1015",
   "date": "2026-12-11",
   "start": "10:15",
@@ -4541,6 +4856,78 @@
   "fetched": "2026-11-18"
  },
  {
+  "id": "stbgs-2026-12-11-1300",
+  "date": "2026-12-11",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Aparna Swaminathan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aparna Swaminathan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Krithik Koushik",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Shashan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
+  "id": "stbgs-2026-12-11-1415",
+  "date": "2026-12-11",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Swarathmika Sureshkumar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Swarathmika Sureshkumar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Shraddha Ravindran",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Thirucherai Karthik",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "kfa-2026-12-11-1600",
   "date": "2026-12-11",
   "start": "16:00",
@@ -4591,6 +4978,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Karthik Iyer, Ajeet Sridhar. No category printed (vocal assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "stbgs-2026-12-11-1600",
+  "date": "2026-12-11",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "U.P. Raju & Nagamani",
+  "main_instrument": "Mandolin",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "U.P. Raju",
+    "instrument": "Mandolin",
+    "role": "main"
+   },
+   {
+    "name": "Nagamani",
+    "instrument": "Mandolin",
+    "role": "main"
+   },
+   {
+    "name": "Poongulam S. Subramaniam",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Trichy K. Murali",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "md-2026-12-11-1615",
@@ -4801,6 +5229,32 @@
   "fetched": "2026-11-27"
  },
  {
+  "id": "sun-2026-12-11-1830",
+  "date": "2026-12-11",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vignesh Ishwar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vignesh Ishwar",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sunaadalahari",
+  "festival": "Sunaadalahari December season 2026 (\"Lamp-Lit Silhouette\")",
+  "venue": "Sunaadalahari garden, 52 C.P. Ramaswamy Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
+  "source_label": "MDnD listing",
+  "note": "Printed \"A Presentation by Vignesh Ishwar and Team\". No category printed (vocal assumed). Listed on MDnD as \"A Presentation by … and Team – SUNAADALAHARI\" (6.30 pm, ticketed); venue from Sunaadalahari's own page (garden at 52 C.P. Ramaswamy Road; MDnD prints none). Accompanists not listed.",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "as-2026-12-11-1845-punnikrish",
   "date": "2026-12-11",
   "start": "18:45",
@@ -5009,6 +5463,88 @@
   "fetched": "2026-11-18"
  },
  {
+  "id": "stbgs-2026-12-12-1300",
+  "date": "2026-12-12",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sakthi Muralidharan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sakthi Muralidharan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Shreeya Ananth",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Karthik Adinarayana Sarma",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "R. Ramakrishnan",
+    "instrument": "Morsing",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
+  "id": "stbgs-2026-12-12-1415",
+  "date": "2026-12-12",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Dhanush Anantharaman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dhanush Anantharaman",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Bharghav Vignesh",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Punnur Arvind Kaushik",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sankar Ram V",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "as-2026-12-12-1430-kbharatsun",
   "date": "2026-12-12",
   "start": "14:30",
@@ -5059,6 +5595,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Printed \"Veena\". Listed with Anirudh Raj. Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "stbgs-2026-12-12-1600",
+  "date": "2026-12-12",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sunil R. Gargyan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sunil R. Gargyan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "L. Ramakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Delhi S. Sairam",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "V. Anirudh Athreya",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "md-2026-12-12-1615",
@@ -5360,6 +5937,32 @@
   "source_label": "Artist's website",
   "note": "Listed under \"Thyaga Brahma Gana Sabha\" on the artist's site; tickets \"TBA\". Also on NatyaNetwork's Margazhi 2026 listing (read 23 Nov 2026): Swaminathan Vani Mahal, 6.30 pm, ticketed (no organiser printed there).",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "sun-2026-12-12-1830",
+  "date": "2026-12-12",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "N. Vijay Siva",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "N. Vijay Siva",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sunaadalahari",
+  "festival": "Sunaadalahari December season 2026 (\"Lamp-Lit Silhouette\")",
+  "venue": "Sunaadalahari garden, 52 C.P. Ramaswamy Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
+  "source_label": "MDnD listing",
+  "note": "Printed \"A Presentation by Vijay Siva and Team\". No category printed (vocal assumed). Listed on MDnD as \"A Presentation by … and Team – SUNAADALAHARI\" (6.30 pm, ticketed); venue from Sunaadalahari's own page (garden at 52 C.P. Ramaswamy Road; MDnD prints none). Accompanists not listed.",
+  "fetched": "2026-12-02"
  },
  {
   "id": "bvb-2026-12-12-1845",
@@ -5725,6 +6328,42 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-13-1300",
+  "date": "2026-12-13",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Shashank Ganeshan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shashank Ganeshan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Urmika Balaji",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Pudukottai R. Srikanth",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "md-2026-12-13-1330",
   "date": "2026-12-13",
   "start": "13:30",
@@ -5775,6 +6414,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Sanjay Sharma, Anirudh Raj N (instruments not printed except where shown). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "stbgs-2026-12-13-1415",
+  "date": "2026-12-13",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "K. Ranga",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "K. Ranga",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Gayathri Varenya",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Delhi Raja Subramaniam",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "as-2026-12-13-1430-amruthaven",
@@ -5879,6 +6554,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with C. Charulatha (veena support), G.N. Bhuvan. No category printed (vocal assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "stbgs-2026-12-13-1600",
+  "date": "2026-12-13",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Jayasree Vaidhyanathan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Jayasree Vaidhyanathan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Shraddha Ravindran",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Mannikudi S. Chandrasekaran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Hariharasubramanian",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "cg-2026-12-13-1630",
@@ -6011,47 +6727,6 @@
   "fetched": "2026-10-12"
  },
  {
-  "id": "as-2026-12-13-1800-ranjanigay",
-  "date": "2026-12-13",
-  "start": "18:00",
-  "end": "",
-  "slot": "Evening",
-  "main_artist": "Ranjani & Gayatri",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal duet",
-  "performers": [
-   {
-    "name": "Ranjani & Gayatri",
-    "instrument": "Vocal Duet",
-    "role": "main"
-   },
-   {
-    "name": "Vittal Rangan",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "N. Manoj Siva",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   },
-   {
-    "name": "Vazhapally Krishnakumar",
-    "instrument": "Ghatam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Ticketed",
-  "organisation": "Sri Thyaga Brahma Gana Sabha",
-  "festival": "—",
-  "venue": "Vani Mahal, 103 G.N. Road, T. Nagar",
-  "area": "T. Nagar",
-  "source_url": "https://www.ranjanigayatri.com/concerts",
-  "source_label": "Artist's website",
-  "note": "Listed on the artists' site as \"Vani Mahal, T Nagar, Chennai\", Sun, Dec 13th 2026, 6 pm, with co-artists Vittal Rangan, N. Manoj Siva and Vazhapally Krishnakumar (instruments: their usual violin, mridangam, ghatam). Organiser not named (the venue's own sabha is not assumed); no ticket link. Also on NatyaNetwork's Margazhi 2026 listing (read 23 Nov 2026): Swaminathan Vani Mahal, ticketed, at 6.30 pm (artists' site: 6 pm, kept) – check the time. Organiser found 27 Nov 2026: MDnD's Chennai Carnatic listing (watcher snapshot 26 Nov 2026) lists \"Carnatic Vocal by Ranjani & Gayatri – Sri Thyaga Brahma Gana Sabha\", Sun 13 Dec, 6.30 pm, ticketed.",
-  "fetched": "2026-10-12"
- },
- {
   "id": "as-2026-12-13-1815-sanjaysubr",
   "date": "2026-12-13",
   "start": "18:15",
@@ -6180,6 +6855,73 @@
   "source_label": "MDnD listing",
   "note": "",
   "fetched": "2026-11-12"
+ },
+ {
+  "id": "as-2026-12-13-1830-ranjanigay",
+  "date": "2026-12-13",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Ranjani & Gayatri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Ranjani & Gayatri",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "Vittal Rangan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "N. Manoj Siva",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Vazhapally Krishnakumar",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "—",
+  "venue": "Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://www.ranjanigayatri.com/concerts",
+  "source_label": "Artist's website",
+  "note": "Listed on the artists' site as \"Vani Mahal, T Nagar, Chennai\", Sun, Dec 13th 2026, 6 pm, with co-artists Vittal Rangan, N. Manoj Siva and Vazhapally Krishnakumar (instruments: their usual violin, mridangam, ghatam). Organiser not named (the venue's own sabha is not assumed); no ticket link. Also on NatyaNetwork's Margazhi 2026 listing (read 23 Nov 2026): Swaminathan Vani Mahal, ticketed, at 6.30 pm (artists' site: 6 pm, kept) – check the time. Organiser found 27 Nov 2026: MDnD's Chennai Carnatic listing (watcher snapshot 26 Nov 2026) lists \"Carnatic Vocal by Ranjani & Gayatri – Sri Thyaga Brahma Gana Sabha\", Sun 13 Dec, 6.30 pm, ticketed. Time changed 2 Dec 2026 from 6 pm to 6.30 pm: Sri Thyaga Brahma Gana Sabha's own programme booklet (vanimahal.com, 47th Iyal Isai Nataka Vizha) prints 6.30 pm at Sri Mahaswami Auditorium (\"special concert\", daily pass), with the same co-artists; the artists' site says 6 pm.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "sun-2026-12-13-1830",
+  "date": "2026-12-13",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "K. Bharat Sundar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "K. Bharat Sundar",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Sunaadalahari",
+  "festival": "Sunaadalahari December season 2026 (\"Lamp-Lit Silhouette\")",
+  "venue": "Sunaadalahari garden, 52 C.P. Ramaswamy Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
+  "source_label": "MDnD listing",
+  "note": "Printed \"A Presentation by Bharath Sundar and Team\". No category printed (vocal assumed). Listed on MDnD as \"A Presentation by … and Team – SUNAADALAHARI\" (6.30 pm, ticketed); venue from Sunaadalahari's own page (garden at 52 C.P. Ramaswamy Road; MDnD prints none). Accompanists not listed.",
+  "fetched": "2026-12-02"
  },
  {
   "id": "cg-2026-12-13-1845",
@@ -6441,6 +7183,42 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-14-1300",
+  "date": "2026-12-14",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Raksha Mahalinkam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Raksha Mahalinkam",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Srihari Vittal",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Adithyan Swaminathan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "md-2026-12-14-1330",
   "date": "2026-12-14",
   "start": "13:30",
@@ -6491,6 +7269,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with R. Srikriti, Sarvesh Karthick (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "stbgs-2026-12-14-1415",
+  "date": "2026-12-14",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Kamala Deepthi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kamala Deepthi",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Gayathri Vibhavari V",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Calcutta Venkatraman",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "md-2026-12-14-1500",
@@ -6657,6 +7471,47 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "stbgs-2026-12-14-1600",
+  "date": "2026-12-14",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Abhilash Giriprasad",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Abhilash Giriprasad",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "M. Vijay",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Thiruvarur Vaidyanathan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Bangalore B. Rajasekar",
+    "instrument": "Morsing",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "md-2026-12-14-1630",
@@ -7049,6 +7904,42 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "stbgs-2026-12-15-1000",
+  "date": "2026-12-15",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Sahana Sathish",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sahana Sathish",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Navaneedha Krishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Vilangudi Sridharan Sivakumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "skgs-2026-12-15-1100",
   "date": "2026-12-15",
   "start": "11:00",
@@ -7083,6 +7974,42 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "stbgs-2026-12-15-1115",
+  "date": "2026-12-15",
+  "start": "11:15",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Ranjani Radha",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Ranjani Radha",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Abhiram Bhat",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Nandan Kashyap",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "md-2026-12-15-1130",
@@ -7152,6 +8079,47 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-15-1300",
+  "date": "2026-12-15",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Samhitha Shivram & Shreyes Shivram",
+  "main_instrument": "Mandolin",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Samhitha Shivram",
+    "instrument": "Mandolin",
+    "role": "main"
+   },
+   {
+    "name": "Shreyes Shivram",
+    "instrument": "Mandolin",
+    "role": "main"
+   },
+   {
+    "name": "Harshith Subramaniam",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Anandha Maharaj",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed \"'Mandolin Siblings' Samhitha Shivram & Shreyes Shivram\". Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "md-2026-12-15-1330",
   "date": "2026-12-15",
   "start": "13:30",
@@ -7202,6 +8170,52 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with R.D. Shyam Raghav, Pazhani V. Balaji (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "stbgs-2026-12-15-1415",
+  "date": "2026-12-15",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Kiran & Nivi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Kiran",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Nivi",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "C.S. Chinmayee",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sarvajit Krishna",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "H. Aishwarya",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed \"Kiran & Nivi (Sai Sisters)\". Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "md-2026-12-15-1500",
@@ -7399,6 +8413,47 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "stbgs-2026-12-15-1600",
+  "date": "2026-12-15",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "S.M. Subhani",
+  "main_instrument": "Mandolin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "S.M. Subhani",
+    "instrument": "Mandolin",
+    "role": "main"
+   },
+   {
+    "name": "Mahavadi Vasu Sastry",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Thillaisthanam R. Suriyanarayanan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "T. Pooja",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-15-1600",
@@ -8100,6 +9155,42 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-16-1300",
+  "date": "2026-12-16",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Ritwik Y.V.",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Ritwik Y.V.",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "K.K. Arvind",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ramsmaran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "md-2026-12-16-1330",
   "date": "2026-12-16",
   "start": "13:30",
@@ -8191,6 +9282,52 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with R. Swadisri, Sannath Parameswaran (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "stbgs-2026-12-16-1415",
+  "date": "2026-12-16",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Divya & Ramya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Divya",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Ramya",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Laya Raghav",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "G.N. Bhuvan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "K. Ananth",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed \"Divya & Ramya\". Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "md-2026-12-16-1500",
@@ -8424,6 +9561,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Mangala isai on the opening day (before the 5 pm inauguration). Entry: daily donor pass (not one of the printed free slots). Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
   "fetched": "2026-12-01"
+ },
+ {
+  "id": "stbgs-2026-12-16-1600",
+  "date": "2026-12-16",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "JT Jeyaraaj Krishnan & Jayasri Jeyaraaj Krishnan",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "JT Jeyaraaj Krishnan",
+    "instrument": "Veena",
+    "role": "main"
+   },
+   {
+    "name": "Jayasri Jeyaraaj Krishnan",
+    "instrument": "Veena",
+    "role": "main"
+   },
+   {
+    "name": "Calcutta Aravind Ranganathan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "D.V. Venkatasubramanian",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Veena duet. Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-16-1600",
@@ -9248,6 +10426,42 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-17-1300",
+  "date": "2026-12-17",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sreya Sundararaman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sreya Sundararaman",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Naveen Vaidhyanathan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Shyama Krishna M",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "md-2026-12-17-1330",
   "date": "2026-12-17",
   "start": "13:30",
@@ -9380,6 +10594,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
   "fetched": "2026-12-01"
+ },
+ {
+  "id": "stbgs-2026-12-17-1415",
+  "date": "2026-12-17",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Arya Nagarajan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Arya Nagarajan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Srikriti R",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sriram Srinivasan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ganapathy M",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "md-2026-12-17-1500",
@@ -9608,6 +10863,52 @@
   "source_label": "MDnD listing",
   "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-17-1600",
+  "date": "2026-12-17",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Aishwarya & Soundarya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Aishwarya",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Soundarya",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Parur M.A. Krishnaswamy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Kalladaikurichi S. Sivakumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Papanasam S. Sethuraman",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed \"Aishwarya & Soundarya\". Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-17-1600",
@@ -10490,6 +11791,42 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-18-1300",
+  "date": "2026-12-18",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "S.R. Shree Bala",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S.R. Shree Bala",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Adithya Sreeram",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "K. Ananth",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "md-2026-12-18-1330",
   "date": "2026-12-18",
   "start": "13:30",
@@ -10622,6 +11959,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
   "fetched": "2026-12-01"
+ },
+ {
+  "id": "stbgs-2026-12-18-1415",
+  "date": "2026-12-18",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Dr. Naga Madhuri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. Naga Madhuri",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Srikrishna Subramanian",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Uzhavoor P.K. Babu",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "as-2026-12-18-1430-sadithyana",
@@ -10902,6 +12275,47 @@
   "source_label": "MDnD listing",
   "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-18-1600",
+  "date": "2026-12-18",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "B. Suchitra",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "B. Suchitra",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Karaikal S. Venkatasubramanian",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "A.V. Manikandan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sainath S",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-18-1600",
@@ -11969,6 +13383,47 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-19-1300",
+  "date": "2026-12-19",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Madhumita & Sushmita",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Madhumita",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sushmita",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Anandu Lal",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Anirudh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed \"'Smita Sisters' Madhumita & Sushmita\". Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "md-2026-12-19-1330",
   "date": "2026-12-19",
   "start": "13:30",
@@ -12127,6 +13582,47 @@
   "source_label": "NatyaNetwork listing",
   "note": "Listed on NatyaNetwork's Margazhi 2026 listing as \"Chennayil 31st Year Celebrations – Spoorthi Rao – Tribute to the Female Trinity\" (Tamil Cultural Academy, Image Auditorium, Sat 19 Dec, 2 pm, ticketed). The evening \"Mega Isai Vizha – Perumalin Perumai\" and the 20 Dec film-hits show are not listed here. Accompanists not named.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "stbgs-2026-12-19-1415",
+  "date": "2026-12-19",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Gayathri Mani",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Gayathri Mani",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sahana Vasudevan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Malladi Sree Aravind Karthik",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sarvesh Sankar",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "as-2026-12-19-1430-vigneshish",
@@ -12404,7 +13900,7 @@
   "fetched": "2026-10-25"
  },
  {
-  "id": "as-2026-12-19-1600-sjjananiy",
+  "id": "stbgs-2026-12-19-1600",
   "date": "2026-12-19",
   "start": "16:00",
   "end": "",
@@ -12417,17 +13913,32 @@
     "name": "S. J. Jananiy",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "Pakkala Ramadas",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "J. Vaidhyanathan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Rajaraman",
+    "instrument": "Ghatam",
+    "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
+  "entry": "Free",
   "organisation": "Sri Thyaga Brahma Gana Sabha",
-  "festival": "December Music Festival",
-  "venue": "Vani Mahal",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
   "area": "T. Nagar",
-  "source_url": "https://www.bandsintown.com/e/108620503-s.-j.-jananiy-at-vani-mahal",
-  "source_label": "Bandsintown artist listing",
-  "note": "Venue taken from the listing link.",
-  "fetched": "2026-10-12"
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed \"Cuddalore S.J. Janani\". First found on Bandsintown (Vani Mahal, 4 pm); moved here 2 Dec 2026 when the sabha's booklet listed it. Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-19-1600",
@@ -12830,7 +14341,7 @@
   "area": "T. Nagar",
   "source_url": "https://sunithi2000-lab.github.io/kutcheri/sources/posters/ramana-balachandhran-2026-27.jpg",
   "source_label": "Artist's poster",
-  "note": "Listed only as \"Vani Mahal\"; organiser not named (the venue's own sabha is not assumed). From the artist's season poster \"Margazhi Music Season – Ramana Balachandhran\" (social-media post, sent in by the site owner 19 Nov 2026; copy kept with the site's sources). The poster lists co-artists without instruments; instruments given here are each artist's usual instrument. Details updated 23 Nov 2026 from the artist's website (ramanabalachandhran.com/events/margazhi-2026): \"Tickets on vanimahal.com and mdnd.in\"; also on NatyaNetwork's Margazhi 2026 listing (read 23 Nov 2026) (6.30 pm, ticketed, no organiser printed). Details updated 27 Nov 2026 from MDnD's Chennai Carnatic listing (watcher snapshot 26 Nov 2026) and the artist's website: organiser Sri Thyaga Brahma Gana Sabha (MDnD: \"Carnatic Veena by Ramana Balachander – Sri Thyaga Brahma Gana Sabha\", 6.30 pm, ticketed; the artist's ticket link names the sabha). 30 Nov 2026: the sabha's schedule PDF (https://season.mylaporetimes.com/schedules-2026/Sri-Thyaga-Brahma-Gana-Sabha.pdf) lists S. Sunil Kumar on kanjira (the artist's site: V. Anirudh Athreya) – check.",
+  "note": "Listed only as \"Vani Mahal\"; organiser not named (the venue's own sabha is not assumed). From the artist's season poster \"Margazhi Music Season – Ramana Balachandhran\" (social-media post, sent in by the site owner 19 Nov 2026; copy kept with the site's sources). The poster lists co-artists without instruments; instruments given here are each artist's usual instrument. Details updated 23 Nov 2026 from the artist's website (ramanabalachandhran.com/events/margazhi-2026): \"Tickets on vanimahal.com and mdnd.in\"; also on NatyaNetwork's Margazhi 2026 listing (read 23 Nov 2026) (6.30 pm, ticketed, no organiser printed). Details updated 27 Nov 2026 from MDnD's Chennai Carnatic listing (watcher snapshot 26 Nov 2026) and the artist's website: organiser Sri Thyaga Brahma Gana Sabha (MDnD: \"Carnatic Veena by Ramana Balachander – Sri Thyaga Brahma Gana Sabha\", 6.30 pm, ticketed; the artist's ticket link names the sabha). 30 Nov 2026: the sabha's schedule PDF (https://season.mylaporetimes.com/schedules-2026/Sri-Thyaga-Brahma-Gana-Sabha.pdf) lists S. Sunil Kumar on kanjira (the artist's site: V. Anirudh Athreya) – check. 2 Dec 2026: the sabha's programme booklet (vanimahal.com) also lists K. Sai Giridhar (mridangam) and S. Sunil Kumar (kanjira), 6.30 pm.",
   "fetched": "2026-10-12"
  },
  {
@@ -13444,6 +14955,42 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "stbgs-2026-12-20-1300",
+  "date": "2026-12-20",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Aarya Suri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aarya Suri",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "R. Naveen",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "M.S. Gangesh Krishna",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "md-2026-12-20-1330",
   "date": "2026-12-20",
   "start": "13:30",
@@ -13535,6 +15082,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Parur M.K. Ananthabalasubramaniam, Mumbai Rohit Prasad (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "stbgs-2026-12-20-1415",
+  "date": "2026-12-20",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Students of Vani Sangeetha Gurukulam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Students of Vani Sangeetha Gurukulam",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Parur M.A. Ananthalakshmi",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ajeet Sridhar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Group vocal concert by students of the sabha's music school. Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "as-2026-12-20-1430-kalyanapur",
@@ -13797,32 +15380,6 @@
   "fetched": "2026-11-28"
  },
  {
-  "id": "as-2026-12-20-1600-anahitaapo",
-  "date": "2026-12-20",
-  "start": "16:00",
-  "end": "",
-  "slot": "Evening",
-  "main_artist": "Anahita & Apoorva",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal duet",
-  "performers": [
-   {
-    "name": "Anahita & Apoorva",
-    "instrument": "Vocal Duet",
-    "role": "main"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Anahita & Apoorva\" (free, offline; watcher snapshot 26 Nov 2026, read 27 Nov 2026); organiser, venue and accompanists not printed in the listing – check before going.",
-  "fetched": "2026-10-12"
- },
- {
   "id": "skgs-2026-12-20-1600",
   "date": "2026-12-20",
   "start": "16:00",
@@ -13888,6 +15445,47 @@
   "source_label": "MDnD listing",
   "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-20-1600",
+  "date": "2026-12-20",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Anahita & Apoorva",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Anahita & Apoorva",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "Sruthi Sarathy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Parupalli Subbaraya Phalgun",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Sunil Kumar",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "First found on MDnD (free, 4 pm, organiser and venue not printed); organiser and hall found 2 Dec 2026 in the sabha's booklet. Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-20-1600",
@@ -14846,6 +16444,42 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-21-1300",
+  "date": "2026-12-21",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Shreya Srinivasan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shreya Srinivasan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Prahlad Saravanapriyan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Siddhanth Girish",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "md-2026-12-21-1330",
   "date": "2026-12-21",
   "start": "13:30",
@@ -14978,6 +16612,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
   "fetched": "2026-12-01"
+ },
+ {
+  "id": "stbgs-2026-12-21-1415",
+  "date": "2026-12-21",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Bhavana Iyer",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Bhavana Iyer",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sriramya Srinath",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "J.P. Suriya Nambisan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "as-2026-12-21-1430-ashwathnar",
@@ -15212,6 +16882,47 @@
   "source_label": "MDnD listing",
   "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-21-1600",
+  "date": "2026-12-21",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vivek Sadasivam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vivek Sadasivam",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B. Ananthakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Vijay B. Natesan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Vazhapally R. Krishnakumar",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-21-1600",
@@ -16181,6 +17892,42 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-22-1300",
+  "date": "2026-12-22",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "S. Vasudha",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S. Vasudha",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Chetna Sekar",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Kumbakonam Prem Krishnan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "md-2026-12-22-1330",
   "date": "2026-12-22",
   "start": "13:30",
@@ -16339,6 +18086,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
   "fetched": "2026-12-01"
+ },
+ {
+  "id": "stbgs-2026-12-22-1415",
+  "date": "2026-12-22",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Saranya Sriram",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Saranya Sriram",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sanjith Narayanan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Hari Ramachandran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "as-2026-12-22-1430-sayeeraksh",
@@ -16614,6 +18397,47 @@
   "source_label": "MDnD listing",
   "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-22-1600",
+  "date": "2026-12-22",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Aishwarya Vidhya Raghunath",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aishwarya Vidhya Raghunath",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Madan Mohan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B.S. Prashanth",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "B.S. Purushotham",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-22-1600",
@@ -17835,6 +19659,42 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-23-1300",
+  "date": "2026-12-23",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Srikrupa",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Srikrupa",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Karthik Subramanian",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Jayendra Kumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "md-2026-12-23-1330",
   "date": "2026-12-23",
   "start": "13:30",
@@ -18003,6 +19863,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).",
   "fetched": "2026-12-01"
+ },
+ {
+  "id": "stbgs-2026-12-23-1415",
+  "date": "2026-12-23",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Aditi Subramanian",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aditi Subramanian",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Madhav Krishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Srikar Chittari",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "as-2026-12-23-1430-sumeshnara",
@@ -18247,6 +20143,47 @@
   "source_label": "MDnD listing",
   "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-23-1600",
+  "date": "2026-12-23",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vidya Kalyanaraman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vidya Kalyanaraman",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B. Ananthakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "K. Sai Giridhar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "K.V. Gopalakrishnan",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-23-1600",
@@ -19113,6 +21050,47 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "stbgs-2026-12-24-1000",
+  "date": "2026-12-24",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Ramnath Bhagvath",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Ramnath Bhagvath",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "M. Pavani",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Rohit Prasad",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Sainath",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "as-2026-12-24-1015-sanjaysure",
   "date": "2026-12-24",
   "start": "10:15",
@@ -19422,6 +21400,42 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-24-1300",
+  "date": "2026-12-24",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sahasra Rangarajan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sahasra Rangarajan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sahana Sriram",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Prashanth Ravichandran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "pmf-2026-12-24-1315",
   "date": "2026-12-24",
   "start": "13:15",
@@ -19626,6 +21640,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "stbgs-2026-12-24-1415",
+  "date": "2026-12-24",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sai Govind",
+  "main_instrument": "Mandolin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Sai Govind",
+    "instrument": "Mandolin",
+    "role": "main"
+   },
+   {
+    "name": "H. Aishwarya",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "G. Pranav",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "as-2026-12-24-1430-gravikiran",
@@ -19937,6 +21987,52 @@
   "source_label": "MDnD listing",
   "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-24-1600",
+  "date": "2026-12-24",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Archana & Aarthi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Archana",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Aarthi",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Aditi Krishnaprakash",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Trivandrum V. Balaji",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Sunil Kumar",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed \"Archana & Aarthi\". Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-24-1600",
@@ -21133,6 +23229,42 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "stbgs-2026-12-25-1300",
+  "date": "2026-12-25",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Jhanvi Shankar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Jhanvi Shankar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Krishny Shanmugaraja",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Abhinav Arvind",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "pmf-2026-12-25-1315",
   "date": "2026-12-25",
   "start": "13:15",
@@ -21363,6 +23495,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "stbgs-2026-12-25-1415",
+  "date": "2026-12-25",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Malladi Sivanand Yasasvi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Malladi Sivanand Yasasvi",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Malladi Sindhu Rageswari",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "P. Anirudh Raj",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sumukh Karanth",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "as-2026-12-25-1430-sadityanar",
@@ -21679,6 +23852,42 @@
   "source_label": "MDnD listing",
   "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-25-1600",
+  "date": "2026-12-25",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Spoorthi Rao",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Spoorthi Rao",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Parur M.S. Ananthakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Hariharan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-25-1600",
@@ -22926,6 +25135,42 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "stbgs-2026-12-26-1300",
+  "date": "2026-12-26",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Dhulipala Sriranjani Vaishnavi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dhulipala Sriranjani Vaishnavi",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Siddesh Ganesh",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Srivatsan Srinivasan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "pmf-2026-12-26-1315",
   "date": "2026-12-26",
   "start": "13:15",
@@ -23104,6 +25349,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "stbgs-2026-12-26-1415",
+  "date": "2026-12-26",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Malladi Sindhu Rageswari",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Malladi Sindhu Rageswari",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "M. Sivateja",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Malladi Sivanand Yasasvi",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "K. Sivaramakrishna",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "as-2026-12-26-1430-aishwaryav",
@@ -23399,6 +25685,47 @@
   "source_label": "MDnD listing",
   "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-26-1600",
+  "date": "2026-12-26",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. Vaishnavi Ramdass",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. Vaishnavi Ramdass",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "V.V. Ravi",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Puttur Nikshith",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "H. Sivaramakrishnan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-26-1600",
@@ -24337,6 +26664,42 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "stbgs-2026-12-27-1000",
+  "date": "2026-12-27",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Shankar Ramani",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shankar Ramani",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Neela Jayakumar",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "V.R. Jayakumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "as-2026-12-27-1015-snithyashr",
   "date": "2026-12-27",
   "start": "10:15",
@@ -24590,6 +26953,42 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "stbgs-2026-12-27-1300",
+  "date": "2026-12-27",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Dhulipala Sai Deekshith",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dhulipala Sai Deekshith",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sameth Sitaram",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ashwath Karunakaran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "pmf-2026-12-27-1315",
   "date": "2026-12-27",
   "start": "13:15",
@@ -24789,6 +27188,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "stbgs-2026-12-27-1415",
+  "date": "2026-12-27",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Maitreyee Badrinarayanan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Maitreyee Badrinarayanan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Madurai T. Kishore",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sunaada Krishna Amai",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "P. Giridara Prasad",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "as-2026-12-27-1500-krishnasun",
@@ -25048,6 +27488,47 @@
   "source_label": "MDnD listing",
   "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-27-1600",
+  "date": "2026-12-27",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. Brinda Manikavasakan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. Brinda Manikavasakan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "V.S.P. Gayatri Sivani",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B.C. Manjunath",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "G. Chandrasekara Sharma",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-27-1600",
@@ -26180,6 +28661,42 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "stbgs-2026-12-28-1300",
+  "date": "2026-12-28",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Jaya Ravi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Jaya Ravi",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sudharsan Prasanna",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ashrith Arvind",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "pmf-2026-12-28-1315",
   "date": "2026-12-28",
   "start": "13:15",
@@ -26384,6 +28901,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "stbgs-2026-12-28-1415",
+  "date": "2026-12-28",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Aditi Natarajan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aditi Natarajan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B. Jeyasri",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Hariharan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "nsu-2026-12-28-1430",
@@ -26669,6 +29222,47 @@
   "source_label": "MDnD listing",
   "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-28-1600",
+  "date": "2026-12-28",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vasudha Ravi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vasudha Ravi",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sruti Sarathy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "V. Sai Raghavan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Bhagyalakshmi M. Krishna",
+    "instrument": "Morsing",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-28-1600",
@@ -27695,6 +30289,42 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-29-1300",
+  "date": "2026-12-29",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Nanditha Kannan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Nanditha Kannan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Vishnu Sreehari",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Varun Rao",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "pmf-2026-12-29-1315",
   "date": "2026-12-29",
   "start": "13:15",
@@ -27904,6 +30534,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "stbgs-2026-12-29-1415",
+  "date": "2026-12-29",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Pooja Suresh & Supraja Suresh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Pooja Suresh",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Supraja Suresh",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sanjay Sharma",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Srivanchiyam Sriram",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "nsu-2026-12-29-1430",
@@ -28199,6 +30870,47 @@
   "source_label": "MDnD listing",
   "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-29-1600",
+  "date": "2026-12-29",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vanitha Suresh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vanitha Suresh",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "C.V. Shruthi",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Akshay Venkatesan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sai Bharath",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-29-1600",
@@ -29390,6 +32102,42 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-30-1300",
+  "date": "2026-12-30",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "J. Siddarth",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "J. Siddarth",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "K. Lavanya",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Vageesh Nanduri",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "pmf-2026-12-30-1315",
   "date": "2026-12-30",
   "start": "13:15",
@@ -29594,6 +32342,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "stbgs-2026-12-30-1415",
+  "date": "2026-12-30",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Madhuri Kaushik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Madhuri Kaushik",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Vignesh Nydhruva",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Abhiram Nitin",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "pmf-2026-12-30-1530",
@@ -29853,6 +32637,47 @@
   "source_label": "MDnD listing",
   "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-30-1600",
+  "date": "2026-12-30",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Aishwarya Shankar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aishwarya Shankar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "R. Raghul",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Praveen Kumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "V. Sai Subramanian",
+    "instrument": "Morsing",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-30-1600",
@@ -31023,6 +33848,42 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "stbgs-2026-12-31-1300",
+  "date": "2026-12-31",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Siddarth Kaushik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Siddarth Kaushik",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "T.V. Vidya",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Anirudh Ganesan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
+ },
+ {
   "id": "pmf-2026-12-31-1315",
   "date": "2026-12-31",
   "start": "13:15",
@@ -31544,6 +34405,47 @@
   "source_label": "MDnD listing",
   "note": "Accompanists per the sabha's schedule PDF (season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf, 30 Nov 2026): Nagai R. Muralidharan (violin), K.V. Prasad (mridangam); daily donor pass Rs 1000/500/200 on MDnD. Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
   "fetched": "2026-10-25"
+ },
+ {
+  "id": "stbgs-2026-12-31-1600",
+  "date": "2026-12-31",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Shruthi Shankar Kumar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shruthi Shankar Kumar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Chidambaram G. Badrinath",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "S.J. Arjun Ganesh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Alathur T. Rajaganesh",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Sri Thyaga Brahma Gana Sabha",
+  "festival": "47th Iyal Isai Nataka Vizha 2026–27",
+  "venue": "Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).",
+  "fetched": "2026-12-02"
  },
  {
   "id": "ma-2026-12-31-1600",

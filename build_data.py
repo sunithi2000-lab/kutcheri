@@ -157,6 +157,16 @@ ORG = {
         name="Narada Gana Sabha", festival="Isai Natya Nataka Vizha 2026",
         venue="Narada Gana Sabha, 314 TTK Road, Alwarpet", area="Alwarpet / TTK Road",
         url="https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf"),
+    # 2026-12-02: Sunaadalahari's December presentations (5–13 Dec, 6.30 pm) on MDnD's Chennai Carnatic listing; venue from its own schedule page
+    "sunaadalahari": dict(
+        name="Sunaadalahari", festival="Sunaadalahari December season 2026 (\"Lamp-Lit Silhouette\")",
+        venue="Sunaadalahari garden, 52 C.P. Ramaswamy Road, Abhiramapuram", area="Abhiramapuram",
+        url="https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic"),
+    # 2026-12-02: Sri Thyaga Brahma Gana Sabha's free daytime concerts at Sri P. Obul Reddy Hall (own programme booklet, full line-ups)
+    "stbgs-obul-reddy": dict(
+        name="Sri Thyaga Brahma Gana Sabha", festival="47th Iyal Isai Nataka Vizha 2026–27",
+        venue="Sri P. Obul Reddy Hall, Vani Mahal, 103 G.N. Road, T. Nagar", area="T. Nagar",
+        url="https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf"),
 }
 
 concerts = []
@@ -466,6 +476,12 @@ lineup("raw_spss_vidya_bharathi_2026.txt", "spss-vidya-bharathi", "spss", "2026-
        "Sri Parthasarathy Swami Sabha's 126th Year Isai Vizha at Vidya Bharathi (sabha's schedule PDF on season.mylaporetimes.com): \"Admission Free For: 8.30 a.m., 10.00 a.m., and 2.00 p.m.\"; other slots by daily donor pass (Rs 200–1,000 on MDnD, depending on programme).")
 lineup("raw_narada_gana_sabha_mornings_2026.txt", "narada-gana-sabha-mornings", "ngsm", "2026-12-01", "Organiser's schedule (PDF)",
        "Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed.")
+
+# 2026-12-02: Sunaadalahari (MDnD listing, main artist only) and Sri Thyaga Brahma Gana Sabha's free daytime concerts (own booklet, full line-ups)
+main_only("raw_sunaadalahari_2026.txt", "sunaadalahari", "sun", "2026-12-02", "MDnD listing",
+          "Listed on MDnD as \"A Presentation by … and Team – SUNAADALAHARI\" (6.30 pm, ticketed); venue from Sunaadalahari's own page (garden at 52 C.P. Ramaswamy Road; MDnD prints none). Accompanists not listed.")
+lineup("raw_stbgs_obul_reddy_hall_2026.txt", "stbgs-obul-reddy", "stbgs", "2026-12-02", "Organiser's schedule (PDF)",
+       "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).")
 
 # Artists' own websites / listings: concerts not in any organiser schedule
 for line in (ROOT / "raw_artist_sites_2026.txt").read_text().splitlines():

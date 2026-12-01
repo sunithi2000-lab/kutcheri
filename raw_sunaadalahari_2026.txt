@@ -1,0 +1,16 @@
+# Sunaadalahari (Indira Ranganathan Trust) – December season presentations, 5–13 Dec 2026, 6.30 pm, in its lamp-lit garden at 52 C.P. Ramaswamy Road (Carnatic music only).
+# Source: MDnD's Chennai Carnatic listing https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic (watcher snapshot mdnd-carnatic-chennai,
+#   run 2026-12-01 07:52Z; read 2 Dec 2026): nine entries "A Presentation by <artist> and Team - SUNAADALAHARI", ticketed, offline; no venue, instrument or accompanists printed.
+# Venue: Sunaadalahari's own schedule page (season.mylaporetimes.com/schedules-2026/Sunaadalahari.pdf: "Lamp-Lit Silhouette – An Evening of Musical Serenity in the
+#   Garden Glow", "52, CP Ramaswamy Iyer Rd", "Manglore-roof garden"; that page prints no dates or artists). Form: each artist's usual instrument (not printed) – see notes.
+# Weekdays checked (5 Dec 2026 = Sat).
+# date|start|entry|artist|form|note
+2026-12-05|18:30|Ticketed|R.K. Shriram Kumar|Violin|Printed "A Presentation by Sangitha Kalanidi Vid R.K. Shriram Kumar & Team". Instrument not printed (violin, his instrument).
+2026-12-06|18:30|Ticketed|J.B. Sruthi Sagar|Flute|Printed "A Presentation by Shruthi Sagar and Team". Instrument not printed (flute, his instrument).
+2026-12-07|18:30|Ticketed|Sumitra Vasudev|Vocal|Printed "A Presentation by Sumitra Vasudev and Team". No category printed (vocal assumed).
+2026-12-08|18:30|Ticketed|Amritha Murali|Vocal|Printed "A Presentation by Amritha Murali and Team". No category printed (vocal assumed).
+2026-12-09|18:30|Ticketed|Amrutha Venkatesh|Vocal|Printed "A Presentation by Amrutha Venkatesh and Team". No category printed (vocal assumed).
+2026-12-10|18:30|Ticketed|Dr. K. Gayatri|Vocal|Printed "A Presentation by K Gayathri and Team". No category printed (vocal assumed).
+2026-12-11|18:30|Ticketed|Vignesh Ishwar|Vocal|Printed "A Presentation by Vignesh Ishwar and Team". No category printed (vocal assumed).
+2026-12-12|18:30|Ticketed|N. Vijay Siva|Vocal|Printed "A Presentation by Vijay Siva and Team". No category printed (vocal assumed).
+2026-12-13|18:30|Ticketed|K. Bharat Sundar|Vocal|Printed "A Presentation by Bharath Sundar and Team". No category printed (vocal assumed).
