@@ -1,12 +1,12 @@
 # https://www.indian-heritage.org/musicseason/sch.html
-# fetched 2026-12-02T14:35Z
+# fetched 2026-12-02T19:36Z
 Music Season
 Schedule
 Awards
 Sabhas
 Schedule for 2026 - 2027
 December (Madras) Chennai Music Season
-Chennai -- A | B | C | I | K | L | M | N | P | R | S | T | Other Cities | Awards
+Chennai -- A | B | C | G | I | K | L | M | N | P | R | S | T | Other Cities | Awards
 Aalap
 THE DIASPORA DANCE FESTIVAL 4th edition (29 Dec 2026)
 9:30 AM - Shreya Murthy (Singapore)
@@ -26,8 +26,10 @@ Anujan Broadcasts and Sri Dayaa Trust (15-31 Dec 2026)
 Schedule & Tickets (mdnd.in)
 Venue: Sri Ramanujar Millenium Hall, Mylapore, Chennai
 Arkay Convention Center (ACC)
-Madhuradhwani 16th Anniversary (21 Nov - 6 Dec 2026)
+ACC 16th Anniversary Concert (21 Nov - 6 Dec 2026)
+Madhuradhwani's Season Concert Series 2026 (7-24 & 31 Dec 2026)
 Schedule (Select List View for complete schedule) (madhuradhwani.in)
+Venue: Arkay Convention Center
 Beachville Coffee Roasters
 A Carnatic Shot Season 2 (21 - 26 Dec 2026)
 Schedule & Tickets (mdnd.in)
@@ -43,6 +45,10 @@ Schedule (bharatkalachar.com)
 Venue: YGP Auditorium, 17, Tirumalai Road, Chennai 600017
 Ticketed Programmes Advance Booking at bookmyshow.com
 Advance Booking for all Ticketed Shows at the Venue from 10AM, 7th December 2026 onwards. Contact No: 8248871089, 9941907993
+Brahma Gana Sabha
+December Art Festival 2026 (9 - 31 Dec 2026)
+Venue: Rasika Ranjani Sabha, Mylapore, Chennai
+Tickets (mdnd.in)
 Carnatica in association with Sri Parthasarathy Swami Sabha
 Bharat Sangeet Utsav 2026 (31 Oct - 7 Nov 2026)
 fb
@@ -64,14 +70,18 @@ Chinta (11 - 13 Dec 2026)
 a dance experiments festival conceived and curated by Shruthe Rammohan
 Schedule
 Venue: Artkin Centre, 279 TTK Rd, Alwarpet, Chennai 18
+Gayatri Fine Arts and Gayatri Fine Arts Global
+8th Annual Music Festival (24 - 31 Dec 2026)
+Schedule ; fb
+Venue: Sri Krishna Saras Hall, 6, 124-c, PS Siva Swamy Road, Kattukoil Garden, Mylapore, Chennai
 Indian Stage - an MDnD Initiative
 Anandha Margazhi (12 - 26 Dec 2026)
 Info ; Tickets (mdnd.in)
 Venue: MDnD Performance Centre, Luz Church Road, Mylapore
 Kalakshetra
 73rd Annual Art Festival (18 - 27 Dec 2026)
-Schedule (kalakshetra.in)
-Tickets (mdnd.in)
+Schedule (kalakshetra.in) ; Tickets (mdnd.in)
+Venue: Bharata Kalakshetra Auditorium, Kalakshetra Foundation, Chennai
 Kalavaahini Trust
 Dance for Dance 2026 (18, 19, 20 Dec 2026)
 Schedule ; Info ; Tickets (in.bookmyshow.com)
@@ -133,6 +143,7 @@ Venue: Srinivasa Sastri Hall, Luz Church Road, Mylapore, Chennai
 RASOHAM
 Kutty Kutchery Festival 2026 (12 - 21 Dec 2026)
 Schedule ; Info
+Venue: 28 Murray’s Gate Road, Alwarpet, Chennai
 SciArtsRUs
 7th edition of Margazhi Matram 2026 (23-29 Dec 2026)
 Theme: SYNESTHESIA
@@ -153,6 +164,7 @@ Schedule ; fb
 Sri Parthasarathy Swami Sabha
 126th Year Isai Vizha December Music Festival (17 Dec 2026 - 2 Jan 2027)
 Schedule ; Tickets (mdnd.in)
+Venue: Vidhya Bharathi Kalyana Mandapam, 55, Bheemasena Garden Road, Mylapore, Chennai
 Partha Parampara Music Series 2026 (2 - 9 Dec 2026)
 Schedule ; fb
 Venue: Bharatiya Vidya Bhavan, Mini Hall. East Mada St, Mylapore, Chennai 4
@@ -273,12 +285,12 @@ Schedule
 Related sites
 MDnD Entertainment Private Limited - Book your Season tickets
 mdnd.in/seasontickets
-chennaidecemberseason.com
+kalaverse.com
 karnatikbuzz.com
-kalaverse.com (Bengaluru events)
+chennaidecemberseason.com
 natyanetwork.com
 fb (brahmanandha.saraswathi)
-TOP -- Chennai -- A | B | C | I | K | L | M | N | P | R | S | T | Other Cities | Awards
+TOP -- Chennai -- A | B | C | G | I | K | L | M | N | P | R | S | T | Other Cities | Awards
 indian-heritage.org maintained by Sumathi, Saigan Connection
 Indian Heritage (indian-heritage.org) is a web site (only) to share information, not an organisation. I do not conduct or organise events
 Contact: sumathi.saigan@gmail.com
