@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi/sabhas
-# fetched 2026-12-01T19:31Z
+# fetched 2026-12-02T14:35Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -65,7 +65,7 @@ T. Nagar
 Teynampet
 Tharamani
 Thiruvanmiyur
-29 venues with schedules
+30 venues with schedules
 Search venues
 TM
 The Music Academy
@@ -92,7 +92,7 @@ Swaminathan
 Chennai · 38 programmes
 AB
 Anujan Broadcasts and Sri Dayaa Trust
-Mylapore · 32 programmes
+Mylapore · 33 programmes
 TI
 The Indian Fine Arts Society
 Alwarpet · 29 programmes
@@ -133,6 +133,9 @@ ECR · 6 programmes
 GO
 Gems of Margazhi - From the House of Meenu Subbiah
 Tharamani · 3 programmes
+KL
+Kutcheri Labs by Voxguru
+Chennai · 3 programmes
 TI
 Tamil Isai Sangam
 Chennai · 3 programmes

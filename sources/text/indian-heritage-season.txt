@@ -1,5 +1,5 @@
 # https://www.indian-heritage.org/musicseason/sch.html
-# fetched 2026-12-01T19:31Z
+# fetched 2026-12-02T14:35Z
 Music Season
 Schedule
 Awards
@@ -29,7 +29,7 @@ Arkay Convention Center (ACC)
 Madhuradhwani 16th Anniversary (21 Nov - 6 Dec 2026)
 Schedule (Select List View for complete schedule) (madhuradhwani.in)
 Beachville Coffee Roasters
-2nd edition of A Carnatic Shot (21 - 26 Dec 2026)
+A Carnatic Shot Season 2 (21 - 26 Dec 2026)
 Schedule & Tickets (mdnd.in)
 Venue: 99, St. Mary's Road, Alwarpet
 Bharatiya Vidya Bhavan
@@ -37,7 +37,6 @@ Bhavan's Margazhi Mahotsav 2026 (20 Nov - 12 Dec 2026)
 In Association with South Zone Cultural Centre
 Schedule (All are welcome) (bhavanschennai.org)
 Venue: Bhavan's Pottipati Gnanamba Obul Reddy Auditorium, East Mada Street, Mylapore, Chennai
-Info: bhavanschennai.org
 Bharat Kalachar
 38th Margazhi Mahotsav (13 Dec 2026 - 17 Jan 2027)
 Schedule (bharatkalachar.com)
@@ -48,8 +47,8 @@ Carnatica in association with Sri Parthasarathy Swami Sabha
 Bharat Sangeet Utsav 2026 (31 Oct - 7 Nov 2026)
 fb
 Venue: Narada Gana Sabha Main Hall, 314, T.T.K. Road, Alwarpet, Chennai 600018
-Global Heritage Music & Arts Fest 2026 - Music and Arts Fest (11 - 22 Dec 2026)
-Schedule (kalaverse.com) ; Tickets (mdnd.in)
+Global Heritage Music & Arts Fest 2026 (11 - 22 Dec 2026)
+Schedule ; Tickets (mdnd.in)
 Venue: Sri Sankara Vidhyashramam Mat. Hr.Sec.School Auditorium, 1, Kamaraj Nagar, 6th East Street, Thiruvanmiyur, Chennai 41
 Paddhathi music fest
 Schedule (kalaverse.com)
@@ -135,11 +134,11 @@ RASOHAM
 Kutty Kutchery Festival 2026 (12 - 21 Dec 2026)
 Schedule ; Info
 SciArtsRUs
-7th edition of Margazhi Matram 2026
+7th edition of Margazhi Matram 2026 (23-29 Dec 2026)
 Theme: SYNESTHESIA
-fb
-Soulfest 2026 (11-20 Dec 2026)
-Schedule (kalaverse.com)
+Schedule ; fb
+Soulfest 2026 (11-13 & 18-20 Dec 2026)
+Schedule
 Venue: M S Subbulakshmi Auditorium, Asian College of Journalism, 4th Cross Street, Taramani, Chennai 113
 Curated by Gowri Ramnarayan, unique musical experience that celebrates the beauty of uncoloured music, performed without electronic amplification.
 Sri Krishna Gana Sabha
@@ -154,12 +153,14 @@ Schedule ; fb
 Sri Parthasarathy Swami Sabha
 126th Year Isai Vizha December Music Festival (17 Dec 2026 - 2 Jan 2027)
 Schedule ; Tickets (mdnd.in)
+Partha Parampara Music Series 2026 (2 - 9 Dec 2026)
+Schedule ; fb
+Venue: Bharatiya Vidya Bhavan, Mini Hall. East Mada St, Mylapore, Chennai 4
 Sri Thyaga Brahma Gana Sabha
 47th Isai Iyal Nataka Vizha (10 Dec 2026 - 17 Jan 2027)
 37th Bharatham Festival (2 Jan - 3 Feb 2027)
 Venue: Sri.P.Obul Reddy Hall, Vani Mahal, 103, GN Raod, TNagar, Chennai
 Schedule ; Tickets (mdnd.in)
-vanimahal.com
 Sruthi Laya Kendra (Guru Karaikudi R Mani)
 39th Winter Music Festival (26-27 Dec 2026)
 Schedule ; fb
@@ -276,6 +277,7 @@ chennaidecemberseason.com
 karnatikbuzz.com
 kalaverse.com (Bengaluru events)
 natyanetwork.com
+fb (brahmanandha.saraswathi)
 TOP -- Chennai -- A | B | C | I | K | L | M | N | P | R | S | T | Other Cities | Awards
 indian-heritage.org maintained by Sumathi, Saigan Connection
 Indian Heritage (indian-heritage.org) is a web site (only) to share information, not an organisation. I do not conduct or organise events
@@ -357,18 +359,6 @@ BHAVAN'S MARGAZHI MAHOTSAV 2026 - FIRST EDITION
 Venue : BHAVAN’S POTTIPATI GNANAMBA OBUL REDDY AUDITORIUM
 18,20,22, East Mada Street, Mylapore, Chennai-600 004
 IN ASSOCIATION WITH SOUTH ZONE CULTURAL CENTRE
-===== PDF: https://www.bhavanschennai.org/assets/images/event/02122025_1.pdf =====
-Artist Name
-BHAVAN'S MARGAZHI MAHOTSAV 2025 - 20.11.2025 to 12.12.2025
-Venue : BHAVAN’S POTTIPATI GNANAMBA OBUL REDDY AUDITORIUM
-18,20,22, East Mada Street, Mylapore, Chennai-600 004
-In Association with SOUTH ZONE CULTURAL CENTRE
-Venue : BHAVAN’S POTTIPATI GNANAMBA OBUL REDDY AUDITORIUM
-18,20,22, East Mada Street, Mylapore, Chennai-600 004
-In Association with SOUTH ZONE CULTURAL CENTRE
-BHAVAN'S MARGAZHI MAHOTSAV 2025 - 20.11.2025 to 12.12.2025
-Artist Name
-ALL ARE WELCOME
 ===== PDF: https://krishnaganasabha.com/assets/images/nkc/margazhimela2026/MM_schedule(2026).pdf =====
 70th Margazhi Mela
 DR. NALLI GANA VIHAR CONCERTS
@@ -668,3 +658,4 @@ Trivandrum Rajagopal (Kanjira)
 Revival ‘Jaya Jaya Devi’- choreographed by
 Guru Rhadha (Bharatanatyam) (TICKETED CONCERT)
 ===== PDF: https://www.indian-heritage.org/musicseason/2627/tbgs1.pdf ===== [skipped: status 200, 9140813 bytes]
+===== PDF: https://www.indian-heritage.org/musicseason/2627/iccr.pdf =====

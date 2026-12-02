@@ -1,5 +1,5 @@
 # https://www.bandsintown.com/c/chennai-india
-# fetched 2026-12-01T19:31Z
+# fetched 2026-12-02T14:35Z
 Get app
 Venues
 Cities
@@ -38,6 +38,9 @@ GKS Convention Centre
 Sid Sriram
 Sun, Dec 20 • 4 PM
 Bharat Kalachar
+Sanjay Subrahmanyan
+Thu, Dec 24 • 6:30 PM
+Muthamizh Peravai ,T.N Rajarathinam Kalai Arangam
 Sivasri Skandaprasad
 Fri, Dec 25 • 4:30 PM
 Bharat Kalachar
@@ -50,9 +53,6 @@ Bharat Kalachar
 Lydian Nadhaswaram
 Sat, Dec 26 • 6 PM
 Sir Mutha Venkatasubba Rao Concert Hall
-Sanjay Subrahmanyan
-Mon, Dec 28 • 6:30 PM
-M. S. Subbulakshmi Auditorium
 Ganesh Kumaresh
 Fri, Jan 1, 2027 • 10:30 AM
 Bharat Kalachar
@@ -69,6 +69,12 @@ Recently announced
 Kanav
 Sun, Dec 20 • 5 PM
 Aura Studios
+Manoj Prabakar
+Sat, Dec 5 • 8 PM
+Trinity Studio
+Ghibran
+Sat, Jan 9, 2027 • 6 PM
+YMCA Royapettah
 Amit Tandon
 Sun, Dec 20 • 6 PM
 Sir Mutha Venkatasubba Rao Concert Hall
@@ -125,6 +131,10 @@ GKS Convention Centre
 Raja Annamalai Mandram
 1 events coming up
 0 followers
+Featured festivals
+SOI Spring 2027
+February 6 – 21, 2027
+National Centre for Performing Arts (NCPA), Mumbai - Mumbai, India
 Chennai, India festivals near you
 Saarang 2027
 January 7 – 10, 2027
@@ -178,14 +188,14 @@ Aura Studios
 Samay Raina
 Sat, Dec 5 • 4:00 PM
 Samay Raina | Chennai
+Manoj Prabakar
+Sat, Dec 5 • 8:00 PM
+Extra Ordinary - Standup Comedy ft. Manoj Prabakar
 Samay Raina
 Sat, Dec 5 • 8:00 PM
 Samay Raina | Chennai
 Samay Raina
 Sun, Dec 6 • 4:00 PM
-Samay Raina | Chennai
-Samay Raina
-Sun, Dec 6 • 8:00 PM
 Samay Raina | Chennai
 View all
 Frequently asked questions about Chennai

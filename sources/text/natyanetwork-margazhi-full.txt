@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi
-# fetched 2026-12-01T19:31Z
+# fetched 2026-12-02T14:35Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -47,13 +47,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 841 concerts from 29 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 845 concerts from 30 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 166
 Music
-615
+619
 Everything
-841
+845
 Sabhas
 Artists
 Add your programme
@@ -136,6 +136,7 @@ Roshini Fine Arts
 Beachville Coffee Roasters
 Chennaiyil Sangeeth Utsav
 Gems of Margazhi - From the House of Meenu Subbiah
+Kutcheri Labs by Voxguru
 Tamil Isai Sangam
 Minnaminni (Mélange Fest)
 Paadarivom Padipparivom
@@ -145,14 +146,15 @@ Anusham Arts Academy
 Neighbourhood
 All areas
 Alwarpet (69)
-Chennai (190)
+Bengaluru (1)
+Chennai (192)
 Chennai - 600004 (2)
 ECR (6)
 Egmore (10)
 Luz (1)
 Main Hall (1)
 Mandaveli-R.A. Puram (2)
-Mylapore (256)
+Mylapore (257)
 T-Nagar (1)
 T. Nagar (227)
 Teynampet (40)
@@ -529,6 +531,7 @@ Prabhavathi Suresh
 Pragnya Thamire
 Prarthana Sai Narasimhan
 Prasanna Venkataraman
+Prathibha Sarathy and Vandana Krishnamoorthy
 Pravarthika Balaji
 Praveen Kumar
 Praveen Kumar & Ensemble presents “Tyagaraja Hruth Sadana”
@@ -575,6 +578,7 @@ Ranjani and Gayatri - Vocal
 Ranjani Gayatri
 Ranjani Radha V for Anandha Margazhi
 Rasika Sivakumar (USA)
+Rathna Prabha
 Ratikant Mohapatra
 Ravi Kiran G
 Renjith Babu & Vijna Vasudevan
@@ -799,27 +803,20 @@ All types
 Music
 Dance
 Search
-Next up
+Happening now
 Free entry only
-4:30 pm
-in 15 h 12 min
-R. Ashwath Narayanan
-Kartik Fine Arts · Chennai
-5:00 pm
-in 15 h 42 min
-YAATHIRAI - Drama
-Mylapore Fine Arts Club (Regd) · Chennai
-5:00 pm
-in 15 h 42 min
-4 :00 PM
-Mylapore Fine Arts Club (Regd) · Chennai
-5:00 pm
-in 15 h 42 min
-Presents JAGATHGURU - Drama
-Mylapore Fine Arts Club (Regd) · Chennai
 6:45 pm
-in 17 h 27 min
+On now
 N Vijay Siva
+Kartik Fine Arts · Chennai
+STARTING NEXT
+4:30 pm
+in 20 h 8 min
+Gayathri Venkataraghavan
+Kartik Fine Arts · Chennai
+6:45 pm
+in 22 h 23 min
+Sridevi Nrithyalaya presents Kanda Guru Kavasam
 Kartik Fine Arts · Chennai
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.

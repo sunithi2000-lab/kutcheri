@@ -1,11 +1,7 @@
 # https://www.shashank.org/tours
-# fetched 2026-12-01T19:31Z
+# fetched 2026-12-02T14:35Z
 Skip to Main Content
 Upcoming Concerts
-Chennai, India
-Tue, 01 Dec
-More info
-Details
 Chennai, India
 Thu, 03 Dec
 More info
@@ -47,6 +43,10 @@ Sun, 03 Jan
 More info
 Details
 Past Concerts
+Chennai, India
+Tue, 01 Dec
+More info
+Details
 Kakinada, Andhra Pradesh
 Mon, 30 Nov
 More info
@@ -113,10 +113,6 @@ More info
 Details
 Austin, TX
 Sat, 30 May
-More info
-Details
-Richmond, VA
-Fri, 29 May
 More info
 Details
 Richmond, VA
