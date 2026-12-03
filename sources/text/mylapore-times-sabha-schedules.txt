@@ -1,5 +1,5 @@
 # https://season.mylaporetimes.com/sabha-schedule/
-# fetched 2026-12-02T19:36Z
+# fetched 2026-12-03T19:01Z
 MARGAZHI 2026 IN MYLAPORE
 Sabha Schedule
 Sl.No Sabha
@@ -16,7 +16,7 @@ Sl.No Sabha
 11. Natya Kala Conference
 12. Carnatica and Sri Parthasarathy Swami Sabha / Paddhathi Music Fest
 13. Sri Krishna Gana Sabha
-14. Sri Parthasarathi Swami Sabha / Lec-dems and concerts
+14. Sri Parthasarathi Swami Sabha / Music concerts and Lec-dems
 15. Sri Thyaga Brahma Gana Sabha
 16. Sunaadalahari
 17. The Mylapore Fine Arts Club

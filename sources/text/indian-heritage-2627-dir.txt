@@ -1,5 +1,274 @@
 # https://www.indian-heritage.org/musicseason/2627/
-# fetched 2026-12-02T19:36Z
-Chennai (Madras) December Music Season - Margazhi Arts Festivals
-Information shared by indian-heritage.org / Saigan Connection
-Music Season Schedule for 2026 - 2027
+# fetched 2026-12-03T19:01Z
+Index of /musicseason/2627
+Name Last modified Size Description
+Parent Directory -
+36th_sangeetholsavam..> 2026-11-14 11:10 272K
+beachvillecr.html 2026-12-02 08:37 2.8K
+beachvillecr.jpg 2026-12-02 08:37 92K
+bg.gif 2026-12-03 10:39 847
+bkawards.jpg 2026-10-15 04:26 275K
+carnatica-iplt20.html 2026-12-03 11:58 2.5K
+carnatica-iplt20.jpg 2026-12-03 09:41 138K
+charsur1.html 2026-10-15 02:46 3.2K
+charsur1.jpg 2026-10-15 02:46 417K
+charsur2.jpg 2026-10-15 02:46 566K
+chinta.html 2026-11-29 09:19 2.7K
+chinta.jpg 2026-11-29 09:18 244K
+dancefordance.html 2026-11-22 11:38 3.3K
+gayatrifinearts.html 2026-12-02 09:56 4.2K
+gfa1.jpg 2026-12-02 09:57 248K
+gfa2.jpg 2026-12-02 09:57 444K
+gfa3.jpg 2026-12-02 09:57 440K
+gfa4.jpg 2026-12-02 09:56 442K
+gfa5.jpg 2026-12-02 09:56 431K
+gfa6.jpg 2026-12-02 09:56 450K
+gfa7.jpg 2026-12-02 09:56 421K
+gfa8.jpg 2026-12-02 09:56 457K
+gfa9.jpg 2026-12-02 09:57 432K
+gh1.jpeg 2026-12-02 08:12 332K
+gh2.jpeg 2026-12-02 08:12 398K
+gh3.jpeg 2026-12-02 08:12 350K
+globalheritage.html 2026-12-02 08:13 3.1K
+iccr.pdf 2026-11-29 09:08 691K
+ifas.html 2026-12-03 09:33 2.9K
+ifas.jpg 2026-12-03 09:33 581K
+kalasagaram.html 2026-12-01 13:05 2.9K
+kalasagaram1.jpg 2026-12-01 13:05 166K
+kalasagaram2.jpg 2026-12-01 13:05 206K
+kauvery.html 2026-12-02 08:51 3.0K
+kauvery1.jpg 2026-12-01 13:40 119K
+kauvery2.jpg 2026-12-01 13:40 117K
+kauvery3.jpg 2026-12-01 13:40 101K
+kfa_awards.jpg 2026-11-29 09:51 303K
+kfa_awards2.jpg 2026-11-29 09:51 286K
+kfa_awards3.jpg 2026-11-29 09:51 218K
+kgs-pdf.html 2026-12-02 11:03 2.6K
+kgs-pdf.jpg 2026-11-16 06:22 801K
+kuttykutchery.html 2026-11-22 11:30 3.8K
+mfac.html 2026-12-03 09:24 2.7K
+mfac.jpg 2026-12-03 09:24 649K
+mudhra.html 2026-12-02 09:01 2.8K
+mudhra.jpg 2026-12-02 09:01 279K
+nadainbam.html 2026-12-02 09:10 3.6K
+nadainbam1.jpeg 2026-11-30 13:03 130K
+nadainbam2.jpeg 2026-11-30 13:03 158K
+nadainbam3.jpeg 2026-11-30 13:03 144K
+nadainbam4.jpeg 2026-11-30 13:03 149K
+nadainbam5.jpeg 2026-11-30 13:03 154K
+nadainbam6.jpeg 2026-11-30 13:03 149K
+nadainbam7.jpeg 2026-11-30 13:03 143K
+nadainbam8.jpeg 2026-11-30 13:03 58K
+nadam.html 2026-11-30 15:37 3.1K
+nadam1.jpg 2026-11-30 15:37 13K
+nadam2.jpg 2026-11-30 15:37 118K
+nadam3.jpg 2026-11-30 15:37 111K
+nadam4.jpg 2026-11-30 15:37 132K
+nadam5.jpg 2026-11-30 15:37 115K
+natyadarshan.jpeg 2026-11-30 13:03 219K
+ngs-pre.html 2026-12-03 12:19 2.6K
+ngs-pre.jpg 2026-12-03 12:19 611K
+nkc.jpg 2026-10-15 02:46 36K
+paddhathi.html 2026-12-03 09:17 2.6K
+paddhathi.jpg 2026-12-03 09:17 364K
+psiog1a.jpg 2026-11-22 12:02 138K
+psiog1b.jpg 2026-11-22 12:02 163K
+psiog1c.jpg 2026-11-22 12:02 149K
+psiog1d.jpg 2026-11-22 12:02 163K
+psiog1e.jpg 2026-11-22 12:02 144K
+psiog1f.jpg 2026-11-22 12:02 163K
+psiog1g.jpg 2026-11-22 12:02 156K
+psiog1h.jpg 2026-11-22 12:02 157K
+psiog1i.jpg 2026-11-22 12:02 165K
+psiog1j.jpg 2026-11-22 12:02 170K
+pss-pp.html 2026-12-02 08:21 3.0K
+pss-pp1.jpg 2026-12-02 08:21 333K
+pss-pp2.jpg 2026-12-02 08:21 354K
+pss.html 2026-12-02 11:06 3.4K
+pss1.jpg 2026-11-22 18:01 222K
+pss2.jpg 2026-11-22 18:01 267K
+pss3.jpg 2026-11-22 18:01 265K
+pss4.jpg 2026-11-22 18:01 249K
+rrsawards.jpg 2026-10-26 18:46 256K
+sciartsrus.html 2026-12-02 09:24 3.4K
+sciartsrus1.jpg 2026-12-02 09:24 171K
+sciartsrus2.jpeg 2026-12-02 09:24 268K
+sciartsrus3.jpeg 2026-12-02 09:24 216K
+sciartsrus4.jpeg 2026-12-02 09:24 201K
+sciartsrus5.jpeg 2026-12-02 09:24 207K
+slk1.jpg 2026-11-30 10:04 160K
+slk2.jpg 2026-11-30 10:07 162K
+slk3.jpg 2026-11-30 10:04 220K
+srothovaham.html 2026-11-22 12:02 3.6K
+sruthilayakendra.html 2026-11-30 10:04 3.1K
+sunaadalahari.html 2026-12-03 12:04 3.4K
+sunaadalahari1.jpg 2026-12-01 12:53 353K
+sunaadalahari2.jpg 2026-12-01 12:53 409K
+sunaadalahari3.jpg 2026-12-01 12:53 438K
+sunaadalahari4.jpg 2026-12-01 12:53 504K
+tapas.html 2026-12-03 09:49 2.6K
+tapas.jpg 2026-12-03 09:49 132K
+tbgs1.pdf 2026-11-29 11:11 8.7M
+thaalam.jpg 2026-10-15 04:26 123K
+===== PDF: https://www.indian-heritage.org/musicseason/2627/36th_sangeetholsavam.pdf =====
+1
+36th Sri Sathya Sai Sangeetholsavam
+Venue: Samithy Mandiram, Thekkenada, Vaikom
+……
+18.11.2026 WEDNESDAY
+5.30 pm Samarambhasabha
+Vedaghosham - Sathya Sai Balavikas Students
+Kumari Sai Varada Vineeth, Kumari Nandika Manoj
+Inaugural ceremony, Deepa Prajwalanam
+Smt. Prof. Annapurni Subramaniam, Director of the Indian
+Institute of Astrophysics, Bengaluru,
+along with Sri Dr M. N. Moorthy.
+Sopanasangeetham: Sri Kavalam Vinod
+Sanghu and Edakka: Sri Kalamandalam Navaneeth.
+6.15 pm - Inaugural Violin Concert
+Violin: Smt. Prof Annapurni Subramaniam
+Mridangam: Sri Harish P R Mariyappally
+2
+Ghatom: Sri Anchal Krishna Iyer
+Tabla: Kumari Dr Retnasree Iyer
+19.11.2026 THURSDAY
+3.30 pm to 4.45 pm “Namasamkeerthanam”
+by Samkeerthana Bhajana Samithy, Vaikom
+5 pm to 6:30 pm Music Concert
+Vocal: Smt. Dr Latha Biju
+Violin Smt. Sulekha Varma
+Mridangam Smt. Sandhya S Prabhu
+6.30 pm Music Concert
+Vocal: Smt. Subhalakshmi Krishnamoorthy, Bangalore
+Violin Smt. Parvathy Venkatachalam
+Mridangam: Sri Suresh K Pai
+Ghatom: Sri V Sivasankar
+20.11.2026 FRIDAY
+3.30 to 4.30 pm - Namasamkeerthanam
+by Vanamali Bhajans, Vaikom
+5 pm to 6:30 pm Music Concert
+3
+Vocal: Kum Meenakshi Varma
+Violin: Sri Jayanth Rama Varma
+Mridangam: Sri Balaji Subramanian, Ettumanoor
+6.30 pm Music Concert
+Vocal: Sri S. Mahadevan, Thiruvananthapuram
+Violin: Sri Kailasapathy G
+Mridangam: Sri Kottayam G Santhosh Kumar
+Ghatom: Sri Kottayam Unnikrishnan
+21.11.2026 SATURDAY
+3 pm to 4 pm Music Concert
+Vocal: Kumari Kavya Varma & Kumari Varsha Varma
+Violin: Sri Dr M. N. Moorthy
+Mridangam: Sri Vaikom Shine Kumar
+4 to 5 pm Music Concert
+Vocal: Kumari Parvana
+Violin Smt. Saraswathi Moorthy
+Mridangam: Sri Thuravoor Susheel Kumar
+Ghatom: Sri Kootuvelil Anil Kumar
+5 pm to 6:30 pm Music Concert
+Vocal: Smt. Santhi Eswar
+4
+Violin: Smt. Saraswathi Moorthy
+Mridangam: Sri Tripunithura Raj Narayanan
+6:30 pm Music Concert
+Vocal: Sri Muthukrishna M
+Violin: Kum Krishnaa Ajith
+Mridangam: Sri Prof S Dinesh
+Khanjira: Sri Panamattam Arun
+22.11.2026 SUNDAY
+2.00 pm to 3.00 pm Namasamkeerthanam
+SIVAKRIPA BHAJANS led by Smt. Remadevi, Vechoor.
+-
+3.30 pm to 5 pm Music Concert
+Vocal: Kumari Abbhiramie Ajayan & Kumari Parvati Ajayan
+Violin: Sri. Thirunalloor Ajith Kumar
+Mridangam: Sri Navaneeth Krishna
+5 pm to 6:30 pm Music Concert
+Vocal: Smt. Dr. Priya Krishnamoorthy
+Violin: Sri Cherthala Sunil
+Mridangam: Sri Vaikom Gopakumar
+5
+Ghatom Sri Vaikom Vinod
+6.30 pm. Music Concert
+Vocal: Dr Vaikom Vijayalakshmi
+Violin: Sri Satheesh Varma
+Mridangam Tripunithura Neelakandan
+Ghatom: Sri V Sivasankar
+23.11.2026 MONDAY
+Sri Sathya Sai Jayanthi Day
+5.00 am Omkaram,
+Suprabhatham,
+Nagarasamkeerthanam,
+Vedajapam
+7 am to 8 am Mangala Dhwani
+VEENA by Smt. Devi Vasudevan & Smt. Sreelakshmi
+Mridangam: Sri Kangazha Vasudevan Namboodiri
+8.00 am Music Concert
+6
+Vocal Smt. Dr. N J Nandini
+Violin: Sri Adarsh Ajayakumar
+Mridangam: Sri Kripal Sairam
+9.30 am Music Concert
+Vocal: Sri Prof. Kumara Kerala Varma
+Violin: Sri Dr M. N. Moorthy
+Mridangam Sri Sanjay Sankar
+Khanjira: Sri Tripunithura N Gopalakrishnan
+10.30. am
+SRI THYAGARAJA PANCHARATNA KEERTHANALAPANAM
+Led by S/Sri Prof. Kumara Kerala Varma, Prof.Thamarakkad
+Govindan Namboodiri, Vechoor Sankar, Thamarakkad Krishnan
+Namboodiri, Thiruvalla Rajeevan, K V Surendra Babu, Sumesh
+Thamarassery, Muthu Krishna M, Girish Varma, Reji T V Puram,
+Sabu Kokkat
+S/Smt /Kumari Vaikom Rajammal, Mathangi Sathyamurthy, Dr
+Malini Hariharan, Dr G Bhuvaneswari, Smt Perumbavoor
+Rajalakshmi, Dr Priyadarshini Sunil, Dr Priya Krishnamoorthy,
+Dr N J Nandini, Valsala Haridas, Jyothilakshmi, Radhika, Suma
+Rajeev, Divya Shyam, Saritha, Ambily Rajesh
+Veena: S/Smt Padma S Thampuran. Devi Vasudevan,
+Sreelakshmi
+7
+Venu: Vivek R Shenoy
+Violin: S/Sri Dr M N Moorthy, Cherthala Sunil, Dileep R
+Prabhu, Vaikom Manoj, Smt. Saraswathy Moorthy, Smt. Veena
+Santhosh ,
+Mridangam: S/Sri Kangazha Vasudevan Namboodiri, Suresh K
+Pai, Thuravoor Susheel Kumar, Sanjay Sankar
+Ghatom: Sri V Sivasankar
+Tabla - Kumari Dr Retnasree Iyer
+Khanjira: Sri Tripunithura N Gopalakrishnan
+Edakka & Sanghu: Sri Dr Balussery Krishnadas
+Mugharsangh: Sri Mukundan Thamarassery
+12.30 pm. Music Concert
+Vocal: Master Sai Krishnan
+Violin: Sri Cherthala Sunil
+Mridangam: Sri Sanjay Sankar
+5.30 pm. JHOOLA
+The Divine Swing
+A special Musical Offering
+“Melodies of Divine Love”
+8
+Led by
+Sri Vechoor Sankar
+Accompanied by
+Harmonium: Sri Omankuttan, Arookkutty
+Violin: S/Sri Cherthala Sunil, Sri Vaikom Manoj
+Edakka & Sanghu: Sri Dr Balussery Krishnadas
+Tabla - Sri Ramesh Kalappurakkal, Kumari Dr Retnasree Iyer
+Mridangam S/Sri Suresh K Pai, Sanjay Sankar
+Dolakin; S/ Sri Vaikom Balaji, Jayachandran
+Mangala Arathy
+Samastha Loka Sukhino Bhavantu
+Om Santhi, Santhi, Santhi.
+🙏
+“Come, let us immerse ourselves in the Bliss of Divine Music”
+An offering of love and devotion at the Lotus Feet of the Divine.
+We warmly invite you to join us for this sacred celebration, where
+melodies become prayers, and music unites hearts in Divine
+Love.
+9
+Printed and published by Sri J Rajakrishnan, Convener, Sri Sathya
+Sai Seva Samithy, Vaikom.
+===== PDF: https://www.indian-heritage.org/musicseason/2627/iccr.pdf =====
+===== PDF: https://www.indian-heritage.org/musicseason/2627/tbgs1.pdf ===== [skipped: status 200, 9140813 bytes]
