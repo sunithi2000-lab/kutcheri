@@ -7,6 +7,7 @@
 # Already listed (raw_artist_sites_2026.txt, with accompanists or halls from the artists' pages; time set to MDnD's 6.15 pm): 11 Dec K.S. Vishnudev, 13 Dec Sanjay Subrahmanyan,
 #   26 Dec Ramana Balachandhran, 30 Dec Ranjani & Gayatri, 31 Dec Sandeep Narayan. No January entries yet (Sanjay Subrahmanyan 1 Jan 9.30 am comes from his site).
 # Names normalised to the dataset's spellings (printed form in the note); weekdays checked (10 Dec 2026 = Thu, 31 Dec 2026 = Thu).
+# 2026-12-03: MDnD (watcher snapshot 2 Dec 2026) now has Carnatica Brothers on 18 Dec and Sid Sriram on 19 Dec (swapped); rows changed.
 # date|start|entry|artist|form|note
 2026-12-10|18:15|Ticketed|Abhishek Raghuram|Vocal|Printed "Abishek Raghuraman - Vocal".
 2026-12-12|18:15|Ticketed|S. Saketharaman|Vocal|
@@ -14,8 +15,8 @@
 2026-12-15|18:15|Ticketed|Soorya Gayathri|Vocal|Printed "Soorya Gayatri".
 2026-12-16|18:15|Ticketed|Malladi Brothers|Vocal Duet|
 2026-12-17|18:15|Ticketed|Lalgudi G.J.R. Krishnan & Lalgudi Vijayalakshmi|Violin Duet|
-2026-12-18|18:15|Ticketed|Sid Sriram|Vocal|
-2026-12-19|18:15|Ticketed|Carnatica Brothers - K.N. Shashikiran & P. Ganesh|Vocal Duet|Printed "Carnatica Brothers".
+2026-12-18|18:15|Ticketed|Carnatica Brothers - K.N. Shashikiran & P. Ganesh|Vocal Duet|Printed "Carnatica Brothers". Date changed 3 Dec 2026: MDnD now lists Carnatica Brothers on 18 Dec and Sid Sriram on 19 Dec (swapped since the 28 Nov snapshot).
+2026-12-19|18:15|Ticketed|Sid Sriram|Vocal|Date changed 3 Dec 2026: MDnD now lists Sid Sriram on Sat 19 Dec (was 18 Dec).
 2026-12-20|18:15|Ticketed|Nisha Rajagopalan|Vocal|Printed "Nisha Rajagopal".
 2026-12-21|18:15|Ticketed|Ganesh & Kumaresh|Violin Duet|
 2026-12-22|18:15|Ticketed|Ramakrishnan Murthy|Vocal|

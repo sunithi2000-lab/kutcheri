@@ -5,6 +5,9 @@
 # 2026-12-01: moved here from raw_artist_sites_2026.txt – K.S. Vishnudev & Malladi Suribabu 10 Dec (artist's poster), Jayalakshmi Sekhar 13 Dec 11.30 am (Yathra e-magazine,
 #   organiser was not stated), Charumathi Raghuraman 20 Dec 6.30 pm (artist's poster, organiser was not stated; "Free Admission" on her site).
 # Not included: 18 Dec 6.30 pm "Jugalbandhi" (artists not printed); 31 Dec 6.30 pm "by Madhusudhanan Kalaiselvan" (form not printed).
+# 2026-12-03: Madhuradhwani's season PDF on season.mylaporetimes.com (Madhuradhwani.pdf, read 3 Dec 2026; a draft – it asks for name corrections) adds 31 Dec 10 am Aditi Natarajan.
+#   It names the 18 Dec "Jugalbandhi": Dr. Suma Sudhindra (veena) with Ustad Shafiq Khan (sitar) and tabla – a Carnatic–Hindustani jugalbandi, not included.
+#   The PDF prints 12 Dec times as 4.30 pm and 6.25 pm and has no 13 Dec 3 pm Rakshita Ramesh; the concerts page is kept as the source for those. Still nothing for 25–30 Dec or January.
 # date|start|entry|artist|form|note
 2026-12-07|16:15|Not stated|Vivek Sadasivam|Vocal|Printed "Vivek Sadhasivam".
 2026-12-07|18:30|Not stated|Delhi P. Sunder Rajan|Vocal|
@@ -89,6 +92,7 @@
 2026-12-24|15:00|Not stated|Srividya Vadlamani|Vocal|
 2026-12-24|16:30|Not stated|Kiranavali Vidyasankar|Vocal|Printed "Kiranavali".
 2026-12-24|18:30|Not stated|D. Ragavachari|Vocal|Printed "D Raghavachari".
+2026-12-31|10:00|Not stated|Aditi Natarajan|Vocal|From Madhuradhwani's season PDF on season.mylaporetimes.com (https://season.mylaporetimes.com/schedules-2026/Madhuradhwani.pdf, read 3 Dec 2026): "Thursday, 31st Dec 2026, 10.00am, Aditi Natarajan Vocal", with Rathika (violin) and Abhinav Arvind (mridangam). Not yet on the concerts page.
 2026-12-31|13:30|Not stated|Pavan Kikkeri|Vocal|Printed "Pavan Keikkeri".
 2026-12-31|15:00|Not stated|Madhu Iyer|Vocal|
 2026-12-31|16:30|Not stated|Ananya Ashok|Vocal|

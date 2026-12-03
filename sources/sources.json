@@ -508,7 +508,17 @@
    {"slug": "vanimahal-programme-booklet-2026", "kind": "sabha", "url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf", "follow_pdfs": true},
    {"slug": "mdnd-sri-thyaga-brahma-gana-sabha-2026", "kind": "ticketing", "url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2302", "follow_pdfs": false},
    {"slug": "mylapore-times-sunaadalahari-2026", "kind": "sabha", "url": "https://season.mylaporetimes.com/schedules-2026/Sunaadalahari.pdf", "follow_pdfs": true},
-   {"slug": "sunaadalahari-linktree", "kind": "sabha", "url": "https://linktr.ee/sunaadalahari", "follow_pdfs": false}
+   {"slug": "sunaadalahari-linktree", "kind": "sabha", "url": "https://linktr.ee/sunaadalahari", "follow_pdfs": false},
+   {"slug": "mylapore-times-madhuradhwani-2026", "kind": "sabha", "url": "https://season.mylaporetimes.com/schedules-2026/Madhuradhwani.pdf", "follow_pdfs": false},
+   {"slug": "mylapore-times-season-buzz", "kind": "news", "url": "https://season.mylaporetimes.com/the-buzz/", "follow_pdfs": false},
+   {"slug": "indian-heritage-gayatrifinearts-2026", "kind": "aggregator", "url": "https://www.indian-heritage.org/musicseason/2627/gayatrifinearts.html", "follow_pdfs": true},
+   {"slug": "indian-heritage-kauvery-2026", "kind": "aggregator", "url": "https://www.indian-heritage.org/musicseason/2627/kauvery.html", "follow_pdfs": true},
+   {"slug": "indian-heritage-sciartsrus-2026", "kind": "aggregator", "url": "https://www.indian-heritage.org/musicseason/2627/sciartsrus.html", "follow_pdfs": true},
+   {"slug": "indian-heritage-sunaadalahari-2026", "kind": "aggregator", "url": "https://www.indian-heritage.org/musicseason/2627/sunaadalahari.html", "follow_pdfs": true},
+   {"slug": "indian-heritage-tbgs-2026-pdf", "kind": "sabha", "url": "https://www.indian-heritage.org/musicseason/2627/tbgs1.pdf", "follow_pdfs": false},
+   {"slug": "chennaievent-venues", "kind": "aggregator", "url": "https://www.chennaievent.com/venues.php?v=1796324681", "follow_pdfs": false},
+   {"slug": "ppmusic-margazhi-2026", "kind": "sabha", "url": "https://www.ppmusic.in/margazhi", "follow_pdfs": false},
+   {"slug": "mylapore-times-palam-silks-2026", "kind": "news", "url": "https://season.mylaporetimes.com/concerts-at-sarees-store/", "follow_pdfs": false}
  ],
  "_blocked_note": "BookMyShow, District, Bandsintown and chennaidecemberseason.com refuse automated visits (403/429); the research job checks them by web search instead."
 }

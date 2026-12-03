@@ -2,12 +2,13 @@
 # Carnatic music programmes only; dance, drama, harikatha, fusion, film/light music, award functions excluded.
 # Page lists main artist + art form only (no accompanists, no end times).
 # 2026-11-29: from MDnD's listing under "Bharat Kalachar" and chennaievent.com's listing of the 38th Margazhi Mahotsav (watcher snapshot 28 Nov 2026): 18 Dec 6.30 pm "Bolava Vitthala" removed – it is a harikatha by Dushyanth Sridhar with Swarathmika Srikanth; 29 Dec 10.30 am Sanjay Suresh (violin) and Sai Govind Vijayaraghavan (mandolin) merged into one string concert ("Carnatic Violin by Sanjay Suresh & Mandolin by Sai Govind Vijayaraghavan"); 3 Jan 4.30 pm Sikkil Gurucharan added (MDnD, ticketed). Tickets on BookMyShow from 10 am, 7 Dec (contact 82488 71089 / 99419 07993).
+# 2026-12-03: the sabha's page was rewritten (watcher run 2026-12-02 14:35Z; it now prints accompanists): 26 Dec 10.30 am Rajhesh Vaidya & Jayanth: the watcher's copy now bills it "Fusion Music with a Special Tribute to Thenisai Thendral Deva", but the live page read on 3 Dec still prints "Veenai & Flute Duet Ticketed (SPL)" – kept, check before going; 3 Jan 4.30 pm Sikkil Gurucharan removed – now "Tribute to Ilaiyaraaja 50" (film music); 10 Jan 10.30 am Bharath Narayanan is the vocalist in Charulatha Chandrasekar's veena entry (one concert, duplicate row removed); 25 Dec "B Kannan and Party" → Kannan Balakrishnan (printed "Madhuraveena"); 28 Dec "Vaishnavi Ramdos" → Dr Vaishnavi Ramadas; 29 Dec string concert now led by Vishaal R Sapuram (chitravina); spellings Siddharth Kaushik (30 Dec), Aditya Sridhar (1 Jan); 17 Jan Samanvitha Sashidharan "All Are Welcome" (free).
 # date|start|entry|main artist|art form
 2026-12-14|18:30|Ticketed|Trichur Brothers|Vocal
 2026-12-20|10:30|Free|Ritvik Vaddi Rao|Vocal
 2026-12-20|16:00|Ticketed (special)|Sid Sriram|Vocal
 2026-12-21|18:30|Ticketed|Sudha Ragunathan and Party|Vocal
-2026-12-25|10:30|Free|B Kannan and Party|Veena
+2026-12-25|10:30|Free|Kannan Balakrishnan|Veena
 2026-12-25|14:00|Free|Malladi Yasashvi Anand|Vocal
 2026-12-26|10:30|Ticketed (special)|Rajesh Vaidya & Jayanth|Veena & Flute Duet
 2026-12-26|16:30|Ticketed|Surya Gayatri and Party|Vocal
@@ -15,29 +16,27 @@
 2026-12-27|14:00|Free|Rishabh Kaushik|Vocal
 2026-12-27|16:30|Ticketed|Malladi Brothers - Sri Ramaprasad and Ravikumar|Vocal
 2026-12-28|14:00|Free|Priya Krishnamurthy|Vocal
-2026-12-28|16:30|Free|Vaishnavi Ramdos|Vocal
-2026-12-29|10:30|Free|(Madison) Sanjay Suresh & Sai Govind Vijayaraghavan|Violin & Mandolin
+2026-12-28|16:30|Free|Dr. Vaishnavi Ramadas|Vocal
+2026-12-29|10:30|Free|Vishaal R. Sapuram, (Madison) Sanjay Suresh & Sai Govind Vijayaraghavan|Chitravina
 2026-12-29|14:00|Free|Karthik Raju (USA)|Vocal
 2026-12-30|10:30|Free|Kalyanapuram S Arvind|Vocal
-2026-12-30|14:00|Free|Sidhdharth Kaushik|Vocal
+2026-12-30|14:00|Free|Siddharth Kaushik|Vocal
 2026-12-31|14:00|Free|Bharadwaj Subramaniam|Vocal
 2026-12-31|16:30|Ticketed|Kunnakudi M Balamuralikrishna|Vocal
 2027-01-01|10:30|Ticketed|Ganesh Kumaresh|Violin Duet
-2027-01-01|14:00|Free|Adiitya Sridhar|Vocal
+2027-01-01|14:00|Free|Aditya Sridhar|Vocal
 2027-01-01|17:30|Free|Giridharan|Vocal
 2027-01-02|14:00|Free|Rasika Sivakumar (USA)|Vocal
 2027-01-02|16:30|Free|R Suryaprakash|Vocal
 2027-01-03|10:30|Free|Shishir Kumar|Saxophone
 2027-01-03|14:00|Free|Vishruthii Girish|Vocal
-2027-01-03|16:30|Ticketed|Sikkil C. Gurucharan|Vocal
 2027-01-03|19:00|Ticketed|Ramana Balachandran|Veena
 2027-01-09|10:30|Free|Cotah Sisters|Vocal
 2027-01-09|14:00|Free|Jayashree Vaidyanathan|Vocal
-2027-01-10|10:30|Free|Charulatha Chandrasekar|Veena
-2027-01-10|10:30|Free|Bharath Narayanan|Vocal
+2027-01-10|10:30|Free|Charulatha Chandrasekar (with Bharath Narayanan, vocal)|Veena
 2027-01-10|14:00|Free|V Deepika & V Nandhika|Vocal Duet
 2027-01-10|16:30|Free|Carnatica Brothers|Vocal
 2027-01-16|10:30|Free|Atul Kumar|Flute
 2027-01-16|14:00|Free|Samhitha Shivram & Shreyas Shivram|Mandolin Duet
 2027-01-17|10:30|Free|Mohan Santhanam|Vocal
-2027-01-17|15:00|Not stated|Samanvitha Sashidharan|Vocal
+2027-01-17|15:00|Free|Samanvitha Sashidharan|Vocal

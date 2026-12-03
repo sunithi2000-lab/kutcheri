@@ -5,11 +5,13 @@
 #   the first name is taken as the main artist, the others go in the note; where no category is printed, vocal is assumed (noted per row).
 # Not included: 5 Dec 6.45 pm 'Vatsala Kalyanam' harikatha (Suchithra Balasubramanian; after the 6 pm inauguration);
 #   12 Dec 6.45 pm special presentation "Intelligence & Artificial Intelligence" (Umayalpuram K. Sivaraman, Sikkil C. Gurucharan; moderated – format unclear).
+# 2026-12-03: 7 Dec 5 pm veena recital by Harihara Subramaniyam added (listing, watcher snapshot 2 Dec 2026).
 # Weekdays checked (5 Dec 2026 = Sat, 13 Dec 2026 = Sun).
 # date|start|entry|artist|form|note
 2026-12-05|16:30|Not stated|Swarathmika Srikanth|Vocal|No category printed (vocal assumed). Listed with C.S. Chinmayi, A.P. Mahizhan (instruments not printed).
 2026-12-06|17:00|Not stated|Cotah Sisters|Vocal Duet|No category printed (vocal duet assumed). Listed with Thirucherai Karthik, Thyagasamudram Siddhanth Girish (instruments not printed).
 2026-12-06|18:45|Not stated|S. Srivathsan|Vocal|Printed "Vocal". Listed with Rajeev Mukundan, N. Manoj Siva, B.S. Purushotham (instruments not printed).
+2026-12-07|17:00|Not stated|Harihara Subramaniyam|Veena|Printed "Veena Recital", with Kailasapathy G. (instrument not printed) – found 3 Dec 2026 on chennaievent.com's listing (watcher snapshot 2 Dec 2026).
 2026-12-07|18:45|Not stated|Abhishek Ravishankar|Vocal|Printed "Vocal Event". Listed with B. Ananthakrishnan, S.J. Arjun Ganesh, S. Hari Kishore (instruments not printed).
 2026-12-08|17:00|Not stated|Vishwas Hari|Mandolin|Printed "Mandolin Event". Listed with S. Sunil Kumar (instrument not printed).
 2026-12-08|18:45|Not stated|Anahita & Apoorva|Vocal Duet|Printed "Vocal Event Duo" (Anahita & Apoorva Ravindran). Listed with Sruti Sarathy, S. Sunil Kumar (instruments not printed).
