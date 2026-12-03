@@ -1,5 +1,5 @@
 # https://www.bhavanschennai.org/events_news.php
-# fetched 2026-12-03T19:01Z
+# fetched 2026-12-03T19:31Z
 BHAVAN'S MARGAZHI MAHOTSAV 2026 – Invitation
 Page 1 of 2
 Page 2 of 2 – Inauguration Programme (20.11.2026)
@@ -182,29 +182,7 @@ BHAVAN'S MARGAZHI MAHOTSAV 2026 - FIRST EDITION
 Venue : BHAVAN’S POTTIPATI GNANAMBA OBUL REDDY AUDITORIUM
 18,20,22, East Mada Street, Mylapore, Chennai-600 004
 IN ASSOCIATION WITH SOUTH ZONE CULTURAL CENTRE
-===== PDF: https://www.bhavanschennai.org/assets/images/event/BVB_AMF_E-Invite_Final.pdf ===== [error: APIRequestContext.get: Timeout 45000ms exceeded.
-Call log:
-- → GET https://www.bhavanschennai.org/assets/images/event/BVB_AMF_E-Invite_Final.pdf
-- user-agent: Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Mobile Safari/537.36 KutcheriPlannerWatcher/1.0 (+https://kutcheri-dec.netlify.app)
-- accept: */*
-- accept-encoding: gzip,deflate,br
-- ← 200 OK
-- date: Thu, 03 Dec 2026 19:13:48 GMT
-- content-type: application/pdf
-- content-length: 14588307
-- connection: keep-alive
-- etag: "de9993-673caa17-1025e76;;;"
-- last-modified: Tue, 19 Nov 2024 15:09:11 GMT
-- accept-ranges: bytes
-- server: cloudflare
-- x-turbo-charged-by: LiteSpeed
-- cache-control: max-age=14400
-- cf-cache-status: MISS
-- report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Y1AyGR2uUGg%2FSyxq1V98gx%2BnlTd%2F4Jgqy4ycg8hdiCdIv74TsMP6SqmgTjkSi%2FaAJOyQusFLTnHLOl2Y256bRfEizO1W7SKzrOLeoV%2Fdcu51bNOr0FV7U6ILIiBsNEwSqq%2BiC6P4sQp4"}]}
-- nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-- cf-ray: a644e4031f27f502-GRU
-- alt-svc: h3=":443"; ma=86400
-]
+===== PDF: https://www.bhavanschennai.org/assets/images/event/BVB_AMF_E-Invite_Final.pdf ===== [skipped: status 200, 14588307 bytes]
 ===== PDF: https://www.bhavanschennai.org/assets/images/event/Bhavans_Annual_Margazhi_Music_Festival_2024_List.pdf ===== [error: APIRequestContext.get: Timeout 45000ms exceeded.
 Call log:
 - → GET https://www.bhavanschennai.org/assets/images/event/Bhavans_Annual_Margazhi_Music_Festival_2024_List.pdf
@@ -212,7 +190,7 @@ Call log:
 - accept: */*
 - accept-encoding: gzip,deflate,br
 - ← 200 OK
-- date: Thu, 03 Dec 2026 19:14:35 GMT
+- date: Thu, 03 Dec 2026 19:43:33 GMT
 - content-type: application/pdf
 - content-length: 4183852
 - connection: keep-alive
@@ -223,8 +201,8 @@ Call log:
 - x-turbo-charged-by: LiteSpeed
 - cache-control: max-age=14400
 - cf-cache-status: MISS
-- report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=BA22JbY4y%2F%2BfY5VfMO0Km5FvPizSQbXnB0EaHXitOvRY%2B%2FpRltNkJbRSxq%2BDjloLWFVwhKg%2BYBAFDd7aLGIDnRjEAgoMKjpmd64uHM4Ynx7CWlGM89KgRcYNGIVS4cZeQkwJ4I5d4sKt"}]}
+- report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=oT1H8eQa%2BWhln9qfLYzt0e9OVcJ4bqqRg0bfRdhJ%2FivvzzbkFg%2BbUnwQGVfVoHcTqnxP0AMAwwnMfunMTxKCdjKM%2Fo7iJAGDqnzulLUT%2BOY0Y4uuQpRAPIRpny%2B2eDYULuboGNIbFkxs"}]}
 - nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-- cf-ray: a644e51c4efa293e-ATL
+- cf-ray: a6450f94eef96b54-DFW
 - alt-svc: h3=":443"; ma=86400
 ]
