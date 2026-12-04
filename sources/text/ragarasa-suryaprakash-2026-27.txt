@@ -1,5 +1,5 @@
 # https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27
-# fetched 2026-12-03T19:31Z
+# fetched 2026-12-04T19:31Z
 RāgaRasa
 Back to Events
 View full poster
@@ -164,8 +164,8 @@ Palghat Ramprasad
 04 Dec – 10 Jan 2027
 Arkay Convention Centre (ACC), Chennai, Tamil Nadu
 View Details
-Carnatic Vocal
 Carnatic Instrumental
+Carnatic Vocal
 Raga SudhaRasa 2026 – Day 9: Kanchana Sisters & Award Ceremony
 K.U. Jayachandra Rao
 Sun, 06 Dec 2026 · 9:00 AM
@@ -178,9 +178,9 @@ Sun, 06 Dec 2026 · 6:30 PM
 The Music Academy, Chennai, Tamil Nadu
 View Details
 3 Days
-Classical Dance
 Carnatic Vocal
 Carnatic Instrumental
+Classical Dance
 Aradhana 2026 – Celebrating Art (Ambalam Foundation)
 C.N. Chandrasekhar
 09 Dec – 11 Dec 2026
@@ -193,8 +193,8 @@ Ananya Auditorium (Sabhāngana), Bengaluru, Karnataka
 View Details
 3 Days
 Carnatic Folk Music
-Carnatic Devotional Music
 Carnatic Instrumental
+Carnatic Devotional Music
 Classical Dance
 Carnatic Vocal
 70th Margazhi Mela 2026 – Dr. Nalli Gana Vihar Concerts
@@ -203,14 +203,14 @@ Tumkur B. Ravishankar
 Dr. Nalli Gana Vihar, Chennai, Tamil Nadu
 View Details
 10 Days
-Classical Dance
-Folk Dance
-Carnatic Instrumental
-Folk Percussion
-Carnatic Vocal
 Hindustani Classical Music
 Fusion
 Folk Music
+Classical Dance
+Carnatic Vocal
+Folk Percussion
+Carnatic Instrumental
+Folk Dance
 Kutty Kutchery Festival 2026 – Rasoham, Alwarpet
 G. Ramanathan
 12 Dec – 21 Dec 2026
@@ -223,9 +223,9 @@ Sun, 13 Dec 2026 · 2:30 PM
 M S Subbulakshmi Auditorium, Asian College of Journalism, Chennai, Tamil Nadu
 View Details
 10 Days
-Classical Dance
-Carnatic Vocal
 Carnatic Folk Music
+Carnatic Vocal
+Classical Dance
 Carnatic Instrumental
 Narada Gana Sabha – Isai Natya Nataka Vizha 2026
 Abhishek Raghuram
@@ -239,9 +239,9 @@ Sun, 13 Dec 2026 · 5:30 PM
 Bangalore Gayana Samaja, Bengaluru, Karnataka
 View Details
 17 Days
-Carnatic Vocal
-Carnatic Devotional Music
 Carnatic Instrumental
+Carnatic Devotional Music
+Carnatic Vocal
 Charsur December Season Music Festival 2026 – Dvayam (Sounds of Duality)
 Vittal Rangan
 15 Dec – 31 Dec 2026
@@ -254,8 +254,8 @@ Malladi Brothers
 16 Dec – 01 Jan 2027
 The Music Academy, Chennai, Tamil Nadu
 View Details
-Carnatic Vocal
 Carnatic Instrumental
+Carnatic Vocal
 Vidya Kalyanaraman - Carnatic Vocal
 Anirudh Athreya
 Thu, 17 Dec 2026 · 4:00 PM
@@ -267,8 +267,8 @@ Gayathri Venkat Raghavan
 Thu, 17 Dec 2026 · 6:30 PM
 Vidya Bharathi Auditorium, Chennai, Tamil Nadu
 View Details
-Carnatic Vocal
 Carnatic Instrumental
+Carnatic Vocal
 Amrita Murali - Carnatic Vocal
 Amritha Murali
 Thu, 17 Dec 2026 · 6:45 PM

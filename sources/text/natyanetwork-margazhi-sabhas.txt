@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi/sabhas
-# fetched 2026-12-03T19:31Z
+# fetched 2026-12-04T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -65,7 +65,8 @@ T. Nagar
 Teynampet
 Tharamani
 Thiruvanmiyur
-30 venues with schedules
+Velachery
+32 venues with schedules
 Search venues
 TM
 The Music Academy
@@ -105,6 +106,9 @@ Mylapore · 25 programmes
 KF
 Kartik Fine Arts
 Main Hall · 23 programmes
+NS
+Nada Sudha
+Velachery · 20 programmes
 SA
 M.S. Subbulakshmi Arangam
 Tharamani · 15 programmes
@@ -130,6 +134,9 @@ Alwarpet · 6 programmes
 CS
 Chennaiyil Sangeeth Utsav
 ECR · 6 programmes
+M
+MDnD
+Mylapore · 5 programmes
 GO
 Gems of Margazhi - From the House of Meenu Subbiah
 Tharamani · 3 programmes

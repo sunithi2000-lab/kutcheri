@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi
-# fetched 2026-12-03T19:31Z
+# fetched 2026-12-04T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -47,13 +47,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 845 concerts from 30 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 870 concerts from 32 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 166
 Music
-619
+644
 Everything
-845
+870
 Sabhas
 Artists
 Add your programme
@@ -126,6 +126,7 @@ The Indian Fine Arts Society
 Carnatica
 Brahma Gana Sabha
 Kartik Fine Arts
+Nada Sudha
 M.S. Subbulakshmi Arangam
 INDIAN STAGE
 Kalakshetra
@@ -135,6 +136,7 @@ Sunaadalahari
 Roshini Fine Arts
 Beachville Coffee Roasters
 Chennaiyil Sangeeth Utsav
+MDnD
 Gems of Margazhi - From the House of Meenu Subbiah
 Kutcheri Labs by Voxguru
 Tamil Isai Sangam
@@ -154,16 +156,22 @@ Egmore (10)
 Luz (1)
 Main Hall (1)
 Mandaveli-R.A. Puram (2)
-Mylapore (257)
+Mylapore (262)
 T-Nagar (1)
 T. Nagar (227)
 Teynampet (40)
 Tharamani (18)
 Thiruvanmiyur (18)
+Velachery (20)
 Artist
 All artists
 "Agre Pashyami" by Anithaguha's Bharathanjali
 (Madison) Sanjay Suresh
+26th December 2026
+27th December 2026
+28th December 2026
+29th December 2026
+30th December 2026
 31st Year Celebrations - Mega Isai Vizha - Perumalin Perumai
 4 :00 PM
 5 :45 PM
@@ -264,6 +272,7 @@ Carnatica Brothers - Vocal
 Carnatica Brothers (K.N.Shashikiran & P. Ganesh)
 Charulatha Chandrasekar
 Charulatha Chandrasekar for Anandha Margazhi
+Charumathi Raghuram - Violin
 Charumathi Raghuraman
 Charumathi Raghuraman - Violin
 Chennayil 31st Year Celbrations - Spoorthi Rao- Tribute to the Female Trinity
@@ -275,6 +284,7 @@ Crazy Creations (Maadhu Balaji & team)
 Crazy Creations presents Madhil Mel Maadhu
 Cuddalore S J Jananiy's Band
 D B Ashvin
+D Raghava Chary-( Hyderabad Brothers) - Vocal
 D.B. Ashvin
 Deepthi Suresh
 Delhi P.Sunderrajan
@@ -352,6 +362,7 @@ Gayathri Venkataraghavan
 Gayathri Venkataraghavan - Vocal
 Gayathri Venkatraghavan - Vocal
 Gayatri K
+Gayatri Venkataraghavan - Vocal
 Gayatri Venkatraghavan
 Ghatam Ensemble
 Giridharan
@@ -470,6 +481,7 @@ Meera Sreenarayanan
 Mohammed Rafi 102 Night
 Mohan Santhanam
 Mother Creations
+Mudikondan Ramesh and R Sowmya - Veena
 Music Performance By Students of Advanced School of Carnatic Music
 Mylai Karthikeyan
 Mysore brothers
@@ -477,6 +489,7 @@ Mysore M.Nagaraj & Dr. Mysore Manjunath
 Mysuru Chandankumar
 Mythili Prakash
 N J Nandini
+N Ravikiran - Chitravina
 N Vijay Siva
 N. Vijay Siva
 Nachikethan Vivek Srinivasan for Anandha Margazhi
@@ -499,6 +512,7 @@ Nisha Rajagopalan
 Nisha Rajagopalan - Vocal
 Nithyasree Mahadevan
 Nivrithi Mahesh
+NJ Nandhini - Vocal
 NJ Nandini
 Nrithyakshethra Dance Academy presents Madurai R Muralidharans Sri Krishna Leela
 Nritya - Namasankeerthanam a dance ballet in Bhajan Sampradaya
@@ -567,6 +581,7 @@ Rama Vaidyanathan
 Ramakrishnan Murthy
 Ramakrishnan Murthy - Vocal
 Ramana Balachandhran
+Ramana Balachandhran - Veena
 Ramana Balachandhran -Veena
 Ramana Balachandran
 Ramana Balachandran - Veena
@@ -633,6 +648,7 @@ Sanjana Harikumar
 Sanjay Subrahmanyan
 Sanjay Subrahmanyan - Vocal
 Sanji Piranthapan
+Sankar Ramani (Usa) - Vocal
 Sankari Krishnan
 Savita Sreeram
 Savita Sreeram - Abhang
@@ -701,6 +717,7 @@ Srikanth & Aswathy Srikanth
 Sriram V
 Sriranjani Santhanagopalan
 Sriranjani Tapasya Santhanagopalan
+Sriranjani Tapasya Santhanagopalan - Vocal
 Sruthy Thampuratty
 Stage Creations (Kathadi Ramamurthy)
 Students of Kala Darsana
@@ -714,6 +731,7 @@ Sumitra Vasudev and Team
 Supraja & Pooja
 Surya Gayatri and Party
 Swarathmika Srikanth
+T V S Mahadevan - Vocal
 T.V. Varadarajen & Team
 T.V.S. Mahadevan
 Tamilselvan Bharathi & Priya Parthasarathy
@@ -788,6 +806,7 @@ Vittal Rangan
 Vivek Sadasivam
 Vrindha Parthasarathy
 Weslyan B Balasubramanian and Tiruvarur Girish
+Winds and Strings - Rajhesh Vaidhya and J A Jayanth
 Winners in Devotional Music Competition
 Y G Madhuvanthi and S Sureshwar
 Y Gee Mahendra
@@ -805,14 +824,30 @@ Dance
 Search
 Next up
 Free entry only
-4:30 pm
-in 15 h 12 min
-S. Saketharaman
+3:30 pm
+in 14 h 14 min
+Vishruthi Girish
+Sri Parthasarathy Swami Sabha · Luz · Free
+4:00 pm
+in 14 h 44 min
+Ramakrishnan Murthy
 Kartik Fine Arts · Chennai
-6:45 pm
-in 17 h 27 min
-Abhishek Raghuram
-Kartik Fine Arts · Chennai
+4:00 pm
+in 14 h 44 min
+PPYil Margazhi - Unplugged
+Paadarivom Padipparivom · Chennai - 600004
+6:00 pm
+in 16 h 44 min
+PPYil Margazhi - Unplugged
+Paadarivom Padipparivom · Chennai - 600004
+6:00 pm
+in 16 h 44 min
+Rathna Prabha
+Kutcheri Labs by Voxguru · Chennai
+6:30 pm
+in 17 h 14 min
+A Presentation
+Sunaadalahari · Alwarpet
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -920,20 +955,53 @@ Sat
 Jan 16
 Sun
 Jan 17
-Friday, 4 December
-2 CONCERTS FOUND
+Saturday, 5 December
+7 CONCERTS FOUND
 Free
 Ticketed
-4:30 pm
+3:30 pm
 Music
-S. Saketharaman
+Vishruthi Girish
+VOCAL
+Sri Parthasarathy Swami Sabha
+Srinivasa Sastri Hall, LuzFree
+VG
+4:00 pm
+Music
+Ramakrishnan Murthy
 VOCAL
 Kartik Fine Arts
 Narada Gana Sabha, Chennai
 Ticketed
+4:00 pm
+Music
+PPYil Margazhi - Unplugged
+Paadarivom Padipparivom
+Kavikko Mandram, Chennai - 600004
+Ticketed
+6:00 pm
+Music
+PPYil Margazhi - Unplugged
+HARIKATHA & NAMASANKEERTHANAM
+Paadarivom Padipparivom
+Kavikko Mandram, Chennai - 600004
+Ticketed
+6:00 pm
+Music
+Rathna Prabha
+VOCAL
+Kutcheri Labs by Voxguru
+Idam, Chennai
+Ticketed
+6:30 pm
+Music
+A Presentation
+Sunaadalahari
+Indira Ranganathan Trust, Alwarpet
+Ticketed
 6:45 pm
 Music
-Abhishek Raghuram
+Sandeep Narayan
 VOCAL
 Kartik Fine Arts
 Narada Gana Sabha, Chennai

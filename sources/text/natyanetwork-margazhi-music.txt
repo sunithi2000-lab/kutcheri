@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi?day=all&type=music
-# fetched 2026-12-03T19:31Z
+# fetched 2026-12-04T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -51,13 +51,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 845 concerts from 30 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 870 concerts from 32 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 166
 Music
-619
+644
 Everything
-845
+870
 Sabhas
 Artists
 Add your programme
@@ -130,6 +130,7 @@ The Indian Fine Arts Society
 Carnatica
 Brahma Gana Sabha
 Kartik Fine Arts
+Nada Sudha
 M.S. Subbulakshmi Arangam
 INDIAN STAGE
 Kalakshetra
@@ -139,6 +140,7 @@ Sunaadalahari
 Roshini Fine Arts
 Beachville Coffee Roasters
 Chennaiyil Sangeeth Utsav
+MDnD
 Gems of Margazhi - From the House of Meenu Subbiah
 Kutcheri Labs by Voxguru
 Tamil Isai Sangam
@@ -158,16 +160,22 @@ Egmore (10)
 Luz (1)
 Main Hall (1)
 Mandaveli-R.A. Puram (2)
-Mylapore (257)
+Mylapore (262)
 T-Nagar (1)
 T. Nagar (227)
 Teynampet (40)
 Tharamani (18)
 Thiruvanmiyur (18)
+Velachery (20)
 Artist
 All artists
 "Agre Pashyami" by Anithaguha's Bharathanjali
 (Madison) Sanjay Suresh
+26th December 2026
+27th December 2026
+28th December 2026
+29th December 2026
+30th December 2026
 31st Year Celebrations - Mega Isai Vizha - Perumalin Perumai
 4 :00 PM
 5 :45 PM
@@ -268,6 +276,7 @@ Carnatica Brothers - Vocal
 Carnatica Brothers (K.N.Shashikiran & P. Ganesh)
 Charulatha Chandrasekar
 Charulatha Chandrasekar for Anandha Margazhi
+Charumathi Raghuram - Violin
 Charumathi Raghuraman
 Charumathi Raghuraman - Violin
 Chennayil 31st Year Celbrations - Spoorthi Rao- Tribute to the Female Trinity
@@ -279,6 +288,7 @@ Crazy Creations (Maadhu Balaji & team)
 Crazy Creations presents Madhil Mel Maadhu
 Cuddalore S J Jananiy's Band
 D B Ashvin
+D Raghava Chary-( Hyderabad Brothers) - Vocal
 D.B. Ashvin
 Deepthi Suresh
 Delhi P.Sunderrajan
@@ -356,6 +366,7 @@ Gayathri Venkataraghavan
 Gayathri Venkataraghavan - Vocal
 Gayathri Venkatraghavan - Vocal
 Gayatri K
+Gayatri Venkataraghavan - Vocal
 Gayatri Venkatraghavan
 Ghatam Ensemble
 Giridharan
@@ -474,6 +485,7 @@ Meera Sreenarayanan
 Mohammed Rafi 102 Night
 Mohan Santhanam
 Mother Creations
+Mudikondan Ramesh and R Sowmya - Veena
 Music Performance By Students of Advanced School of Carnatic Music
 Mylai Karthikeyan
 Mysore brothers
@@ -481,6 +493,7 @@ Mysore M.Nagaraj & Dr. Mysore Manjunath
 Mysuru Chandankumar
 Mythili Prakash
 N J Nandini
+N Ravikiran - Chitravina
 N Vijay Siva
 N. Vijay Siva
 Nachikethan Vivek Srinivasan for Anandha Margazhi
@@ -503,6 +516,7 @@ Nisha Rajagopalan
 Nisha Rajagopalan - Vocal
 Nithyasree Mahadevan
 Nivrithi Mahesh
+NJ Nandhini - Vocal
 NJ Nandini
 Nrithyakshethra Dance Academy presents Madurai R Muralidharans Sri Krishna Leela
 Nritya - Namasankeerthanam a dance ballet in Bhajan Sampradaya
@@ -571,6 +585,7 @@ Rama Vaidyanathan
 Ramakrishnan Murthy
 Ramakrishnan Murthy - Vocal
 Ramana Balachandhran
+Ramana Balachandhran - Veena
 Ramana Balachandhran -Veena
 Ramana Balachandran
 Ramana Balachandran - Veena
@@ -637,6 +652,7 @@ Sanjana Harikumar
 Sanjay Subrahmanyan
 Sanjay Subrahmanyan - Vocal
 Sanji Piranthapan
+Sankar Ramani (Usa) - Vocal
 Sankari Krishnan
 Savita Sreeram
 Savita Sreeram - Abhang
@@ -705,6 +721,7 @@ Srikanth & Aswathy Srikanth
 Sriram V
 Sriranjani Santhanagopalan
 Sriranjani Tapasya Santhanagopalan
+Sriranjani Tapasya Santhanagopalan - Vocal
 Sruthy Thampuratty
 Stage Creations (Kathadi Ramamurthy)
 Students of Kala Darsana
@@ -718,6 +735,7 @@ Sumitra Vasudev and Team
 Supraja & Pooja
 Surya Gayatri and Party
 Swarathmika Srikanth
+T V S Mahadevan - Vocal
 T.V. Varadarajen & Team
 T.V.S. Mahadevan
 Tamilselvan Bharathi & Priya Parthasarathy
@@ -792,6 +810,7 @@ Vittal Rangan
 Vivek Sadasivam
 Vrindha Parthasarathy
 Weslyan B Balasubramanian and Tiruvarur Girish
+Winds and Strings - Rajhesh Vaidhya and J A Jayanth
 Winners in Devotional Music Competition
 Y G Madhuvanthi and S Sureshwar
 Y Gee Mahendra
@@ -809,14 +828,30 @@ Dance
 Search
 Next up
 Free entry only
-4:30 pm
-in 15 h 15 min
-S. Saketharaman
+3:30 pm
+in 14 h 17 min
+Vishruthi Girish
+Sri Parthasarathy Swami Sabha · Luz · Free
+4:00 pm
+in 14 h 47 min
+Ramakrishnan Murthy
 Kartik Fine Arts · Chennai
-6:45 pm
-in 17 h 30 min
-Abhishek Raghuram
-Kartik Fine Arts · Chennai
+4:00 pm
+in 14 h 47 min
+PPYil Margazhi - Unplugged
+Paadarivom Padipparivom · Chennai - 600004
+6:00 pm
+in 16 h 47 min
+PPYil Margazhi - Unplugged
+Paadarivom Padipparivom · Chennai - 600004
+6:00 pm
+in 16 h 47 min
+Rathna Prabha
+Kutcheri Labs by Voxguru · Chennai
+6:30 pm
+in 17 h 17 min
+A Presentation
+Sunaadalahari · Alwarpet
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -924,9 +959,9 @@ Sat
 Jan 16
 Sun
 Jan 17
-All music 619
-Vocal 346
-Instrumental 90
+All music 644
+Vocal 360
+Instrumental 93
 Harikatha & Namasankeerthanam 33
 Lec-dems & talks 2
 Light & Fusion 8
@@ -934,7 +969,7 @@ Concert (type not listed) 61
 Students' music performance 2
 Devotional music 2
 The whole season
-619 CONCERTS FOUND
+644 CONCERTS FOUND
 Free
 Ticketed
 SUN 15 NOV
@@ -4004,6 +4039,14 @@ Ticketed
 FRI 25 DEC
 6:15 pm
 Music
+Ramana Balachandhran - Veena
+INSTRUMENTAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+FRI 25 DEC
+6:15 pm
+Music
 Gayathri Venkatraghavan - Vocal
 VOCAL
 Brahma Gana Sabha
@@ -4116,6 +4159,12 @@ with Violin · Mridangam · Ghatam
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 SAT 26 DEC
+2:00 pm
+Music
+Carnatic IPL T-20
+MDnD
+MDnD Performance Centre, MylaporeFree
+SAT 26 DEC
 2:30 pm
 Music
 A Carnatic Shot - Holly Jolly
@@ -4212,6 +4261,13 @@ Vasudha Ravi - Vocal
 VOCAL
 The Indian Fine Arts Society
 Ethiraja Kalyana Nilayam, Chennai
+Ticketed
+SAT 26 DEC
+6:15 pm
+Music
+N Ravikiran - Chitravina
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
 Ticketed
 SAT 26 DEC
 6:15 pm
@@ -4343,6 +4399,12 @@ VOCAL
 Bharat Kalachar
 Sri YGP Auditorium, T. NagarFree
 SUN 27 DEC
+2:00 pm
+Music
+Carnatic IPL T-20
+MDnD
+MDnD Performance Centre, MylaporeFree
+SUN 27 DEC
 3:30 pm
 Music
 Kanjira Quartet
@@ -4442,6 +4504,13 @@ Sandeep Narayanan
 CONCERT (TYPE NOT LISTED)
 Narada Gana Sabha
 Narada Gana Sabha, TTK Road, Alwarpet
+Ticketed
+SUN 27 DEC
+6:15 pm
+Music
+Unique Fusion with Classical Music and Classical presented
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
 Ticketed
 SUN 27 DEC
 6:15 pm
@@ -4551,6 +4620,12 @@ Bharat Kalachar
 Sri YGP Auditorium, T. NagarFree
 PK
 MON 28 DEC
+2:00 pm
+Music
+Carnatic IPL T-20
+MDnD
+MDnD Performance Centre, MylaporeFree
+MON 28 DEC
 3:30 pm
 Music
 Bharat Sundar
@@ -4639,6 +4714,14 @@ Dr.M Narmadha - Violin
 INSTRUMENTAL
 The Indian Fine Arts Society
 Ethiraja Kalyana Nilayam, Chennai
+Ticketed
+MON 28 DEC
+6:15 pm
+Music
+Sankar Ramani (Usa) - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
 Ticketed
 MON 28 DEC
 6:15 pm
@@ -4765,6 +4848,12 @@ Bharat Kalachar
 Sri YGP Auditorium, T. NagarFree
 KR
 TUE 29 DEC
+2:00 pm
+Music
+Carnatic IPL T-20
+MDnD
+MDnD Performance Centre, MylaporeFree
+TUE 29 DEC
 3:30 pm
 Music
 Malladi Trio
@@ -4848,6 +4937,14 @@ Dr. Subha Ganesan - Vocal
 VOCAL
 The Indian Fine Arts Society
 Ethiraja Kalyana Nilayam, Chennai
+Ticketed
+TUE 29 DEC
+6:15 pm
+Music
+D Raghava Chary-( Hyderabad Brothers) - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
 Ticketed
 TUE 29 DEC
 6:15 pm
@@ -4990,6 +5087,12 @@ Bharat Kalachar
 Sri YGP Auditorium, T. NagarFree
 SK
 WED 30 DEC
+2:00 pm
+Music
+Carnatic IPL T-20
+MDnD
+MDnD Performance Centre, MylaporeFree
+WED 30 DEC
 3:30 pm
 Music
 Rithvik Raja
@@ -5081,6 +5184,14 @@ LIGHT & FUSION
 Bharat Kalachar
 Sri YGP Auditorium, T. NagarFree
 TB
+WED 30 DEC
+6:15 pm
+Music
+NJ Nandhini - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
 WED 30 DEC
 6:15 pm
 Music
@@ -5316,6 +5427,13 @@ Ticketed
 THU 31 DEC
 6:15 pm
 Music
+Winds and Strings - Rajhesh Vaidhya and J A Jayanth
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+THU 31 DEC
+6:15 pm
+Music
 Sandeep Narayan - Vocal
 VOCAL
 Brahma Gana Sabha
@@ -5514,6 +5632,14 @@ Bharat Kalachar
 Sri YGP Auditorium, T. NagarFree
 G
 FRI 1 JAN
+6:15 pm
+Music
+Sikkil Gurucharan - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+FRI 1 JAN
 6:30 pm
 Music
 Padma Subrahmanyam
@@ -5603,6 +5729,14 @@ Mylapore Fine Arts Club (Regd)
 Chennai
 Ticketed
 SAT 2 JAN
+6:15 pm
+Music
+Bharat Sundar - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+SAT 2 JAN
 6:30 pm
 Music
 Ranjani Gayatri
@@ -5674,6 +5808,14 @@ Bharat Kalachar
 Sri YGP Auditorium, T. Nagar
 Ticketed
 SUN 3 JAN
+6:15 pm
+Music
+Ranjani and Gayatri - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+SUN 3 JAN
 6:30 pm
 Music
 Sandeep Narayan
@@ -5713,6 +5855,14 @@ Roshini Fine Arts
 Dr.MGR Janki College Auditorium A/C. Adyar, Chennai
 Ticketed
 MON 4 JAN
+6:15 pm
+Music
+T V S Mahadevan - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+MON 4 JAN
 6:30 pm
 Music
 Sri Saraswathy Gana Nilayam presents PPadhumaigal Sollum Kadhaigal
@@ -5720,6 +5870,14 @@ Sri Parthasarathy Swami Sabha
 Narada Gana Sabha, Chennai
 Ticketed
 SG
+TUE 5 JAN
+6:15 pm
+Music
+Carnatica Brothers - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
 TUE 5 JAN
 6:30 pm
 Music
@@ -5737,6 +5895,14 @@ Vani Mahal, Chennai
 Ticketed
 TB
 WED 6 JAN
+6:15 pm
+Music
+Akkarai Sisters - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+WED 6 JAN
 6:30 pm
 Music
 Sri Thyaga Brahma Gana Sabha
@@ -5744,6 +5910,22 @@ Swaminathan
 Vani Mahal, Chennai
 Ticketed
 TB
+THU 7 JAN
+6:15 pm
+Music
+Sriranjani Tapasya Santhanagopalan - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+FRI 8 JAN
+6:15 pm
+Music
+Ramakrishnan Murthy - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
 SAT 9 JAN
 10:30 am
 Music
@@ -5766,6 +5948,14 @@ Prathibha Sarathy and Vandana Krishnamoorthy
 VOCAL
 Kutcheri Labs by Voxguru
 Alliance Francaise, Chennai
+Ticketed
+SAT 9 JAN
+6:15 pm
+Music
+Sandeep Narayan - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
 Ticketed
 SAT 9 JAN
 6:30 pm
@@ -5805,12 +5995,28 @@ VOCAL
 Bharat Kalachar
 Sri YGP Auditorium, T. NagarFree
 SUN 10 JAN
+6:15 pm
+Music
+Sid Sriram - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+SUN 10 JAN
 6:30 pm
 Music
 Sikkil Gurucharan
 VOCAL
 Chennaiyil Sangeeth Utsav
 RK Convention Centre, ECR
+Ticketed
+MON 11 JAN
+6:15 pm
+Music
+Mudikondan Ramesh and R Sowmya - Veena
+INSTRUMENTAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
 Ticketed
 MON 11 JAN
 6:30 pm
@@ -5820,12 +6026,28 @@ Swaminathan
 Vani Mahal, Chennai
 Ticketed
 TUE 12 JAN
+6:15 pm
+Music
+Charumathi Raghuram - Violin
+INSTRUMENTAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+TUE 12 JAN
 6:30 pm
 Music
 Rajhesh Vaidhya
 INSTRUMENTAL
 Chennaiyil Sangeeth Utsav
 RK Convention Centre, ECR
+Ticketed
+WED 13 JAN
+6:15 pm
+Music
+Gayatri Venkataraghavan - Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
 Ticketed
 WED 13 JAN
 6:30 pm
