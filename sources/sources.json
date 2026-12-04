@@ -518,7 +518,12 @@
    {"slug": "indian-heritage-tbgs-2026-pdf", "kind": "sabha", "url": "https://www.indian-heritage.org/musicseason/2627/tbgs1.pdf", "follow_pdfs": false},
    {"slug": "chennaievent-venues", "kind": "aggregator", "url": "https://www.chennaievent.com/venues.php?v=1796324681", "follow_pdfs": false},
    {"slug": "ppmusic-margazhi-2026", "kind": "sabha", "url": "https://www.ppmusic.in/margazhi", "follow_pdfs": false},
-   {"slug": "mylapore-times-palam-silks-2026", "kind": "news", "url": "https://season.mylaporetimes.com/concerts-at-sarees-store/", "follow_pdfs": false}
+   {"slug": "mylapore-times-palam-silks-2026", "kind": "news", "url": "https://season.mylaporetimes.com/concerts-at-sarees-store/", "follow_pdfs": false},
+   {"slug": "mylapore-times-season-nadaswaram-2026", "kind": "news", "url": "https://season.mylaporetimes.com/nadaswaram-thavil-festival/", "follow_pdfs": false},
+   {"slug": "outandabout-margazhi-2026", "kind": "aggregator", "url": "https://outandabouthq.com/margazhi-2026/", "follow_pdfs": false},
+   {"slug": "ragarasa-narada-gana-sabha-2026", "kind": "aggregator", "url": "https://ragarasa.in/events/narada-gana-sabha-isai-natya-nataka-vizha-2026", "follow_pdfs": false},
+   {"slug": "artist-tm-krishna-dec-26", "kind": "artist", "url": "https://tmkrishna.com/dec-26", "follow_pdfs": false},
+   {"slug": "indian-heritage-carnatic-ipl-t20-2026", "kind": "aggregator", "url": "https://www.indian-heritage.org/musicseason/2627/carnatica-iplt20.html", "follow_pdfs": false}
  ],
  "_blocked_note": "BookMyShow, District, Bandsintown and chennaidecemberseason.com refuse automated visits (403/429); the research job checks them by web search instead."
 }

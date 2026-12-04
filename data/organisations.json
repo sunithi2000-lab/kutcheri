@@ -36,7 +36,7 @@
   "area": "Alwarpet / TTK Road",
   "venue": "TTK Road, Teynampet",
   "festival_2026": "Pre-Season Concerts · 1–12 Dec 2026; Isai Natya Nataka Vizha 2026 · 13 Dec 2026 – 1 Jan 2027",
-  "note": "Pre-season concerts in the Mini Hall, 5 pm and 7 pm, 1–12 Dec (entry not printed); 9.30 am concerts 14–30 Dec read from the sabha's own festival PDF (1 Dec 2026; the PDF also has 12 noon – 2 pm slots whose times could not be matched to artists, not yet listed), and some morning slots (e.g. 9.30 am), from the sabha's own schedule PDF (season.mylaporetimes.com, read 30 Nov 2026). Ticketed concerts at 3.30 pm and 6.30 pm (6 pm on some days), 13–31 Dec, on the sabha's MDnD page; dance, discourse and bhajan items (19, 22 and 31 Dec, 1 Jan) are not listed here. Season passes on MDnD (Members and All Season Pass 13 Dec – 1 Jan; Core Season Pass 20 Dec – 1 Jan).",
+  "note": "Pre-season concerts in the Mini Hall, 5 pm and 7 pm, 1–12 Dec – free (\"The admission to all the concerts are free\", chennaidecemberseason.com, 1 Dec 2026); the 5 Dec 5 pm nadaswaram concert opens the Sumanasa Foundation's Nadaswaram & Thavil Festival; 9.30 am concerts 14–30 Dec read from the sabha's own festival PDF (1 Dec 2026; the PDF also has 12 noon – 2 pm slots whose times could not be matched to artists, not yet listed), and some morning slots (e.g. 9.30 am), from the sabha's own schedule PDF (season.mylaporetimes.com, read 30 Nov 2026). Ticketed concerts at 3.30 pm and 6.30 pm (6 pm on some days), 13–31 Dec, on the sabha's MDnD page; dance, discourse and bhajan items (19, 22 and 31 Dec, 1 Jan) are not listed here. Season passes on MDnD (Members and All Season Pass 13 Dec – 1 Jan; Core Season Pass 20 Dec – 1 Jan).",
   "url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400"
  },
  {
@@ -472,12 +472,22 @@
  {
   "name": "MDnD",
   "group": "Festival / arts organisation",
-  "status": "Schedule published",
+  "status": "Dates announced",
   "area": "Mylapore",
   "venue": "MDnD Performance Centre, Luz Church Road",
-  "festival_2026": "Anandha Margazhi · 12–26 Dec 2026",
-  "note": "Anandha Margazhi: a free 10 am concert every day, 12–26 Dec 2026, listed on MDnD as \"... for Anandha Margazhi\" (read 29 Nov 2026; venue not printed). MDnD also sells season tickets for many sabhas.",
-  "url": "https://www.mdnd.in/seasontickets"
+  "festival_2026": "Carnatic IPL T-20 · 26–30 Dec 2026",
+  "note": "Runs the MDnD Performance Centre, Luz Church Road, Mylapore, and sells season tickets for many sabhas. Its free \"Anandha Margazhi\" morning series (12–26 Dec) is presented by Indian Stage, an MDnD initiative, and is listed under Indian Stage (organiser found 5 Dec 2026). \"Carnatic IPL T-20\" – 20-minute themed 'tea time' Carnatic sets at the MDnD Performance Centre, 26–30 Dec, 2 pm, free (NatyaNetwork; indian-heritage.org) – performers not named yet, so nothing is listed.",
+  "url": "https://www.indian-heritage.org/musicseason/2627/carnatica-iplt20.html"
+ },
+ {
+  "name": "Indian Stage",
+  "group": "Festival / arts organisation",
+  "status": "Schedule published",
+  "area": "Mylapore",
+  "venue": "MDnD Performance Centre, 149/1 Luz Church Road",
+  "festival_2026": "Anandha Margazhi Season 2 · 12–26 Dec 2026",
+  "note": "An initiative of MDnD. A free concert every morning, 10 am – 12 noon, 12–26 Dec, by young musicians (vocal, violin, veena, flute, mandolin, guitar), at the MDnD Performance Centre, Mylapore (Mylapore Times season site, 3 Dec 2026; NatyaNetwork's Margazhi 2026 listing; indian-heritage.org). Artists as listed on MDnD; the 14 Dec harikatha is not listed here.",
+  "url": "https://season.mylaporetimes.com/mdnds-stage-for-talent/"
  },
  {
   "name": "Nada Sudha",
@@ -586,7 +596,7 @@
   "area": "Neelankarai",
   "venue": "R.K Convention Centre",
   "festival_2026": "Chennaiyil Sangeeth Utsav Season 5 · 9–14 Jan 2027",
-  "note": "Four ticketed 6.30 pm concerts listed on MDnD (9, 10, 12, 13 Jan 2027); venue R.K Convention Centre, Neelankarai (indian-heritage.org). Organiser name not found; listed under the festival name.",
+  "note": "Four ticketed 6.30 pm concerts listed on MDnD (9, 10, 12, 13 Jan 2027); venue R.K Convention Centre, Neelankarai (indian-heritage.org). Organiser name not found; listed under the festival name. Note 5 Dec 2026: indian-heritage.org now gives the venue as AMRK Banquet Hall, Neelankarai, ECR (NatyaNetwork: RK Convention Centre, ECR) – check the hall.",
   "url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic"
  },
  {
@@ -726,7 +736,7 @@
   "area": "Mylapore",
   "venue": "Srinivasa Sastri Hall, Luz Church Road",
   "festival_2026": "Srothovaham Music Festival 2026 (3rd edition) · 5–13 Dec 2026",
-  "note": "Edition 3: \"Rooted. Rising. Resonance\". Two concerts a day (4.30 or 5 pm and 6.45 pm) at Srinivasa Sastri Hall, from chennaievent.com's season listing (read 27 Nov 2026; organiser not printed there – the festival is Psiog's per indian-heritage.org). A harikatha (5 Dec) and a moderated special presentation (12 Dec) are not listed here; entry not printed.",
+  "note": "Edition 3: \"Rooted. Rising. Resonance\". Two concerts a day (4.30 or 5 pm and 6.45 pm) at Srinivasa Sastri Hall, from chennaievent.com's season listing (read 27 Nov 2026; organiser not printed there – the festival is Psiog's per indian-heritage.org). A harikatha (5 Dec) and a moderated special presentation (12 Dec) are not listed here. Free and open to all (Mylapore Times' season site, 1 Dec 2026; organised with UKS eSchool).",
   "url": "https://www.indian-heritage.org/musicseason/2627/srothovaham.html"
  },
  {
@@ -858,5 +868,15 @@
   "festival_2026": "Concert · 23 Dec 2026",
   "note": "Krishny Shanmugarajah's violin solo concert, 23 Dec 6.30 pm, from the artist's season poster (3 Dec 2026). Full programme not seen.",
   "url": ""
+ },
+ {
+  "name": "Sumanasa Foundation",
+  "group": "Festival / arts organisation",
+  "status": "Dates announced",
+  "area": "Alwarpet / TTK Road",
+  "venue": "Narada Gana Sabha Mini Hall; Raga Sudha Hall, Luz",
+  "festival_2026": "Nadaswaram & Thavil Festival · from 5 Dec 2026",
+  "note": "Promoted by T.M. Krishna. Its Nadaswaram & Thavil Festival opens on 5 Dec, 5 pm, at the Narada Gana Sabha Mini Hall (P.M. Mohan and R.S. Raja, nadaswaram; S. Vadivelu and G. Harishankar, thavil) – listed under Narada Gana Sabha, whose pre-season schedule includes it – and continues through December at Narada Gana Sabha and Raga Sudha Hall; further dates not yet published (Mylapore Times season site, 4 Dec 2026).",
+  "url": "https://season.mylaporetimes.com/nadaswaram-thavil-festival/"
  }
 ]

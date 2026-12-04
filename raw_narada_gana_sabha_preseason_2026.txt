@@ -2,28 +2,29 @@
 # Source: the sabha's schedule PDF https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf (read 30 Nov 2026). Entry not printed.
 #   Accompanists are printed, but the PDF's text runs the two columns together, so they are not assigned per concert. 5 Dec 5 pm nagaswaram supported by Sumanasa Foundation.
 # 2026-11-30: Jayalakshmi Sekhar 12 Dec 7 pm moved here from raw_artist_sites_2026.txt (Yathra e-magazine; organiser now known).
+# 2026-12-05: entry set to Free for all rows (chennaidecemberseason.com's post on the pre-season series, 1 Dec 2026: "The admission to all the concerts are free"). 5 Dec 5 pm: co-artists from Mylapore Times (4 Dec 2026) – the Sumanasa Foundation's Nadaswaram & Thavil Festival opens with this concert.
 # date|start|end|entry|main artist(s)|accompanists|note
-2026-12-01|17:00||Not stated|G. Ramanathan (Saxophone)||
-2026-12-01|19:00||Not stated|Aruna Prabha Ranganathan (Vocal)||
-2026-12-02|17:00||Not stated|N.S. Kamakshi (Vocal)||
-2026-12-02|19:00||Not stated|R.P. Shravan (Vocal)||
-2026-12-03|17:00||Not stated|Hemalatha Mani (Veena)||
-2026-12-03|19:00||Not stated|Geetha Raja (Vocal)||
-2026-12-04|17:00||Not stated|Padmashree Srinivasan (Vocal)||
-2026-12-04|19:00||Not stated|Niranjana Srinivasan (Vocal)||
-2026-12-05|17:00||Not stated|Pallavada P.M. Mohan (Nagaswaram)||
-2026-12-05|19:00||Not stated|Abilash Giriprasad (Vocal)||
-2026-12-06|17:00||Not stated|Savita Sreeram (Vocal)||
-2026-12-06|19:00||Not stated|Dr. Sundar (Vocal)||
-2026-12-07|17:00||Not stated|Vivek Moozhikulam (Vocal)||
-2026-12-07|19:00||Not stated|Vittal Ramamurthy & Srihari Vittal (Violin Duet)||
-2026-12-08|17:00||Not stated|Pathangi Brothers - Dathre S. Pathangi & Dhruv S. Pathangi (Vocal)||
-2026-12-08|19:00||Not stated|Samanvitha Sasidharan (Vocal)||
-2026-12-09|17:00||Not stated|Srirangam V. Venkatanagarajan (Vocal)||
-2026-12-09|19:00||Not stated|Archana & Aarathi (Vocal)||
-2026-12-10|17:00||Not stated|Bargavi Balasubramanian (Vocal)||
-2026-12-10|19:00||Not stated|B. Suchitra Balasubramaniam (Vocal)||
-2026-12-11|17:00||Not stated|Calcutta Kala & Chitra (Vocal)||
-2026-12-11|19:00||Not stated|Sankari Krishnan (Vocal)||
-2026-12-12|17:00||Not stated|Akshay Padmanabhan (Vocal)||
-2026-12-12|19:00|20:30|Not stated|Jayalakshmi Sekhar (Veena)||First listed from Yathra e-magazine (24 Nov 2026: "12 Dec, 7:00 pm – Narada Gana Sabha").
+2026-12-01|17:00||Free|G. Ramanathan (Saxophone)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-01|19:00||Free|Aruna Prabha Ranganathan (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-02|17:00||Free|N.S. Kamakshi (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-02|19:00||Free|R.P. Shravan (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-03|17:00||Free|Hemalatha Mani (Veena)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-03|19:00||Free|Geetha Raja (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-04|17:00||Free|Padmashree Srinivasan (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-04|19:00||Free|Niranjana Srinivasan (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-05|17:00||Free|Pallavada P.M. Mohan (Nagaswaram), Rajapalayam R.S. Raja (Nagaswaram)|Vadapalani S. Vadivelu (Thavil), Saidai G. Harishankar (Thavil)|Opening event of the Nadaswaram & Thavil Festival presented by the Sumanasa Foundation (Mylapore Times season site, "Nadaswaram-Thavil Festival", 4 Dec 2026: P.M. Mohan (Pallavada) and R.S. Raja (Rajapalayam), nadaswaram; S. Vadivelu (Vadapalani) and G. Harishankar (Saidai), thavil; 5 pm, Mini Hall). Details updated 5 Dec 2026. Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-05|19:00||Free|Abilash Giriprasad (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-06|17:00||Free|Savita Sreeram (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-06|19:00||Free|Dr. Sundar (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-07|17:00||Free|Vivek Moozhikulam (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-07|19:00||Free|Vittal Ramamurthy & Srihari Vittal (Violin Duet)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-08|17:00||Free|Pathangi Brothers - Dathre S. Pathangi & Dhruv S. Pathangi (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-08|19:00||Free|Samanvitha Sasidharan (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-09|17:00||Free|Srirangam V. Venkatanagarajan (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-09|19:00||Free|Archana & Aarathi (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-10|17:00||Free|Bargavi Balasubramanian (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-10|19:00||Free|B. Suchitra Balasubramaniam (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-11|17:00||Free|Calcutta Kala & Chitra (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-11|19:00||Free|Sankari Krishnan (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-12|17:00||Free|Akshay Padmanabhan (Vocal)||Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.
+2026-12-12|19:00|20:30|Free|Jayalakshmi Sekhar (Veena)||First listed from Yathra e-magazine (24 Nov 2026: "12 Dec, 7:00 pm – Narada Gana Sabha"). Free: "The admission to all the concerts are free" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry.

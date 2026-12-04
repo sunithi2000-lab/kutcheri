@@ -18,6 +18,9 @@ PART = "Some dates via artists' websites"
 #   updated and 7 organisations added (Kutcheri Labs by Voxguru, Jai Sathguru Fine Arts, Ayyappa Baktha Samajam, Rotary Club of Madras Coromandel, Guruvayur Dorai Trust, Kalaa Srushti Academy, Gandharva Gana Sabha).
 # 2026-12-04: regenerated again from the published data (overrides below un-applied first); Gayatri Fine Arts Global → Dates announced (removed from the
 #   artists'-websites set); SciArtsRUs and Nada Sudha festival lines, Brahma Gana Sabha, Sunaadalahari and Madhuradhwani notes updated.
+# 2026-12-05: regenerated again from the published data (overrides un-applied first). Added Indian Stage (organiser of Anandha Margazhi, previously listed
+#   under MDnD) and Sumanasa Foundation (Nadaswaram & Thavil Festival); MDnD → Dates announced (Carnatic IPL T-20, performers not named);
+#   Narada Gana Sabha (pre-season concerts free), Psiog (free) and Chennaiyil Sangeeth Utsav (venue check) notes updated.
 ORGS = [
     ("The Music Academy, Madras", MAJOR, PUB, "Alwarpet / TTK Road", "Music Academy Auditorium, 168 TTK Road",
      "100th Annual Concerts · 15 Dec 2026 – 1 Jan 2027",
@@ -33,7 +36,7 @@ ORGS = [
      "https://season.mylaporetimes.com/schedules-2026/Kartik-Fine-Arts.pdf"),
     ("Narada Gana Sabha", MAJOR, PUB, "Alwarpet / TTK Road", "TTK Road, Teynampet",
      "Pre-Season Concerts · 1–12 Dec 2026; Isai Natya Nataka Vizha 2026 · 13 Dec 2026 – 1 Jan 2027",
-     "Pre-season concerts in the Mini Hall, 5 pm and 7 pm, 1–12 Dec (entry not printed); 9.30 am concerts 14–30 Dec read from the sabha's own festival PDF (1 Dec 2026; the PDF also has 12 noon – 2 pm slots whose times could not be matched to artists, not yet listed), and some morning slots (e.g. 9.30 am), from the sabha's own schedule PDF (season.mylaporetimes.com, read 30 Nov 2026). Ticketed concerts at 3.30 pm and 6.30 pm (6 pm on some days), 13–31 Dec, on the sabha's MDnD page; dance, discourse and bhajan items (19, 22 and 31 Dec, 1 Jan) are not listed here. Season passes on MDnD (Members and All Season Pass 13 Dec – 1 Jan; Core Season Pass 20 Dec – 1 Jan).",
+     "Pre-season concerts in the Mini Hall, 5 pm and 7 pm, 1–12 Dec – free (\"The admission to all the concerts are free\", chennaidecemberseason.com, 1 Dec 2026); the 5 Dec 5 pm nadaswaram concert opens the Sumanasa Foundation's Nadaswaram & Thavil Festival; 9.30 am concerts 14–30 Dec read from the sabha's own festival PDF (1 Dec 2026; the PDF also has 12 noon – 2 pm slots whose times could not be matched to artists, not yet listed), and some morning slots (e.g. 9.30 am), from the sabha's own schedule PDF (season.mylaporetimes.com, read 30 Nov 2026). Ticketed concerts at 3.30 pm and 6.30 pm (6 pm on some days), 13–31 Dec, on the sabha's MDnD page; dance, discourse and bhajan items (19, 22 and 31 Dec, 1 Jan) are not listed here. Season passes on MDnD (Members and All Season Pass 13 Dec – 1 Jan; Core Season Pass 20 Dec – 1 Jan).",
      "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400"),
     ("Sri Krishna Gana Sabha", MAJOR, PUB, "T. Nagar", "Dr. Nalli Gana Vihar, 20 Maharajapuram Santhanam Salai",
      "70th Margazhi Mela · 12 Dec 2026 – 3 Jan 2027",
@@ -207,10 +210,14 @@ ORGS = [
      "Global Heritage Music & Arts Fest 2026 · 11–22 Dec 2026; Paddhathi Music Fest 2026–27 · 23 Dec 2026 – 10 Jan 2027",
      "Paddhathi Music Fest 2026–27 (with Sri Parthasarathy Swami Sabha, in association with Sri Vedantha Desikar Devasthanam): about eight free concerts a day, 8 am to 7 pm, 23 Dec – 10 Jan (no programme on 1 Jan), at Desiga Vidya Bhavanam, 27 Venkatesa Agraharam Road, Mylapore – \"Admission is free\" (schedule PDF on season.mylaporetimes.com, read 30 Nov 2026; bhajans, namasankeertanam, katha, keyboard items and a film-themed show are not listed here). Global Heritage Music & Arts Fest, presented with Sri Parthasarathy Swami Sabha: two ticketed concerts a day (4.30 pm and 6.45 pm; 4 pm and 6.30 pm on 14 and 20 Dec), 11–22 Dec, listed on MDnD; venue from indian-heritage.org. Two non-Carnatic items (18 Dec piano–vocal with Madhan Karky, 21 Dec film music) and a 19 Dec katha kutcheri are not listed here; Kunnakudi M. Balamuralikrishna 19 Dec 6.45 pm from NatyaNetwork's listing. Also co-presented Bharat Sangeet Utsav 2026 (31 Oct – 7 Nov, before the season).",
      "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=30992"),
-    ("MDnD", FEST, PUB, "Mylapore", "MDnD Performance Centre, Luz Church Road",
-     "Anandha Margazhi · 12–26 Dec 2026",
-     "Anandha Margazhi: a free 10 am concert every day, 12–26 Dec 2026, listed on MDnD as \"... for Anandha Margazhi\" (read 29 Nov 2026; venue not printed). MDnD also sells season tickets for many sabhas.",
-     "https://www.mdnd.in/seasontickets"),
+    ("MDnD", FEST, ANN, "Mylapore", "MDnD Performance Centre, Luz Church Road",
+     "Carnatic IPL T-20 · 26–30 Dec 2026",
+     "Runs the MDnD Performance Centre, Luz Church Road, Mylapore, and sells season tickets for many sabhas. Its free \"Anandha Margazhi\" morning series (12–26 Dec) is presented by Indian Stage, an MDnD initiative, and is listed under Indian Stage (organiser found 5 Dec 2026). \"Carnatic IPL T-20\" – 20-minute themed 'tea time' Carnatic sets at the MDnD Performance Centre, 26–30 Dec, 2 pm, free (NatyaNetwork; indian-heritage.org) – performers not named yet, so nothing is listed.",
+     "https://www.indian-heritage.org/musicseason/2627/carnatica-iplt20.html"),
+    ("Indian Stage", FEST, PUB, "Mylapore", "MDnD Performance Centre, 149/1 Luz Church Road",
+     "Anandha Margazhi Season 2 · 12–26 Dec 2026",
+     "An initiative of MDnD. A free concert every morning, 10 am – 12 noon, 12–26 Dec, by young musicians (vocal, violin, veena, flute, mandolin, guitar), at the MDnD Performance Centre, Mylapore (Mylapore Times season site, 3 Dec 2026; NatyaNetwork's Margazhi 2026 listing; indian-heritage.org). Artists as listed on MDnD; the 14 Dec harikatha is not listed here.",
+     "https://season.mylaporetimes.com/mdnds-stage-for-talent/"),
     ("Nada Sudha", FEST, PUB, "Velachery", "Sri Ganapathi Sachchidananda Ashram Hall, Velachery",
      "28th Annual Music Festival · 24 Dec 2026 – 24 Jan 2027 (listed to 13 Jan so far)",
      "Three concerts a day (2.30 pm, 4 pm, 6.15 pm) at the Ashram hall, from chennaievent.com's season listing (which names no organiser; artists' own pages name Nada Sudha for its concerts). Season donor pass by phone (98849 49597 / 91763 09996). A thematic film-based concert, a fusion-style item and two items of unclear format are not listed here.",
@@ -253,7 +260,7 @@ ORGS = [
      ""),
     ("Chennaiyil Sangeeth Utsav", FEST, PUB, "Neelankarai", "R.K Convention Centre",
      "Chennaiyil Sangeeth Utsav Season 5 · 9–14 Jan 2027",
-     "Four ticketed 6.30 pm concerts listed on MDnD (9, 10, 12, 13 Jan 2027); venue R.K Convention Centre, Neelankarai (indian-heritage.org). Organiser name not found; listed under the festival name.",
+     "Four ticketed 6.30 pm concerts listed on MDnD (9, 10, 12, 13 Jan 2027); venue R.K Convention Centre, Neelankarai (indian-heritage.org). Organiser name not found; listed under the festival name. Note 5 Dec 2026: indian-heritage.org now gives the venue as AMRK Banquet Hall, Neelankarai, ECR (NatyaNetwork: RK Convention Centre, ECR) – check the hall.",
      "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic"),
     ("RASOHAM", FEST, ANN, "Alwarpet", "Rasoham, Alwarpet",
      "Kutty Kutchery Festival 2026 · 12–21 Dec 2026",
@@ -309,7 +316,7 @@ ORGS = [
      "https://sjjananiy.com/shows"),
     ("Psiog", FEST, PUB, "Mylapore", "Srinivasa Sastri Hall, Luz Church Road",
      "Srothovaham Music Festival 2026 (3rd edition) · 5–13 Dec 2026",
-     "Edition 3: \"Rooted. Rising. Resonance\". Two concerts a day (4.30 or 5 pm and 6.45 pm) at Srinivasa Sastri Hall, from chennaievent.com's season listing (read 27 Nov 2026; organiser not printed there – the festival is Psiog's per indian-heritage.org). A harikatha (5 Dec) and a moderated special presentation (12 Dec) are not listed here; entry not printed.",
+     "Edition 3: \"Rooted. Rising. Resonance\". Two concerts a day (4.30 or 5 pm and 6.45 pm) at Srinivasa Sastri Hall, from chennaievent.com's season listing (read 27 Nov 2026; organiser not printed there – the festival is Psiog's per indian-heritage.org). A harikatha (5 Dec) and a moderated special presentation (12 Dec) are not listed here. Free and open to all (Mylapore Times' season site, 1 Dec 2026; organised with UKS eSchool).",
      "https://www.indian-heritage.org/musicseason/2627/srothovaham.html"),
     ("Tamil Cultural Academy", OTHER, PUB, "R.A. Puram", "Image Auditorium, Raja Annamalaipuram",
      "31st year celebrations · 19–20 Dec 2026",
@@ -363,6 +370,10 @@ ORGS = [
      "Concert · 23 Dec 2026",
      "Krishny Shanmugarajah's violin solo concert, 23 Dec 6.30 pm, from the artist's season poster (3 Dec 2026). Full programme not seen.",
      ""),
+    ("Sumanasa Foundation", FEST, ANN, "Alwarpet / TTK Road", "Narada Gana Sabha Mini Hall; Raga Sudha Hall, Luz",
+     "Nadaswaram & Thavil Festival · from 5 Dec 2026",
+     "Promoted by T.M. Krishna. Its Nadaswaram & Thavil Festival opens on 5 Dec, 5 pm, at the Narada Gana Sabha Mini Hall (P.M. Mohan and R.S. Raja, nadaswaram; S. Vadivelu and G. Harishankar, thavil) – listed under Narada Gana Sabha, whose pre-season schedule includes it – and continues through December at Narada Gana Sabha and Raga Sudha Hall; further dates not yet published (Mylapore Times season site, 4 Dec 2026).",
+     "https://season.mylaporetimes.com/nadaswaram-thavil-festival/"),
 ]
 # organisers whose individual dates appear on artists' websites, before their own schedule is out
 for i, row in enumerate(ORGS):
