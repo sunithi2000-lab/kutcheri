@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-04T19:31Z
+# fetched 2026-12-05T00:02Z
 Select Language
 English
 Tamil
@@ -10,21 +10,6 @@ Malayalam
 Select Location
 0
 Filter
-Inaugral Day Sunaadalahari 2026
-Fri, 4th Dec 2026 | 4:30 PM
-Free | Offline
-4.30 PM Carnatic Vocal by S. Saketharaman | 6.45 PM Carnatic Vocal by Abhishek Raghuram | Kartik Fine Arts
-Fri, 4th Dec 2026 | 4:30 PM
-Ticketed | Offline
-Carnatic Veena by Ramana Balachandhran | Carnatic Vocal by Sikkil Gurucharan | Margazhi Maha Utsavam
-Fri, 4th Dec 2026 | 4:45 PM
-Free | Offline
-Carnatic Vocal by Padmashree Srinivasan | Niranjana Srinivasan
-Fri, 4th Dec 2026 | 5:00 PM
-Free | Offline
-Carnatic Vocal Concert by Kunnakudi M Balamuralikrishna
-Fri, 4th Dec 2026 | 6:45 PM
-Free | Offline
 Carnatic Vocal Concert by Vishruthi Girish
 Sat, 5th Dec 2026 | 3:30 PM
 Free | Offline
