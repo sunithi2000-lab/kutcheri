@@ -1,5 +1,5 @@
 # https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27
-# fetched 2026-12-05T19:31Z
+# fetched 2026-12-05T23:24Z
 RāgaRasa
 Back to Events
 View full poster
@@ -165,8 +165,8 @@ Palghat Ramprasad
 Arkay Convention Centre (ACC), Chennai, Tamil Nadu
 View Details
 Carnatic Vocal
-Indian Classical
 Carnatic Instrumental
+Indian Classical
 VENU UTSAV 2026
 B.K. Anantha Ram
 Sun, 06 Dec 2026 · 9:00 AM
@@ -192,9 +192,9 @@ Mon, 07 Dec 2026 · 4:30 PM
 Bharatiya Vidya Bhavan Obul Reddy Auditorium (Main Hall), Chennai
 View Details
 3 Days
-Carnatic Instrumental
 Classical Dance
 Carnatic Vocal
+Carnatic Instrumental
 Aradhana 2026 – Celebrating Art (Ambalam Foundation)
 C.N. Chandrasekhar
 09 Dec – 11 Dec 2026
@@ -206,11 +206,11 @@ Wed, 09 Dec 2026 · 9:30 AM
 Ananya Auditorium (Sabhāngana), Bengaluru, Karnataka
 View Details
 3 Days
-Carnatic Vocal
-Carnatic Instrumental
-Carnatic Folk Music
-Carnatic Devotional Music
 Classical Dance
+Carnatic Devotional Music
+Carnatic Folk Music
+Carnatic Instrumental
+Carnatic Vocal
 70th Margazhi Mela 2026 – Dr. Nalli Gana Vihar Concerts
 Tumkur B. Ravishankar
 12 Dec – 14 Dec 2026
@@ -239,8 +239,8 @@ View Details
 10 Days
 Classical Dance
 Carnatic Vocal
-Carnatic Instrumental
 Carnatic Folk Music
+Carnatic Instrumental
 Narada Gana Sabha – Isai Natya Nataka Vizha 2026
 Abhishek Raghuram
 13 Dec – 22 Dec 2026
