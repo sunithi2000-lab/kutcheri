@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi?day=all&type=music
-# fetched 2026-12-05T00:02Z
+# fetched 2026-12-05T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -51,13 +51,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 870 concerts from 32 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 891 concerts from 32 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
-166
+169
 Music
-644
+661
 Everything
-870
+891
 Sabhas
 Artists
 Add your programme
@@ -115,6 +115,13 @@ Thu 14 Jan
 Fri 15 Jan
 Sat 16 Jan
 Sun 17 Jan
+Mon 18 Jan
+Tue 19 Jan
+Wed 20 Jan
+Thu 21 Jan
+Fri 22 Jan
+Sat 23 Jan
+Sun 24 Jan
 Sabha
 All sabhas
 The Music Academy
@@ -122,21 +129,21 @@ Sri Krishna Gana Sabha
 Bharat Kalachar
 Mylapore Fine Arts Club (Regd)
 Narada Gana Sabha
-Charsur Arts Foundation
 Sri Parthasarathy Swami Sabha
+Charsur Arts Foundation
 Swaminathan
 Anujan Broadcasts and Sri Dayaa Trust
+Nada Sudha
 The Indian Fine Arts Society
 Carnatica
 Brahma Gana Sabha
 Kartik Fine Arts
-Nada Sudha
 M.S. Subbulakshmi Arangam
 INDIAN STAGE
 Kalakshetra
+Sunaadalahari
 Aalaap
 Live4You
-Sunaadalahari
 Roshini Fine Arts
 Beachville Coffee Roasters
 Chennaiyil Sangeeth Utsav
@@ -151,16 +158,17 @@ Sri Thyaga Brahma Gana Sabha
 Anusham Arts Academy
 Neighbourhood
 All areas
-Alwarpet (69)
+Alwarpet (70)
 Bengaluru (1)
-Chennai (192)
+Chennai (199)
 Chennai - 600004 (2)
+Chennai -42 (11)
 ECR (6)
 Egmore (10)
-Luz (1)
+Luz (2)
 Main Hall (1)
 Mandaveli-R.A. Puram (2)
-Mylapore (262)
+Mylapore (263)
 T-Nagar (1)
 T. Nagar (227)
 Teynampet (40)
@@ -254,6 +262,7 @@ Baladevi Chandrasekaran
 Bangalore Brothers
 Bhajan Clubbing
 Bhajan Reloaded
+Bharadhiyum Bharadhamum Students of Smt Latha Aravindan, Premalaya Natiyaniketan
 Bharadwaj Subramaniam
 Bharat Sundar
 Bharat Sundar - Vocal
@@ -298,6 +307,7 @@ Divyanjali School Of Dance
 Dr B Balasubrahmaniyan
 Dr Janaki Rangarajan
 Dr Jayanthi Kumaresh
+Dr Lakshmi Ramaswamy's Sri Mudhraalaya Presents - Vijayate Stories of Faith and Victory
 Dr Lalita Srinivasan
 Dr Nandini Ramani
 Dr Narthaki Nataraj
@@ -375,7 +385,9 @@ Guru Rhadha
 H. Sooryanarayanan
 Harinie Jeevitha
 Harish Sivaramakrishnan
+Hemalatha Mani
 Iluppapattu B Vinodh & Thiruthuraipoondi S Poornachandran
+Inaugral Day Sunaadalahari 2026
 Indira Kadambi
 Injikudi E M Subramaniam
 Isai Payanam – Classical meets Film – Dr. Charulatha Mani
@@ -429,6 +441,7 @@ Krithika Bharadhwaj
 Kruthi Bhat
 Kruthi Vittal
 Kruthi Vittal - Vocal
+KS Vishnudev
 Kum. Anaga Ganesh
 Kum. Meera Rajaraman
 Kum. Vidyalakshmi Vidyanath
@@ -537,12 +550,14 @@ Palghat Dr R Ramprasad
 Palghat R Ramprasad
 Palghat Ramaprasad
 Palghat Ramprasad
+Pallavada P M .Mohan, Rajapalayam R.S. Raja
 Pandit Jayateerth Mevundi
 Pandit Venkatesh Kumar
 Papanasam Ashok Ramani
 Papanasam Ashok Ramani - Vocal
 Parshwanath S. Upadhye
 Parshwanath Upadhye
+Pathangi Brothers- Dathre S Pathangi, Dhruv S Pathangi
 Patra Pravesa Daruvus in Kuchipudi Natyam
 Pavitra Bhatt
 Prabhavathi Suresh
@@ -700,6 +715,9 @@ Sivasree Tejasvisurya
 Sivasri Skandaprasad
 Sivasri Tejasvi Surya - Namasankeerthanam
 SM Vilasini - Vocal
+Smt Parvathi Ravi Ghantasala & Ensemble
+Smt Srekala Bharath & Tejas
+Smt T M Sridevi and Students of Tvarita Silambam Mylapore
 Smt. Anitha Guha
 Smt. Visaka Hari - Upanyasam
 Sneha Jayakumar
@@ -724,7 +742,12 @@ Sriranjani Tapasya Santhanagopalan
 Sriranjani Tapasya Santhanagopalan - Vocal
 Sruthy Thampuratty
 Stage Creations (Kathadi Ramamurthy)
+Students Of Dr.Padma - Jaya Sathvika Natyalaya
 Students of Kala Darsana
+students of Shri S Murugesh - Sruthinatyalaya .
+Students of Smt Abirami Vilvaraj -Abhilaya Temple of Fine Arts Velachery
+Students of Smt H N Nandhini Suresh - Sai Nrithyalaya
+Students of Smt Sheela Unnikrishnan, Sridevi Nrithyalaya
 Subhashree Thanikachalam
 Subhasree Thanikachalam
 Sudha Raghunathan
@@ -741,6 +764,7 @@ T.V.S. Mahadevan
 Tamilselvan Bharathi & Priya Parthasarathy
 Tejasvi Subramanya for Anandha Margazhi
 Thiruvaimur T.R.B. Arulmozhi Karthikeyan
+Thiruveezhimishalai Kanaka Krishna Prashanth and Disciples
 Thomas Vo Van Tao
 Tom Medias - Perumale
 Trichur Brothers
@@ -807,6 +831,7 @@ Vishruthii Girish
 Vishwas Hari
 Vittal Ramamurthy
 Vittal Rangan
+Vivek Moozhikulam
 Vivek Sadasivam
 Vrindha Parthasarathy
 Weslyan B Balasubramanian and Tiruvarur Girish
@@ -828,28 +853,16 @@ Dance
 Search
 Next up
 Free entry only
-3:30 pm
-in 9 h 45 min
-Vishruthi Girish
-Sri Parthasarathy Swami Sabha · Luz · Free
 4:00 pm
-in 10 h 15 min
-Ramakrishnan Murthy
+in 14 h 46 min
+Ranjani and Gayatri
 Kartik Fine Arts · Chennai
-4:00 pm
-in 10 h 15 min
-PPYil Margazhi - Unplugged
-Paadarivom Padipparivom · Chennai - 600004
-6:00 pm
-in 12 h 15 min
-PPYil Margazhi - Unplugged
-Paadarivom Padipparivom · Chennai - 600004
-6:00 pm
-in 12 h 15 min
-Rathna Prabha
-Kutcheri Labs by Voxguru · Chennai
+5:00 pm
+in 15 h 46 min
+Savita Sreeram
+Narada Gana Sabha · Chennai · Free
 6:30 pm
-in 12 h 45 min
+in 17 h 16 min
 A Presentation
 Sunaadalahari · Alwarpet
 Want a website of your own?
@@ -959,9 +972,23 @@ Sat
 Jan 16
 Sun
 Jan 17
-All music 644
-Vocal 360
-Instrumental 93
+Mon
+Jan 18
+Tue
+Jan 19
+Wed
+Jan 20
+Thu
+Jan 21
+Fri
+Jan 22
+Sat
+Jan 23
+Sun
+Jan 24
+All music 661
+Vocal 365
+Instrumental 96
 Harikatha & Namasankeerthanam 33
 Lec-dems & talks 2
 Light & Fusion 8
@@ -969,7 +996,7 @@ Concert (type not listed) 61
 Students' music performance 2
 Devotional music 2
 The whole season
-644 CONCERTS FOUND
+661 CONCERTS FOUND
 Free
 Ticketed
 SUN 15 NOV
@@ -1073,6 +1100,21 @@ VOCAL
 Kartik Fine Arts
 Narada Gana Sabha, Chennai
 Ticketed
+THU 3 DEC
+5:00 pm
+Music
+Hemalatha Mani
+INSTRUMENTAL
+Narada Gana Sabha
+ChennaiFree
+HM
+FRI 4 DEC
+4:30 pm
+Music
+Inaugral Day Sunaadalahari 2026
+Sunaadalahari
+Indira Ranganathan Trust, AlwarpetFree
+ID
 FRI 4 DEC
 4:30 pm
 Music
@@ -1081,6 +1123,14 @@ VOCAL
 Kartik Fine Arts
 Narada Gana Sabha, Chennai
 Ticketed
+FRI 4 DEC
+5:00 pm
+Music
+Padmashree Srinivasan
+VOCAL
+Narada Gana Sabha
+ChennaiFree
+PS
 FRI 4 DEC
 6:45 pm
 Music
@@ -1112,6 +1162,14 @@ PPYil Margazhi - Unplugged
 Paadarivom Padipparivom
 Kavikko Mandram, Chennai - 600004
 Ticketed
+SAT 5 DEC
+5:00 pm
+Music
+Carnatic Nadaswaram
+INSTRUMENTAL
+Narada Gana Sabha
+ChennaiFree
+CN
 SAT 5 DEC
 6:00 pm
 Music
@@ -1152,6 +1210,14 @@ Kartik Fine Arts
 Narada Gana Sabha, Chennai
 Ticketed
 SUN 6 DEC
+5:00 pm
+Music
+Savita Sreeram
+VOCAL
+Narada Gana Sabha
+ChennaiFree
+SS
+SUN 6 DEC
 6:30 pm
 Music
 A Presentation
@@ -1166,6 +1232,14 @@ VOCAL
 Kartik Fine Arts
 Narada Gana Sabha, Chennai
 Ticketed
+MON 7 DEC
+5:00 pm
+Music
+Vivek Moozhikulam
+INSTRUMENTAL
+Narada Gana Sabha
+ChennaiFree
+VM
 MON 7 DEC
 6:30 pm
 Music
@@ -1189,6 +1263,14 @@ VOCAL
 Kartik Fine Arts
 Narada Gana Sabha, Chennai
 Ticketed
+TUE 8 DEC
+5:00 pm
+Music
+Pathangi Brothers- Dathre S Pathangi, Dhruv S Pathangi
+VOCAL
+Narada Gana Sabha
+ChennaiFree
+PB
 TUE 8 DEC
 6:30 pm
 Music
@@ -2183,6 +2265,14 @@ Charsur Arts Foundation
 My Bungalow, Teynampet
 Ticketed
 SH
+FRI 18 DEC
+10:00 am
+Music
+KS Vishnudev
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+KV
 FRI 18 DEC
 10:00 am
 Music
@@ -4126,6 +4216,14 @@ VEENA
 with Mridangam · Ghatam
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
+SAT 26 DEC
+9:30 am
+Music
+KS Vishnudev
+VOCAL
+Narada Gana Sabha
+ChennaiFree
+KV
 SAT 26 DEC
 10:00 am
 Music
@@ -6094,6 +6192,14 @@ Swaminathan
 Vani Mahal, Chennai
 Ticketed
 THU 14 JAN
+7:00 pm
+Music
+Dr Lakshmi Ramaswamy's Sri Mudhraalaya Presents - Vijayate Stories of Faith and Victory
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Chennai -42
+Ticketed
+LR
+THU 14 JAN
 7:15 pm
 Music
 Ganapathyam – Tales of Ganesa
@@ -6175,6 +6281,14 @@ Swaminathan
 Vani Mahal, Chennai
 Ticketed
 SAT 16 JAN
+7:00 pm
+Music
+MOKSHA MARGAM
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Chennai -42
+Ticketed
+MM
+SAT 16 JAN
 7:15 pm
 Music
 AGRE PASHYAMI
@@ -6196,4 +6310,47 @@ VOCAL
 Bharat Kalachar
 Sri YGP Auditorium, T. Nagar
 SS
+SUN 17 JAN
+7:00 pm
+Music
+THEENDUVEERAYIN EMMAI THIRUNEEKAKANDAM Thematic Presentation
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Chennai -42
+Ticketed
+MON 18 JAN
+7:00 pm
+Music
+KALAPRADARSHINI presents PENMAI CHUDAR
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Chennai -42
+Ticketed
+TUE 19 JAN
+7:00 pm
+Music
+KRISHNARPANAM
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Chennai -42
+Ticketed
+WED 20 JAN
+7:00 pm
+Music
+KRISHNA PREMI (Thematic Presentation)
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Chennai -42
+Ticketed
+THU 21 JAN
+7:00 pm
+Music
+SAMPRADHAAYA SAMARPANAM
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Chennai -42
+Ticketed
+SS
+SAT 23 JAN
+7:00 pm
+Music
+Bharadhiyum Bharadhamum Students of Smt Latha Aravindan, Premalaya Natiyaniketan
+Nada Sudha
+Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Chennai -42
+Ticketed
 Ask about events

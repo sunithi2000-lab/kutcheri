@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi/sabhas
-# fetched 2026-12-05T00:02Z
+# fetched 2026-12-05T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -81,19 +81,22 @@ Mylapore Fine Arts Club (Regd)
 Chennai · 67 programmes
 NG
 Narada Gana Sabha
-Chennai · 41 programmes
+Chennai · 48 programmes
+PS
+Sri Parthasarathy Swami Sabha
+Luz · 41 programmes
 CA
 Charsur Arts Foundation
 Teynampet · 40 programmes
-PS
-Sri Parthasarathy Swami Sabha
-Luz · 39 programmes
 S
 Swaminathan
 Chennai · 38 programmes
 AB
 Anujan Broadcasts and Sri Dayaa Trust
 Mylapore · 33 programmes
+NS
+Nada Sudha
+Velachery · 31 programmes
 TI
 The Indian Fine Arts Society
 Alwarpet · 29 programmes
@@ -106,9 +109,6 @@ Mylapore · 25 programmes
 KF
 Kartik Fine Arts
 Main Hall · 23 programmes
-NS
-Nada Sudha
-Velachery · 20 programmes
 SA
 M.S. Subbulakshmi Arangam
 Tharamani · 15 programmes
@@ -117,14 +117,14 @@ INDIAN STAGE
 Mylapore · 15 programmes
 Kalakshetra
 Thiruvanmiyur · 11 programmes
+S
+Sunaadalahari
+Alwarpet · 10 programmes
 A
 Aalaap
 Alwarpet · 10 programmes
 Live4You
 Egmore · 10 programmes
-S
-Sunaadalahari
-Alwarpet · 9 programmes
 RF
 Roshini Fine Arts
 Chennai · 8 programmes

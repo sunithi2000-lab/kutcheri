@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-05T00:02Z
+# fetched 2026-12-05T19:31Z
 Select Language
 English
 Tamil
@@ -13,6 +13,9 @@ Filter
 Carnatic Vocal Concert by Vishruthi Girish
 Sat, 5th Dec 2026 | 3:30 PM
 Free | Offline
+4.00 PM Carnatic Vocal by Ramakrishnan Murthy | 6.45 PM Carnatic Vocal by Sandeep Narayan | Kartik Fine Arts
+Sat, 5th Dec 2026 | 4:00 PM
+Ticketed | Offline
 Carnatic Vocal by Kunnakudi M Balamuralikrishna | Sudha Ragunathan | Margazhi Maha Utsavam
 Sat, 5th Dec 2026 | 4:45 PM
 Free | Offline
@@ -21,9 +24,6 @@ Sat, 5th Dec 2026 | 5:00 PM
 Free | Offline
 Carnatic Vocal Concert by Rathna Prabha | Kutcheri Labs
 Sat, 5th Dec 2026 | 6:00 PM
-Ticketed | Offline
-A Presentation by Sangitha Kalanidi Vid R.K. Shriram Kumar & Team - SUNAADALAHARI
-Sat, 5th Dec 2026 | 6:30 PM
 Ticketed | Offline
 Carnatic Vocal Concert by Sikkil Gurucharan
 Sat, 5th Dec 2026 | 6:30 PM
@@ -49,6 +49,9 @@ Free | Offline
 A Presentation by Sumitra Vasudev and Team - SUNAADALAHARI
 Mon, 7th Dec 2026 | 6:30 PM
 Ticketed | Offline
+Carnatic Vocal Concert by Ramakrishnan Murthy
+Mon, 7th Dec 2026 | 7:30 PM
+Free | Offline
 4.30 PM Carnatic Vocal by Sikkil C. Gurucharan | 6.45 PM Carnatic Vocal by Malladi Brothers | Kartik Fine Arts
 Tue, 8th Dec 2026 | 4:30 PM
 Ticketed | Offline
@@ -94,6 +97,9 @@ Free | Offline
 Carnatic Vocal by G. Ravikiran | Sri Thyaga Brahma Gana Sabha
 Thu, 10th Dec 2026 | 6:30 PM
 Ticketed | Offline
+Carnatic Vocal Concert by Ramakrishnan Murthy
+Thu, 10th Dec 2026 | 8:45 PM
+Free | Offline
 Bhargavi Venkatram - Vocal | Soulfest 2026
 Fri, 11th Dec 2026 | 10:30 AM
 Ticketed | Offline
@@ -167,6 +173,9 @@ A Presentation by Bharath Sundar and Team - SUNAADALAHARI
 Sun, 13th Dec 2026 | 6:30 PM
 Ticketed | Offline
 Carnatic Vocal Concert by Sikkil Gurucharan
+Sun, 13th Dec 2026 | 6:30 PM
+Free | Offline
+Carnatic Vocal Concert by Ramakrishnan Murthy
 Sun, 13th Dec 2026 | 6:30 PM
 Free | Offline
 Carnatic Violin by A. Kanyakumari | Narada Gana Sabha
@@ -290,6 +299,9 @@ Carnatic Vocal Concert by Amritha Murali
 Thu, 17th Dec 2026 | 6:45 PM
 Ticketed | Offline
 Carnatic Guitar Concert by Vignesh Shankar G
+Fri, 18th Dec 2026 | 10:00 AM
+Free | Offline
+Carnatic Vocal Concert by KS Vishnudev
 Fri, 18th Dec 2026 | 10:00 AM
 Free | Offline
 Adithyanarayanan S and Anirudh Venkatesh - Vocal | Soulfest 2026
@@ -619,6 +631,9 @@ Ticketed | Offline
 4.30pm Dr. A Sabari - Vocal | 7.00pm Trichur Brothers - Vocal | The Indian Fine Arts Society
 Thu, 24th Dec 2026 | 4:30 PM
 Ticketed | Offline
+Carnatic Vocal Concert by Dr. Nithyasree Mahadevan
+Thu, 24th Dec 2026 | 6:30 PM
+Free | Offline
 Carnatic Vocal by Ramakrishnan Murthy | Narada Gana Sabha
 Thu, 24th Dec 2026 | 6:30 PM
 Ticketed | Offline
@@ -628,9 +643,6 @@ Ticketed | Offline
 Carnatic Vocal by K.S.Vishnudev | Sri Thyaga Brahma Gana Sabha
 Thu, 24th Dec 2026 | 6:30 PM
 Ticketed | Offline
-Carnatic Vocal Concert by Dr. Nithyasree Mahadevan
-Thu, 24th Dec 2026 | 6:30 PM
-Free | Offline
 Carnatic Vocal by Pavetasri Sakthivel, Suchithra BalaSubramanian, Carnatic Violin Solo by Amatra Jagannathan
 Thu, 24th Dec 2026 | 9:00 AM
 Free | Offline
@@ -709,9 +721,6 @@ Free | Offline
 Carnatic Vocal Concert by Aditya Ravidas
 Sat, 26th Dec 2026 | 10:00 AM
 Free | Offline
-Carnatic Vocal Concert by KS Vishnudev
-Sat, 26th Dec 2026 | 10:00 AM
-Free | Offline
 K Arun Prakash - Ensemble | Charsur Arts Foundation
 Sat, 26th Dec 2026 | 10:00 AM
 Ticketed | Offline
@@ -778,8 +787,14 @@ Ticketed | Offline
 Carnatic Vocal Concert by KS Vishnudev
 Sat, 26th Dec 2026 | 6:45 PM
 Free | Offline
+Carnatic Vocal Concert by Ramakrishnan Murthy
+Sat, 26th Dec 2026 | 6:45 PM
+Ticketed | Offline
 Carnatic Vocal by Dheeraj Venkatachalam | Tamilselvan Barathy, Priya Parthasarathy, Kanmoni Sasi | Mandolin Trio by U.P Raju, Smt. U. Nagamani & U. Jaya Vigneshwar
 Sat, 26th Dec 2026 | 9:00 AM
+Free | Offline
+Carnatic Vocal Concert by KS Vishnudev
+Sat, 26th Dec 2026 | 9:30 AM
 Free | Offline
 Madhusudhanan Kalaichelvan - LecDem | Charsur Arts Foundation
 Sun, 27th Dec 2026 | 10:00 AM
@@ -1048,6 +1063,9 @@ Ticketed | Offline
 Kunnakudi M.Balamurali Krishna | Carnatic Vocal | Bharat Kalachar
 Thu, 31st Dec 2026 | 4:30 PM
 Ticketed | Offline
+Carnatic Vocal Concert by Amritha Murali
+Thu, 31st Dec 2026 | 5:00 PM
+Free | Offline
 Test by Amrutha / Nadhiya
 Thu, 31st Dec 2026 | 6:00 PM
 Ticketed | Offline
@@ -1117,6 +1135,9 @@ Free | Offline
 BHARAT SUNDAR - Vocal | Nada Sudha
 Sat, 2nd Jan 2027 | 6:15 PM
 Ticketed | Offline
+Carnatic Vocal Concert by Amritha Murali
+Sat, 2nd Jan 2027 | 6:30 PM
+Free | Offline
 Ranjani Gayatri | Carnatic Vocal | Live4You
 Sat, 2nd Jan 2027 | 6:30 PM
 Ticketed | Offline
@@ -1168,15 +1189,27 @@ Ticketed | Offline
 Akkarai Sisters - Vocal | Nada Sudha
 Wed, 6th Jan 2027 | 6:15 PM
 Ticketed | Offline
+Carnatic Vocal Concert by Sikkil Gurucharan
+Thu, 7th Jan 2027 | 6:00 PM
+Free | Offline
 Sriranjani Tapasya Santhanagopalan - Vocal | Nada Sudha
 Thu, 7th Jan 2027 | 6:15 PM
 Ticketed | Offline
+Carnatic Vocal Concert by Ramakrishnan Murthy
+Thu, 7th Jan 2027 | 6:30 PM
+Free | Offline
 Carnatic Vocal Concert by Anahita & Apoorva
 Fri, 8th Jan 2027 | 10:00 AM
 Free | Offline
 RAMAKRISHNAN MURTHY - Vocal | Nada Sudha
 Fri, 8th Jan 2027 | 6:15 PM
 Ticketed | Offline
+Carnatic Vocal Concert by Amritha Murali
+Fri, 8th Jan 2027 | 6:15 PM
+Free | Offline
+Carnatic Vocal Concert by Kunnakudi M. Balamuralikrishna
+Fri, 8th Jan 2027 | 6:30 PM
+Free | Offline
 Carnatic Vocal Concert by Cotah Sisters | Jayashree Vaidyanathan | Bharatanatyam by Vrindha Parthasarathy
 Sat, 9th Jan 2027 | 10:30 PM
 Free | Offline
@@ -1225,6 +1258,9 @@ Ticketed | Offline
 Carnatic Veena Concert by Rajhesh Vaidhya | Chennaiyil Sangeeth Utsav
 Tue, 12th Jan 2027 | 6:30 PM
 Ticketed | Offline
+Carnatic Vocal Concert by Ramakrishnan Murthy
+Wed, 13th Jan 2027 | 3:30 PM
+Free | Offline
 GAYATRI VENKATARAGHAVAN - Vocal | Nada Sudha
 Wed, 13th Jan 2027 | 6:15 PM
 Ticketed | Offline
