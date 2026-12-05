@@ -523,7 +523,8 @@
    {"slug": "outandabout-margazhi-2026", "kind": "aggregator", "url": "https://outandabouthq.com/margazhi-2026/", "follow_pdfs": false},
    {"slug": "ragarasa-narada-gana-sabha-2026", "kind": "aggregator", "url": "https://ragarasa.in/events/narada-gana-sabha-isai-natya-nataka-vizha-2026", "follow_pdfs": false},
    {"slug": "artist-tm-krishna-dec-26", "kind": "artist", "url": "https://tmkrishna.com/dec-26", "follow_pdfs": false},
-   {"slug": "indian-heritage-carnatic-ipl-t20-2026", "kind": "aggregator", "url": "https://www.indian-heritage.org/musicseason/2627/carnatica-iplt20.html", "follow_pdfs": false}
+   {"slug": "indian-heritage-carnatic-ipl-t20-2026", "kind": "aggregator", "url": "https://www.indian-heritage.org/musicseason/2627/carnatica-iplt20.html", "follow_pdfs": false},
+   {"slug": "kalaverse-brahma-gana-sabha-2026", "kind": "aggregator", "url": "https://www.kalaverse.com/festivals/brahma-gana-sabha-margazhi-fest-2026", "follow_pdfs": false}
  ],
  "_blocked_note": "BookMyShow, District, Bandsintown and chennaidecemberseason.com refuse automated visits (403/429); the research job checks them by web search instead."
 }
