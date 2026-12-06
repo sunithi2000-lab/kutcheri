@@ -1,0 +1,60 @@
+# Nada Sudha – "Music Beyond India" Festival (19–24 Dec) and morning concerts at 9.15, 10.45 am and 12.15 pm to 10 Jan (Carnatic music only).
+# Source: https://ragaflow.com/season/2026/organizer/nada-sudha (source given there: The Hindu, 1 Dec 2026, and Kalaverse); read 7 Dec 2026.
+# The 2.30 / 4 / 6.15 pm entries match chennaievent.com (raw_nada_sudha_2026.txt). Shashank 20 Dec stays in raw_artist_sites_2026.txt. Entry "Free – all are welcome" is printed for Music Beyond India; not clear for the mornings from 25 Dec. Not included: harikatha (27 Dec), bhajans (1 Jan), 3 Jan 10.45 am Savita Sreeram & Vasudha Ravi (abhang duo, format not stated).
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-19|09:15||Free||Orikkai P Isai Inban (Nagaswaram)||
+2026-12-19|10:45||Free||Shashank Ganesh (Vocal)||
+2026-12-19|12:15||Free||Aadhya Sridhar (Vocal)||
+2026-12-19|15:00||Free||Bhagyashree Sivakumar (Vocal)||
+2026-12-19|16:30||Free||Vikram Sai Prasad (Vocal)||
+2026-12-19|18:15||Free||Gayathri Girish (Vocal)||
+2026-12-20|09:15||Free||S. Sowmya (Vocal), Shwetha (Vocal)||
+2026-12-20|10:45||Free||Bhavana (Vocal), Dharshna (Vocal)||
+2026-12-20|12:15||Free||Dyuvan Prasanth (Violin)||
+2026-12-20|15:00||Free||Subhashree Ramachandran (Vocal)||
+2026-12-20|16:30||Free||Dharini Veeraraghavan (Vocal)||
+2026-12-21|09:15||Free||S Ajeitesh (Veena)||
+2026-12-21|10:45||Free||R Sarasija (Vocal), R Sumedha (Vocal)||
+2026-12-21|12:15||Free||Nahar Gurudatta (Vocal)||
+2026-12-21|15:00||Free||Uma Kumar (Vocal)||
+2026-12-21|16:30||Free||Bhargavi Balasubramaniam (Vocal)||
+2026-12-21|18:15||Free||T. N. S. Krishna (Vocal)||
+2026-12-22|09:15||Free||Taarun Ganesh (Vocal)|Karthik Adinarayana Sarma (Mridangam)|
+2026-12-22|10:45||Free||Sudarshan Prasanna (Violin)||
+2026-12-22|12:15||Free||Shardul Krishnakumar (Vocal)||
+2026-12-22|15:00||Free||Anjana P Rao (Vocal)||
+2026-12-22|16:30||Free||Anjana Thirumalai (Vocal)||
+2026-12-22|18:15||Free||Maharajapuram S. Ganesh Viswanathan (Vocal)||
+2026-12-24|09:15||Free||Sahana Sivakumar (Vocal)||
+2026-12-24|10:45||Free||Nethra Iyer (Flute)||
+2026-12-24|12:15||Free||Drithi Balaji (Vocal)||
+2026-12-25|09:15||Not stated||Shubhada K (Vocal)||
+2026-12-25|10:45||Not stated||Avaneesh Polaconda (Vocal)||
+2026-12-25|12:15||Not stated||Vaijayanthi Pappu (Vocal)||
+2026-12-28|09:15||Not stated||Ganapathi Ramnath (Vocal)||
+2026-12-28|10:45||Not stated||Shruthi Ganesh (Vocal)||
+2026-12-28|12:15||Not stated||Prameela Mandayam (Vocal)||
+2026-12-29|09:15||Not stated||Sreya Sundararaman (Vocal)||
+2026-12-29|10:45||Not stated||Prithi Narasimhan (Vocal)||
+2026-12-29|12:15||Not stated||Vishwesh Kasi (Vocal)||
+2026-12-30|09:15||Not stated||Chinmayi Palya (Flute)||
+2026-12-30|10:45||Not stated||Mythreyi Govindarajan (Vocal)||
+2026-12-30|12:15||Not stated||Mahanyas Rudravaram (Vocal)||
+2026-12-31|09:15||Not stated||Sahana Ranganathan (Veena)||
+2026-12-31|10:45||Not stated||Sia Nagasri Jayakumar (Vocal)||
+2026-12-31|12:15||Not stated||Amogh Barath (Vocal)||
+2027-01-01|12:15||Not stated||Vidyuth Aravind (Vocal)||
+2027-01-02|09:15||Not stated||Suhasini Harsha (Vocal)||
+2027-01-02|10:45||Not stated||Sriya Srinivas (Vocal), Sreeja Srinivas (Vocal)||
+2027-01-02|12:15||Not stated||Manasa Subramanian (Vocal)||
+2027-01-03|09:15||Not stated||Vaidyanathan S (Violin), Gayatri. S (Violin)||
+2027-01-03|12:15||Not stated||Janani Sriram (Vocal)||
+2027-01-04|09:15||Not stated||Hrudayesh R Krishnan (Vocal)||
+2027-01-04|10:45||Not stated||N Ramamurthy (Vocal)||
+2027-01-04|12:15||Not stated||Vaibhav Ramu (Vocal)||
+2027-01-09|09:15||Not stated||Soorya Ganesh (Vocal)||
+2027-01-09|10:45||Not stated||S Srimathi (Vocal)||
+2027-01-09|12:15||Not stated||Madhavi (Vocal)||
+2027-01-10|09:15||Not stated||Srithika Srinivasan (Vocal)||
+2027-01-10|10:45||Not stated||V Lavanya (Vocal)||
+2027-01-10|12:15||Not stated||Sanjana Harikumar (Vocal)||

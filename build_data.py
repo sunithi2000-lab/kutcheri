@@ -483,6 +483,69 @@ main_only("raw_sunaadalahari_2026.txt", "sunaadalahari", "sun", "2026-12-02", "M
 lineup("raw_stbgs_obul_reddy_hall_2026.txt", "stbgs-obul-reddy", "stbgs", "2026-12-02", "Organiser's schedule (PDF)",
        "Free daytime concert (\"Admission Free for 10.00 am, 1.00 pm, 2.15 pm & 4.00 pm programmes at Sri P. Obul Reddy Hall\") in Sri Thyaga Brahma Gana Sabha's 47th Iyal Isai Nataka Vizha, from the sabha's own programme booklet (vanimahal.com).")
 
+# 2026-12-07: programmes found on RagaFlow's December Season 2026 listing (ragaflow.com – compiled there from the sabhas' programmes and The Hindu's 1 Dec list) and
+# on ohmargazhi.com. Full line-ups where printed, with a hall column: raw line date|start|end|entry|hall|mains|accompanists|note ; hall code "" = the only hall.
+def lineup_halls(raw, org, festival, prefix, url, label, halls, extra_note="", fetched="2026-12-07"):
+    for line in (ROOT / raw).read_text().splitlines():
+        if not line or line.startswith("#"):
+            continue
+        date, start, end, entry, hall, mains_s, accs_s, note = line.split("|")
+        mains, accs = split_people(mains_s), split_people(accs_s)
+        first = mains[0][1]
+        ctype, instrument = ("Not stated", "Not stated") if first == "Not stated" else classify(first)
+        if len(mains) == 2:
+            ctype = "Vocal duet" if all(i.lower() == "vocal" for _, i in mains) else ("Instrumental duet" if mains[0][1] == mains[1][1] else "Duet")
+        elif len(mains) > 2:
+            ctype = "Vocal" if all(i.lower() == "vocal" for _, i in mains) else "Instrumental ensemble"
+        venue, area = halls[hall]
+        concerts.append(dict(
+            id=f"{prefix}{hall.lower()}-{date}-{start.replace(':','')}", date=date, start=start, end=end, slot=slot(start),
+            main_artist=" & ".join(n for n, _ in mains), main_instrument=instrument, concert_type=ctype,
+            performers=[dict(name=n, instrument=i, role="main") for n, i in mains] +
+                       [dict(name=n, instrument=i, role="accompanist") for n, i in accs],
+            entry=entry, organisation=org, festival=festival, venue=venue, area=area,
+            source_url=url, source_label=label, note=" ".join(x for x in (note, extra_note) if x), fetched=fetched))
+
+RF, RFL = "https://ragaflow.com/season/2026/organizer/", "RagaFlow listing"
+CHK = "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going."
+TTK, MYL = "Alwarpet / TTK Road", "Mylapore"
+lineup_halls("raw_brahma_gana_sabha_halls_2026.txt", "Brahma Gana Sabha", "December Art Festival 2026", "bgsh", RF + "brahma-gana-sabha", RFL,
+             {"H1": ("Rasika Ranjani Sabha, Mylapore", MYL), "H2": ("Rasika Ranjani Sabha Hall 2, Mylapore", MYL), "H3": ("Rasika Ranjani Sabha Hall 3, Mylapore", MYL),
+              "TAG": ("Dakshinamoorthy Auditorium (TAG Dakshinamurthy Hall), P.S. Higher Secondary School, R.K. Mutt Road, Mylapore", MYL)},
+             "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).")
+lineup_halls("raw_narada_gana_sabha_daytime_2026.txt", "Narada Gana Sabha", "Isai Natya Nataka Vizha 2026", "ngsd", RF + "narada-gana-sabha", RFL,
+             {"MAIN": ("Narada Gana Sabha, 314 TTK Road, Alwarpet", TTK), "MINI": ("Narada Gana Sabha Mini Hall, 314 TTK Road, Alwarpet", TTK)},
+             "Artists as in the sabha's schedule PDF; time and hall from RagaFlow's listing. Entry not printed.")
+lineup_halls("raw_chennai_fine_arts_2026.txt", "Chennai Fine Arts", "24th Annual Music Festival", "cfa", RF + "chennai-fine-arts", RFL,
+             {"": ("Srinivasa Sastri Hall, Luz Church Road, Mylapore", MYL)}, "Programme from RagaFlow's listing (it credits Chennai Fine Arts' schedule banners): \"Free entry\".")
+lineup_halls("raw_gayatri_fine_arts_2026.txt", "Gayatri Fine Arts Global", "8th Annual Music Festival", "gfa", RF + "gayatri-fine-arts", RFL,
+             {"": ("Sri Krishna Saras Hall, 124-C P.S. Sivaswamy Salai, Mylapore", MYL)}, "Accompanists not listed. " + CHK)
+lineup_halls("raw_gcma_2026.txt", "GCMA", "Carnataka Sangeethamum Kalyana Virundhum", "gcma", RF + "gcma", RFL,
+             {"": ("Suvee Shankara Hall, 11 Lakeview Street, Parthasarathy Nagar, Adambakkam", "Adambakkam")}, "Accompanists not listed. " + CHK)
+lineup_halls("raw_indian_fine_arts_society_daytime_2026.txt", "The Indian Fine Arts Society", "Annual Music Festival 2026–27", "ifasd", RF + "indian-fine-arts-society", RFL,
+             {"": ("Ethiraja Kalyana Nilayam, TTK Road, Alwarpet", TTK)}, "Accompanists not listed. Daily donor passes at the office and on MDnD. " + CHK)
+lineup_halls("raw_sciartsrus_2026.txt", "SciArtsRUs", "Margazhi Matram 2026", "sci", RF + "sciartsrus", RFL,
+             {"BVB": ("Bharatiya Vidya Bhavan Mini Hall, East Mada Street, Mylapore", MYL), "RAN": ("Ranjani Hall, 15th Street, Nanganallur", "Nanganallur"),
+              "SAI": ("Sri Sairam Hall, 24th Street, Thillai Ganga Nagar, Nanganallur", "Nanganallur"), "HAM": ("Youth Hostel Auditorium, Indira Nagar, Adyar", "Adyar")},
+             "Accompanists not listed. Also on MDnD as part of a free multi-artist session. " + CHK)
+lineup_halls("raw_mdnd_ipl_t20_2026.txt", "MDnD", "Carnatic IPL T-20", "ipl", RF + "mdnd", RFL,
+             {"": ("MDnD Performance Centre, 149/1 Luz Church Road, Mylapore", MYL)}, CHK)
+lineup_halls("raw_omr_margazhi_festival_2026.txt", "OMR Margazhi Festival", "OMR Margazhi Festival", "omr", RF + "omr-margazhi-festival", RFL,
+             {"": ("Shri Umadri Mahal, 99 Rajiv Gandhi Salai (OMR), Sholinganallur", "Sholinganallur")}, CHK)
+lineup_halls("raw_ohmargazhi_2026.txt", "Lasya – The Culture Hub", "OhMaRgazhi 2026", "ohm", "https://www.ohmargazhi.com/", "Organiser's website",
+             {"": ("Janaki Ammal Auditorium, APL Global School, Thoraipakkam (OMR)", "Thoraipakkam")}, "From the festival's website; entry not printed.")
+lineup_halls("raw_naadhabrahmam_2026.txt", "Naadhabrahmam", "Silver Jubilee Sangeetha Raga Mahothsavam", "nbm", RF + "naadhabrahmam", RFL,
+             {"": ("Sri Krishna Premi Maharaj Auditorium, Chellammal Vidyalaya, Nanganallur", "Nanganallur")}, CHK)
+lineup_halls("raw_hamsadhwani_nri_2026.txt", "Hamsadhwani", "31st NRI Festival of Music & Dance", "hdn", RF + "hamsadhwani", RFL,
+             {"": ("Youth Hostel Auditorium, Indira Nagar, Adyar", "Adyar")}, CHK)
+NSH = {"": ("Sri Ganapathi Sachchidananda Ashram Hall, Seshadripuram, Baby Nagar, Velachery", "Velachery")}
+lineup_halls("raw_nada_sudha_beyond_india_2026.txt", "Nada Sudha", "Music Beyond India Festival / morning concerts", "nsb", RF + "nada-sudha", RFL, NSH, CHK)
+lineup_halls("raw_nada_sudha_more_2026.txt", "Nada Sudha", "28th Annual Music Festival", "nsm", RF + "nada-sudha", RFL, NSH, CHK)
+lineup_halls("raw_sri_krishna_gana_sabha_kamakoti_2026.txt", "Sri Krishna Gana Sabha", "70th Margazhi Mela", "skgk", RF + "sri-krishna-gana-sabha", RFL,
+             {"": ("Kamakoti Hall, Sri Krishna Gana Sabha, 20 Maharajapuram Santhanam Salai, T. Nagar", "T. Nagar")}, "Kamakoti Hall programmes: \"all are welcome\" (free). " + CHK)
+lineup_halls("raw_chennaiyil_thiruvaiyaru_2026.txt", "Lakshman Sruthi", "Chennaiyil Thiruvaiyaru Season 16", "ct", RF + "chennaiyil-thiruvaiyaru", RFL,
+             {"": ("Kamarajar Arangam, Anna Salai, Teynampet", "Teynampet")}, CHK)
+
 # Artists' own websites / listings: concerts not in any organiser schedule
 for line in (ROOT / "raw_artist_sites_2026.txt").read_text().splitlines():
     if not line or line.startswith("#"):
@@ -507,6 +570,27 @@ for line in (ROOT / "raw_artist_sites_2026.txt").read_text().splitlines():
 for c in concerts:
     c.setdefault("source_label", "Organiser's schedule")
     c.setdefault("note", "")
+
+# 2026-12-07: fill in accompanists (and entry) from raw_accompanists_2026.txt – only where the concert's own source prints none
+for line in (ROOT / "raw_accompanists_2026.txt").read_text().splitlines():
+    if not line or line.startswith("#"):
+        continue
+    date, start, org, main, accs_s, entry = line.split("|")
+    hits = [c for c in concerts if (c["date"], c["start"], c["organisation"]) == (date, start, org)]
+    if len(hits) != 1:
+        print("raw_accompanists: no single match for", line)
+        continue
+    c, accs = hits[0], split_people(accs_s)
+    got = []
+    if accs and not any(p["role"] == "accompanist" for p in c["performers"]):
+        c["performers"] += [dict(name=n, instrument=i, role="accompanist") for n, i in accs]
+        c["note"] = re.sub(r"\s*Accompanists? (?:and entry )?not (?:listed|printed)\.", "", c["note"]).strip()
+        got.append("accompanists")
+    if entry and c["entry"] == "Not stated":
+        c["entry"] = entry
+        got.append("entry")
+    if got:
+        c["note"] = (c["note"] + f" Details updated 7 Dec 2026 from RagaFlow's listing ({' and '.join(got)}).").strip()
 
 # 2026-11-19 (owner's decision): the website shows December and January only. November rows stay in the raw files
 # (for the record) but are left out of the published data.

@@ -96,3 +96,8 @@
 2026-12-31|13:30|Not stated|Pavan Kikkeri|Vocal|Printed "Pavan Keikkeri".
 2026-12-31|15:00|Not stated|Madhu Iyer|Vocal|
 2026-12-31|16:30|Not stated|Ananya Ashok|Vocal|
+# 2026-12-07: 4 January concerts added from RagaFlow (https://ragaflow.com/season/2026/organizer/madhuradhwani; source given there: The Hindu, 1 Dec 2026). Its 6.30 pm items (31 Dec, 2–5 Jan) are lecture-demonstrations with a singer – not included.
+2027-01-02|16:30|Free|Vidya Kalyanaraman|Vocal|From RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec) – not on Madhuradhwani's own page yet, check before going.
+2027-01-03|16:30|Free|T.S. Pattabhirama Pandit|Vocal|From RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec) – not on Madhuradhwani's own page yet, check before going.
+2027-01-04|16:30|Free|Jayashree Aravind|Vocal|From RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec) – not on Madhuradhwani's own page yet, check before going.
+2027-01-05|16:30|Free|Ashok Subramaniam|Vocal|From RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec) – not on Madhuradhwani's own page yet, check before going.

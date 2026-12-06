@@ -524,7 +524,22 @@
    {"slug": "ragarasa-narada-gana-sabha-2026", "kind": "aggregator", "url": "https://ragarasa.in/events/narada-gana-sabha-isai-natya-nataka-vizha-2026", "follow_pdfs": false},
    {"slug": "artist-tm-krishna-dec-26", "kind": "artist", "url": "https://tmkrishna.com/dec-26", "follow_pdfs": false},
    {"slug": "indian-heritage-carnatic-ipl-t20-2026", "kind": "aggregator", "url": "https://www.indian-heritage.org/musicseason/2627/carnatica-iplt20.html", "follow_pdfs": false},
-   {"slug": "kalaverse-brahma-gana-sabha-2026", "kind": "aggregator", "url": "https://www.kalaverse.com/festivals/brahma-gana-sabha-margazhi-fest-2026", "follow_pdfs": false}
+   {"slug": "kalaverse-brahma-gana-sabha-2026", "kind": "aggregator", "url": "https://www.kalaverse.com/festivals/brahma-gana-sabha-margazhi-fest-2026", "follow_pdfs": false},
+   {"slug": "ragaflow-organizers", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizers", "follow_pdfs": false},
+   {"slug": "ragaflow-brahma-gana-sabha", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha", "follow_pdfs": false},
+   {"slug": "ragaflow-chennaiyil-thiruvaiyaru", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/chennaiyil-thiruvaiyaru", "follow_pdfs": false},
+   {"slug": "ragaflow-nada-sudha", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/nada-sudha", "follow_pdfs": false},
+   {"slug": "ragaflow-madhuradhwani", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/madhuradhwani", "follow_pdfs": false},
+   {"slug": "ragaflow-hamsadhwani", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/hamsadhwani", "follow_pdfs": false},
+   {"slug": "ragaflow-sunaada-lahari", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/sunaada-lahari", "follow_pdfs": false},
+   {"slug": "ragaflow-tamil-isai-sangam", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam", "follow_pdfs": false},
+   {"slug": "ragaflow-indian-fine-arts-society", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/indian-fine-arts-society", "follow_pdfs": false},
+   {"slug": "rasika-life-chennai", "kind": "aggregator", "url": "https://rasika.life/events/chennai", "follow_pdfs": false},
+   {"slug": "ohmargazhi-2026", "kind": "sabha", "url": "https://www.ohmargazhi.com/", "follow_pdfs": false},
+   {"slug": "nadasudha-events", "kind": "sabha", "url": "https://nadasudha.in/#/events", "follow_pdfs": false},
+   {"slug": "chennai-fine-arts-2026", "kind": "sabha", "url": "https://chennaifinearts.com/event/annual-music-festival-2026/", "follow_pdfs": false},
+   {"slug": "artist-akshay-ram-mridangam", "kind": "artist", "url": "https://akshayrammridangam.com/upcoming-events/", "follow_pdfs": false},
+   {"slug": "artist-nirmala-rajasekar", "kind": "artist", "url": "https://www.nirmalarajasekar.com/schedule", "follow_pdfs": false}
  ],
  "_blocked_note": "BookMyShow, District, Bandsintown and chennaidecemberseason.com refuse automated visits (403/429); the research job checks them by web search instead."
 }

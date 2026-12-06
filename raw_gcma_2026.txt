@@ -1,0 +1,18 @@
+# GCMA – "Carnataka Sangeethamum Kalyana Virundhum", 25–29 Dec 2026, Suvee Shankara Hall, Adambakkam (Carnatic music only).
+# Source: https://ragaflow.com/season/2026/organizer/gcma (source given there: The Hindu, 1 Dec 2026); read 7 Dec 2026.
+# Its other series (Chromepet Cultural Academy & GCMA, 25–29 Dec) is the MDnD "free 5 pm / 6.30 pm series" in raw_artist_sites_2026.txt.
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-25|10:30||Free||Vittal Ramamurthy (Violin), V. V. S. Murari (Viola)||
+2026-12-25|17:00||Free||Padmashree Srinivasan (Vocal)||
+2026-12-25|18:45||Free||V. K. Manimaran (Vocal)||
+2026-12-26|10:00||Free||Iyer Brothers (Veena Duet)||
+2026-12-26|17:00||Free||Archit Kumar (Vocal)||
+2026-12-26|18:45||Free||Sunil R. Gargyan (Vocal)||
+2026-12-27|10:00||Free||Sikkil Mala Chandrasekhar (Flute)||
+2026-12-27|17:00||Free||Prithvi Harish (Vocal)||
+2026-12-27|18:45||Free||V. Shankaranarayanan (Vocal)||
+2026-12-28|10:00||Free||Cherthala K. N. Renganatha Sharma (Vocal)||
+2026-12-28|17:00||Free||Uma Ramakrishnan (Vocal)||
+2026-12-28|18:45||Free||Ranjani Sivakumar (Vocal)||
+2026-12-29|17:00||Free||Manasa Subramanian (Vocal)||
+2026-12-29|18:45||Free||Kalyanapuram S. Aravind (Vocal)||

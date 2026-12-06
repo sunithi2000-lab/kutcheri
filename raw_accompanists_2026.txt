@@ -1,0 +1,153 @@
+# Accompanists (and entry) for concerts whose own source prints none. Applied at the end of build_data.py to the row with the same date, start and organisation, and only if that row has no accompanists.
+# Source: RagaFlow's December Season 2026 listing (https://ragaflow.com/season/2026/organizers), read 7 Dec 2026 – compiled there from the sabhas' programmes/posters (brahmaganasabha.com, madhuradhwani.in, Sunaadalahari's programme, M.S. Subbulakshmi Arangam's Instagram).
+# Madhuradhwani: RagaFlow prints "Free" for the whole series (MDnD agrees for 9, 10 and 20 Dec). Rows with no accompanists only set the entry. Past dates (before 7 Dec) left out.
+# date|start|organisation|main artist as printed|accompanists|entry (empty = unchanged)
+2026-12-07|16:15|Madhuradhwani|Vivek Sadasivam|B. Ananthakrishnan (Violin), Vijay Ganesh (Mridangam), Payyanur T. Govindaprasad (Morsing)|Free
+2026-12-07|18:30|Madhuradhwani|Delhi P. Sunder Rajan|R. Raghul (Violin), K. V. Prasad (Mridangam), V Suresh (Ghatam)|Free
+2026-12-07|18:30|Sunaadalahari|Sumithra Vasudev|R. S. Jayalakshmi (Veena), R. Hemalatha (Violin), N. Manoj Siva (Mridangam)|
+2026-12-08|16:15|Madhuradhwani|Archana and Aarathi Chidambaram|G. Badrinath (Violin), Kumbakonam K. Swaminathan (Mridangam)|Free
+2026-12-08|18:30|Madhuradhwani|V Balaji and B. Ananthakrishnan|Sarvesh Karthick (Mridangam), Praveen Narayanaswami (Tabla), Payyanur T. Govindaprasad (Morsing)|Free
+2026-12-08|18:30|Sunaadalahari|Amritha Murali|R. K. Shriramkumar (Violin), N. C. Bharadwaj (Mridangam), N. Guruprasad (Ghatam)|
+2026-12-09|16:15|Madhuradhwani|Iyer Brothers|T. R. Sundaresan (Mridangam), Vaikam Gopalakrishnan (Ghatam)|Free
+2026-12-09|18:30|Madhuradhwani|Amritha Murali|R. Hemalatha (Violin), N. Manoj Siva (Mridangam), B. S. Purushothaman (Kanjira)|Free
+2026-12-09|18:30|Sunaadalahari|Amrutha Venkatesh|L. Ramakrishnan (Violin), Praveen Sparsh (Mridangam), V. Sai Subramaniam (Morsing)|
+2026-12-10|16:15|Madhuradhwani|Sangeetha Swaminathan|V. V. Srinivasa Rao (Violin), Nellai A. Balaji (Mridangam), H. Sivaramakrishnan (Ghatam)|Free
+2026-12-10|18:15|Brahma Gana Sabha|Abhishek Raghuram|V. S. Gokul (Violin), Patri Satish Kumar (Mridangam), Chandrasekhara Sharma (Ghatam)|
+2026-12-10|18:30|Madhuradhwani|Malladi Suribabu and K. S. Vishnudev|Embar Kannan (Violin), Malladi Sree Aravind Karthik (Mridangam), S. Ganapathy (Tabla)|Free
+2026-12-10|18:30|Sunaadalahari|K. Gayatri|Nishanth Chandran (Violin), Arjun Ganesh (Mridangam), S. Karthick (Ghatam)|
+2026-12-11|10:30|M.S. Subbulakshmi Arangam|Bhargavi Venkataram|N. Madan Mohan (Violin), Akshay Anand (Mridangam)|
+2026-12-11|16:15|Madhuradhwani|B. U. Ganesh Prasad|H. K. Venkatram (Violin), J. Vaidyanathan (Mridangam), K. V. Gopalakrishnan (Kanjira)|Free
+2026-12-11|18:15|Brahma Gana Sabha|K. S. Vishnudev|L. Ramakrishnan (Violin), Anantha R. Krishnan (Mridangam), S. Sunil Kumar (Kanjira)|
+2026-12-11|18:30|Madhuradhwani|M Chandrashekaran and Bharathi|Srimushnam Raja Rao (Mridangam), V Suresh (Ghatam)|Free
+2026-12-11|18:30|Sunaadalahari|Vignesh Ishwar|Vittal Rangan (Violin), V. Anirudh Athreya (Kanjira)|
+2026-12-11|19:00|M.S. Subbulakshmi Arangam|Amritha Murali|R. K. Shriramkumar (Violin), K. V. Prasad (Mridangam), N. Guruprasad (Ghatam)|
+2026-12-12|14:30|M.S. Subbulakshmi Arangam|Bharat Sundar|Vittal Rangan (Violin), Sumesh Narayanan (Mridangam)|
+2026-12-12|16:15|Madhuradhwani|Abhishek Ravishankar|M. Vijay (Violin), Akshay Anand (Mridangam)|Free
+2026-12-12|18:00|M.S. Subbulakshmi Arangam|Ramakrishnan Murthy|R. K. Shriramkumar (Violin), N. C. Bharadwaj (Mridangam)|
+2026-12-12|18:15|Brahma Gana Sabha|S. Saketharaman|Kamalakiran Vinjamuri (Violin), Sai Giridhar (Mridangam), S. Karthick (Ghatam)|
+2026-12-12|18:30|Madhuradhwani|T. V. Gopalakrishnan|S. Varadarajan (Violin), Patri Satish Kumar (Mridangam)|Free
+2026-12-12|18:30|Sunaadalahari|Vijay Siva|R. Raghul (Violin), J. Vaidyanathan (Mridangam)|
+2026-12-13|10:00|Madhuradhwani|Swathi Srikrishna|Madurai M. Vijayaganesh (Violin), Punnur Arvind Kaushik (Mridangam)|Free
+2026-12-13|10:30|M.S. Subbulakshmi Arangam|Spoorthi Rao|B. Ananthakrishnan (Violin), Sumesh Narayanan (Mridangam)|
+2026-12-13|11:30|Madhuradhwani|Jayalakshmi Sekhar|Sherthalai Ananthakrishnan (Mridangam), Trichy K. Murali (Ghatam)|Free
+2026-12-13|13:30|Madhuradhwani|Ahi Ajayan|Madurai T. Kishore (Violin), Ram Siva (Mridangam)|Free
+2026-12-13|14:30|M.S. Subbulakshmi Arangam|Amrutha Venkatesh|Rajeev Mukundan (Violin), K. V. Gopalakrishnan (Kanjira), Chandrasekhara Sharma (Ghatam)|
+2026-12-13|15:00|Madhuradhwani|Rakshita Ramesh|Kaushik Sridhar (Mridangam)|Free
+2026-12-13|16:30|Madhuradhwani|Sunil R. Gargyan|R. Raghul (Violin), V. S. Raghavan (Mridangam), Nerkunam Sankar (Kanjira)|Free
+2026-12-13|18:00|M.S. Subbulakshmi Arangam|J. B. Sruthi Sagar|Mysore Srikanth (Violin), Delhi Sairam (Mridangam), V. Sai Subramaniam (Morsing)|
+2026-12-13|18:15|Brahma Gana Sabha|Sanjay Subrahmanyan|S. Varadarajan (Violin), Neyveli B. Venkatesh (Mridangam)|
+2026-12-13|18:30|Madhuradhwani|Gayathri Girish|Sruti Sarathy (Violin), R. Shankarnarayanan (Mridangam), N. Rajaraman (Ghatam)|Free
+2026-12-13|18:30|Sunaadalahari|Bharat Sundar|H. M. Smitha (Violin), Sumesh Narayanan (Mridangam), K. V. Gopalakrishnan (Kanjira)|
+2026-12-14|09:30|Narada Gana Sabha|V. Shankaranarayanan|V. V. S. Murari (Violin), B. Sivaraman (Mridangam), N. Guruprasad (Ghatam)|
+2026-12-14|10:00|Madhuradhwani|Nithyasree Mahadevan|Sarvajit (Mridangam)|Free
+2026-12-14|11:30|Madhuradhwani|Nanditha Kannan|Srinidhi Pennathur (Violin), Madurai T. Karthik (Mridangam)|Free
+2026-12-14|13:30|Madhuradhwani|Vignesh Shankar|Nandan Kashyap (Mridangam), Sarvesh Shankar (Ghatam)|Free
+2026-12-14|15:00|Madhuradhwani|Kanthi Swaroop||Free
+2026-12-14|16:30|Madhuradhwani|V. Venkatanagarajan||Free
+2026-12-14|18:15|Brahma Gana Sabha|Sikkil Gurucharan|V. V. S. Murari (Violin), N. Manoj Siva (Mridangam), B. S. Purushothaman (Kanjira)|
+2026-12-14|18:30|Madhuradhwani|Baby Sreeram||Free
+2026-12-15|09:30|Narada Gana Sabha|V. K. Manimaran|V. V. S. Murari (Violin), Trivandrum V. Balaji (Mridangam), N. Guruprasad (Ghatam)|
+2026-12-15|10:00|Madhuradhwani|Dhanya Dinesh Rudrapatnam||Free
+2026-12-15|11:30|Madhuradhwani|Raga Sudha||Free
+2026-12-15|13:30|Madhuradhwani|Sri Sri Sisters - Sriya Srinivas & Sreeja Srinivas||Free
+2026-12-15|15:00|Madhuradhwani|Vishwas Hari||Free
+2026-12-15|16:30|Madhuradhwani|Archana & Samanvi||Free
+2026-12-15|18:15|Brahma Gana Sabha|Sooryagayathri|Adithya Anil (Violin), P. V. Anil Kumar (Mridangam), Vazhappally R. Krishnakumar (Ghatam)|
+2026-12-15|18:30|Madhuradhwani|Nisha Rajagopal||Free
+2026-12-16|09:30|Narada Gana Sabha|Bharathi Ramasubban|Sruti Sarathy (Violin), Kishore Ramesh (Mridangam), Nerkunam Sankar (Kanjira)|
+2026-12-16|10:00|Madhuradhwani|Madurai Sisters|N. M. Brahmadathan (Violin), G. N. Bhuvan (Mridangam), Janardhan Sivarupan (Kanjira)|Free
+2026-12-16|11:30|Madhuradhwani|Samanvitha Sridharan|Bhargav Vignesh (Violin), Rohit Prasad (Mridangam)|Free
+2026-12-16|13:30|Madhuradhwani|Bala Lavanya||Free
+2026-12-16|15:00|Madhuradhwani|Gayathri Sathya||Free
+2026-12-16|16:30|Madhuradhwani|S V Sahana||Free
+2026-12-16|18:15|Brahma Gana Sabha|Malladi Brothers|Vittal Rangan (Violin), Neyveli Narayanan (Mridangam), Trichy K. Murali (Ghatam)|
+2026-12-16|18:30|Madhuradhwani|S. Sundar||Free
+2026-12-17|09:30|Narada Gana Sabha|Bhargav Hariharan & V Krupaa Lakshmi|B. Ananthakrishnan (Violin), K. V. Prasad (Mridangam), Vaikam Gopalakrishnan (Ghatam)|
+2026-12-17|10:00|Madhuradhwani|Medha Manjunath||Free
+2026-12-17|11:30|Madhuradhwani|Balu Raghuraman||Free
+2026-12-17|13:30|Madhuradhwani|Aditi Prahlad||Free
+2026-12-17|15:00|Madhuradhwani|Harikrishnan Moozhikulam||Free
+2026-12-17|16:30|Madhuradhwani|R. Prasanna||Free
+2026-12-17|18:15|Brahma Gana Sabha|Lalgudi G. J. R. Krishnan & Lalgudi Vijayalakshmi|N. C. Bharadwaj (Mridangam), G. Guruprasanna (Ghatam)|
+2026-12-17|18:30|Madhuradhwani|O. S. Arun||Free
+2026-12-18|09:30|Narada Gana Sabha|Heramb-Hemanth|Sai Giridhar (Mridangam), S. Karthick (Ghatam)|
+2026-12-18|10:00|Madhuradhwani|Palakkad Sisters||Free
+2026-12-18|11:30|Madhuradhwani|Cotah Sisters||Free
+2026-12-18|13:30|Madhuradhwani|Sowmya Subramanian||Free
+2026-12-18|14:30|M.S. Subbulakshmi Arangam|S. Adithyanarayanan & and Anirudh Venkatesh|L. Ramakrishnan (Violin), Praveen Sparsh (Mridangam)|
+2026-12-18|15:00|Madhuradhwani|Subhadra Sridharan||Free
+2026-12-18|16:30|Madhuradhwani|Aditya Madhavan||Free
+2026-12-18|18:00|M.S. Subbulakshmi Arangam|Charumathi Raghuraman|Anantha R. Krishnan (Mridangam), Giridhar Udupa (Ghatam)|
+2026-12-18|18:15|Brahma Gana Sabha|Carnatica Brothers - K.N. Shashikiran & P. Ganesh|V. V. S. Murari (Violin), Thiruvarur Vaidhyanathan (Mridangam), Ravi Balasubramanian (Mridangam)|
+2026-12-19|09:30|Narada Gana Sabha|Brindha Manickavasakan|Sruti Sarathy (Violin), Praveen Sparsh (Mridangam)|
+2026-12-19|10:00|Madhuradhwani|Smruthi Bhaskar||Free
+2026-12-19|10:30|M.S. Subbulakshmi Arangam|J. B. Keerthana|Sayee Rakshit (Violin), V. S. Raghavan (Mridangam), V. Anirudh Athreya (Kanjira)|
+2026-12-19|11:30|Madhuradhwani|Gokul Chandramouli||Free
+2026-12-19|13:30|Madhuradhwani|Dhanush Anantharaman||Free
+2026-12-19|14:30|M.S. Subbulakshmi Arangam|Vignesh Ishwar|R. K. Shriramkumar (Violin), Delhi Sairam (Mridangam), N. Guruprasad (Ghatam)|
+2026-12-19|15:00|Madhuradhwani|Akshara Samskriti||Free
+2026-12-19|16:30|Madhuradhwani|Balu Masti||Free
+2026-12-19|18:00|M.S. Subbulakshmi Arangam|Ashwath Narayanan|V. V. S. Murari (Violin), Sumesh Narayanan (Mridangam)|
+2026-12-19|18:15|Brahma Gana Sabha|Sid Sriram|Patri Satish Kumar (Mridangam), B. Shree Sundarkumar (Kanjira)|
+2026-12-19|18:30|Madhuradhwani|Prince Rama Varma||Free
+2026-12-20|09:30|Narada Gana Sabha|Girijashankar Sundaresan|B. Ananthakrishnan (Violin), B. S. Prashanth (Mridangam), B. S. Purushothaman (Kanjira)|
+2026-12-20|10:00|Madhuradhwani|Shashank Ganeshan||Free
+2026-12-20|11:30|Madhuradhwani|Shankar Ramani||Free
+2026-12-20|13:30|Madhuradhwani|Preethi Sethuraman||Free
+2026-12-20|14:30|M.S. Subbulakshmi Arangam|Kalyanapuram S. Aravind|Vittal Rangan (Violin), N. C. Bharadwaj (Mridangam)|
+2026-12-20|15:00|Madhuradhwani|Bhargavi Balasubramaniam||Free
+2026-12-20|16:30|Madhuradhwani|Chandana Bala Kalyan||Free
+2026-12-20|18:15|Brahma Gana Sabha|Nisha Rajagopal|R. Raghul (Violin), Praveen Sparsh (Mridangam), N. Guruprasad (Ghatam)|
+2026-12-20|18:30|Madhuradhwani|Charumathi Raghuraman||Free
+2026-12-21|09:30|Narada Gana Sabha|Carnatica Brothers - K.N. Shashikiran & P. Ganesh|H. K. Venkatram (Violin), H. S. Sudhindra (Mridangam)|
+2026-12-21|10:00|Madhuradhwani|Shakthi Muralidaran||Free
+2026-12-21|11:30|Madhuradhwani|Uma Ranganathan||Free
+2026-12-21|13:30|Madhuradhwani|Vidyut Prasad||Free
+2026-12-21|15:00|Madhuradhwani|B J Madhuri Kaushik||Free
+2026-12-21|16:30|Madhuradhwani|D. B. Ashvin||Free
+2026-12-21|18:15|Brahma Gana Sabha|Ganesh Kumaresh|Patri Satish Kumar (Mridangam), S. Krishna (Ghatam)|
+2026-12-21|18:30|Madhuradhwani|N. Ravikiran||Free
+2026-12-22|09:30|Narada Gana Sabha|Kalyanapuram S. Aravind|B. Ananthakrishnan (Violin), N. C. Bharadwaj (Mridangam), K. V. Gopalakrishnan (Kanjira)|
+2026-12-22|10:00|Madhuradhwani|Akshay Sridhar||Free
+2026-12-22|11:30|Madhuradhwani|Sahana Sivakumar||Free
+2026-12-22|13:30|Madhuradhwani|Kanmony||Free
+2026-12-22|15:00|Madhuradhwani|Savitha Namuduri||Free
+2026-12-22|16:30|Madhuradhwani|Brindha Manickavasakan||Free
+2026-12-22|18:15|Brahma Gana Sabha|Ramakrishnan Murthy|Vittal Rangan (Violin), Trivandrum V. Balaji (Mridangam)|
+2026-12-22|18:30|Madhuradhwani|Sriram Parasuram||Free
+2026-12-23|09:30|Narada Gana Sabha|J. B. Sruthi Sagar|Kamalakiran Vinjamuri (Violin), R. Shankarnarayanan (Mridangam), S. Sunil Kumar (Kanjira)|
+2026-12-23|10:00|Madhuradhwani|Lakshmi Surya Teja||Free
+2026-12-23|11:30|Madhuradhwani|Shruthi Raj||Free
+2026-12-23|13:30|Madhuradhwani|Shivaani Komanduri||Free
+2026-12-23|15:00|Madhuradhwani|Sruti Ravali Manda||Free
+2026-12-23|16:30|Madhuradhwani|J. B. Keerthana||Free
+2026-12-23|18:15|Brahma Gana Sabha|Bharat Sundar|Sayee Rakshit (Violin), Praveen Sparsh (Mridangam), S. Sunil Kumar (Kanjira)|
+2026-12-23|18:30|Madhuradhwani|T. N. S. Krishna||Free
+2026-12-24|09:30|Narada Gana Sabha|Kruthi Bhat|Vittal Rangan (Violin), Patri Satish Kumar (Mridangam)|
+2026-12-24|10:00|Madhuradhwani|Sutikshna Veeravalli||Free
+2026-12-24|11:30|Madhuradhwani|Manickam Yogeswaran||Free
+2026-12-24|13:30|Madhuradhwani|Supriya Raja||Free
+2026-12-24|15:00|Madhuradhwani|Srividya Vadlamani||Free
+2026-12-24|16:30|Madhuradhwani|Kiranavali||Free
+2026-12-24|18:30|Madhuradhwani|D. Raghavachari||Free
+2026-12-25|18:15|Brahma Gana Sabha|Gayathri Venkataraghavan|Mysore Srikanth (Violin), N. Manoj Siva (Mridangam), Trichy S. Krishnaswamy (Ghatam)|
+2026-12-26|09:00|Sruthi Laya Kendra|Giridhar Udupa|Ravichandra Kulur (Flute), K. U. Jayachandra Rao (Mridangam), Pramath Kiran (Tabla)|
+2026-12-26|09:30|Narada Gana Sabha|K. S. Vishnudev|Rajeev Mukundan (Violin), K. V. Prasad (Mridangam), B. S. Purushothaman (Kanjira)|
+2026-12-26|18:15|Brahma Gana Sabha|Ramana Balachandhran|Patri Satish Kumar (Mridangam), Chandrasekhara Sharma (Ghatam)|
+2026-12-27|09:30|Narada Gana Sabha|Spoorthi Rao|V. S. P. Gayatri Sivani (Violin), Akshay Anantapadmanabhan (Mridangam)|
+2026-12-27|15:00|Sruthi Laya Kendra|Krishna Sunil Palya|Somanath Dandibhotla (Violin), Ashwath Karunakaran (Mridangam)|
+2026-12-27|16:30|Sruthi Laya Kendra|A. G. A. Gnanasundaram|Madurai M. Vijayaganesh (Violin), A. Somasundaram Desigar (Mridangam), Rohit Prasad Kottayam (Ghatam)|
+2026-12-27|18:00|Sruthi Laya Kendra|Vidya Kalyanaraman|N. Madan Mohan (Violin), P. Kirupakaran (Mridangam)|
+2026-12-29|09:30|Narada Gana Sabha|Sunil R. Gargyan|H. K. Venkatram (Violin), Srimushnam Raja Rao (Mridangam), S. V. Ramani (Mridangam)|
+2026-12-29|18:15|Brahma Gana Sabha|Kunnakudi M. Balamuralikrishna|M. A. Sundareswaran (Violin), Thanjavur Murugaboopathi (Mridangam), S. Krishna (Ghatam)|
+2026-12-30|09:30|Narada Gana Sabha|J.A. Jayant|R. K. Shriramkumar (Violin), Sumesh Narayanan (Mridangam), Giridhar Udupa (Ghatam), G. Guruprasanna (Kanjira)|
+2026-12-30|18:15|Brahma Gana Sabha|Ranjani Gayatri|M. Rajeev (Violin), Patri Satish Kumar (Mridangam), V. Anirudh Athreya (Kanjira)|
+2026-12-31|09:30|Narada Gana Sabha|R. Suryaprakash|V. V. S. Murari (Violin), Thiruvarur Vaidhyanathan (Mridangam), Trichy K. Murali (Ghatam)|
+2026-12-31|13:30|Madhuradhwani|Pavan Keikkeri|Visvesh Uppoor (Violin), Sreeram Madhavan (Mridangam)|Free
+2026-12-31|15:00|Madhuradhwani|Madhu Iyer|Sudha R. S. Iyer (Violin), Guru Raghavendra (Mridangam)|Free
+2026-12-31|16:30|Madhuradhwani|Ananya Ashok|Thirucherai B. Karthik (Violin), B. S. Prashanth (Mridangam), Sukanya Ramgopal (Ghatam)|Free
+2026-12-31|18:15|Brahma Gana Sabha|Sandeep Narayan|B. Ananthakrishnan (Violin), Thiruvarur Bakthavathsalam (Mridangam), V. Anirudh Athreya (Kanjira)|
+2027-01-02|16:30|Madhuradhwani|Vidya Kalyanaraman||Free
+2027-01-03|16:30|Madhuradhwani|Pattabhiram Pandit||Free
+2027-01-04|16:30|Madhuradhwani|Jayashree Aravind||Free
+2027-01-05|16:30|Madhuradhwani|Ashok Subramaniam||Free

@@ -1,0 +1,29 @@
+# MDnD – Carnatic IPL T-20, 26–30 Dec 2026, five 20-minute themed sets a day from 2 pm (Carnatic music only).
+# Source: https://ragaflow.com/season/2026/organizer/mdnd (source given there: The Hindu, 1 Dec 2026); read 7 Dec 2026.
+# Dates, 2 pm start, free entry and hall also on MDnD and indian-heritage.org.
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-26|14:00||Free||N. J. Nandini (Vocal)|Thiruvambadi Vineesh Marar (Idakka)|20-minute set.
+2026-12-26|14:35||Free||R. P. Shravan (Vocal)|Durai Srinivasan (Violin)|20-minute set.
+2026-12-26|15:10||Free||Sai Sisters - Kiran & Nivi (Vocal Duet)|Kaushik Sridhar (Mridangam)|20-minute set.
+2026-12-26|15:45||Free||Niranjan Dindodi (Vocal), Dhanush Anantharaman (Vocal)||20-minute set.
+2026-12-26|16:20||Free||Amritha Murali (Vocal), Mylai M. Karthikeyan (Nagaswaram)||20-minute set.
+2026-12-27|14:00||Free||Prince Rama Varma (Vocal)|Avaneeswaram S. R. Vinu (Violin), S. Karthick (Ghatam)|20-minute set. Theme printed: "Carnatic Nottuswarams & More".
+2026-12-27|14:35||Free||Aditi Prahlad (Vocal), Dhanya Dinesh Rudrapatnam (Vocal)|Nandan Kashyap (Mridangam)|20-minute set.
+2026-12-27|15:10||Free||K. S. Vishnudev (Vocal), Lakshmi Vijayaraghavan (Vocal)||20-minute set.
+2026-12-27|15:45||Free||Preethi Sethuraman (Vocal), Sri Sri Sisters - Sriya Srinivas & Sreeja Srinivas (Vocal)||20-minute set.
+2026-12-27|16:20||Free||Aditya Madhavan (Vocal), Sujith Naik (Flute)||20-minute set.
+2026-12-28|14:00||Free||Kruthi Bhat (Vocal)|Vittal Rangan (Violin)|20-minute set. Theme printed: "The Classic Carnatic Couple".
+2026-12-28|14:35||Free||Sunil R. Gargyan (Vocal), Akshay Padmanabhan (Vocal)||20-minute set.
+2026-12-28|15:10||Free||Shruthi Shankar Kumar (Vocal), Padmashree Srinivasan (Vocal)|Vignesh Thyagarajan (Violin)|20-minute set.
+2026-12-28|15:45||Free||Shakthi Muralidaran (Vocal), Nanditha Kannan (Vocal)||20-minute set.
+2026-12-28|16:20||Free||Malladi Sindhu Rageswari (Vocal), Malladi Sivanand Yasasvi (Vocal)||20-minute set.
+2026-12-29|14:00||Free||Anahita Ravindran (Vocal), Apoorva Ravindran (Vocal)|Akshay Anantapadmanabhan (Mridangam)|20-minute set. Theme printed: "Aaa".
+2026-12-29|14:35||Free||Anirudh Subramanian (Vocal)|V. Anirudh Athreya (Kanjira)|20-minute set.
+2026-12-29|15:10||Free||Akshara Samskriti (Vocal), Sruthi Ramesh (Vocal)|V. G. Vigneshwar (Keyboard)|20-minute set.
+2026-12-29|15:45||Free||Vivek Sadasivam (Vocal), Vivek Moozhikulam (Vocal)||20-minute set.
+2026-12-29|16:20||Free||S. Adithyanarayanan (Vocal), S. Srivathsan (Vocal)||20-minute set.
+2026-12-30|14:00||Free||Amrutha Venkatesh (Vocal)|Chandrasekhara Sharma (Ghatam)|20-minute set.
+2026-12-30|14:35||Free||Swarathmika Srikanth (Vocal)|C. S. Chinmayi (Violin)|20-minute set.
+2026-12-30|15:10||Free||G. Ravikiran (Vocal), Charulatha Chandrasekar (Veena)||20-minute set.
+2026-12-30|15:45||Free||Abilash Giriprasad (Vocal)|Swaminathan Selvaganesh (Kanjira)|20-minute set.
+2026-12-30|16:20||Free||Spoorthi Rao (Vocal), Raghav Dhruv (Vocal)||20-minute set.

@@ -103,6 +103,7 @@ main { padding-inline: 16px; }
 .star { appearance: none; border: 0; background: none; cursor: pointer; font-size: 24px; line-height: 1; width: 40px; height: 40px; border-radius: 12px; color: var(--muted); display: grid; place-items: center; }
 .star[aria-pressed="true"] { color: var(--gold); }
 .star:active { background: var(--gold-soft); }
+.star:disabled { opacity: .3; cursor: default; background: none; }
 mark { background: var(--gold-soft); color: var(--ink); border-radius: 3px; padding: 0 2px; font-weight: 700; }
 .empty { padding: 36px 8px; text-align: center; color: var(--muted); }
 .empty b { color: var(--ink); }
@@ -364,7 +365,11 @@ const instName = i => i === "Moharsing" ? "Morsing" : i;
 const accList = c => accs(c).map(p => `<span class="ac"><i>${esc(instName(p.instrument))}</i>${hl(p.name)}</span>`).join("");
 const srcLabel = c => !c.source_label || c.source_label === "Organiser's schedule" ? "Schedule" : c.source_label;
 const pill = c => `<span class="pill ${ek(c.entry)}">${esc(ek(c.entry) === "ns" ? "Entry not stated" : ek(c.entry) === "fr" ? "Free" : c.entry)}</span>`;
+// concerts on days before today (Chennai time) can no longer be added to My plan; ones already added can still be removed
+const todayIST = () => new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
+const isPast = c => c.date < todayIST();
 const starBtn = c => { const on = favs.has(c.id);
+  if (!on && isPast(c)) return `<button type="button" class="star" data-id="${esc(c.id)}" aria-pressed="false" disabled title="This day has passed" aria-label="Can't add to my plan – this day has passed: ${esc(c.main_artist)}, ${fmtS(c.date)}">☆</button>`;
   return `<button type="button" class="star" data-id="${esc(c.id)}" aria-pressed="${on}" aria-label="${on ? "Remove from" : "Add to"} my plan: ${esc(c.main_artist)}, ${fmtS(c.date)}">${on ? "★" : "☆"}</button>`; };
 const venueShort = c => c.venue.split(",")[0];
 const isMarg = d => d >= "2026-12-16" && d <= "2027-01-14";
@@ -550,10 +555,13 @@ document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () =>
 const updateFavCount = () => { const n = favs.size; $("#favn").textContent = n || ""; $("#favn").dataset.n = n; };
 document.addEventListener("click", e => {
   const b = e.target.closest(".star"); if (!b) return;
-  const id = b.dataset.id; favs.has(id) ? favs.delete(id) : favs.add(id); store.set("mcl-favs", [...favs]); updateFavCount(); track(favs.has(id) ? "add_to_plan" : "remove_from_plan");
+  const id = b.dataset.id, c0 = CONCERTS.find(x => x.id === id);
+  if (b.disabled || (!favs.has(id) && c0 && isPast(c0))) return;  // past day: adding is not allowed
+  favs.has(id) ? favs.delete(id) : favs.add(id); store.set("mcl-favs", [...favs]); updateFavCount(); track(favs.has(id) ? "add_to_plan" : "remove_from_plan");
   const c = CONCERTS.find(x => x.id === id), on = favs.has(id);
   document.querySelectorAll(`.star[data-id="${CSS.escape(id)}"]`).forEach(s => { s.setAttribute("aria-pressed", on); s.textContent = on ? "★" : "☆";
-    s.setAttribute("aria-label", `${on ? "Remove from" : "Add to"} my plan: ${c.main_artist}, ${fmtS(c.date)}`); });
+    s.setAttribute("aria-label", `${on ? "Remove from" : "Add to"} my plan: ${c.main_artist}, ${fmtS(c.date)}`);
+    if (!on && isPast(c)) { s.disabled = true; s.title = "This day has passed"; s.setAttribute("aria-label", `Can't add to my plan – this day has passed: ${c.main_artist}, ${fmtS(c.date)}`); } });
   if (view === "fav") renderFav();
 });
 function setBarH() { document.documentElement.style.setProperty("--barh", $("#bar").offsetHeight + "px"); }

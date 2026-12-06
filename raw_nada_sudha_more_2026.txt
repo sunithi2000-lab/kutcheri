@@ -1,0 +1,10 @@
+# Nada Sudha – 28th Annual Music & Dance Festival: afternoon concerts not in raw_nada_sudha_2026.txt (Carnatic music only).
+# Source: https://ragaflow.com/season/2026/organizer/nada-sudha; read 7 Dec 2026.
+# 26 Dec 2.30 pm Akshara Samskriti was left out on 21 Nov because no genre was printed; RagaFlow prints vocal.
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-24|15:30||Not stated||Thiruvaimur T. N. S. Balachandar (Nagaswaram), Thiruvettakudy TSM Divakar (Nagaswaram)|Cholavaram S. Loganathan (Thavil), Cholavaram V. Dinesh (Thavil)|
+2026-12-26|14:30||Not stated||Akshara Samskriti (Vocal)||
+2026-12-27|14:30||Not stated||Prakrithi Jayanth (Vocal)||
+2026-12-30|14:30||Not stated||Sanika Pande (Vocal)||
+2027-01-04|14:30||Not stated||Rishabh Kaushik (Vocal)||
+2027-01-07|16:00||Not stated||Shishir Kumar (Saxophone)||

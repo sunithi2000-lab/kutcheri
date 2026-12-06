@@ -1,0 +1,44 @@
+# Narada Gana Sabha – Isai Natya Nataka Vizha 2026: 12 noon and 2 pm concerts (14 Dec – 1 Jan) and the 25 Dec, 28 Dec and 1 Jan 9.30 am concerts (Carnatic music only).
+# Source: https://ragaflow.com/season/2026/organizer/narada-gana-sabha; read 7 Dec 2026.
+# The sabha's own PDF prints the same names in the same order but its text lost the columns; RagaFlow gives each concert's slot and hall. The 2 pm slot is confirmed by NatyaNetwork/MDnD for 22 Dec (Vishruthi Girish, already listed). The 1 pm slot is dance.
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-14|12:00||Not stated|MINI|Srinithi Rangarajan (Vocal)||Listed with Mangalam Ramakrishnan, Pranav Subrahmanya (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-14|14:00||Not stated|MINI|R. Lakshmipriya (Vocal)||Listed with Subhashree Sivaramakrishnan, Pazhani V. Balaji (instruments not printed).
+2026-12-15|12:00||Not stated|MINI|Amrithavarshini (Vocal)|Rohit Prasad (Mridangam)|Listed with V. Mridula (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-15|14:00||Not stated|MINI|Shakthi Muralidaran (Vocal)|Shradda Ravindran (Violin), Aduthurai G. Guruprasadh (Mridangam)|
+2026-12-16|12:00||Not stated|MINI|P Giridharan (Vocal)|G. Kailasapathy (Violin)|Listed with G Prem Krishnan (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-16|14:00||Not stated|MINI|Prithvi Harish (Vocal)|Aduthurai G. Guruprasadh (Mridangam), Shamith S Gowda (Ghatam)|Listed with Adithya Anil (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-17|12:00||Not stated|MINI|Aathreyee Krishna (Vocal)||Listed with Indalur Shyam Raghav, Sarvajit (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-17|14:00||Not stated|MINI|S. Adithyanarayanan (Vocal)|N. Madan Mohan (Violin), S. Kavichelvan (Mridangam)|
+2026-12-18|12:00||Not stated|MINI|Jyothiraditya (Vocal)|Bhargav Vignesh (Violin)|Listed with Ajeet Sridhar (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-18|14:00||Not stated|MINI|J. B. Keerthana (Vocal)|V. S. P. Gayatri Sivani (Violin), Ganapathyraman (Mridangam)|Listed with Sumukh Karanth (instruments not printed).
+2026-12-19|12:00||Not stated|MINI|Radhapuram M Suresh (Nagaswaram), Kizhkuppam Vellur R Arulpandian (Nagaswaram)|Kozhipattu K M Soundararajan (Thavil), Samipettai S S Jeevarathinam (Thavil)|Supported by the Sumanasa Foundation (printed in the sabha's PDF) – part of its Nadaswaram & Thavil concerts.
+2026-12-19|14:00||Not stated|MINI|Charulatha Chandrasekar (Veena)||Listed with A. Rohith (instruments not printed).
+2026-12-20|12:00||Not stated|MINI|Aprameya Seshadri (Flute)||Listed with V. Mridula, Sannath Parameswaran (instruments not printed).
+2026-12-20|14:00||Not stated|MINI|Dhanya Dinesh Rudrapatnam (Vocal)|Gayatri Vibhavari Vyakaranam (Violin)|Listed with Adarsh Devarajan (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-21|12:00||Not stated|MINI|Rohini Srinath (Vocal)||Listed with Navaneedha Krishnan, Nandan Kashyap (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-21|14:00||Not stated|MINI|Swarathmika Srikanth (Vocal)||Listed with Madurai T. Kishore, Nirmal Narayanan (instruments not printed).
+2026-12-22|12:00||Not stated|MINI|Sri Sri Sisters - Sriya Srinivas & Sreeja Srinivas (Vocal Duet)||Listed with Kedar Vignesh, Jayendra Kumar (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-23|12:00||Not stated|MINI|Ritvik (Vocal)|D. V. Sivaraman (Mridangam)|Listed with Srikrishnan Subramanian (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-23|14:00||Not stated|MINI|Srivathsan (Vocal)|Vaibhav Ramani (Violin)|Listed with Sudarshan Srinivasan (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-24|12:00||Not stated|MINI|Anjali Venkatesh (Vocal)|Prahlad Saravanapriyan (Violin)|Listed with G. N. Bhuvan (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-24|14:00||Not stated|MINI|Preethi Sethuraman (Vocal)|Shreelakshmi S. Bhat (Violin), J. P. Suriya Nambisan (Mridangam)|No instrument printed for the main artist (vocal assumed).
+2026-12-25|09:30||Not stated|MAIN|Cherthala K. N. Renganatha Sharma (Vocal)|Trivandrum Sampath (Violin), Suresh Vaidyanathan (Ghatam)|Listed with Yella Venkateshwara Rao (instruments not printed).
+2026-12-25|12:00||Not stated|MINI|Shreeya Ananthakrishnan (Vocal)||Listed with Pantula Vennela, B. N. Kasinadh (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-25|14:00||Not stated|MINI|Dhanush Anantharaman (Vocal)|C. S. Chinmayi (Violin), J. P. Suriya Nambisan (Mridangam)|
+2026-12-26|12:00||Not stated|MINI|Salavakkam S K Thirumalmarugan (Nagaswaram), Urapakkam P T Manikandan (Nagaswaram)|Kodungaiyur G K Narasimhan (Thavil), Thiruvanthipuram A Balaji Iyengar (Thavil)|Supported by the Sumanasa Foundation (printed in the sabha's PDF) – part of its Nadaswaram & Thavil concerts.
+2026-12-26|14:00||Not stated|MINI|Krithika Natarajan (Vocal)|Akshay Anantapadmanabhan (Mridangam), K. R. Sivaramakrishna (Kanjira)|Listed with Keerthana Sankar (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-27|12:00||Not stated|MINI|Sasanka (Vocal)||Listed with M K Anathalakshmi, Harish Venkatraman (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-27|14:00||Not stated|MINI|Sai Sisters - Kiran & Nivi (Vocal Duet)|M. Vijay (Violin)|Listed with Harihara Sundarraman (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-28|09:30||Not stated|MAIN|Shreya Devnath (Violin), Mylai M. Karthikeyan (Nagaswaram)|Praveen Sparsh (Mridangam), Gummidipoondi R. Jeeva (Thavil)|"A Carnatic Quartet" with electric violin.
+2026-12-28|12:00||Not stated|MINI|Supriya Raja (Vocal)||Listed with Vignesh Nydhruva, Calcutta Venkatraman (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-28|14:00||Not stated|MINI|V. Deepika & V. Nandhika (Vocal Duet)|Kishore Ramesh (Mridangam)|Listed with Keshav Mohan, T K Sreeram (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-29|12:00||Not stated|MINI|Madhumitha Doraiswamy (Vocal)||Listed with Shreeya Ananthakrishnan, Abhiram Nitin (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-29|14:00||Not stated|MINI|Veena Venkatramani (Veena)||
+2026-12-30|12:00||Not stated|MINI|Arya Nagarajan (Vocal)||Listed with R. Naveen, Prahalaad Vijay Varahaswami (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2026-12-30|14:00||Not stated|MINI|Aditya Madhavan (Vocal)|B. Ananthakrishnan (Violin), Kumbakonam K. Swaminathan (Mridangam), S. Hariharasubramanian (Ghatam)|No instrument printed for the main artist (vocal assumed).
+2026-12-31|12:00||Not stated|MINI|Shardul Krishnakumar (Vocal)||Listed with Sahana Sreeram, Santhosh Ravindrabharathi (instruments not printed).
+2026-12-31|14:00||Not stated|MINI|Salem Sriram (Vocal)|Gopal Ravindharan (Mridangam)|Listed with Sandhya Anand (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2027-01-01|09:30||Not stated|MINI|Kannan Balakrishnan (Veena)|Bombay V. Anand (Violin), Thanjavur Murugaboopathi (Mridangam), Madipakkam A. Murali (Ghatam), N. Sundar (Morsing)|
+2027-01-01|12:00||Not stated|MINI|Vikram Nitin (Vocal)||Listed with Niveditha Doraiswamy, Madurai T. Karthik (instruments not printed). No instrument printed for the main artist (vocal assumed).
+2027-01-01|14:00||Not stated|MINI|Nanditha Kannan (Vocal)|Gayatri Vibhavari Vyakaranam (Violin), Praseed Balaji (Mridangam)|

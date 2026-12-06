@@ -1,0 +1,28 @@
+# Sri Krishna Gana Sabha – 70th Margazhi Mela: free concerts at Kamakoti Hall, 3 pm and 6 pm, 13–25 Dec 2026 (Carnatic music only).
+# Source: https://ragaflow.com/season/2026/organizer/sri-krishna-gana-sabha (source given there: The Hindu, 1 Dec 2026); read 7 Dec 2026.
+# RagaFlow's Dr. Nalli Gana Vihar entries match the sabha's own PDF. Not included: 13 Dec 6 pm Mala Ramadorai (Hindustani vocalist), 15 Dec 6 pm S. Karthick and ensemble with keyboard (format unclear).
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-13|15:00||Free||Archana (Vocal), Samanvi (Vocal)|Sivateja Mallajosyula (Violin), Pazhani V. Balaji (Mridangam)|
+2026-12-14|15:00||Free||Harshith Kumar (Vocal)|Vignesh Thyagarajan (Violin), Vinod Shyam Anoor (Mridangam)|
+2026-12-14|18:00||Free||Sangeetha Swaminathan (Vocal)|V. S. P. Gayatri Sivani (Violin), R. Shankarnarayanan (Mridangam), N. Rajaraman (Ghatam)|
+2026-12-15|15:00||Free||Bharath Narayanan (Vocal)|Mantha Sriramya (Violin), Abhiram Nitin (Mridangam)|
+2026-12-16|15:00||Free||Sreejith G Kammath (Flute)|M. P. Krithik Koushik (Violin), Karthikeya Adhinarayana Sarma (Mridangam)|
+2026-12-16|18:00||Free||Delhi P. Sunder Rajan (Vocal)|M. A. Sundareswaran (Violin), Thiruvarur Vaidhyanathan (Mridangam), Madipakkam A. Murali (Ghatam)|
+2026-12-17|15:00||Free||Cotah Sisters (Vocal Duet)|Rangapriya Sankaranarayanan (Violin), Ajeet Sridhar (Mridangam)|
+2026-12-17|18:00||Free||Shankar Ramani (Vocal)|Chidambaram G. Badrinath (Violin), K R Ganesh (Mridangam), Adambakkam K. Shankar (Ghatam)|
+2026-12-18|15:00||Free||Aditya Sridhar (Vocal)|Indalur Shyam Raghav (Violin), Anirudh Raj (Mridangam)|
+2026-12-18|18:00||Free||Jayashri Jayaramakrishnan (Vocal)|Kovai Chandran (Violin), Kumbakonam K. Ramakrishnan (Mridangam), H. Sivaramakrishnan (Ghatam)|
+2026-12-19|15:00||Free||V Krupaa Lakshmi (Vocal), Bhargav Hariharan (Vocal)|N. Madan Mohan (Violin), Kaushik Sridhar (Mridangam)|
+2026-12-19|18:00||Free||S. Rajaram (Flute)|Delhi R. Sridhar (Violin), Uzhavoor P K Babu (Mridangam), Nerkunam Sankar (Kanjira)|
+2026-12-20|15:00||Free||Malladi Sindhu Rageswari (Vocal)|Haritha Narayanan (Violin), Malladi Sivanand Yasasvi (Mridangam)|
+2026-12-20|18:00||Free||Malavika Sundar (Vocal)|Thirucherai B. Karthik (Violin), Akshay Anantapadmanabhan (Mridangam), Shamith S Gowda (Ghatam)|
+2026-12-21|15:00||Free||Pathangi Brothers (Vocal Duet)|Sameth Sitaram (Violin), Tirucherai R. Kaushik Rajagopal (Mridangam)|
+2026-12-21|18:00||Free||Kanchan Rajesh (Vocal)|Shradda Ravindran (Violin), Ajeet Sridhar (Mridangam), N. Phanindra (Ghatam)|
+2026-12-22|15:00||Free||Malini Iyer (Vocal)|Vignesh Nydhruva (Violin), Akshanan Mayuran (Mridangam)|
+2026-12-22|18:00||Free||Jayashree Vaidyanathan (Vocal)|Pakala Giridhar (Violin), Madurai M. S. Venkatasubramanian (Mridangam), K. Ranganathan (Ghatam)|
+2026-12-23|15:00||Free||Anirudh Raja (Vocal)|Amogh Nadadur (Violin), Harith Venkatachalam (Mridangam)|
+2026-12-23|18:00||Free||D. B. Ashvin (Vocal)|Nishanth Chandran (Violin), Trivandrum V. Balaji (Mridangam), N. Rajaraman (Ghatam)|
+2026-12-24|15:00||Free||Vikram Iyer (Vocal)|Srikrishnan Subramanian (Violin), Sabareesh G (Mridangam)|
+2026-12-24|18:00||Free||Vittal Ramamurthy (Violin), Padma Shankar (Violin)|Neyveli Narayanan (Mridangam), V Suresh (Ghatam)|
+2026-12-25|15:00||Free||Sharada Krishnan (Violin), Prahlad Saravanapriyan (Violin)|Puttur T. Nikshith (Mridangam), Srikrishna Prasannan (Ghatam)|
+2026-12-25|18:00||Free||Madurai N. Sivaganesh (Vocal)|Keshav Mohankumar (Violin), Palladam R. Ravi (Mridangam), Alathur T. Rajaganesh (Kanjira)|

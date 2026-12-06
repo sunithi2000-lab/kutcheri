@@ -1,0 +1,150 @@
+# Brahma Gana Sabha – December Art Festival 2026: 4 pm concerts (RR Sabha main hall), 1 pm / 2.20 pm (Hall 2), 1.15 pm / 2.40 pm (Hall 3) and the "Carnatica Concerts" at Dakshinamoorthy Auditorium, 24–31 Dec (Carnatic music only).
+# Source: https://ragaflow.com/season/2026/organizer/brahma-gana-sabha (source given there: brahmaganasabha.com); read 7 Dec 2026.
+# Cross-checks: its 10 am and 6.15 pm entries match the sabha's PDF and MDnD slot by slot; Swarathmika 19 Dec afternoon is on mridangist R. Akshay Ram's site. Not included: lec-demos, harikatha (30 Dec), 25 Dec 4 pm "Santpravagam" (abhang), 29 Dec 9 am "Sanjay Subrahmanyan" (a young namesake – not on the senior vocalist's own list). 25 Dec 2.20 pm Vishruthi Girish is already listed (2.15 pm, raw_artist_sites_2026.txt).
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-09|16:00||Free|H1|Vannai E.Perumal (Nagaswaram), Thakkolam M.Murugan (Nagaswaram)|Mandaveli S. Mohanraj (Thavil), Arappedu ABM Hemachandiran (Thavil)|
+2026-12-09|17:30||Not stated|H1|T.M. Abdul Azeez (Violin), Mihir Rajeev (Violin)|Mudhra Bhaskar (Mridangam), S. Karthick (Ghatam)|
+2026-12-10|13:00||Free|H2|Srilalitha Shivakumar (Vocal)|Avanthika Saravanan (Violin), Atherya (Mridangam)|
+2026-12-10|13:15||Free|H3|Aparna Gopalakrishnan (Vocal)|Shreeya Ananthakrishnan (Violin), Sriram Srinivasan (Mridangam)|
+2026-12-10|14:20||Free|H2|Lakshmi Rajagopal (Vocal)|Gayatri Vibhavari Vyakaranam (Violin), A. Rohith (Mridangam)|
+2026-12-10|14:40||Free|H3|Bharadwaj Subramaniam (Vocal)|M. Shrikanth (Violin), Sudhav K (Mridangam)|
+2026-12-10|16:00||Free|H1|Aruna Prabha Ranganathan (Vocal)|Bombay R. Madhavan (Violin), Ganapathyraman (Mridangam)|
+2026-12-11|13:00||Free|H2|Adityadev V. Punnayurkulam (Vocal)|G. Kailasapathy (Violin), Sabareesh Srinivas (Mridangam)|
+2026-12-11|13:15||Free|H3|Y.V. Ritvik (Vocal)|R. Naveen (Violin), Sriram Srinivasan (Mridangam)|
+2026-12-11|14:20||Free|H2|Niranjan Dindodi (Vocal)|B. Ananthakrishnan (Violin), Ganapathyraman (Mridangam)|
+2026-12-11|14:40||Free|H3|Maithrayee Narayanan (Vocal)|Madurai T. Kishore (Violin), T.R.Sooraj (Mridangam)|
+2026-12-11|16:00||Free|H1|Mysore V. Vamshidhar (Flute)|B. Ananthakrishnan (Violin), B. S. Prashanth (Mridangam)|
+2026-12-12|13:00||Free|H2|Anirudh Sethuraman (Vocal)|Chetana Shekar (Violin), Jayendra Kumar (Mridangam)|
+2026-12-12|13:15||Free|H3|Madhuvanthi Vijayaganesh (Vocal), Sumedha Vijayaganesh (Vocal)|R. Srikriti (Violin), Abhinav Kailasam (Mridangam), C Ganapathy (Ghatam)|
+2026-12-12|14:20||Free|H2|Anugrah Lakshmanan (Vocal)|N. Madan Mohan (Violin), Prahalaad Vijay Varahaswami (Mridangam)|
+2026-12-12|14:40||Free|H3|Ramnath Venkat Bhagavath (Vocal)|Pappu Gyandev (Violin), Sarvajit Krishna Mohan (Mridangam)|
+2026-12-12|16:00||Free|H1|Anahita & Apoorva (Vocal Duet)|Kamalakiran Vinjamuri (Violin), Sai Giridhar (Mridangam), S. Sunil Kumar (Kanjira)|
+2026-12-13|13:00||Free|H2|Shreya Ananth (Vocal)|Mridula Venkatachalam (Violin), G. N. Bhuvan (Mridangam)|
+2026-12-13|13:15||Free|H3|Srivatsava (Flute)|HariPriya (Veena), Nandan Kashyap (Mridangam)|
+2026-12-13|14:20||Free|H2|Padmashree Srinivasan (Vocal)|Pappu Gyandev (Violin), Sunaada Krishna Amai (Mridangam)|
+2026-12-13|14:40||Free|H3|V Giridharan (Vocal)|Abhishek Balakrishnan (Violin), Guru Raghavendra (Mridangam)|
+2026-12-13|16:00||Free|H1|V Balaji (Violin), B. Ananthakrishnan (Violin), B. Anantaraman (Violin)|Gopal Ravindharan (Mridangam), Praveen Narayanaswami (Tabla)|Listed with Shreeya Ananth (instruments not printed).
+2026-12-14|13:00||Free|H2|Sai Sisters - Kiran & Nivi (Vocal Duet)|C.V. Shruthi (Violin), S. Kavichelvan (Mridangam)|
+2026-12-14|13:15||Free|H3|Bageshri Umashankar (Vocal)|Madurai T. Kishore (Violin), Sabareesh Srinivas (Mridangam)|
+2026-12-14|14:20||Free|H2|Apeeksha Appala (Vocal)|C.V. Shruthi (Violin), Ranjani Venkatesh (Mridangam)|
+2026-12-14|14:40||Free|H3|G Soorya (Vocal)|Sivateja Mallajosyula (Violin), Palakkad Anirudhraj (Mridangam)|
+2026-12-14|16:00||Free|H1|Swathi Srikrishna (Vocal)|Madurai M. Vijayaganesh (Violin), B. Sivaraman (Mridangam)|
+2026-12-15|13:00||Free|H2|Preethi Sethuraman (Vocal)|Vishwesh Swaminathan (Violin), Punnur Arvind Kaushik (Mridangam)|
+2026-12-15|13:15||Free|H3|Mahathi Ambareeshan (Vocal)|Subhashree Sivaramakrishnan (Violin), S.Praveen (Mridangam)|
+2026-12-15|14:20||Free|H2|Charulatha Chandrasekar (Veena)|Rohit Prasad (Mridangam), Janardhan Sivarupan (Kanjira)|
+2026-12-15|14:40||Free|H3|Madhumitha Doraiswamy (Vocal)|Niveditha Doraiswamy (Violin), Jayendra Kumar (Mridangam)|
+2026-12-15|16:00||Free|H1|Akshay Padmanabhan (Vocal)|R. Raghul (Violin), Sherthalai Ananthakrishnan (Mridangam), K. V. Gopalakrishnan (Kanjira)|
+2026-12-16|13:00||Free|H2|Ramya Kiranmayi (Vocal)|Bhairavi Raman (Violin), Ajeeth Vadlamani (Mridangam)|
+2026-12-16|13:15||Free|H3|Vignesh Shankar (Guitar)|Sriram Srinivasan (Mridangam), Ganapathy (Ghatam)|
+2026-12-16|14:20||Free|H2|Harikrishnan Moozhikulam (Vocal)|N. Madan Mohan (Violin), R. Aravind Srikanth (Mridangam)|
+2026-12-16|14:40||Free|H3|Karthik Raju (Vocal)|Madurai Krishnan (Violin), Sriram Srinivasan (Mridangam), Ganapathy (Ghatam)|
+2026-12-16|16:00||Free|H1|Shubha Ganesan (Vocal)|Madurai M. Vijayaganesh (Violin), Nellai A. Balaji (Mridangam)|
+2026-12-17|13:00||Free|H2|Srividya Vadlamani (Vocal)|Saketh Pantula (Violin), G. N. Bhuvan (Mridangam)|
+2026-12-17|13:15||Free|H3|Srirajani Muthu Subramanian (Vocal)|Srinidhi Pennathur (Violin), Muthu Subramanian (Mridangam)|
+2026-12-17|14:20||Free|H2|Kalpalathika (Vocal)|Parur M. K. Ananthalakshmi (Violin), Anirudh Raj (Mridangam)|
+2026-12-17|14:40||Free|H3|Thirumarugal S. Ganesh Kumar (Violin), Thirumarugal S. Dinesh Kumar (Violin)|Harish Gopikan Ravindran (Mridangam), P. Giridara Prasad (Kanjira)|
+2026-12-17|16:00||Free|H1|Navaneetha Krishnan (Vocal)|M. Vijay (Violin), Trivandrum V. Balaji (Mridangam), Alathur T. Rajaganesh (Kanjira)|
+2026-12-18|13:00||Free|H2|Bharat Narayan (Vocal)|G. Kailasapathy (Violin), Thrishur K. Sudev (Mridangam)|
+2026-12-18|13:15||Free|H3|Srijith Poosarla (Mandolin)|R. Naveen (Violin), Aditya Kamakshinadha (Mridangam)|
+2026-12-18|14:20||Free|H2|Rakshita Ramesh (Vocal)|Purva Dhanaeshree kota (Violin), Muthu Subramanian (Mridangam)|
+2026-12-18|14:40||Free|H3|Medha Manjunath (Vocal)|Thanmayi Uppangala (Violin), Vinod Shyam Anoor (Mridangam)|
+2026-12-18|16:00||Free|H1|Sankaranarayanan S (Vocal)|M. A. Sundareswaran (Violin), Sherthalai Ananthakrishnan (Mridangam)|
+2026-12-19|13:00||Free|H2|Shakthi Muralidaran (Vocal)|V. Mridula (Violin), Jayendra Kumar (Mridangam)|
+2026-12-19|13:15||Free|H3|Preethi & Mahathi (Vocal Duet)|Saketh Pantula (Violin), Sai Kesav Sabesan (Mridangam)|
+2026-12-19|14:20||Free|H2|Swarathmika Srikanth (Vocal)|Somanath Dandibhotla (Violin), Akshaya Ram (Mridangam)|
+2026-12-19|14:40||Free|H3|V Subashri (Vocal)|Sriramya Srinath (Violin), Pazhani V. Balaji (Mridangam)|
+2026-12-19|16:00||Free|H1|Tiruvarur S. Girish (Vocal)|H. K. Venkatram (Violin), Guru Raghavendra (Mridangam), K. V. Gopalakrishnan (Kanjira)|
+2026-12-20|13:00||Free|H2|Shankari R S (Vocal)|Kedar Vignesh (Violin), Guru Aravindh (Mridangam)|
+2026-12-20|13:15||Free|H3|Aditi Aiyer (Vocal)|Niveditha Doraiswamy (Violin), Thrishur K. Sudev (Mridangam)|
+2026-12-20|14:20||Free|H2|Vishal Sapuram (Mandolin)|Chetana Shekar (Violin), Kallidaikurichi S. Sivakumar (Mridangam)|
+2026-12-20|14:40||Free|H3|Archana & Samanvi (Vocal Duet)|Shreelakshmi S. Bhat (Violin), Aduthurai G. Guruprasadh (Mridangam), H. Sivaramakrishnan (Kanjira)|
+2026-12-20|16:00||Free|H1|C R Vaidhyanathan (Vocal)|Chidambaram G. Badrinath (Violin), Kishore Ramesh (Mridangam), Sumukh Karanth (Kanjira)|
+2026-12-21|13:00||Free|H2|S. Swaminathan (Vocal)|Indalur Shyam Raghav (Violin), Karthikeya (Mridangam)|Listed with KPS Adinarayana Sarma (instruments not printed).
+2026-12-21|13:15||Free|H3|Snigdha Desiraju (Vocal)|R. Srikriti (Violin), G. N. Bhuvan (Mridangam)|
+2026-12-21|14:20||Free|H2|Kamala Deepthi (Vocal)|Arunachala Karthik (Violin), Malladi Sree Aravind Karthik (Mridangam)|
+2026-12-21|14:40||Free|H3|C. Ramakrishna (Vocal)|Chetana Shekar (Violin), Anirudh Raj (Mridangam)|
+2026-12-21|16:00||Free|H1|Shruthi Shankar Kumar (Vocal)|Sruti Sarathy (Violin), Akshay Anantapadmanabhan (Mridangam), S. Hariharasubramanian (Ghatam)|
+2026-12-22|13:00||Free|H2|Y G Srilatha (Veena)|Subhashree Sivaramakrishnan (Violin), Anirudh Srinivasan (Mridangam)|
+2026-12-22|13:15||Free|H3|Vidarshana Anand (Flute)|MSG Suresh (Violin), S.Sathyanarayanan (Mridangam)|
+2026-12-22|14:20||Free|H2|Pranathi Ganapuram (Vocal)|Haritha Narayanan (Violin), J. P. Suriya Nambisan (Mridangam)|
+2026-12-22|14:40||Free|H3|Gayathri Sathya (Vocal)|M. Narmada (Violin), Arjun Ganesh (Mridangam)|
+2026-12-22|16:00||Free|H1|Tamarakkad Govindan Namhoodri (Vocal)|Charulatha Ramanujam (Violin), Umayalpuram Mali (Mridangam), Adambakkam K. Shankar (Ghatam)|
+2026-12-23|13:00||Free|H2|Achyuth M Athreya (Flute)|Pavai (Violin), Prahalaad Vijay Varahaswami (Mridangam)|
+2026-12-23|13:15||Free|H3|Bharath Krishna (Vocal)|B. Vaishnav (Violin), Aashirth (Mridangam)|
+2026-12-23|14:20||Free|H2|Prithvi Harish (Vocal)|M. P. Krithik Koushik (Violin), B. N. Kasinadh (Mridangam)|
+2026-12-23|14:40||Free|H3|Meenakshi Kannan (Vocal)|Bhargav Vignesh (Violin), G. N. Bhuvan (Mridangam)|
+2026-12-23|16:00||Free|H1|Vasudha Ravi (Vocal)|Charulatha Ramanujam (Violin), Sumesh Narayanan (Mridangam), Chandrasekhara Sharma (Ghatam)|
+2026-12-24|13:00||Free|H2|Vibha Sangeetha (Vocal)|Adithya Anil (Violin), Kiran (Mridangam)|
+2026-12-24|13:00||Not stated|TAG|Uma Ramakrishnan (Vocal)||Listed with Devanarayanan, Kaneshadasan (instruments not printed).
+2026-12-24|13:15||Free|H3|Dathatraya Mahesh (Vocal)|R. Naveen (Violin), Anirudh Srinivasan (Mridangam)|
+2026-12-24|14:15||Not stated|TAG|Uma Ranganathan (Vocal)|Sanjith Narayanan (Violin), Anirudh Ganesan (Mridangam)|
+2026-12-24|14:20||Free|H2|Veena Venkatramani (Veena)|Sarvesh Karthick (Mridangam)|
+2026-12-24|14:40||Free|H3|Vaishnavi Ramadas (Vocal)|Srinidhi Pennathur (Violin), Pranav Balakrishna (Mridangam)|
+2026-12-24|15:30||Not stated|TAG|Sarada Karthik (Vocal)|Aparna Thyagarajan (Violin), Gopi Lakshminarayanan (Mridangam)|
+2026-12-24|16:00||Free|H1|S. Adithyanarayanan (Vocal)|Sruti Sarathy (Violin), Kishore Ramesh (Mridangam)|
+2026-12-25|09:00||Not stated|TAG|Srikrupa (Vocal)|Shreya Ananth (Violin), Pudukottai R. Srikanth (Mridangam)|
+2026-12-25|10:30||Not stated|TAG|Bhargavi Balasubramaniam (Vocal)|R. Raghul (Violin), Trivandrum V. Balaji (Mridangam)|
+2026-12-25|13:00||Free|H2|Abhinav Iyengar (Violin), Aditya Ravidas (Violin), Soumyasri Vedala (Violin)|Sakethram Vedala (Mridangam), Samvith R S (Mridangam)|Sapa Violin Ensemble.
+2026-12-25|13:00||Not stated|TAG|Sathya Ganesan & Surya Ganesan (Vocal Duet)|Tejas Murali (Violin), Vageesh Nanduri (Mridangam)|
+2026-12-25|13:15||Free|H3|Janya Abhishek Raghuram (Violin)|Kishore Ramesh (Mridangam)|
+2026-12-25|14:15||Not stated|TAG|Srikar Satish (Flute)|R. Naveen (Violin), Sanjeev Subramanian (Mridangam)|
+2026-12-25|14:40||Free|H3|E.R. Anirudh (Vocal)|S.R.Karthikeya (Violin), Anirudh Raj (Mridangam)|
+2026-12-25|15:30||Not stated|TAG|Rasika Sivakumar (Vocal)|Rishabh Ranganathan (Violin), Navneeth Gopinath (Mridangam)|
+2026-12-26|09:00||Not stated|TAG|Sowmya Subramanian (Vocal)|Sameth Sitaram (Violin), Ashwath Karunakaran (Mridangam)|
+2026-12-26|10:30||Not stated|TAG|Shishir Kumar (Saxophone)|Sanjay Sharma (Violin), Tarun Balasubramanian (Mridangam)|
+2026-12-26|13:00||Free|H2|Malladi Sindhu Rageswari (Vocal)|Abhiram Bhat (Violin), Malladi Sivanand Yasasvi (Mridangam)|
+2026-12-26|13:00||Not stated|TAG|Krishna Palya (Veena)|Krish Mohan (Mridangam)|
+2026-12-26|13:15||Free|H3|V.Rushab (Vocal)|N. M. Brahmadathan (Violin), R. Aravind Srikanth (Mridangam)|
+2026-12-26|14:15||Not stated|TAG|Rishabh Kaushik (Vocal)|Visesh Uppoor (Violin), Madhav Manikandan (Mridangam)|
+2026-12-26|14:20||Free|H2|P Vikram (Vocal)|Vignesh Nydhruva (Violin), Ram Siva (Mridangam)|
+2026-12-26|14:40||Free|H3|Aditya Mohan (Vocal)|Chittur Vijayaraghavan (Violin), Umayalpuram Kalyanaraman (Mridangam)|
+2026-12-26|15:30||Not stated|TAG|Varun & Shravan (Vocal Duet)|Subhashree Sivaramakrishnan (Violin), Ram Siva (Mridangam)|
+2026-12-26|16:00||Free|H1|Spoorthi Rao (Vocal)|V. S. Gokul (Violin), S Hariharan (Mridangam), Sunaad Anoor (Kanjira)|
+2026-12-27|09:00||Not stated|TAG|Anagha Subbaraman (Vocal)|Swasinya Jayaraman (Violin), Sathvik Subbaraman (Mridangam)|
+2026-12-27|10:30||Not stated|TAG|Villianur G. Lalitha (Veena)|Gopal Ravindharan (Mridangam)|Listed with Devanarayanan (instruments not printed).
+2026-12-27|13:00||Free|H2|Parur M. K. Ananthalakshmi (Violin), Parur M. K. Ananthabalasubramanian (Violin)|Abhinav Kailasam (Mridangam)|
+2026-12-27|13:00||Not stated|TAG|Tejasvi Subramanian (Vocal)|Visesh Uppoor (Violin), Aryan Ramesh (Mridangam)|
+2026-12-27|13:15||Free|H3|Vinayak Vaidhyanathan (Veena)|V.V.Vaithiyanadhan (Mridangam)|
+2026-12-27|14:15||Not stated|TAG|Vaibhav Ramu (Vocal)|Vishal Sowmyan (Violin), Arvind Raman (Mridangam)|
+2026-12-27|14:20||Free|H2|Abhirama Bode (Vocal)|M. Shrikanth (Violin), Adarsh Devarajan (Mridangam)|
+2026-12-27|14:40||Free|H3|Arya Vrinda (Vocal)|Indalur Shyam Raghav (Violin), Rohit Prasad (Mridangam)|
+2026-12-27|15:30||Not stated|TAG|Sriranjani Haran (Vocal)||
+2026-12-27|16:00||Free|H1|J. T. Jeyaraaj Krishnan (Veena), Jayasri Jeyaraaj Krishnan (Veena)|Melakaveri Balaji (Mridangam), Venkatasubramanian (Ghatam)|
+2026-12-28|09:00||Not stated|TAG|Akshara Samskriti (Vocal)|Prahlad Saravanapriyan (Violin), Tarun Balasubramanian (Mridangam)|
+2026-12-28|10:30||Not stated|TAG|V.K. Arun Kumar (Vocal)|Sanjay Sharma (Violin), Srikar Chittari (Mridangam), Ravi Balasubramanian (Ghatam)|
+2026-12-28|13:00||Free|H2|Nanditha Kannan (Vocal)|Sivateja Mallajosyula (Violin), Adarsh Devarajan (Mridangam)|
+2026-12-28|13:00||Not stated|TAG|Manasa Subramanian (Vocal)|Laasya Siddaye (Violin), Varun Rao (Mridangam)|
+2026-12-28|13:15||Free|H3|Vaishnavi Ravinutala (Vocal)|Siddesh Ganesh (Violin), R. Pichai Vinith (Mridangam)|
+2026-12-28|14:15||Not stated|TAG|Sriya Srinivas & Sreeja Srinivas (Vocal Duet)|Srihari Vittal (Violin), Siddharth S. Ragavan (Mridangam)|
+2026-12-28|14:20||Free|H2|Bhavya Hari (Vocal)|Pappu Gyandev (Violin), Pazhani V. Balaji (Mridangam)|
+2026-12-28|14:40||Free|H3|Sanjana Krishna Prasadh (Vocal)|G. Sreenivasan (Violin), B.Subramanin (Mridangam)|
+2026-12-28|15:30||Not stated|TAG|Sanjay Suresh (Violin)|Charulatha (Veena), Akshaya Padmanabhan (Mridangam), Ravi Balasubramanian (Ghatam)|
+2026-12-28|16:00||Free|H1|Prince Rama Varma (Vocal)|Avaneeswaram S. R. Vinu (Violin), B. Harikumar (Mridangam), S. Karthick (Ghatam)|
+2026-12-29|10:30||Not stated|TAG|Shivakumar Bhat (Vocal)|Vignesh Thyagarajan (Violin), Srikar Chittari (Mridangam)|
+2026-12-29|13:00||Free|H2|Arya Nagarajan (Vocal), Prithvi Bhaskar (Vocal)|Kaushik Sridhar (Mridangam)|
+2026-12-29|13:00||Not stated|TAG|Dhruv Vadiraj (Violin), Srinivas Vadiraj (Violin)|Abhinav Ganesan (Mridangam)|
+2026-12-29|13:15||Free|H3|Athreya Krishna (Vocal)|N. M. Brahmadathan (Violin), Nandan Kashyap (Mridangam)|
+2026-12-29|14:15||Not stated|TAG|Shreekrishna Bhat (Vocal), Shrikanth Bhat (Vocal)|Sudarshan Prasanna (Violin), Santhosh Ravindrabharathi (Mridangam)|
+2026-12-29|14:20||Free|H2|S. Mahadevan (Vocal)|M. Vijay (Violin)|
+2026-12-29|14:40||Free|H3|Akshay Ramanathan (Vocal)|Srinidhi Pennathur (Violin), Prajwal Bharadwaj (Mridangam)|
+2026-12-29|15:30||Not stated|TAG|Pranav Kikkeri (Vocal)|Prahlad Saravanapriyan (Violin), Ajay Gopi (Mridangam)|
+2026-12-29|16:00||Free|H1|Aishwarya Vidhya Raghunath (Vocal)|Sayee Rakshit (Violin), Praveen Sparsh (Mridangam)|
+2026-12-30|09:00||Not stated|TAG|Prithi Narasimhan (Vocal)|Parur M. K. Ananthalakshmi (Violin), Navneeth Gopinath (Mridangam)|
+2026-12-30|13:00||Free|H2|Anjana Rao (Vocal)|C.V. Shruthi (Violin), B. S. Prashanth (Mridangam)|
+2026-12-30|13:00||Not stated|TAG|Madhura Shriram (Vocal)|Sumedha Mahesh (Violin), Anish Mandyam (Mridangam)|
+2026-12-30|13:15||Free|H3|Srinidhi Pennathur (Vocal)|Sreeranjani Muthusubramanian (Violin), Ajeet Sridhar (Mridangam)|
+2026-12-30|14:15||Not stated|TAG|Medha Anantuni (Vocal)|Aashrith Aravind (Mridangam)|
+2026-12-30|14:20||Free|H2|Anirudh Subramanian (Vocal)|Sivateja Mallajosyula (Violin), Kaushik Sridhar (Mridangam)|
+2026-12-30|14:40||Free|H3|Deeptha Vasudevan (Vocal), Shwetha Vasudevan (Vocal)|Bhargav Vignesh (Violin), G. N. Bhuvan (Mridangam)|
+2026-12-30|15:30||Not stated|TAG|Shubhada K (Vocal)|Sameth Sitaram (Violin), Avinash Anand (Mridangam)|
+2026-12-30|16:00||Free|H1|Vanitha Suresh (Vocal)|V. V. Ravi (Violin), Palladam R. Ravi (Mridangam), S. Sunil Kumar (Kanjira)|
+2026-12-31|09:00||Not stated|TAG|Aadhya Sridharan (Vocal)|Karthik Subramanian (Violin), Umesh Gopi (Mridangam)|
+2026-12-31|10:30||Not stated|TAG|Kiranavali Vidyasankar (Vocal)|Rishabh Ranganathan (Violin), Mavelikara Balachandran (Mridangam)|
+2026-12-31|13:00||Free|H2|Subhadra Sridharan (Vocal)|Chetana Shekar (Violin), Puttur T. Nikshith (Mridangam)|
+2026-12-31|13:00||Not stated|TAG|Vishwesh Kasi (Vocal)|Laya Raghav (Violin), Srivatsan Srinivasan (Mridangam)|
+2026-12-31|13:15||Free|H3|Vishnupriya (Vocal)|Abhiram Bhat (Violin), Karthikeya Adhinarayana Sarma (Mridangam)|
+2026-12-31|14:15||Not stated|TAG|Shruthi Ganesh (Vocal)|Sriya Venkat (Violin), Akshanan Mayuran (Mridangam)|
+2026-12-31|14:20||Free|H2|Swarathmika Sureshkumar (Vocal)|Haritha Narayanan (Violin), A. Rohith (Mridangam)|
+2026-12-31|14:40||Free|H3|Anirudh Raja (Vocal)|Shreelakshmi S. Bhat (Violin), Angirish (Mridangam)|
+2026-12-31|15:30||Not stated|TAG|Ranjani Ravindrabharathy (Vocal)|Shradda Ravindran (Violin), Puttur T. Nikshith (Mridangam)|
+2026-12-31|16:00||Free|H1|U. P. Raju (Mandolin), Nagamani Raju (Mandolin)|Sai Nivaeithan Ravichandra (Mridangam), Sai Sarangan Ravichandra (Mridangam)|

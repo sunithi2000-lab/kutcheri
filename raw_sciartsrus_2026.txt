@@ -1,0 +1,43 @@
+# SciArtsRUs – Margazhi Matram 2026 (7th edition), 24–29 Dec 2026, five halls (Carnatic music only).
+# Source: https://ragaflow.com/season/2026/organizer/sciartsrus (source given there: The Hindu, 1 Dec 2026); read 7 Dec 2026.
+# These are the performers of the eleven free multi-artist sessions MDnD listed without an organiser (24–29 Dec), now with slot and hall; those eleven rows were removed from raw_artist_sites_2026.txt. Not included: 23 Dec (choir, formats not stated), 25 Dec 10 am violin–sitar jugalbandi. K.S. Vishnudev 26 Dec stays in raw_artist_sites_2026.txt (poster).
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-24|09:00||Free|RAN|Pavetasri Sakthivel (Vocal)||Margazhi Shubh Arambh.
+2026-12-24|10:00||Free|RAN|B. Suchitra Balasubramaniam (Vocal)||
+2026-12-24|11:45||Free|RAN|Amatra Jagannathan (Violin)||
+2026-12-24|13:00||Free|BVB|Madurai N. Sivaganesh (Vocal)||Ra(si)Ga Malika series: Rasika Ranjani. Listed with Narayanan Vedantham (instruments not printed).
+2026-12-24|14:15||Free|BVB|Aathreyee Krishna (Vocal)||
+2026-12-24|15:45||Free|BVB|Uma Ramakrishnan (Vocal)||
+2026-12-24|17:15||Free|BVB|Vishwas Hari (Mandolin), Charulatha Chandrasekar (Veena)||
+2026-12-24|19:00||Free|BVB|N S Kamakshi (Vocal)||
+2026-12-25|09:00||Free|RAN|Samaya Aishwarya (Vocal)||Margazhi Shubh Arambh.
+2026-12-25|11:45||Free|RAN|Vaishnavi Muddham (Veena)||
+2026-12-25|13:00||Free|BVB|Usha Chari (Vocal)||Ra(si)Ga Malika series: RasiKatha Kutcheri.
+2026-12-25|14:15||Free|BVB|Mandolin sisters (Mandolin Duet)||
+2026-12-25|15:45||Free|BVB|Aditya Venkatesh (Keyboard)||
+2026-12-25|17:15||Free|BVB|Rishabh Kaushik (Vocal)||
+2026-12-25|19:00||Free|BVB|Delhi P. Sunder Rajan (Vocal)||
+2026-12-26|09:00||Free|SAI|Dheeraj Venkatachalam (Vocal)||Margazhi Shubh Arambh.
+2026-12-26|10:00||Free|SAI|U. P. Raju (Mandolin), U. Nagamani (Mandolin), U Jaya Vigneshwar (Mandolin)||Mandolin Trio.
+2026-12-26|11:45||Free|SAI|Tamilselvan Bharathi (Vocal), Priya Parthasarathy (Vocal)||Ra(si)Ga Malika series: Reelmalika.
+2026-12-26|13:00||Free|BVB|Naveen Padmanabhan (Vocal)||
+2026-12-26|14:15||Free|BVB|Avaneesh Polaconda (Vocal)||
+2026-12-26|15:45||Free|BVB|Akshaya P. (Vocal)||
+2026-12-26|17:15||Free|BVB|Sutikshna Veeravalli (Vocal)||
+2026-12-27|09:00||Free|BVB|Akshara Balaji (Vocal)||
+2026-12-27|10:00||Free|BVB|Abilash Giriprasad (Vocal)||
+2026-12-27|11:45||Free|BVB|Y.V. Ritvik (Vocal)||
+2026-12-28|09:00||Free|HAM|N. Manoj (Vocal)||
+2026-12-28|10:00||Free|HAM|J. B. Keerthana (Vocal)||
+2026-12-28|11:45||Free|HAM|Madurai M. Vijayaganesh (Violin), Madhuvanthi (Violin), Sumedha (Violin)||Violin trio.
+2026-12-28|14:15||Free|BVB|Sowmya Subramanian (Vocal)||
+2026-12-28|15:45||Free|BVB|Gokul Namagiripettai (Vocal)||
+2026-12-28|17:15||Free|BVB|Karaikkal Jaishankar (Vocal)||
+2026-12-28|19:00||Free|BVB|Nirmala Rajasekar (Veena)||
+2026-12-29|09:00||Free|HAM|S. Natesan (Vocal)||
+2026-12-29|10:00||Free|HAM|Kruthi Bhat (Vocal)||
+2026-12-29|11:45||Free|HAM|Saarang Arun (Vocal)||
+2026-12-29|14:15||Free|BVB|Venkatesan (Vocal)||
+2026-12-29|15:45||Free|BVB|Vignesh Shankar (Guitar)||
+2026-12-29|17:15||Free|BVB|Kanmoni Sasi (Vocal)||
+2026-12-29|19:00||Free|BVB|Srivaralaxmi Maya Abhishek (Keyboard)||

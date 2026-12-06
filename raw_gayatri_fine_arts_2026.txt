@@ -1,0 +1,70 @@
+# Gayatri Fine Arts Global – 8th Annual Music Festival, 24–31 Dec 2026, Sri Krishna Saras Hall (Carnatic music only).
+# Source: https://ragaflow.com/season/2026/organizer/gayatri-fine-arts (source given there: The Hindu, 1 Dec 2026); read 7 Dec 2026.
+# Dates and hall as on indian-heritage.org; K.S. Vishnudev 29 Dec 5 pm (his poster, already listed), Gayathri Venkataraghavan 28 Dec (her site) and Amritha Murali 31 Dec 5 pm (MDnD) agree. Not included: lec-demos, 26 Dec 7.15 pm Subhasree Thanikachalam (thematic/film), 27 Dec 9.15 am "Sanjay Subrahmanyan" (young namesake).
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-24|09:00||Free||Srikar Satish (Flute)||
+2026-12-24|10:00||Free||Archit Kumar (Vocal)||
+2026-12-24|11:00||Free||Krishna Palya (Veena)||
+2026-12-24|12:00||Free||K. Giridharan (Vocal)||
+2026-12-24|13:00||Free||Vignesh Sankaranarayanan (Vocal)||
+2026-12-24|14:00||Free||Aditya Sridhar (Vocal)||
+2026-12-24|15:00||Free||Shruthi Raj (Vocal)||
+2026-12-24|16:00||Free||Pranav Kikkeri (Vocal)||
+2026-12-24|17:00||Free||Bhargavi Balasubramaniam (Vocal)||
+2026-12-24|19:00||Free||Delhi P. Sunder Rajan (Vocal)||
+2026-12-25|09:15||Free||Rithuu Rajendran (Vocal)||
+2026-12-25|12:00||Free||Manasa Subramanian (Vocal)||
+2026-12-25|13:00||Free||Dharini Veeraraghavan (Vocal)||
+2026-12-25|14:00||Free||Uma Ramakrishnan (Vocal)||
+2026-12-25|15:00||Free||Snigdha Venkataramani (Vocal)||
+2026-12-25|16:00||Free||Shruthi Ganesh (Vocal)||
+2026-12-25|17:00||Free||Chinmaya Sisters (Vocal Duet)||
+2026-12-25|19:00||Free||Prince Rama Varma (Vocal)||
+2026-12-26|09:15||Free||Niranjana Srinivasan (Vocal)||
+2026-12-26|12:00||Free||Shalini Muthukumar (Vocal)||
+2026-12-26|13:00||Free||Prameela Mandayam (Vocal)||
+2026-12-26|14:00||Free||Himaja Samraj (Vocal)||
+2026-12-26|15:00||Free||Vaibhav Ramu (Vocal)||
+2026-12-26|16:00||Free||J. B. Sruthi Sagar (Flute)||
+2026-12-27|10:40||Free||Srivani Yella (Veena)||
+2026-12-27|12:00||Free||Subatra Jayaseelan (Vocal)||
+2026-12-27|13:00||Free||Madhumitha Doraiswamy (Vocal)||
+2026-12-27|14:00||Free||Shreya Ravikumar (Vocal)||
+2026-12-27|15:00||Free||Aditi Marehalli (Vocal)||
+2026-12-27|16:00||Free||Dhanya Dinesh (Vocal)||
+2026-12-27|17:00||Free||Sunil R. Gargyan (Vocal)||
+2026-12-27|19:00||Free||N. Ravikiran (Chitravina)||
+2026-12-28|10:40||Free||Sowmya Acharya (Vocal)||
+2026-12-28|12:00||Free||Vishwesh Kasi (Vocal)||
+2026-12-28|13:00||Free||J. Yoga Kirtana (Vocal)||
+2026-12-28|14:00||Free||Anirudh Sethuraman (Vocal)||
+2026-12-28|15:00||Free||B. Priyadarshini (Veena)||
+2026-12-28|16:00||Free||Akhilandeswari (Veena)||
+2026-12-28|17:00||Free||Amrutha Venkatesh (Vocal)||
+2026-12-28|19:00||Free||Gayathri Venkataraghavan (Vocal)||
+2026-12-29|09:15||Free||Vasundhara Kikkeri (Veena)||
+2026-12-29|12:00||Free||Sia Jayakumar (Vocal)||
+2026-12-29|13:00||Free||Anjana P Rao (Vocal)||
+2026-12-29|14:00||Free||Ramnath (Vocal)||
+2026-12-29|15:00||Free||N. Haripriya (Veena)||
+2026-12-29|16:00||Free||Shakthi Muralidaran (Vocal)||
+2026-12-29|19:00||Free||Tiruvarur S. Girish (Vocal)||
+2026-12-30|09:00||Free||Aathmika Raghav (Vocal)||
+2026-12-30|09:30||Free||Vidyut Prasad (Vocal)||
+2026-12-30|10:00||Free||Sahithya Shreeram (Vocal)||
+2026-12-30|11:00||Free||Rupasri Shankar (Vocal)||
+2026-12-30|12:00||Free||Raksha Mahalingam (Vocal)||
+2026-12-30|13:00||Free||S M Vilasini (Vocal)||
+2026-12-30|14:00||Free||Sasanka S. N. (Vocal)||
+2026-12-30|15:00||Free||Samanvitha Sasidharan (Vocal)||
+2026-12-30|16:00||Free||Akshara Samskriti (Vocal)||
+2026-12-30|17:00||Free||Nirmala Rajasekar (Veena)||
+2026-12-30|19:00||Free||V. K. Manimaran (Vocal)||
+2026-12-31|09:15||Free||Sahana (Veena)||
+2026-12-31|12:00||Free||M A Abhinaya (Vocal)||
+2026-12-31|13:00||Free||Bhuvanaja Iyengar (Vocal)||
+2026-12-31|14:00||Free||Sri Sri Sisters - Sriya Srinivas & Sreeja Srinivas (Vocal Duet)||
+2026-12-31|15:00||Free||Dhanush Anantharaman (Vocal)||
+2026-12-31|16:00||Free||Prithi Narasimhan (Vocal)||
+2026-12-31|17:00||Free||Amritha Murali (Vocal)||
+2026-12-31|19:00||Free||Veenai Parthasarathy (Veena)||

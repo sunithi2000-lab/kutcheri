@@ -375,12 +375,55 @@ ORGS = [
      "Promoted by T.M. Krishna. Its Nadaswaram & Thavil Festival opens on 5 Dec, 5 pm, at the Narada Gana Sabha Mini Hall (P.M. Mohan and R.S. Raja, nadaswaram; S. Vadivelu and G. Harishankar, thavil) – listed under Narada Gana Sabha, whose pre-season schedule includes it – and continues through December at Narada Gana Sabha and Raga Sudha Hall; further dates not yet published (Mylapore Times season site, 4 Dec 2026).",
      "https://season.mylaporetimes.com/nadaswaram-thavil-festival/"),
 ]
+# 2026-12-07: organisations added, and fields updated, from RagaFlow's December Season 2026 listing (41 organisers) and ohmargazhi.com
+RF = "https://ragaflow.com/season/2026/organizer/"
+VIA = "Programme from RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec)"
+ORGS += [
+    ("GCMA", FEST, PUB, "Adambakkam", "Suvee Shankara Hall, 11 Lakeview Street, Adambakkam", "Carnataka Sangeethamum Kalyana Virundhum · 25–29 Dec 2026",
+     "Free concerts mornings, 5 pm and 6.45 pm at Adambakkam; also presents the 25–29 Dec concerts at the Chromepet Cultural Academy with that academy. " + VIA + ".", RF + "gcma"),
+    ("OMR Margazhi Festival", FEST, PUB, "Sholinganallur", "Shri Umadri Mahal, 99 Rajiv Gandhi Salai", "OMR Margazhi Festival · 17–20 Dec 2026",
+     "Free. Organiser name not found; listed under the festival name. A bhajan evening item (17 Dec) is not listed here. " + VIA + ".", RF + "omr-margazhi-festival"),
+    ("Lasya – The Culture Hub", FEST, PUB, "Thoraipakkam", "Janaki Ammal Auditorium, APL Global School", "OhMaRgazhi 2026 · 16–30 Dec 2026",
+     "Two programmes a day (4.45 pm and 6.30 pm), from the festival's website; dance, drama, abhang, namasankeerthanam and upanyasam items are not listed here. Entry not printed. Organiser name from Gayathri Venkataraghavan's site.", "https://www.ohmargazhi.com/"),
+    ("M.S. Subbulakshmi Arangam", FEST, PUB, "Taramani", "M.S. Subbulakshmi Arangam, Asian College of Journalism", "Soulfest 2026 · 11–13 and 18–20 Dec 2026",
+     "Unamplified concerts; tickets on ticket9 and MDnD. Organiser named on RagaFlow (from the Arangam's own posters) and NatyaNetwork; a choir (20 Dec 10.30 am) is not listed here. NatyaNetwork prints another hall for the 10.30 am concerts (\"Chamber Music Sadas, Tharamani\") – check.", RF + "soulfest"),
+    ("Abbas Cultural", FEST, ANN, "Teynampet", "Kamarajar Arangam, Anna Salai", "Kalai Vizha · January 2027",
+     "Trichur Brothers, 13 Jan 6.30 pm (from mridangist R. Akshay Ram's site). Sandeep Narayan's 16 Jan ensemble show (flute, keyboard, percussion) is not listed here. Full programme not seen.", ""),
+]
+UPD = {  # name: (status, festival line, sentence added to the note, url) – None = unchanged
+    "Brahma Gana Sabha": (None, "December Art Festival 2026 · 9 Dec 2026 – 8 Jan 2027 (listed to 31 Dec so far)", "Added 7 Dec 2026: free 4 pm concerts in the main hall, free afternoon concerts in Halls 2 and 3 of R.R. Sabha (10–31 Dec) and the Carnatica Concerts at the Dakshinamoorthy Auditorium (24–31 Dec), with line-ups, from RagaFlow's listing (it credits the sabha's website). Lecture-demonstrations, dramas and an abhang programme are not listed here.", None),
+    "Narada Gana Sabha": (None, None, "Added 7 Dec 2026: the 12 noon and 2 pm Mini Hall concerts and the 25 Dec, 28 Dec and 1 Jan mornings (times and halls from RagaFlow's listing, artists as in the sabha's PDF).", None),
+    "Sri Krishna Gana Sabha": (None, None, "Free concerts at Kamakoti Hall, 3 pm and 6 pm, 13–25 Dec, added 7 Dec 2026 from RagaFlow's listing (it credits The Hindu, 1 Dec).", None),
+    "The Indian Fine Arts Society": (None, "94th South Indian Music Conference & Festival · 17 Dec 2026 – 1 Jan 2027 (listed 18–30 Dec)", "Added 7 Dec 2026: 2 pm and 3 pm concerts and some mornings, 18–30 Dec, from RagaFlow's listing (it credits The Hindu, 1 Dec; performers printed without instruments).", None),
+    "Chennai Fine Arts": (PUB, "24th Annual Music Festival · 21–30 Dec 2026", "Free concerts from morning to evening at Srinivasa Sastri Hall, with line-ups, from RagaFlow's listing of the organisation's schedule banners (read 7 Dec 2026). Dates confirmed on its website.", "https://chennaifinearts.com/event/annual-music-festival-2026/"),
+    "Gayatri Fine Arts Global": (PUB, None, "Programme added 7 Dec 2026: free hourly concerts, 9 am to 7 pm, from RagaFlow's listing (it credits The Hindu, 1 Dec). Lecture-demonstrations are not listed here.", None),
+    "SciArtsRUs": (PUB, None, "Free short concerts morning to evening at the Bhavan Mini Hall, two halls in Nanganallur and the Youth Hostel, Adyar, 24–29 Dec. " + VIA + "; MDnD lists the same artists. 23 Dec items (choir and others) and a jugalbandi (25 Dec) are not listed here.", RF + "sciartsrus"),
+    "Lakshman Sruthi": (PUB, None, "Free concerts at Kamarajar Arangam. " + VIA + ", marked not confirmed with the organiser – check before going. Harikatha, discourses, bhajans, choir and film items are not listed here.", RF + "chennaiyil-thiruvaiyaru"),
+    "Chromepet Cultural Academy": (PUB, "Concerts with GCMA · 25–29 Dec 2026", "Free concerts at 5 pm and 6.30 pm (RagaFlow prints 6.45 pm), listed on MDnD without an organiser; organiser and hall from RagaFlow's listing (7 Dec 2026).", RF + "gcma"),
+    "MDnD": (PUB, None, "Performers found 7 Dec 2026: five sets a day from 2 pm, 26–30 Dec, now listed (RagaFlow's listing).", None),
+    "Naadhabrahmam": (PUB, "Silver Jubilee Sangeetha Raga Mahothsavam · 19 Dec 2026 (listed so far)", "Opening nagaswaram concert, 19 Dec 5 pm, at Sri Krishna Premi Maharaj Auditorium, Nanganallur; the discourse that follows is not listed here. " + VIA + ".", RF + "naadhabrahmam"),
+    "Nada Sudha": (None, "Music Beyond India Festival · 19–24 Dec 2026; 28th Annual Music Festival · 24 Dec 2026 – 24 Jan 2027 (listed to 13 Jan so far)", "Added 7 Dec 2026: the free \"Music Beyond India\" festival and the morning concerts (9.15 am, 10.45 am, 12.15 pm), from RagaFlow's listing (it credits The Hindu and Kalaverse).", None),
+    "Hamsadhwani": (None, "Margazhi Maha Utsavam 2026 · 1–11 Dec 2026; 31st NRI Festival of Music & Dance · 26 Dec 2026 (listed so far)", "The NRI Festival's 26 Dec concert is from RagaFlow's listing (7 Dec 2026).", None),
+    "Madhuradhwani": (None, None, "January afternoons (2–5 Jan, 4.30 pm), accompanists for 7–16 and 31 Dec and free entry added 7 Dec 2026 from RagaFlow's listing.", None),
+    "Sumanasa Foundation": (None, "Nadaswaram & Thavil Festival · from 5 Dec 2026; 19 and 26 Dec 2026", "The 12 noon nadaswaram concerts on 19 and 26 Dec at the Narada Gana Sabha Mini Hall are supported by the Foundation (the sabha's PDF) and listed under that sabha.", None),
+}
+for i, row in enumerate(ORGS):
+    if row[0] in UPD:
+        st, fest, add, url = UPD[row[0]]
+        base = {"MDnD": row[6].replace(" – performers not named yet, so nothing is listed.", "."), "Naadhabrahmam": "", "Chromepet Cultural Academy": "", "SciArtsRUs": "", "Lakshman Sruthi": "",
+                "Gayatri Fine Arts Global": "",
+                "Narada Gana Sabha": row[6].replace("; the PDF also has 12 noon – 2 pm slots whose times could not be matched to artists, not yet listed", ""),
+                "Brahma Gana Sabha": row[6].replace(" – artists for these are not readable yet", ""), "Sumanasa Foundation": row[6].replace("; further dates not yet published", "")}.get(row[0], row[6])
+        ORGS[i] = (row[0], row[1], st or row[2], row[3], row[4], fest or row[5], (base + " " + add).strip(), url or row[7])
+        if row[0] == "Chennai Fine Arts": ORGS[i] = ORGS[i][:3] + ("Mylapore", "Srinivasa Sastri Hall, Luz Church Road") + ORGS[i][5:]
+        if row[0] == "Naadhabrahmam": ORGS[i] = ORGS[i][:3] + ("Nanganallur", "Sri Krishna Premi Maharaj Auditorium, Chellammal Vidyalaya") + ORGS[i][5:]
+        if row[0] == "Chromepet Cultural Academy": ORGS[i] = ORGS[i][:4] + ("Indira Gandhi Cross Street, Radha Nagar",) + ORGS[i][5:]
 # organisers whose individual dates appear on artists' websites, before their own schedule is out
 for i, row in enumerate(ORGS):
     if row[0] in {
                   "VVS Foundation & SaMaa Arts",
-                  "TTVV Trust & Cleveland Thyagaraja Festival", "Lakshman Sruthi",
-                  "SciArtsRUs", "SASTRA Satsangh", "Sri Rama Bhaktha Jana Samaj", "Asthika Samajam",
+                  "TTVV Trust & Cleveland Thyagaraja Festival",
+                  "SASTRA Satsangh", "Sri Rama Bhaktha Jana Samaj", "Asthika Samajam",
                   }:
         ORGS[i] = row[:2] + (PART,) + row[3:6] + ("Own schedule not yet published; dates found on artists' websites.",) + row[7:]
 # 2026-11-19: the website lists December and January only; these organisers' 2026–27 concerts were all in November

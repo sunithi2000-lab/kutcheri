@@ -1,0 +1,29 @@
+# The Indian Fine Arts Society – 94th South Indian Music Conference & Festival: 2 pm and 3 pm concerts and some mornings, 18–30 Dec 2026 (Carnatic music only).
+# Source: https://ragaflow.com/season/2026/organizer/indian-fine-arts-society (source given there: The Hindu, 1 Dec 2026); read 7 Dec 2026.
+# The 4.30 pm and 7 pm entries match NatyaNetwork. Performers printed without instruments. Not included: bhajans, discourses, lec-demos.
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-18|14:00||Ticketed (donor pass)||Padmalatha (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-18|15:00||Ticketed (donor pass)||Madhuvanthi Badri (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-19|14:00||Ticketed (donor pass)||Duddu V Karthika Manaswini (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-19|15:00||Ticketed (donor pass)||P S Aravamudhan (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-20|14:00||Ticketed (donor pass)||K C Vidyuth (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-21|14:00||Ticketed (donor pass)||S R Eashwar (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-21|15:00||Ticketed (donor pass)||Supraja and Pooja (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-22|14:00||Ticketed (donor pass)||Arya Nagarajan (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-22|15:00||Ticketed (donor pass)||Vaishnavi Ramadas (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-23|14:00||Ticketed (donor pass)||Samanvitha Nagarajan (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-23|15:00||Ticketed (donor pass)||Shantala Subramanyam (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-24|14:00||Ticketed (donor pass)||Advay Venkateswaran (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-24|15:00||Ticketed (donor pass)||Hemmige S Prashanth (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-25|14:00||Ticketed (donor pass)||Archana Shree Prabhu (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-25|15:00||Ticketed (donor pass)||Smitha Sisters (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-26|14:00||Ticketed (donor pass)||B Samyuktha (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-26|15:00||Ticketed (donor pass)||Neyveli R. Rajalakshmi Deepak (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-27|10:00||Ticketed (donor pass)||Maharajapuram S. Ganesh Viswanathan (Vocal)||
+2026-12-27|14:00||Ticketed (donor pass)||Abhishek Bharathi Kannan (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-28|14:00||Ticketed (donor pass)||Raksha Mahalingam (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-28|15:00||Ticketed (donor pass)||Priyadarshini Varadarajan (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-29|14:00||Ticketed (donor pass)||Samyukta Lakshmee Narasimhan and Samhita Lakshmee Narasimhan (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-29|15:00||Ticketed (donor pass)||Uma Ramakrishnan (Not stated)||No instrument printed for the main artist (not assumed).
+2026-12-30|11:00||Ticketed (donor pass)||K. Giridharan (Vocal)||
+2026-12-30|14:00||Ticketed (donor pass)||Divya Yanmantra (Vocal)||

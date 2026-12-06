@@ -1,0 +1,10 @@
+# OMR Margazhi Festival – 17–20 Dec 2026, Shri Umadri Mahal, Sholinganallur (Carnatic music only).
+# Source: https://ragaflow.com/season/2026/organizer/omr-margazhi-festival (source given there: The Hindu, 1 Dec 2026); read 7 Dec 2026.
+# Not included: 17 Dec 4.30 pm bhajan.
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-17|18:30||Free||Sikkil Gurucharan (Vocal)||
+2026-12-18|16:30||Free||Kiran & Nivi (Vocal Duet)||No instrument printed (the Sai Sisters, Kiran & Nivi, are vocalists).
+2026-12-18|18:30||Free||Rajhesh Vaidhya (Veena)||
+2026-12-19|16:30||Free||Dr. B. Vijayagopal (Flute)||
+2026-12-19|18:30||Free||Karthik (Vocal)||Printed only "Karthik", vocal – check the programme before going.
+2026-12-20|18:30||Free||Trichur Brothers (Vocal Duet)|R. Akshay Ram (Mridangam)|Also on mridangist R. Akshay Ram's site (20 Dec, 6.30 pm, "Aaraadhana, OMR").

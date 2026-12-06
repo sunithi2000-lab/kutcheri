@@ -70,7 +70,9 @@ with sync_playwright() as p:
         check(pg.locator("#sheet").is_visible(), f"{tag} Calendar sheet does not open")
         pg.click("#done")
         # star -> My plan
-        pg.locator(".star").first.click()
+        # past days cannot be added (owner's rule, 6 Dec 2026): their stars must be disabled; star the first upcoming concert
+        check(pg.locator(".star[disabled]").count() > 0, f"{tag} no disabled stars for past days")
+        pg.locator(".star:not([disabled])").first.click()
         pg.click('.tab[data-v="fav"]')
         pg.wait_for_timeout(200)
         check(pg.locator("#fav .kc").count() == 1, f"{tag} My plan shows {pg.locator('#fav .kc').count()} concerts after starring one")

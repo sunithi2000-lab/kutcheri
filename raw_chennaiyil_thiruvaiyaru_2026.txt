@@ -1,0 +1,25 @@
+# Lakshman Sruthi – Chennaiyil Thiruvaiyaru Season 16, 21–27 Dec 2026, Kamarajar Arangam (Carnatic music only).
+# Source: https://ragaflow.com/season/2026/organizer/chennaiyil-thiruvaiyaru (source given there: The Hindu, 1 Dec 2026; marked "not confirmed with the organizer"); read 7 Dec 2026.
+# Sid Sriram 22 Dec, Sudha Ragunathan 23 Dec and K.S. Vishnudev 25 Dec stay in raw_artist_sites_2026.txt; they and S. Mahathi 22 Dec (mridangist's site) agree. Not included: bhajans, harikatha, discourses, choir, film/fusion items, 21 Dec Pancharatna group singing.
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-21|10:10||Free||Kaleesha Begum (Nagaswaram)||
+2026-12-21|16:30||Free||Harish Sivaramakrishnan (Vocal)||
+2026-12-21|19:15||Free||Abhishek Raghuram (Vocal)||
+2026-12-22|08:30||Free||Tejas Murali (Violin)||
+2026-12-22|11:00||Free||Uma Kumar (Vocal)||
+2026-12-22|14:45||Free||Spoorthi Rao (Vocal)||
+2026-12-22|16:30||Free||S. Mahathi (Vocal)|R. Akshay Ram (Mridangam)|Mridangist R. Akshay Ram's site prints 4.45 pm – check the time.
+2026-12-23|11:00||Free||Amrutha Venkatesh (Vocal)||
+2026-12-23|14:45||Free||Sooryagayathri (Vocal)||
+2026-12-24|07:00||Free||Jayashree Vaidyanathan (Vocal)||
+2026-12-24|11:00||Free||Nirmala Rajasekar (Veena)||
+2026-12-24|14:45||Free||Swarathmika Srikanth (Veena)||
+2026-12-24|19:15||Free||S. Haricharan (Vocal), S. Saindhavi (Vocal)||Also known as playback singers – check the programme before going.
+2026-12-25|07:00||Free||Ganesh (Vocal)||
+2026-12-25|14:45||Free||S. Aishwarya (Vocal), S. Saundarya (Vocal)||
+2026-12-26|11:00||Free||Kruthi Bhat (Vocal)||
+2026-12-26|16:30||Free||Rajhesh Vaidhya (Veena), J.A. Jayant (Flute)||
+2026-12-26|19:15||Free||Nithyasree Mahadevan (Vocal)||
+2026-12-27|08:30||Free||Vaibhav Ramu (Vocal)||
+2026-12-27|11:00||Free||Vasudha Ravi (Vocal), Savita Sreeram (Vocal)||
+2026-12-27|19:15||Free||Karthick (Vocal)||Printed only "Karthick", vocal – check the programme before going.
