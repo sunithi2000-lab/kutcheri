@@ -151,3 +151,131 @@
 2027-01-03|16:30|Madhuradhwani|Pattabhiram Pandit||Free
 2027-01-04|16:30|Madhuradhwani|Jayashree Aravind||Free
 2027-01-05|16:30|Madhuradhwani|Ashok Subramaniam||Free
+# 2026-12-08: lines below have three more columns: where the details come from | source url | source label (url and label only where the organiser's own page now covers the concert).
+#   Nada Sudha: https://nadasudha.in/#/events (watcher snapshot of 6 Dec 2026); Bharat Kalachar: https://www.bharatkalachar.com/38-bharat-kalachar.html (copy of 7 Dec 2026); Nirmala Rajasekar: https://www.nirmalarajasekar.com/schedule (watcher snapshot of 6 Dec 2026).
+2026-12-24|15:30|Nada Sudha|Thiruvaimur T.N.S. Balachandar|||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-24|18:30|Nada Sudha|Prince Rama Varma|S.R. Vinu (Violin), B. Harikumar (Mridangam), Dr. S. Karthick (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-25|09:15|Nada Sudha|Dr. K. Shubhada|Vishnu Shreehari (Violin), Madhav Manikandan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-25|10:45|Nada Sudha|Avaneesh Polaconda|Sumedha Mahesh (Violin), Ajay Ravichandran (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-25|12:15|Nada Sudha|Vijayanti Pappu|Karthik Iyer (Violin), Saketh Prabha (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-25|14:30|Nada Sudha|Dhulipala Sai Deekshith|Parur M.K. Ananthabalasubramanian (Violin), Malladi Sree Aravind (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-25|16:00|Nada Sudha|Sruthhi Ravali|Bhargava Vignesh (Violin), Madhav Manikandan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-25|18:15|Nada Sudha|Ramana Balachandhran|Kishore Ramesh (Mridangam), K.V. Gopalakrishnan (Kanjira)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-26|14:30|Nada Sudha|Akshara Samskriti|Prahlad Saravanapriyan (Violin), Suriya Nambisan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-26|17:00|Nada Sudha|Dr. Radha Bhaskar and team|||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-26|18:15|Nada Sudha|N. Ravikiran|V.S.P. Gayatri Sivani (Violin), Umayalpuram Mali (Mridangam), Akshay Venkatesh (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-27|14:30|Nada Sudha|Prakrithi Jayanth|Siddesh Ganesh (Violin), Prahalaad Vijay Varahaswami (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-27|16:00|Nada Sudha|Nada Pallava awardees|||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-28|09:15|Nada Sudha|Ganapathi Ramnath|Vishnu Shreehari (Violin), Mythreyi Govindarajan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-28|10:45|Nada Sudha|Shruthi Ganesh|Karthik Subramanian (Violin), Abhinav Ganesan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-28|12:15|Nada Sudha|Prameela Mandayam|Parur M.K. Ananthalakshmi (Violin), Aryan Ramesh (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-28|14:30|Nada Sudha|Charanyamani Aditya|Pappu Gyandev (Violin), Ajeet Sridhar (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-28|18:15|Nada Sudha|Shankar Ramani|Shraddha Ravindran (Violin), Mumbai Rohit Prasad (Mridangam), Sarvesh Shankar (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-29|09:15|Nada Sudha|Sreya Sundararaman|Shreya Kalyanaraman (Violin), Tarun Balasubramanian (Mridangam), Samarth Udupa (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-29|10:45|Nada Sudha|Prithi Narasimhan|Visesh Uppoor (Violin), Anirudh Ganesan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-29|12:15|Nada Sudha|Vishwesh Kasi|V.S.K. Raghava (Violin), Rishabh Kalyan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-29|14:30|Nada Sudha|Nachikethan Srinivasan|Sahana Sreeram (Violin), Aashrith Aravind (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-29|16:00|Nada Sudha|Aditya Madhavan|Pappu Gyandev (Violin), Akshay Anantapadmanabhan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-29|18:15|Nada Sudha|D. Raghavachari|V.L. Kumar (Violin), Mudhra Bhaskar (Mridangam), Prasanna Hariharan (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-30|09:15|Nada Sudha|Chinmayi Palya|Srinivas Vadiraj (Violin), Siddharth S. Ragavan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-30|10:45|Nada Sudha|Mythreyi Govindarajan|Vishnu Shreehari (Violin), Sai Karthik Natarajan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-30|12:15|Nada Sudha|Mahanyas Rudravaram|Dhruv Vadiraj (Violin), Saketh Prabha (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-30|14:30|Nada Sudha|Sanika Pande|Rathika Balaji (Violin), Umesh Gopi (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-30|16:00|Nada Sudha|N.S. Kamakshi|M. Vijay (Violin), B. Ganapathyraman (Mridangam), Nerkunam S. Manikandan (Morsing)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-30|18:15|Nada Sudha|N.J. Nandini|Alankode V.S. Gokul (Violin), K.V. Prasad (Mridangam), Nerkunam Dr. S. Sankar (Kanjira)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-31|09:15|Nada Sudha|Sahana Ranganathan|Srivatsan Srinivasan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-31|10:45|Nada Sudha|Sia Nagasri Jayakumar|Srihari Vittal (Violin), Ashwath Karunakaran (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-31|12:15|Nada Sudha|Amogh Barath|S. Vydyanathan (Violin), Harish Venkataraman (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-31|14:30|Nada Sudha|Sanjay Suresh & Arjun Suresh|Rohith Ashok (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-31|16:00|Nada Sudha|Kalpalathika Ravishankar|Vijay Muralidaran (Violin), Anirudh Raj (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-01|12:15|Nada Sudha|Vidyuth Aravind|V. Mridula (Violin), Pranash Ramakrishnan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-01|14:30|Nada Sudha|C. Ramakrishna|Chetana Shekar (Violin), Prahalaad Vijay Varahaswami (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-01|16:00|Nada Sudha|Krishna Ramarathinam|V.V. Srinivasa Rao (Violin), Nellai A. Balaji (Mridangam), Madipakkam A. Murali (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-01|18:15|Nada Sudha|Sikkil C. Gurucharan|Rishabh Ranganathan (Violin), Sherthalai R. Ananthakrishnan (Mridangam), Akshay Anantapadmanabhan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-02|09:15|Nada Sudha|Suhasini Harsha|R. Naveen (Violin), Anirudh Srinivasan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-02|10:45|Nada Sudha|Sri Sri Sisters|Parur M.K. Ananthalakshmi (Violin), Krish Mohan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-02|12:15|Nada Sudha|Manasa Subramanian|Sriya Venkat (Violin), Sanjeev Subramanian (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-02|14:30|Nada Sudha|Charulatha Chandrasekar|A.P. Mahizhan (Mridangam), Kottayam Rohit Prasad (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-02|16:00|Nada Sudha|Pathangi Brothers|Sivateja Mallajosyula (Violin), Aduthurai G. Guruprasadh (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-02|18:15|Nada Sudha|K. Bharat Sundar|Kamalakiran Vinjamuri (Violin), Tiruvarur Vaidyanathan (Mridangam), G. Chandrasekara Sharma (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-03|08:30|Nada Sudha|Vaidyanathan S & Gayatri S|Aurash Vignesh (Mridangam), Srinivas (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-03|12:15|Nada Sudha|Janani Sriram|Lavanya Karthikeyan (Violin), Arnav (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-03|14:30|Nada Sudha|Smitha Sisters|Arunachala Karthik (Violin), Sai Sharma (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-04|09:15|Nada Sudha|Hrudayesh R Krishnan|Karthik Iyer (Violin), Anghiras Mahadevan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-04|10:45|Nada Sudha|N Ramamurthy|Karthik Iyer (Violin), Anghiras Mahadevan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-04|12:15|Nada Sudha|Vaibhav Ramu|Sameth Sitaraman (Violin), Saketh Prabha (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-04|14:30|Nada Sudha|Rishabh Kaushik|Akshaya P. (Violin), Krish Mohan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-04|16:00|Nada Sudha|Shruthi S. Bhat|Shreelakshmi S. Bhat (Violin), Puttur Nikshith (Mridangam), Kottayam Rohit Prasad (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-04|18:15|Nada Sudha|T.V.S. Mahadevan|Mysore V. Srikanth (Violin), B. Sivaraman (Mridangam), H. Prasanna (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-05|14:30|Nada Sudha|Lavanya Rupakula|B. Navaneedha Krishnan (Violin), Aravind (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-05|16:00|Nada Sudha|Dr. R. Lakshmipriya|Mantha Sriramya (Violin), Sriram Srinivasan (Mridangam), G. Ganapathy (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-05|18:15|Nada Sudha|Carnatica Brothers|V.V.S. Murari (Violin), Vijay B. Natesan (Mridangam), S. Sunil Kumar (Kanjira)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-06|14:30|Nada Sudha|Ranjani Radha|Niveditha Doraiswamy (Violin), A.P. Mahizhan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-06|16:00|Nada Sudha|Mohan Santhanam|M. Vijay (Violin), Melakaveri K. Balaji (Mridangam), H. Prasanna (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-06|18:15|Nada Sudha|Akkarai Sisters|B. Vittal Rangan (Violin), Delhi S. Sairam (Mridangam), Dr. S. Karthick (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-07|14:30|Nada Sudha|Shreya Ravikumar|Mridula Venkatachalam (Violin), Sooraj Radhakrishnan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-07|16:00|Nada Sudha|Shishir Kumar|Saketh Pantula (Violin), Malladi Sree Aravind (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-07|18:15|Nada Sudha|Sriranjani Tapasya Santhanagopalan|V.S.P. Gayatri Sivani (Violin), Delhi S. Sairam (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-08|14:30|Nada Sudha|Kanchan Rajesh|R. Naveen (Violin), Balakrishnan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-08|16:00|Nada Sudha|Swarathmika Srikanth|Karthik Iyer (Violin), Ramsmaran Krishnakumar (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-08|18:15|Nada Sudha|Ramakrishnan Murthy|L. Ramakrishnan (Violin), Vijay B. Natesan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-09|09:15|Nada Sudha|Soorya Ganesh|Sivateja Mallajosyula (Violin), Pranav Subramanian (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-09|10:45|Nada Sudha|S Srimathi|Sreya Anand (Violin), Karthik Shankaran (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-09|12:15|Nada Sudha|Madhavi|Mukunth Samraj (Violin), K. Sudhav (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-09|14:30|Nada Sudha|Aditya Sridhar|Bhargava Vignesh (Violin), Anirudh Raj (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-09|16:00|Nada Sudha|Kruthi Vittal|Sruti Sarathy (Violin), B. Ganapathyraman (Mridangam), S. Krishna (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-10|09:15|Nada Sudha|Srithika Srinivasan|Bhargavi (Violin), Anirudh Iyer (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-10|10:45|Nada Sudha|V Lavanya|R. Naveen (Violin), Akshanan Mayuran (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-10|12:15|Nada Sudha|Sanjana Harikumar|Abhinav Harishankar (Violin), Prahalaad Vijay Varahaswami (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-10|14:30|Nada Sudha|S. Mahanya Shree|R. Srikriti (Violin), Ajeet Sridhar (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-10|18:15|Nada Sudha|Sid Sriram|Rajeev Mukundan (Violin), Patri Satishkumar (Mridangam), S. Krishna (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-11|14:30|Nada Sudha|Srijith Poosarla|Amogh Nadadur (Violin), Anghiras Mahadevan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-11|16:00|Nada Sudha|S.M. Vilasini|Gayatri Vibhavari V. (Violin), Ajeet Sridhar (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-11|18:15|Nada Sudha|Mudikondan S.N. Ramesh & R. Sowmya|Neyveli R. Narayanan (Mridangam), G. Chandrasekara Sharma (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-12|14:30|Nada Sudha|Nikhil Shankar|Gayathri Varenya (Violin), Bombay Sairam (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-12|16:00|Nada Sudha|Shakthi Muralidaran|Niveditha Doraiswamy (Veena), Pazhani V. Balaji (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-12|18:15|Nada Sudha|Charumathi Raghuraman|K. Sai Giridhar (Mridangam), Krishna Sriram (Ghatam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-13|14:30|Nada Sudha|V.U.M. Ayshwarya|Indalur Shyam Raghav (Violin), Vellore P. Balakrishnan (Mridangam)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-13|16:00|Nada Sudha|Thirumanur Brothers|Mandaveli S. Mohanraj (Thavil), Cholavaram S. Loganathan (Thavil)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2027-01-13|18:15|Nada Sudha|Gayathri Venkataraghavan|Mysore V. Srikanth (Violin), B. Sivaraman (Mridangam), S. Sunil Kumar (Kanjira)||8 Dec 2026 from Nada Sudha's own events page|https://nadasudha.in/#/events|Organiser's website
+2026-12-14|18:30|Bharat Kalachar|Trichur Brothers|Idappally Ajithkumar (Violin), Trichur R. Mohan (Mridangam), S. Sunil Kumar (Kanjira)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-20|10:30|Bharat Kalachar|Ritvik Vaddi Rao|R. Naveen (Violin), Sriram Srinivasan (Mridangam), Samyuktha Sreeram (Ghatam)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-20|16:00|Bharat Kalachar|Sid Sriram|Kamalakiran Vinjamuri (Violin), J. Vaidyanathan (Mridangam), Dr. S. Karthick (Ghatam)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-21|18:30|Bharat Kalachar|Sudha Ragunathan|Embar Kannan (Violin), Akshay Anantapadmanabhan (Mridangam), R. Raman (Morsing)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-25|10:30|Bharat Kalachar|Kannan Balakrishnan|Bombay V. Anand (Violin), Melakaveri K. Balaji (Mridangam), Dr. S. Karthick (Ghatam)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-25|14:00|Bharat Kalachar|Malladi Yasashvi Anand|Malladi Sindhu Rageswari (Violin), Jeyendra Kumar (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-27|10:30|Bharat Kalachar|H. Sooryanarayanan|B. Vaishnav (Violin), Siddhanth Anand (Mridangam), G. Ganapathy (Ghatam)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-27|14:00|Bharat Kalachar|Rishabh Kaushik|Sanjay Gururam Sharma (Violin), A.P. Mahizhan (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-27|16:30|Bharat Kalachar|Malladi Brothers|B. Ananthakrishnan (Violin), Malladi Sree Aravind Karthik (Mridangam), Nerkunam Dr. S. Sankar (Kanjira)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-28|14:00|Bharat Kalachar|Priya Krishnamurthy|Prahlad Saravanapriyan (Violin), Anirudh Raj (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-28|16:30|Bharat Kalachar|Dr. Vaishnavi Ramadas|Gayathri Vibhavari Vyakaranam (Violin), Lavanya (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-29|10:30|Bharat Kalachar|Vishaal R. Sapuram|Aduthurai G. Guruprasadh (Mridangam), S. Sunil Kumar (Kanjira)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-29|14:00|Bharat Kalachar|Karthik Raju|Sameth Sitaram (Violin), Ajeet Sridhar (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-30|10:30|Bharat Kalachar|Kalyanapuram S. Aravind|Rishabh Ranganathan (Violin), Delhi S. Sairam (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-30|14:00|Bharat Kalachar|Siddharth Kaushik|R. Srikriti (Violin), Abhinav Anand (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-31|14:00|Bharat Kalachar|Bharadwaj Subramaniam|Bhargava Balaji (Violin), Rangasubramanian (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-31|16:30|Bharat Kalachar|Kunnakudi M. Balamuralikrishna|Mysore V. Srikanth (Violin), Patri Satishkumar (Mridangam), K.V. Gopalakrishnan (Kanjira)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-01|10:30|Bharat Kalachar|Ganesh & Kumaresh|Patri Satishkumar (Mridangam), Trichy S. Krishnaswamy (Ghatam)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-01|14:00|Bharat Kalachar|Aditya Sridhar|Sahana Sreeram (Violin), H. Aishwarya (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-01|17:30|Bharat Kalachar|Giridharan|Vishwesh Swaminathan (Violin), Aravind Srikanth (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-02|14:00|Bharat Kalachar|Rasika Sivakumar|Indalur Shyam Raghav (Violin), Sairam Kumar (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-02|16:30|Bharat Kalachar|R. Suryaprakash|Pappu Gyandev (Violin), Balakumar Paramalingam (Mridangam), Mukunda Sai (Kanjira)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-03|10:30|Bharat Kalachar|Shishir Kumar|Vignesh Shankar (Guitar), Sriram Srinivasan (Mridangam), G. Ganapathy (Ghatam)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-03|14:00|Bharat Kalachar|Vishruthi Girish|Tejas Murali (Violin), Anirudh Bombay (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-03|19:00|Bharat Kalachar|Ramana Balachandhran|S. Hariharan (Mridangam), V. Anirudh Athreya (Kanjira)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-09|10:30|Bharat Kalachar|Cotah Sisters|Pantula Vennela (Violin), S. Kavichelvan (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-09|14:00|Bharat Kalachar|Jayashree Vaidyanathan|Durai Srinivasan (Violin), Thillaisthanam R. Suriyanarayanan (Mridangam), S. Venkataramanan (Kanjira)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-10|10:30|Bharat Kalachar|Charulatha Chandrasekar|Sivateja Mallajosyula (Violin), Puttur Nikshith (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-10|14:00|Bharat Kalachar|V. Deepika & V. Nandhika|Prithvi Bhaskar (Violin), Malladi Sree Aravind (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-16|10:30|Bharat Kalachar|Atul Kumar|Madurai M. Vijayaganesh (Violin), G.N. Bhuvan (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-16|14:00|Bharat Kalachar|Samhitha Shivram & Shreyas Shivram|Indalur Adarsh Devarajan (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-17|10:30|Bharat Kalachar|Mohan Santhanam|Mysore V. Srikanth (Violin), Poongulam S. Subramaniam (Mridangam), N. Guruprasad (Ghatam)||8 Dec 2026 from Bharat Kalachar's own page
+2027-01-17|15:00|Bharat Kalachar|Samanvitha Sasidharan|Haritha Narayanan (Violin), A. Rohith (Mridangam)||8 Dec 2026 from Bharat Kalachar's own page
+2026-12-11|18:45|Carnatica|Nirmala Rajasekar|Usha Rajagopalan (Violin), Ranjani Venkatesh (Mridangam), Latha Ramachar (Kanjira), Sukanya Ramgopal (Ghatam)||8 Dec 2026 from Nirmala Rajasekar's website
+2026-12-12|16:30|Bharatiya Vidya Bhavan, Chennai Kendra|Nirmala Rajasekar|Dr. K. Hemalatha (Violin), Sherthalai R. Ananthakrishnan (Mridangam), Trichy K. Murali (Ghatam), N. Sundar (Morsing)||8 Dec 2026 from Nirmala Rajasekar's website
+2026-12-17|15:30|Narada Gana Sabha|Nirmala Rajasekar|Trivandrum N. Sampath (Violin), Thanjavur K. Murugaboopathi (Mridangam), N. Guruprasad (Ghatam), B. Rajasekar (Morsing)||8 Dec 2026 from Nirmala Rajasekar's website
+2026-12-24|11:00|Lakshman Sruthi|Nirmala Rajasekar|V.V.S. Murari (Violin), Thanjavur K. Murugaboopathi (Mridangam), Chandrajit (Tabla), S.V. Ramani (Ghatam)||8 Dec 2026 from Nirmala Rajasekar's website
+2026-12-26|18:30|Chromepet Cultural Academy|Nirmala Rajasekar|Bombay V. Anand (Violin), Trivandrum V. Balaji (Mridangam), Vazhappally R. Krishnakumar (Ghatam)||8 Dec 2026 from Nirmala Rajasekar's website
+2026-12-28|19:00|SciArtsRUs|Nirmala Rajasekar|Sridhar Chari (Mridangam), Samyuktha Sreeram (Ghatam)||8 Dec 2026 from Nirmala Rajasekar's website
+2026-12-30|17:00|Gayatri Fine Arts Global|Nirmala Rajasekar|Dr. Badri Narayanan (Violin), Arvind Ranganathan (Mridangam), B.S. Purushotham (Kanjira)||8 Dec 2026 from Nirmala Rajasekar's website
+2027-01-01|18:30|Sri Thyaga Brahma Gana Sabha|J.A. Jayant & Nirmala Rajasekar|Thanjavur K. Murugaboopathi (Mridangam), G. Chandrasekara Sharma (Ghatam), Payyanur T. Govindaprasad (Morsing)||8 Dec 2026 from Nirmala Rajasekar's website

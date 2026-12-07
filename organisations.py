@@ -418,12 +418,41 @@ for i, row in enumerate(ORGS):
         if row[0] == "Chennai Fine Arts": ORGS[i] = ORGS[i][:3] + ("Mylapore", "Srinivasa Sastri Hall, Luz Church Road") + ORGS[i][5:]
         if row[0] == "Naadhabrahmam": ORGS[i] = ORGS[i][:3] + ("Nanganallur", "Sri Krishna Premi Maharaj Auditorium, Chellammal Vidyalaya") + ORGS[i][5:]
         if row[0] == "Chromepet Cultural Academy": ORGS[i] = ORGS[i][:4] + ("Indira Gandhi Cross Street, Radha Nagar",) + ORGS[i][5:]
+# 2026-12-08: organisations added, and fields updated (Kauvery listed under its organiser instead of the festival name)
+ORGS += [
+    ("Meenakshi Sundararajan Group of Institutions", FEST, PUB, "Kodambakkam", "Meenakshi College campus, Kodambakkam", "MSGI Kalotsav 2026 · 14–20 Dec 2026",
+     "Free concerts at 4.30 pm and 6.30 pm (2.30 and 3 pm on 19 Dec), from NatyaNetwork's Margazhi 2026 listing (8 Dec 2026). A mandolin–piano duo (14 Dec) and two harikathas (16 and 17 Dec) are not listed here.", "https://natyanetwork.com/margazhi?day=all&type=music"),
+    ("Pāri Washington", FEST, PUB, "Royapettah", "The Folly at Amethyst, Whites Road", "Transcending Line and Layam · 26 Dec 2026",
+     "Free veena concert by Charulatha Chandrasekar, 6 pm, with an art exhibition; RSVP through the registration form (Kalaverse, 8 Dec 2026).", "https://kalaverse.com/events/charulatha-chandrasekar-transcending-line-and-layam"),
+    ("Rasika Fine Arts", OTHER, ANN, "West Mambalam", "Jaigopal Garodia (JGHV) School, Postal Colony", "December concerts · 24 and 26 Dec 2026 (found so far)",
+     "Named on Gayathri Venkataraghavan's site (26 Dec) and in another artist's schedule (24 Dec), without times, so nothing is listed yet. Programme not found.", ""),
+    ("Subham Fine Arts", OTHER, ANN, "", "", "Festival opening 18 Dec 2026",
+     "Inaugural event on 18 Dec, 3.30 pm, named on Nirmala Rajasekar's site (8 Dec 2026). Hall and programme not found.", "https://www.facebook.com/people/Subham-Fine-Arts-Chennai/100063760937436/"),
+]
+def upd(who, **k):
+    i = next(i for i, r in enumerate(ORGS) if r[0] == who)
+    f = dict(zip(("name", "group", "status", "area", "venue", "fest", "note", "url"), ORGS[i]))
+    f["note"] = (k.pop("base", f["note"]) + " " + k.pop("add", "")).strip()
+    f.update(k)
+    ORGS[i] = tuple(f.values())
+upd("Kauvery Margazhi Maha Utsavam", name="Kauvery Hospital, Vadapalani", venue="OPD & Speciality Block, 2nd floor, Kauvery Hospital", fest="Kauvery Margazhi Maha Utsavam (4th edition) · 5–14 Dec 2026",
+    base="", add="Hosted by the hospital with The Music Forum; free admission, details on 044-4000 6000 (chennaidecemberseason.com, 4 Dec 2026). The programme is published only as images that could not be read, so no concerts are listed yet.",
+    url="https://www.chennaidecemberseason.com/2026/12/kauvery-margazhi-maha-utsavam-2026.html")
+upd("Asthika Samajam", status=PUB, venue="Naimisaranya Mandapam, Venus Colony", fest="Margazhi Music Festival · 2–8 Jan 2027", url="https://chennaievent.com/index_search.php?q=Kamarajar",
+    base="", add="Concerts at 5.30 and 7 pm (6.30 pm on 2, 7 and 8 Jan) from chennaievent.com's season listing (read 8 Dec 2026); entry printed only for 8 Jan (free, MDnD). K.S. Vishnudev's 11 Jan concert is from his poster. \"Shri Kanchi Mahaswamy Sangeetha Samarpanam\", 24–27 Dec, is also announced at the samajam – artists not published.")
+upd("Nada Sudha", base="Sri Ganapathi Sachchidananda Ashram hall. The 28th festival is now on Nada Sudha's own events page with accompanists (read 8 Dec 2026): mornings from 9.15 am, then 2.30, 4 and 6.15 pm, music to 13 Jan and dance 14–24 Jan. 6.15 pm concerts by season donor pass (98849 49597 / 91763 09996) or on MDnD.",
+    add="Harikathas (27 and 28 Dec), bhajans, film-based and fusion-style items are not listed here. The free \"Music Beyond India\" festival (19–24 Dec) is from RagaFlow's listing.", fest="Music Beyond India Festival · 19–24 Dec 2026; 28th Annual Music & Dance Festival · 24 Dec 2026 – 24 Jan 2027 (music to 13 Jan)", url="https://nadasudha.in/#/events")
+upd("Bharat Kalachar", base="Advance booking at venue from 7 Dec 2026. Accompanists added 8 Dec 2026 from the sabha's own page.",
+    add="Not listed here: harikatha, dance, devotional and film programmes, and the 26 Dec 10.30 am Rajhesh Vaidya–Jayanth programme, now billed \"Fusion Music\" (a tribute to film composer Deva). Unnikrishnan & Uthara, 19 Dec 6.30 pm, is billed \"Light Classical\" by the sabha and as a Carnatic vocal concert on MDnD – check before going.")
+upd("Charsur Arts Foundation", add="31 Dec 4 pm Malladi Brothers added 8 Dec 2026 (MDnD).")
+upd("Sunaadalahari", add="Note 8 Dec 2026: the second part (25–31 Dec) is confirmed, but its schedule is not announced yet (chennaidecemberseason.com); registration on linktr.ee/sunaadalahari.")
+upd("Meenakshi Sundararajan Fine Arts Academy", add="The Meenakshi Sundararajan Group of Institutions' MSGI Kalotsav (14–20 Dec 2026) is listed separately.")
 # organisers whose individual dates appear on artists' websites, before their own schedule is out
 for i, row in enumerate(ORGS):
     if row[0] in {
                   "VVS Foundation & SaMaa Arts",
                   "TTVV Trust & Cleveland Thyagaraja Festival",
-                  "SASTRA Satsangh", "Sri Rama Bhaktha Jana Samaj", "Asthika Samajam",
+                  "SASTRA Satsangh", "Sri Rama Bhaktha Jana Samaj",
                   }:
         ORGS[i] = row[:2] + (PART,) + row[3:6] + ("Own schedule not yet published; dates found on artists' websites.",) + row[7:]
 # 2026-11-19: the website lists December and January only; these organisers' 2026–27 concerts were all in November

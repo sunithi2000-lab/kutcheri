@@ -1,6 +1,7 @@
 # Nada Sudha – "Music Beyond India" Festival (19–24 Dec) and morning concerts at 9.15, 10.45 am and 12.15 pm to 10 Jan (Carnatic music only).
 # Source: https://ragaflow.com/season/2026/organizer/nada-sudha (source given there: The Hindu, 1 Dec 2026, and Kalaverse); read 7 Dec 2026.
 # The 2.30 / 4 / 6.15 pm entries match chennaievent.com (raw_nada_sudha_2026.txt). Shashank 20 Dec stays in raw_artist_sites_2026.txt. Entry "Free – all are welcome" is printed for Music Beyond India; not clear for the mornings from 25 Dec. Not included: harikatha (27 Dec), bhajans (1 Jan), 3 Jan 10.45 am Savita Sreeram & Vasudha Ravi (abhang duo, format not stated).
+# 2026-12-08: from Nada Sudha's own events page: 25 Dec 12.15 pm is veena (Vijayanti Pappu); 3 Jan violin duet 9.15 → 8.30 am.
 # date|start|end|entry|hall|main artist(s)|accompanists|note
 2026-12-19|09:15||Free||Orikkai P Isai Inban (Nagaswaram)||
 2026-12-19|10:45||Free||Shashank Ganesh (Vocal)||
@@ -30,7 +31,7 @@
 2026-12-24|12:15||Free||Drithi Balaji (Vocal)||
 2026-12-25|09:15||Not stated||Shubhada K (Vocal)||
 2026-12-25|10:45||Not stated||Avaneesh Polaconda (Vocal)||
-2026-12-25|12:15||Not stated||Vaijayanthi Pappu (Vocal)||
+2026-12-25|12:15||Not stated||Vijayanti Pappu (Veena)||
 2026-12-28|09:15||Not stated||Ganapathi Ramnath (Vocal)||
 2026-12-28|10:45||Not stated||Shruthi Ganesh (Vocal)||
 2026-12-28|12:15||Not stated||Prameela Mandayam (Vocal)||
@@ -47,7 +48,7 @@
 2027-01-02|09:15||Not stated||Suhasini Harsha (Vocal)||
 2027-01-02|10:45||Not stated||Sriya Srinivas (Vocal), Sreeja Srinivas (Vocal)||
 2027-01-02|12:15||Not stated||Manasa Subramanian (Vocal)||
-2027-01-03|09:15||Not stated||Vaidyanathan S (Violin), Gayatri. S (Violin)||
+2027-01-03|08:30||Not stated||Vaidyanathan S (Violin), Gayatri. S (Violin)||Time 8.30–10 am on Nada Sudha's own events page (RagaFlow: 9.15 am).
 2027-01-03|12:15||Not stated||Janani Sriram (Vocal)||
 2027-01-04|09:15||Not stated||Hrudayesh R Krishnan (Vocal)||
 2027-01-04|10:45||Not stated||N Ramamurthy (Vocal)||

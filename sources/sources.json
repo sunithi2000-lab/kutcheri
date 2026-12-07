@@ -539,7 +539,13 @@
    {"slug": "nadasudha-events", "kind": "sabha", "url": "https://nadasudha.in/#/events", "follow_pdfs": false},
    {"slug": "chennai-fine-arts-2026", "kind": "sabha", "url": "https://chennaifinearts.com/event/annual-music-festival-2026/", "follow_pdfs": false},
    {"slug": "artist-akshay-ram-mridangam", "kind": "artist", "url": "https://akshayrammridangam.com/upcoming-events/", "follow_pdfs": false},
-   {"slug": "artist-nirmala-rajasekar", "kind": "artist", "url": "https://www.nirmalarajasekar.com/schedule", "follow_pdfs": false}
+   {"slug": "artist-nirmala-rajasekar", "kind": "artist", "url": "https://www.nirmalarajasekar.com/schedule", "follow_pdfs": false},
+   {"slug": "artist-n-vijay-siva-margazhi", "kind": "artist", "url": "https://www.nvijaysiva.com/margazhi-season", "follow_pdfs": false},
+   {"slug": "chennaidecemberseason-artistes-schedules-2026", "kind": "artist", "url": "https://www.chennaidecemberseason.com/p/artistes-schedules.html", "follow_pdfs": false},
+   {"slug": "chennaidecemberseason-sunaadalahari-2026", "kind": "sabha", "url": "https://www.chennaidecemberseason.com/2026/12/sunaadalahari-december-music-season-2026.html", "follow_pdfs": false},
+   {"slug": "mychennaicity-events", "kind": "aggregator", "url": "https://mychennaicity.in/chennai-local-events", "follow_pdfs": false},
+   {"slug": "chennai2go-music", "kind": "aggregator", "url": "https://chennai2go.in/events/music", "follow_pdfs": false},
+   {"slug": "kartik-fine-arts-52nd-2026", "kind": "sabha", "url": "https://www.kartikfinearts.in/prog_52nd%20Year%20Art%20Festival%202026.html", "follow_pdfs": false}
  ],
  "_blocked_note": "BookMyShow, District, Bandsintown and chennaidecemberseason.com refuse automated visits (403/429); the research job checks them by web search instead."
 }

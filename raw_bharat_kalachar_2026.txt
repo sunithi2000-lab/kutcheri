@@ -3,6 +3,7 @@
 # Page lists main artist + art form only (no accompanists, no end times).
 # 2026-11-29: from MDnD's listing under "Bharat Kalachar" and chennaievent.com's listing of the 38th Margazhi Mahotsav (watcher snapshot 28 Nov 2026): 18 Dec 6.30 pm "Bolava Vitthala" removed – it is a harikatha by Dushyanth Sridhar with Swarathmika Srikanth; 29 Dec 10.30 am Sanjay Suresh (violin) and Sai Govind Vijayaraghavan (mandolin) merged into one string concert ("Carnatic Violin by Sanjay Suresh & Mandolin by Sai Govind Vijayaraghavan"); 3 Jan 4.30 pm Sikkil Gurucharan added (MDnD, ticketed). Tickets on BookMyShow from 10 am, 7 Dec (contact 82488 71089 / 99419 07993).
 # 2026-12-03: the sabha's page was rewritten (watcher run 2026-12-02 14:35Z; it now prints accompanists): 26 Dec 10.30 am Rajhesh Vaidya & Jayanth: the watcher's copy now bills it "Fusion Music with a Special Tribute to Thenisai Thendral Deva", but the live page read on 3 Dec still prints "Veenai & Flute Duet Ticketed (SPL)" – kept, check before going; 3 Jan 4.30 pm Sikkil Gurucharan removed – now "Tribute to Ilaiyaraaja 50" (film music); 10 Jan 10.30 am Bharath Narayanan is the vocalist in Charulatha Chandrasekar's veena entry (one concert, duplicate row removed); 25 Dec "B Kannan and Party" → Kannan Balakrishnan (printed "Madhuraveena"); 28 Dec "Vaishnavi Ramdos" → Dr Vaishnavi Ramadas; 29 Dec string concert now led by Vishaal R Sapuram (chitravina); spellings Siddharth Kaushik (30 Dec), Aditya Sridhar (1 Jan); 17 Jan Samanvitha Sashidharan "All Are Welcome" (free).
+# 2026-12-08: 26 Dec 10.30 am Rajhesh Vaidya & Jayanth removed – the live page (copy of 7 Dec 2026) now also prints "Fusion Music … tribute to Thenisai Thendral Deva" (not Carnatic). Accompanists from the same page are in raw_accompanists_2026.txt.
 # date|start|entry|main artist|art form
 2026-12-14|18:30|Ticketed|Trichur Brothers|Vocal
 2026-12-20|10:30|Free|Ritvik Vaddi Rao|Vocal
@@ -10,7 +11,6 @@
 2026-12-21|18:30|Ticketed|Sudha Ragunathan and Party|Vocal
 2026-12-25|10:30|Free|Kannan Balakrishnan|Veena
 2026-12-25|14:00|Free|Malladi Yasashvi Anand|Vocal
-2026-12-26|10:30|Ticketed (special)|Rajesh Vaidya & Jayanth|Veena & Flute Duet
 2026-12-26|16:30|Ticketed|Surya Gayatri and Party|Vocal
 2026-12-27|10:30|Free|H. Sooryanarayanan|Vocal
 2026-12-27|14:00|Free|Rishabh Kaushik|Vocal

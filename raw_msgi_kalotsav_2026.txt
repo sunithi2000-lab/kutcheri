@@ -1,0 +1,17 @@
+# Meenakshi Sundararajan Group of Institutions – "MSGI Kalotsav", 14–20 Dec 2026, Kodambakkam (Carnatic music only).
+# Source: NatyaNetwork's Margazhi 2026 music listing https://natyanetwork.com/margazhi?day=all&type=music (organiser new there; read twice 8 Dec 2026).
+# Cross-checks: S. Mahathi 14 Dec 6.30 pm (mridangist R. Akshay Ram's site; row kept in raw_artist_sites_2026.txt), Gayathri Venkataraghavan 19 Dec ("MSGI Kalotsav, Meenakshi College, Kodambakkam", her site),
+#   Spoorthi Rao 18 Dec (her season schedule on mychennaicity.in: Meenakshi College).
+# Not included: 14 Dec 4.30 pm U. Rajesh & Anil Srinivasan (mandolin and piano), 16 Dec 6.30 pm Visaka Hari and 17 Dec 4.30 pm B. Suchithra (harikatha). Weekdays checked (14 Dec 2026 = Mon).
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-15|16:30||Free||Shruthi Shankar Kumar (Vocal)||
+2026-12-15|18:30||Free||Dr. Nithyasree Mahadevan (Vocal)||
+2026-12-16|16:30||Free||Sunil R. Gargyan (Vocal)||
+2026-12-17|18:30||Free||Rajhesh Vaidhya (Veena)||Printed "Rajesh Vaidya (Veenai)".
+2026-12-18|16:30||Free||Spoorthi Rao (Vocal)||
+2026-12-18|18:30||Free||Dr. Gayathri Girish (Vocal)||
+2026-12-19|14:30||Free||Chaitrra Sairam (Vocal)||Printed 2.30 pm, with the next concert at 3 pm – check the times before going.
+2026-12-19|15:00||Free||Kruthi Vittal (Vocal)||Printed "Kruthil Vittal", 3 pm, half an hour after the previous concert – check the time before going.
+2026-12-19|18:30||Free||Gayathri Venkataraghavan (Vocal)||Also on the artist's own site.
+2026-12-20|16:30||Free||Heramb & Hemanth (Flute Duet)||Printed "instrumental" (the duo play flute).
+2026-12-20|18:30||Free||N. Vijay Siva (Vocal)||

@@ -546,6 +546,14 @@ lineup_halls("raw_sri_krishna_gana_sabha_kamakoti_2026.txt", "Sri Krishna Gana S
 lineup_halls("raw_chennaiyil_thiruvaiyaru_2026.txt", "Lakshman Sruthi", "Chennaiyil Thiruvaiyaru Season 16", "ct", RF + "chennaiyil-thiruvaiyaru", RFL,
              {"": ("Kamarajar Arangam, Anna Salai, Teynampet", "Teynampet")}, CHK)
 
+# 2026-12-08: MSGI Kalotsav (NatyaNetwork) and Asthika Samajam's Margazhi Music Festival (chennaievent.com)
+lineup_halls("raw_msgi_kalotsav_2026.txt", "Meenakshi Sundararajan Group of Institutions", "MSGI Kalotsav 2026", "msgi", "https://natyanetwork.com/margazhi?day=all&type=music", "NatyaNetwork listing",
+             {"": ("Meenakshi College campus (Meenakshi Sundararajan Group of Institutions), Kodambakkam", "Kodambakkam")},
+             "From NatyaNetwork's Margazhi 2026 listing (8 Dec 2026); festival name from Gayathri Venkataraghavan's site. Accompanists not listed.", "2026-12-08")
+lineup_halls("raw_asthika_samajam_2026.txt", "Asthika Samajam", "Margazhi Music Festival", "asam", "https://chennaievent.com/index_search.php?q=Kamarajar", "chennaievent.com listing",
+             {"": ("Asthika Samajam (Naimisaranya Mandapam), Venus Colony, Alwarpet", TTK)},
+             "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.", "2026-12-08")
+
 # Artists' own websites / listings: concerts not in any organiser schedule
 for line in (ROOT / "raw_artist_sites_2026.txt").read_text().splitlines():
     if not line or line.startswith("#"):
@@ -575,7 +583,8 @@ for c in concerts:
 for line in (ROOT / "raw_accompanists_2026.txt").read_text().splitlines():
     if not line or line.startswith("#"):
         continue
-    date, start, org, main, accs_s, entry = line.split("|")
+    # 2026-12-08: optional extra columns: where the details come from | source url | source label (url/label replace the row's source)
+    date, start, org, main, accs_s, entry, src, url, label = (line.split("|") + [""] * 3)[:9]
     hits = [c for c in concerts if (c["date"], c["start"], c["organisation"]) == (date, start, org)]
     if len(hits) != 1:
         print("raw_accompanists: no single match for", line)
@@ -590,7 +599,11 @@ for line in (ROOT / "raw_accompanists_2026.txt").read_text().splitlines():
         c["entry"] = entry
         got.append("entry")
     if got:
-        c["note"] = (c["note"] + f" Details updated 7 Dec 2026 from RagaFlow's listing ({' and '.join(got)}).").strip()
+        c["note"] = (c["note"] + f" Details updated {src or '7 Dec 2026 from RagaFlow' + chr(39) + 's listing'} ({' and '.join(got)}).").strip()
+    if url:  # the organiser's own page now covers this concert
+        c["source_url"], c["source_label"] = url, label
+        c["note"] = re.sub(r"(?:Listing \(re-read 22 Nov 2026\) prints \"Season Donor pass\"\. )?\bWith [^()]*\(instruments? not printed\)\.\s*", "", c["note"])
+        c["note"] = re.sub(r"Organiser not printed on the listing; .*? 12 Jan concerts\)\.\s*", "", c["note"]).replace(CHK, "").replace("  ", " ").strip()
 
 # 2026-11-19 (owner's decision): the website shows December and January only. November rows stay in the raw files
 # (for the record) but are left out of the published data.

@@ -1,0 +1,16 @@
+# Asthika Samajam – Margazhi Music Festival, 2–8 Jan 2027, Naimisaranya Mandapam, Venus Colony, Alwarpet (Carnatic music only).
+# Source: chennaievent.com's season listing https://chennaievent.com/index_search.php?q=Kamarajar (watcher snapshot chennaievent-listing, run 2026-12-06 23:33Z; read twice 8 Dec 2026).
+# Kunnakudi M. Balamuralikrishna 8 Jan moved here from raw_artist_sites_2026.txt (MDnD, free, organiser was not stated). K.S. Vishnudev 11 Jan (poster, free on MDnD) stays there.
+# Weekdays checked (2 Jan 2027 = Sat, 8 Jan 2027 = Fri).
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2027-01-02|18:30||Not stated||A.S. Murali (Vocal)|R.K. Shriramkumar (Violin), N.C. Bharadwaj (Mridangam), K.V. Gopalakrishnan (Kanjira)|Printed "Inauguration followed by Vocal Concert", 6.30 pm – the concert starts after the inauguration.
+2027-01-03|17:30||Not stated||Aditi Subramanian (Vocal)|Vivek Dinesh (Violin), Jeyendra Kumar (Mridangam)|
+2027-01-03|19:00||Not stated||Archana & Samanvi (Vocal Duet)|Aashrith Aravind (Mridangam)|Printed "Archana and Samanvi (Lathangi Sisters)".
+2027-01-04|17:30||Not stated||Rasika Murali (Vocal)|Thirucherai Karthik (Violin), Trissur K. Sudev (Mridangam)|
+2027-01-04|19:00||Not stated||Pooja & Supraja Suresh (Vocal Duet)|Parur M.K. Ananthalakshmi (Violin), Tirucherai Kaushik Rajagopal (Mridangam)|
+2027-01-05|17:30||Not stated||Lavanya V. Sudarshan (Vocal)|Gayatri Vibhavari V. (Violin), Ajeet Sridhar (Mridangam)|
+2027-01-05|19:00||Not stated||Dr. Usha Rajagopalan (Violin), Dr. Meera Sivaramakrishnan (Violin)|Madipakkam Suresh (Mridangam), A.S. Krishnan (Morsing)|Printed "Violin Duo".
+2027-01-06|17:30||Not stated||Shruthi Shankar Kumar (Vocal)|Madurai M. Vijayaganesh (Violin), B. Sivaraman (Mridangam), Nerkunam Dr. S. Sankar (Kanjira)|
+2027-01-06|19:00||Not stated||Rithu (Vocal)|Sudha R.S. Iyer (Violin), Tirucherai Kaushik Rajagopal (Mridangam)|Name as printed.
+2027-01-07|18:30||Not stated||Mylai M. Karthikeyan (Nagaswaram), Vengal T. Guhan (Nagaswaram)|Adyar D. Senthilkumar (Thavil), Panappakkam G. Tamizhselvan (Thavil)|
+2027-01-08|18:30||Free||Kunnakudi M. Balamuralikrishna (Vocal)|Akkarai S. Sornalatha (Violin), B. Sivaraman (Mridangam), K.R. Sivaramakrishna (Kanjira)|Free on MDnD, where the same concert was listed without an organiser or venue.
