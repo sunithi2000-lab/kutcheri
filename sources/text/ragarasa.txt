@@ -1,5 +1,5 @@
 # https://ragarasa.in/
-# fetched 2026-12-06T23:33Z
+# fetched 2026-12-07T19:34Z
 RāgaRasa
 INDIAN CLASSICAL ARTS
 Stop Missing Classical Music Performances
@@ -48,12 +48,6 @@ Palghat Ramprasad
 04 Dec – 10 Jan 2027
 Arkay Convention Centre (ACC), Chennai, Tamil Nadu
 View Details
-Carnatic Vocal
-"Carnatic classical vocal concert by Kalaimamani Ms S. J. Jananiy at Bhavan’s Margazhi Mahotsav 2026
-S.J. Jananiy
-Mon, 07 Dec 2026 · 4:30 PM
-Bharatiya Vidya Bhavan Obul Reddy Auditorium (Main Hall), Chennai
-View Details
 3 Days
 Carnatic Instrumental
 Classical Dance
@@ -68,12 +62,17 @@ Music Workshop by C R Vaidyanathan – Dedicated to Shri P.S. Narayanaswamy (Ara
 Wed, 09 Dec 2026 · 9:30 AM
 Ananya Auditorium (Sabhāngana), Bengaluru, Karnataka
 View Details
+Hindustani Vocal
+EKAL 3rd Edition - Pratik Shrivastava Sarod and Siddharth Menon Vocal
+Sat, 12 Dec 2026 · 5:00 PM
+Bharatiya Vidya Bhavan Auditorium, Bengaluru, Karnataka
+View Details
 3 Days
 Carnatic Devotional Music
-Carnatic Folk Music
-Classical Dance
-Carnatic Vocal
 Carnatic Instrumental
+Carnatic Folk Music
+Carnatic Vocal
+Classical Dance
 70th Margazhi Mela 2026 – Dr. Nalli Gana Vihar Concerts
 Tumkur B. Ravishankar
 12 Dec – 14 Dec 2026
@@ -83,20 +82,20 @@ ARTISTS
 Featured Artists
 Celebrated masters of Indian classical arts
 View all artists
-Gayatri
-VOCAL
-Chennai, Tamil Nadu
-Sudha Ragunathan
-VOCAL
-Chennai, Tamil Nadu
-S. N. Narayana Murthy
+M Bhagyalakshmi Krishna
+MORSING
+Bengaluru, Karnataka
+G.Guru Prasanna
+KANJIRA
+Bengaluru, Karnataka
+R.Karthik
+GHATAM
+Bengaluru, Karnataka
+C. Cheluvaraju
 MRIDANGAM
 Bengaluru, Karnataka
-Vittal Rangan
-VIOLIN
-Chennai, Tamil Nadu
-Vijay Natesan
-MRIDANGAM
+Bangalore B.S. Ramesh Babu
+NADASWARAM
 Bengaluru, Karnataka
 JOIN US
 Ready to Join the

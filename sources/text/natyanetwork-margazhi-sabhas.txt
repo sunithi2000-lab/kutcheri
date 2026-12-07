@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi/sabhas
-# fetched 2026-12-05T23:24Z
+# fetched 2026-12-07T19:34Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -56,17 +56,19 @@ Chennai
 Chennai - 600004
 ECR
 Egmore
+Kodambakkam
 Luz
 Main Hall
 Mandaveli-R.A. Puram
 Mylapore
+Royapettah
 T-Nagar
 T. Nagar
 Teynampet
 Tharamani
 Thiruvanmiyur
 Velachery
-32 venues with schedules
+34 venues with schedules
 Search venues
 TM
 The Music Academy
@@ -115,6 +117,9 @@ Tharamani · 15 programmes
 IS
 INDIAN STAGE
 Mylapore · 15 programmes
+MS
+Meenakshi Sundararajan Group of Institutions
+Kodambakkam · 15 programmes
 Kalakshetra
 Thiruvanmiyur · 11 programmes
 S
@@ -155,6 +160,9 @@ Chennai - 600004 · 2 programmes
 TC
 Tamil Cultural Academy
 Mandaveli-R.A. Puram · 2 programmes
+PW
+Pāri Washington
+Royapettah · 1 programmes
 TB
 Sri Thyaga Brahma Gana Sabha
 T-Nagar · 1 programmes

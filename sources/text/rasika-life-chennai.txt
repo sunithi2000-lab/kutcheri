@@ -1,48 +1,31 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-06T23:33Z
+# fetched 2026-12-07T19:34Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(340)
-, 340 concerts
+(345)
+, 345 concerts
 Today
 (3)
 , 3 concerts
 This weekend
-(11)
-, 11 concerts
+(15)
+, 15 concerts
 This week
-(26)
-, 26 concerts
+(31)
+, 31 concerts
 All cities
 Chennai
-(340)
-, 340 concerts
+(345)
+, 345 concerts
 Bengaluru
-(46)
-, 46 concerts
+(47)
+, 47 concerts
 Free only
 (off)
 List
 WhatsApp text
-Mon, 7 Dec(3)
-, 3 events
-4:30 pm IST
-4.30 PM Carnatic Vocal by K. Bharat Sundar | 6.45 PM Carnatic Vocal by Trichur Brothers | Kartik Fine Arts
-Narada Gana Sabha
-Bharat Sundar (vocal), Sayee Rakshith, Sumesh Narayanan, K V Gopalakrishnan (kanjira)
-Ticketed
-4:30 pm IST
-Harihara Subramanian - Vocal
-Srinivasa Shastri Hall
-Harihara Subramanian (vocal), Subhasree S (violin), Trivandrum Hariharan (mridangam)
-Free
-6:45 pm IST
-Abhishek Ravisankar - Vocal
-Srinivasa Shastri Hall
-Abhishek Ravisankar (vocal), B Ananthakrishnan (violin), Sridhar Chari (mridangam), Arjun Ganesh (mridangam) and 1 more
-Free
 Tue, 8 Dec(3)
 , 3 events
 4:30 pm IST
@@ -60,8 +43,8 @@ Anahita & Apoorva - Vocal
 Srinivasa Shastri Hall
 Anahita & Apoorva (vocal), Shruti Sarathy (violin), Sridhar Chari (mridangam), Sunil Kumar (kanjira)
 Free
-Wed, 9 Dec(3)
-, 3 events
+Wed, 9 Dec(5)
+, 5 events
 4:30 pm IST
 Ramya Rajagopalan - Vocal
 Srinivasa Shastri Hall
@@ -72,10 +55,20 @@ Free
 Narada Gana Sabha
 K. Gayatri (vocal), R.K. Shriramkumar, K.Arun Prakash, N. Guruprasad (ghatam)
 Ticketed
+6:00 pm IST
+Inaugural Function & Conferment of Birudhu 'VANI KALA SUDHAKARA'
+Sri Chandrasekarendra Saraswathi Mahaswami Auditorium
+His Holiness Srirangam Srimad Andavan Sri Varaha Mahadesikan (chief guest), Sri Asutosh Choudhury (guest of honour), Sri V.P. Srivastava (guest of honour), Ms K.A. Sindhu (guest of honour) and 11 more
+Free
 6:45 pm IST
 Ashwath Narayanan - Vocal
 Srinivasa Shastri Hall
 Ashwath Narayanan (vocal), Sayee Rakshith (violin), Akshay Ram (mridangam), Anirudh Athreya (kanjira)
+Free
+7:15 pm IST
+Thirumurai Nátyam
+Sri Chandrasekarendra Saraswathi Mahaswami Auditorium
+Thiruvezhimizhalai Dr. Kanaka Krishna Prashanth & Disciples
 Free
 Thu, 10 Dec(3)
 , 3 events
@@ -94,13 +87,18 @@ Sruthi Sagar - Flute
 Srinivasa Shastri Hall
 Sruthi Sagar (flute), RK Shriram Kumar (violin), Ganapathiraman (mridangam), N Guruprasad (ghatam)
 Free
-Fri, 11 Dec(3)
-, 3 events
+Fri, 11 Dec(5)
+, 5 events
 4:00 pm IST
 4.00 PM Carnatic Violin by Mysore brothers | 6.15 PM Jaya Jaya Devi a Sangita Nritya Natakam | Kartik Fine Arts
 Narada Gana Sabha
 Mysore Brothers (violin), Patri Satish Kumar (mridangam), Suresh Vaidyanathan (ghatam)
 Ticketed
+4:30 pm IST
+Carnatic Violin Concert by Charumathi Raghuraman
+Sri Sankara Vidhyashramam Mat. Hr. Sec. School Auditorium
+Vid. Charumathi Raghuraman (violin), Vid. Anirudh Raj (mridangam), Vid. H. Prasanna (ghatam)
+Free
 4:30 pm IST
 Shivani Lakshman - Vocal
 Srinivasa Shastri Hall
@@ -111,8 +109,18 @@ Aditya Narayanan - Vocal
 Srinivasa Shastri Hall
 Aditya Narayanan (vocal), Madan Mohan (violin), Arun Prakash (mridangam), K V Gopalakrishnan (kanjira)
 Free
-Sat, 12 Dec(5)
-, 5 events
+6:45 pm IST
+Festival Inauguration & Saraswathi Veena Concert
+Sri Sankara Vidhyashramam Mat. Hr. Sec. School Auditorium
+Vid. Nirmala Rajasekar (saraswathi veena), Vid. Usha Rajagopal (violin), Vid. Ranjani Venkatesh (mridangam), Vid. Latha Ramachar (khanjira) and 1 more
+Free
+Sat, 12 Dec(8)
+, 8 events
+10:00 am IST
+Yaththirai by Stage Creations
+Sri Sankara Vidhyashramam Mat. Hr. Sec. School Auditorium
+Kathadi Ramamurthy (actor), Sreevathson (playwright)
+Free
 4:30 pm IST
 4.30 PM Carnatic Vocal by Dr.N.J. Nandini | 6.45 PM Carnatic Vocal by Dr. Sudha Ragunathan | Kartik Fine Arts
 Narada Gana Sabha
@@ -122,6 +130,11 @@ Ticketed
 M Shrikanth - Violin Solo
 Srinivasa Shastri Hall
 M Shrikanth (violin solo), Neyveli Narayanan (mridangam), N Guruprasad (ghatam)
+Free
+4:30 pm IST
+Carnatic Flute & Nadaswaram Concert
+Sri Sankara Vidhyashramam Mat. Hr. Sec. School Auditorium
+Vid. J.A. Jayant (flute), Vid. Mylai M Karthikeyan (nadaswaram), Vid. Delhi Sairam (mridangam), Vid. Alathur Rajganesh (khanjira)
 Free
 6:30 pm IST
 Vocal: Sandeep Narayan
@@ -133,13 +146,23 @@ Special Presentation: Intelligence With Artificial Intelligence
 Srinivasa Shastri Hall
 Padmabhushan Awardee Umayalpuram K Sivaraman (presenter), Sikkil C Gurucharan (moderator)
 Free
+6:45 pm IST
+Carnatic Vocal & Flute Duet Concert
+Sri Sankara Vidhyashramam Mat. Hr. Sec. School Auditorium
+Vid. Abhishek Raghuram (vocal), Vid. Sruti Sagar (flute), Vid. Kishore Ramesh (mridangam), Vid. Chandrasekhara Sharma (ghatam)
+Free
 7:00 pm IST
 Bharatanatyam Duet by Renjith Babu & Vijna Vasudevan
 Krishna Gana Sabha
 Renjith Babu (bharatanatyam), Vijna Vasudevan (bharatanatyam)
 Ticketed
-Sun, 13 Dec(6)
-, 6 events
+Sun, 13 Dec(7)
+, 7 events
+10:00 am IST
+Sangeetha Mummoorthigal - Iyal - Isai - Naattiyam
+Sri Sankara Vidhyashramam Mat. Hr. Sec. School Auditorium
+Sri. T.V. Varadarajen (director / actor), Vid. Bombay Jayashri (music)
+Free
 4:00 pm IST
 Musical Discourse by Vishakha Hari & Party
 Krishna Gana Sabha
@@ -1830,15 +1853,14 @@ Sun, Dec
 no concerts
 7
 Mon, Dec
-3
-concerts
+no concerts
 8
 Tue, Dec
 3
 concerts
 9
 Wed, Dec
-3
+5
 concerts
 10
 Thu, Dec
@@ -1846,15 +1868,15 @@ Thu, Dec
 concerts
 11
 Fri, Dec
-3
+5
 concerts
 12
 Sat, Dec
-5
+8
 concerts
 13
 Sun, Dec
-6
+7
 concerts
 14
 Mon, Dec

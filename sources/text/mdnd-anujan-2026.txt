@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=44564
-# fetched 2026-12-06T23:33Z
+# fetched 2026-12-07T19:34Z
 Select Language
 English
 Tamil
@@ -56,7 +56,7 @@ Saturday
 Carnatic Vocal by Aditya Madhavan | Anujan Broadcasts and Sri Dayaa Trust
 Sri Ramanujar Millenium Hall, Mylapore, Chennai
 4:00 PM
-Carnatic Vocal by Akkarai Sisters | Anujan Broadcasts and Sri Dayaa Trust
+Carnatic Violin by Akkarai Sisters | Anujan Broadcasts and Sri Dayaa Trust
 Sri Ramanujar Millenium Hall, Mylapore, Chennai
 6:30 PM
 20 December 2026

@@ -1,5 +1,5 @@
 # https://ragaflow.com/season/2026/organizers
-# fetched 2026-12-06T23:33Z
+# fetched 2026-12-07T19:34Z
 Skip to main content
 ragaflow
 Search for any Carnatic music raga or song
@@ -8,7 +8,7 @@ Raga
 Song
 Composer
 Chennai December Season 2026-2027
-2,113 concerts · 41 organizers
+2,229 concerts · 46 organizers
 Days
 Artists
 Organizers
@@ -68,6 +68,9 @@ Kalakshetra
 Kartik Fine Arts
 Mylapore · Alwarpet · 1 Dec to 3 Jan · 2 today
 132
+Kauvery Hospital
+Vadapalani · 5 Dec to 13 Dec · 2 today
+16
 Sri Krishna Gana Sabha
 T. Nagar · 13 Dec to 3 Jan
 97
@@ -86,6 +89,9 @@ Adyar · 1 Dec to 11 Dec · 2 today
 MDnD
 Mylapore · 26 Dec to 30 Dec
 25
+Meenakshi Sundararajan Group of Institutions
+Kodambakkam · 14 Dec to 20 Dec
+15
 Mudhra
 T. Nagar · 1 Dec to 27 Dec · 1 today
 27
@@ -99,8 +105,8 @@ Naada Inbam
 Mylapore · 11 Dec to 10 Jan
 87
 Naadhabrahmam
-Nanganallur · 19 Dec
-2
+Nanganallur · 19 Dec to 25 Dec
+6
 Nada Sudha
 Velachery · 19 Dec to 13 Jan
 120
@@ -113,12 +119,18 @@ Sholinganallur · 17 Dec to 20 Dec
 Sri Parthasarathy Swami Sabha
 Mylapore · Alwarpet · 2 Dec to 5 Jan · 4 today
 156
+RASA (Ramana Sunritya Aalaya)
+Thiruvanmiyur · 28 Dec to 4 Jan
+9
 Rasoham
 Alwarpet · 12 Dec to 21 Dec
 6
 Rotary Club of Madras Coromandel
 Royapettah · 3 Dec
 1
+Sastra Satsangh
+Vadapalani · 16 Dec to 14 Jan
+68
 SciArtsRUs
 Mylapore · Nanganallur · 23 Dec to 29 Dec
 44
@@ -131,6 +143,9 @@ Mylapore · 26 Dec to 27 Dec
 Sunaada Lahari
 Alwarpet · 4 Dec to 13 Dec · 2 today
 20
+Tamil Cultural Academy
+Raja Annamalaipuram · 19 Dec to 20 Dec
+4
 Tamil Isai Sangam
 George Town · 22 Dec to 30 Dec
 3

@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi?day=all&type=music
-# fetched 2026-12-05T23:24Z
+# fetched 2026-12-07T19:34Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -51,13 +51,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 891 concerts from 32 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 907 concerts from 34 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 169
 Music
-661
+677
 Everything
-891
+907
 Sabhas
 Artists
 Add your programme
@@ -140,6 +140,7 @@ Brahma Gana Sabha
 Kartik Fine Arts
 M.S. Subbulakshmi Arangam
 INDIAN STAGE
+Meenakshi Sundararajan Group of Institutions
 Kalakshetra
 Sunaadalahari
 Aalaap
@@ -154,6 +155,7 @@ Tamil Isai Sangam
 Minnaminni (Mélange Fest)
 Paadarivom Padipparivom
 Tamil Cultural Academy
+Pāri Washington
 Sri Thyaga Brahma Gana Sabha
 Anusham Arts Academy
 Neighbourhood
@@ -165,10 +167,12 @@ Chennai - 600004 (2)
 Chennai -42 (11)
 ECR (6)
 Egmore (10)
+Kodambakkam (15)
 Luz (2)
 Main Hall (1)
 Mandaveli-R.A. Puram (2)
 Mylapore (263)
+Royapettah (1)
 T-Nagar (1)
 T. Nagar (227)
 Teynampet (40)
@@ -255,6 +259,7 @@ Atul Kumar
 Award Function
 B J Madhuri Kaushik
 B Kannan and Party
+B. Suchithra
 B.K.Shafeekudeen & Shabana
 B.V. Balasai
 Bala Kala Vaibhavam by Bala Kala Bharthy Awardees
@@ -283,6 +288,7 @@ Carnatic Nadaswaram, Mandolin and Veena Concert Mylai Karthikeyan, Vishwas Hari,
 Carnatica Brothers
 Carnatica Brothers - Vocal
 Carnatica Brothers (K.N.Shashikiran & P. Ganesh)
+Chaitrra Sairam
 Charulatha Chandrasekar
 Charulatha Chandrasekar for Anandha Margazhi
 Charumathi Raghuram - Violin
@@ -305,6 +311,7 @@ Delhi V. Muthukumar
 Dhanya Dinesh Rudrapatnam
 Divyanjali School Of Dance
 Dr B Balasubrahmaniyan
+Dr Gayathri Girish
 Dr Janaki Rangarajan
 Dr Jayanthi Kumaresh
 Dr Lakshmi Ramaswamy's Sri Mudhraalaya Presents - Vijayate Stories of Faith and Victory
@@ -312,6 +319,7 @@ Dr Lalita Srinivasan
 Dr Nandini Ramani
 Dr Narthaki Nataraj
 Dr Nikita Ravtani
+Dr Nithyasree Mahadevan
 Dr Padma Subrahmanyam
 Dr Padma Subramanim
 Dr Pranamya Suri
@@ -386,6 +394,7 @@ H. Sooryanarayanan
 Harinie Jeevitha
 Harish Sivaramakrishnan
 Hemalatha Mani
+Heramb & Hemanth
 Iluppapattu B Vinodh & Thiruthuraipoondi S Poornachandran
 Inaugral Day Sunaadalahari 2026
 Indira Kadambi
@@ -441,6 +450,7 @@ Krithika Bharadhwaj
 Kruthi Bhat
 Kruthi Vittal
 Kruthi Vittal - Vocal
+Kruthil Vittal
 KS Vishnudev
 Kum. Anaga Ganesh
 Kum. Meera Rajaraman
@@ -591,6 +601,7 @@ R.P.Shravan
 R.Sai Vignesh
 Raga & Rhythm
 Raghav Krishna for Anandha Margazhi
+Rajesh Vaidya (Veenai)
 Rajesh Vaidya Veenai and Flute Jayanth
 Rajhesh Vaidhya
 Rajhesh Vaidhya & U Rajesh
@@ -755,6 +766,7 @@ Sudha Ragunathan
 Sudha Ragunathan and Party
 Sumesh Narayanan
 Sumitra Vasudev and Team
+Sunil Gargyan
 Supraja & Pooja
 Surya Gayatri and Party
 Swarathmika Srikanth
@@ -774,6 +786,7 @@ Trichur Brothers Srikrishna Mohan & Ramkumar Mohan
 Trivandrum Dr.N.J.Nandini
 U Rajesh (Mandolin) and Anil Srinivasan
 U Ve. Dushyanth Sridhar
+U. Rajesh (Mandolin), Anil Srinivasan (Piano)
 U.P. Raju & Nagamani
 U.Ve. Dushyant Sridhar and R.P. Shravan
 U.Ve. Dushyanth Sridhar
@@ -823,6 +836,7 @@ Vijayalakshmi
 Vijayanti Pappu for Anandha Margazhi
 Vikram Sridhar
 Vinay Varanasai - Narration
+Visaka Hari
 Visakha Hari (SRI RANGA MAHATHMYAM)
 Vishaka Hari
 Vishnudev K S
@@ -853,18 +867,22 @@ Dance
 Search
 Next up
 Free entry only
-4:00 pm
-in 10 h 53 min
-Ranjani and Gayatri
+4:30 pm
+in 15 h 14 min
+Sikkil C. Gurucharan
 Kartik Fine Arts · Chennai
 5:00 pm
-in 11 h 53 min
-Savita Sreeram
+in 15 h 44 min
+Pathangi Brothers- Dathre S Pathangi, Dhruv S Pathangi
 Narada Gana Sabha · Chennai · Free
 6:30 pm
-in 13 h 23 min
+in 17 h 14 min
 A Presentation
 Sunaadalahari · Alwarpet
+6:45 pm
+in 17 h 29 min
+Malladi Brothers
+Kartik Fine Arts · Chennai
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -986,17 +1004,17 @@ Sat
 Jan 23
 Sun
 Jan 24
-All music 661
-Vocal 365
-Instrumental 96
-Harikatha & Namasankeerthanam 33
+All music 677
+Vocal 375
+Instrumental 100
+Harikatha & Namasankeerthanam 35
 Lec-dems & talks 2
 Light & Fusion 8
 Concert (type not listed) 61
 Students' music performance 2
 Devotional music 2
 The whole season
-661 CONCERTS FOUND
+677 CONCERTS FOUND
 Free
 Ticketed
 SUN 15 NOV
@@ -1678,6 +1696,15 @@ Carnatica
 SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
 Ticketed
 MON 14 DEC
+4:30 pm
+Music
+U. Rajesh (Mandolin), Anil Srinivasan (Piano)
+INSTRUMENTAL
+Meenakshi Sundararajan Group of Institutions
+Kodambakkam
+Ticketed
+RM
+MON 14 DEC
 6:15 pm
 Music
 Sikkil Gurucharan - Vocal
@@ -1712,6 +1739,14 @@ Carnatica
 SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
 Ticketed
 RV
+MON 14 DEC
+6:30 pm
+Music
+S. Mahathi
+VOCAL
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+M
 MON 14 DEC
 6:30 pm
 Music
@@ -1805,6 +1840,14 @@ Carnatica
 SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
 Ticketed
 TUE 15 DEC
+4:30 pm
+Music
+Shruthi Shankar Kumar
+VOCAL
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+SS
+TUE 15 DEC
 6:15 pm
 Music
 Soorya Gayatri - Vocal
@@ -1829,6 +1872,14 @@ CONCERT (TYPE NOT LISTED)
 Narada Gana Sabha
 Narada Gana Sabha, TTK Road, Alwarpet
 Ticketed
+TUE 15 DEC
+6:30 pm
+Music
+Dr Nithyasree Mahadevan
+VOCAL
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+NM
 TUE 15 DEC
 6:30 pm
 Music
@@ -1980,6 +2031,14 @@ Carnatica
 SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
 Ticketed
 WED 16 DEC
+4:30 pm
+Music
+Sunil Gargyan
+VOCAL
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+SG
+WED 16 DEC
 6:15 pm
 Music
 Malladi Brothers - Vocal
@@ -2005,6 +2064,14 @@ Narada Gana Sabha
 Narada Gana Sabha, TTK Road, Alwarpet
 Ticketed
 UU
+WED 16 DEC
+6:30 pm
+Music
+Visaka Hari
+HARIKATHA & NAMASANKEERTHANAM
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+VH
 WED 16 DEC
 6:30 pm
 Music
@@ -2164,6 +2231,14 @@ Carnatica
 SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
 Ticketed
 THU 17 DEC
+4:30 pm
+Music
+B. Suchithra
+HARIKATHA & NAMASANKEERTHANAM
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+S
+THU 17 DEC
 6:15 pm
 Music
 Lalgudi G.J.R.Krishnan and Lalgudi Vijayalakshmi - Violin
@@ -2206,6 +2281,14 @@ Indian singer
 Sri Parthasarathy Swami Sabha
 Vidya Bharathi Kalyana Mandapam, Mylapore
 Ticketed
+THU 17 DEC
+6:30 pm
+Music
+Rajesh Vaidya (Veenai)
+INSTRUMENTAL
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+RV
 THU 17 DEC
 6:30 pm
 Music
@@ -2399,6 +2482,14 @@ Ticketed
 FRI 18 DEC
 4:30 pm
 Music
+Spoorthi Rao
+VOCAL
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+SR
+FRI 18 DEC
+4:30 pm
+Music
 Jayashree Vaidyanathan - Vocal
 VOCAL
 The Indian Fine Arts Society
@@ -2452,6 +2543,14 @@ VOCAL
 Sri Parthasarathy Swami Sabha
 Vidya Bharathi Kalyana Mandapam, Mylapore
 Ticketed
+FRI 18 DEC
+6:30 pm
+Music
+Dr Gayathri Girish
+VOCAL
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+GG
 FRI 18 DEC
 6:30 pm
 Music
@@ -2577,11 +2676,27 @@ Ticketed
 SAT 19 DEC
 2:30 pm
 Music
+Chaitrra Sairam
+VOCAL
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+CS
+SAT 19 DEC
+2:30 pm
+Music
 Soulfest 2026
 VOCAL
 M.S. Subbulakshmi Arangam
 M S Subbulakshmi Auditorium, Tharamani
 Ticketed
+SAT 19 DEC
+3:00 pm
+Music
+Kruthil Vittal
+VOCAL
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+KV
 SAT 19 DEC
 3:30 pm
 Music
@@ -2717,6 +2832,14 @@ Indian Carnatic singer
 Sri Parthasarathy Swami Sabha
 Vidya Bharathi Kalyana Mandapam, Mylapore
 Ticketed
+SAT 19 DEC
+6:30 pm
+Music
+Gayathri Venkataraghavan
+VOCAL
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+GV
 SAT 19 DEC
 6:30 pm
 Music
@@ -2930,6 +3053,14 @@ Ticketed
 SUN 20 DEC
 4:30 pm
 Music
+Heramb & Hemanth
+INSTRUMENTAL
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+HH
+SUN 20 DEC
+4:30 pm
+Music
 V Venkatanagarajan - Vocal
 VOCAL
 The Indian Fine Arts Society
@@ -2985,6 +3116,14 @@ Carnatica
 SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
 Ticketed
 RB
+SUN 20 DEC
+6:30 pm
+Music
+N. Vijay Siva
+VOCAL
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+VS
 SUN 20 DEC
 6:30 pm
 Music
@@ -4360,6 +4499,14 @@ VOCAL
 The Indian Fine Arts Society
 Ethiraja Kalyana Nilayam, Chennai
 Ticketed
+SAT 26 DEC
+6:00 pm
+Music
+Transcending Line and Layam
+INSTRUMENTAL
+Disciple of Dr. R.S. Jayalakshmi
+Pāri Washington
+The Folly at Amethyst, RoyapettahFree
 SAT 26 DEC
 6:15 pm
 Music
