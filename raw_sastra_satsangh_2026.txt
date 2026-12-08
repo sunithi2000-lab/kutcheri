@@ -1,0 +1,39 @@
+# SASTRA Satsangh – Margazhi Mela 2026–27, 16 Dec 2026 – 14 Jan 2027, SASTRA Chennai Campus, Vadapalani (Carnatic music only).
+# Source: https://ragaflow.com/season/2026/organizer/sastra-satsangh (it credits "Sastra Satsangh's programme schedule", an image on sastrasatsangh.org that could not be read here); read 9 Dec 2026.
+# Not included: 7 am bhajans, discourses and harikathas; 20 Dec 6.30 pm Dushyanth Sridhar and 26 Dec 6.30 pm Vishaka Hari (harikatha); 1 Jan S. Karthick's Heartbeat Ensemble and 14 Jan V.G. Vigneshwar (both billed fusion).
+# 21 Dec Ramana Balachandhran stays in raw_artist_sites_2026.txt (poster, with accompanists). Sai Sisters 19 Dec moved here from that file (5 pm there, 4 pm in the programme).
+# 5 Jan Sankari Krishnan and 9 Jan Sikkil Gurucharan: same date, time and artist as two free MDnD entries without organiser – moved here. Weekdays checked.
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-16|18:30||Not stated||Kasim & Babu (Nagaswaram Duet)|Mannargudi M.R. Vasudevan (Thavil)|
+2026-12-17|18:30||Not stated||S. Saketharaman (Vocal)||
+2026-12-18|18:30||Not stated||Malladi Brothers (Vocal Duet)||
+2026-12-19|16:00||Not stated||Sai Sisters - Kiran & Nivi (Vocal Duet)||The artists' own schedule sheet (mychennaicity.in, 8 Dec 2026) gives 5 pm – check the time.
+2026-12-19|18:30||Not stated||Ganesh & Kumaresh (Violin Duet)||
+2026-12-20|16:00||Not stated||Pooja & Supraja Suresh (Vocal Duet)||
+2026-12-22|18:30||Not stated||J.A. Jayant (Flute)||
+2026-12-23|18:30||Not stated||Somasundaram Venkateswaran (Vocal)||
+2026-12-24|18:30||Not stated||Gayatri Satya (Vocal)||
+2026-12-25|18:30||Not stated||Ashwath Narayanan (Vocal)||
+2026-12-26|16:00||Not stated||Arya Suriyanarayanan (Vocal)||
+2026-12-27|16:00||Not stated||Sanjay Suresh (Violin), Arjun Suresh (Chitravina)||
+2026-12-27|18:30||Not stated||S. Mahathi (Vocal)||
+2026-12-28|18:30||Not stated||Chinmaya Sisters (Vocal Duet)||
+2026-12-29|18:30||Not stated||J.B. Sruthi Sagar (Flute)||
+2026-12-30|18:30||Not stated||Kannan Balakrishnan (Veena)||
+2026-12-31|18:30||Not stated||N. Vijay Siva (Vocal)||
+2027-01-02|16:00||Not stated||V. Deepika & V. Nandhika (Vocal Duet)||Printed "Deepika Nandika".
+2027-01-02|18:30||Not stated||Trichur Brothers (Vocal Duet)||
+2027-01-03|16:00||Not stated||Rithuu Rajendran (Vocal)||
+2027-01-03|18:30||Not stated||Palghat R. Ramprasad (Vocal)||
+2027-01-04|18:30||Not stated||Ramnath Bhagavath (Vocal)||
+2027-01-05|18:30||Free||Sankari Krishnan (Vocal)||Free on MDnD, where a concert by her at the same date and time is listed without an organiser or venue (taken to be this one).
+2027-01-06|18:30||Not stated||Dr. B. Vijayagopal (Flute)||
+2027-01-07|18:30||Not stated||Shreya Devnath (Violin)||
+2027-01-08|18:30||Not stated||Sunil R. Gargyan (Vocal)||
+2027-01-09|16:00||Not stated||Delhi Sisters (Vocal Duet)||
+2027-01-09|18:30||Free||Sikkil Gurucharan (Vocal)||Free on MDnD, where a concert by him at the same date and time is listed without an organiser or venue (taken to be this one).
+2027-01-10|16:00||Not stated||E.R. Anirudh (Vocal)||
+2027-01-10|18:30||Not stated||S. Sowmya (Vocal)||
+2027-01-11|18:30||Not stated||Dr. Brindha Manickavasakan (Vocal)||
+2027-01-12|18:30||Not stated||Gayathri Kamakoti (Vocal)||
+2027-01-13|18:30||Not stated||R. Kashyap Mahesh (Vocal)||

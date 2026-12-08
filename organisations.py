@@ -447,12 +447,26 @@ upd("Bharat Kalachar", base="Advance booking at venue from 7 Dec 2026. Accompani
 upd("Charsur Arts Foundation", add="31 Dec 4 pm Malladi Brothers added 8 Dec 2026 (MDnD).")
 upd("Sunaadalahari", add="Note 8 Dec 2026: the second part (25–31 Dec) is confirmed, but its schedule is not announced yet (chennaidecemberseason.com); registration on linktr.ee/sunaadalahari.")
 upd("Meenakshi Sundararajan Fine Arts Academy", add="The Meenakshi Sundararajan Group of Institutions' MSGI Kalotsav (14–20 Dec 2026) is listed separately.")
+# 2026-12-09: SASTRA Satsangh, Kauvery Hospital and Naadhabrahmam programmes found; RASA added
+ORGS += [
+    ("RASA – Ramana Sunritya Aalaya", FEST, PUB, "Thiruvanmiyur", "Bapalal Bhavan, 15/9 1st Seaward Road", "27th Kala RASA Mahotsavam · 28 Dec 2026 – 4 Jan 2027",
+     "Free concerts at 5 pm (and a mangala isai at 4 pm on 28 Dec), from RagaFlow's listing of the festival's programme (9 Dec 2026). A musical discourse (1 Jan) and an abhang evening (2 Jan) are not listed here.", RF + "kala-rasa"),
+]
+upd("SASTRA Satsangh", status=PUB, fest="Margazhi Mela 2026–27 · 16 Dec 2026 – 14 Jan 2027", url="https://sastrasatsangh.org/", base="",
+    add="Concerts at 6.30 pm daily and 4 pm at weekends, from RagaFlow's listing of the satsangh's programme schedule (9 Dec 2026; the schedule itself is an image). Entry printed only for some concerts. The 7 am bhajans and discourses, harikathas and two fusion evenings (1 and 14 Jan) are not listed here.")
+upd("Kauvery Hospital, Vadapalani", status=PUB, url=RF + "kauvery-hospital", base="",
+    add="Hosted by the hospital with The Music Forum; free admission, details on 044-4000 6000. Concerts from 9 Dec are listed, from RagaFlow's listing of the hospital's posters (9 Dec 2026); discourses are not listed here.")
+upd("Naadhabrahmam", fest="Silver Jubilee Sangeetha Raga Mahothsavam · 19–25 Dec 2026", base="",
+    add="Concerts on 19 Dec (5 pm nagaswaram), 20, 22 and 25 Dec (6.30 pm, free), from RagaFlow's listing (read 7 and 9 Dec 2026). A discourse (19 Dec) and a bhajan (21 Dec) are not listed here.")
+upd("Tamil Cultural Academy", base="Spoorthi Rao's \"Tribute to the Female Trinity\" (19 Dec, 2 pm) and Nithyasree Mahadevan's 19 Dec 7 pm concert (Mega Isai Vizha; organiser found 9 Dec 2026).", add="Bhajan and film-hits shows (20 Dec) are not listed here.")
+upd("Bharatiya Vidya Bhavan, Chennai Kendra", add="Mylapore Times (8 Dec 2026) announces a second part, 13 Dec – 1 Jan, with 75 concerts, but names no artists; Kartik Fine Arts' festival runs in the Bhavan's halls on the same dates and is listed under that society.")
+upd("Meenakshi Sundararajan Group of Institutions", add="Free passes at the campus, 363 Arcot Road (Mylapore Times season site, 7 Dec 2026).")
 # organisers whose individual dates appear on artists' websites, before their own schedule is out
 for i, row in enumerate(ORGS):
     if row[0] in {
                   "VVS Foundation & SaMaa Arts",
                   "TTVV Trust & Cleveland Thyagaraja Festival",
-                  "SASTRA Satsangh", "Sri Rama Bhaktha Jana Samaj",
+                  "Sri Rama Bhaktha Jana Samaj",
                   }:
         ORGS[i] = row[:2] + (PART,) + row[3:6] + ("Own schedule not yet published; dates found on artists' websites.",) + row[7:]
 # 2026-11-19: the website lists December and January only; these organisers' 2026–27 concerts were all in November

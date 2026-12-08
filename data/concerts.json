@@ -4316,6 +4316,32 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "kmu-2026-12-09-1830",
+  "date": "2026-12-09",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "B.V. Balasai",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "B.V. Balasai",
+    "instrument": "Flute",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Kauvery Hospital, Vadapalani",
+  "festival": "Kauvery Margazhi Maha Utsavam (Edition 4)",
+  "venue": "Kauvery Hospital – OPD & Speciality Block, 2nd floor, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kauvery-hospital",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the hospital's posters); details 044-4000 6000. Accompanists not listed.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "md-2026-12-09-1830",
   "date": "2026-12-09",
   "start": "18:30",
@@ -5077,6 +5103,21 @@
     "name": "Bargavi Balasubramanian",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "Shreya Devnath",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B. Guru Raghavendra",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Nerkunam S. Sankar",
+    "instrument": "Kanjira",
+    "role": "accompanist"
    }
   ],
   "entry": "Free",
@@ -5086,7 +5127,7 @@
   "area": "Alwarpet / TTK Road",
   "source_url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
   "source_label": "Organiser's schedule (PDF)",
-  "note": "Free: \"The admission to all the concerts are free\" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry. Narada Gana Sabha's Pre-Season Concerts in the Mini Hall (sabha's schedule PDF on season.mylaporetimes.com). Entry not printed. Accompanists are printed but could not be matched to each concert.",
+  "note": "Free: \"The admission to all the concerts are free\" (chennaidecemberseason.com, 1 Dec 2026); the sabha's PDF prints no entry. Narada Gana Sabha's Pre-Season Concerts in the Mini Hall (sabha's schedule PDF on season.mylaporetimes.com). Entry not printed. Details updated 9 Dec 2026 from RagaFlow's listing (accompanists).",
   "fetched": "2026-11-30"
  },
  {
@@ -5181,6 +5222,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Mathangi Chamber Music series (7–10 Dec). Listed with Haritha Narayanan, B. Sivaraman, Shri Sainath (instruments not printed). Naada Inbam's pre-music festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com). Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "kmu-2026-12-10-1830",
+  "date": "2026-12-10",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sikkil Gurucharan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sikkil Gurucharan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Kauvery Hospital, Vadapalani",
+  "festival": "Kauvery Margazhi Maha Utsavam (Edition 4)",
+  "venue": "Kauvery Hospital – OPD & Speciality Block, 2nd floor, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kauvery-hospital",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the hospital's posters); details 044-4000 6000. Accompanists not listed.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "md-2026-12-10-1830",
@@ -5946,6 +6013,32 @@
   "fetched": "2026-11-17"
  },
  {
+  "id": "kmu-2026-12-11-1700",
+  "date": "2026-12-11",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. R. Lakshmipriya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. R. Lakshmipriya",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Kauvery Hospital, Vadapalani",
+  "festival": "Kauvery Margazhi Maha Utsavam (Edition 4)",
+  "venue": "Kauvery Hospital – OPD & Speciality Block, 2nd floor, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kauvery-hospital",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the hospital's posters); details 044-4000 6000. Accompanists not listed.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "ngsp-2026-12-11-1700",
   "date": "2026-12-11",
   "start": "17:00",
@@ -6063,6 +6156,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Nishanth Chandran, Neyveli Narayanan, Chandrasekara Sharma. No category printed (vocal assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "kmu-2026-12-11-1830",
+  "date": "2026-12-11",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "J.B. Sruthi Sagar",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "J.B. Sruthi Sagar",
+    "instrument": "Flute",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Kauvery Hospital, Vadapalani",
+  "festival": "Kauvery Margazhi Maha Utsavam (Edition 4)",
+  "venue": "Kauvery Hospital – OPD & Speciality Block, 2nd floor, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kauvery-hospital",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the hospital's posters); details 044-4000 6000. Accompanists not listed.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "md-2026-12-11-1830",
@@ -7073,6 +7192,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with M. Vijay, N. Manoj Siva, S. Venkataramanan. No category printed (vocal assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "kmu-2026-12-12-1830",
+  "date": "2026-12-12",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "J.B. Keerthana",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "J.B. Keerthana",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Kauvery Hospital, Vadapalani",
+  "festival": "Kauvery Margazhi Maha Utsavam (Edition 4)",
+  "venue": "Kauvery Hospital – OPD & Speciality Block, 2nd floor, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kauvery-hospital",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the hospital's posters); details 044-4000 6000. Accompanists not listed.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "md-2026-12-12-1830",
@@ -8256,6 +8401,32 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "kmu-2026-12-13-1700",
+  "date": "2026-12-13",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Akshaya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Akshaya",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Kauvery Hospital, Vadapalani",
+  "festival": "Kauvery Margazhi Maha Utsavam (Edition 4)",
+  "venue": "Kauvery Hospital – OPD & Speciality Block, 2nd floor, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kauvery-hospital",
+  "source_label": "RagaFlow listing",
+  "note": "Name as printed. Programme from RagaFlow's listing (it credits the hospital's posters); details 044-4000 6000. Accompanists not listed.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "as-2026-12-13-1800-jbsruthisa",
   "date": "2026-12-13",
   "start": "18:00",
@@ -8455,6 +8626,32 @@
   "source_label": "chennaievent.com listing",
   "note": "Printed \"20th Anniversary Celebrations – Guruvayur Dorai Trust Excellence Award Function Followed by Grand Vocal Concert\", Sun 13 Dec, 5 pm (the concert follows the award function, so it starts later) (watcher snapshot of 2 Dec 2026, read 3 Dec 2026). Time and entry changed 8 Dec 2026: MDnD lists \"Carnatic Vocal Concert by Ramakrishnan Murthy\" the same evening at 6.30 pm, free (no organiser printed – taken to be this concert, which follows the 5 pm award function).",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "kmu-2026-12-13-1830",
+  "date": "2026-12-13",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "S. Sundar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S. Sundar",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Kauvery Hospital, Vadapalani",
+  "festival": "Kauvery Margazhi Maha Utsavam (Edition 4)",
+  "venue": "Kauvery Hospital – OPD & Speciality Block, 2nd floor, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kauvery-hospital",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the hospital's posters); details 044-4000 6000. Accompanists not listed.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "md-2026-12-13-1830",
@@ -12818,6 +13015,37 @@
   "fetched": "2026-11-12"
  },
  {
+  "id": "sas-2026-12-16-1830",
+  "date": "2026-12-16",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Kasim & Babu",
+  "main_instrument": "Nagaswaram",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Kasim & Babu",
+    "instrument": "Nagaswaram Duet",
+    "role": "main"
+   },
+   {
+    "name": "Mannargudi M.R. Vasudevan",
+    "instrument": "Thavil",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "as-2026-12-16-1830-kunnakudim",
   "date": "2026-12-16",
   "start": "18:30",
@@ -14539,6 +14767,32 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "sas-2026-12-17-1830",
+  "date": "2026-12-17",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "S. Saketharaman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S. Saketharaman",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "spss-2026-12-17-1830",
@@ -16613,6 +16867,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "sas-2026-12-18-1830",
+  "date": "2026-12-18",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Malladi Brothers",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Malladi Brothers",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "spss-2026-12-18-1830",
   "date": "2026-12-18",
   "start": "18:30",
@@ -18301,6 +18581,32 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "sas-2026-12-19-1600",
+  "date": "2026-12-19",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sai Sisters - Kiran & Nivi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Sai Sisters - Kiran & Nivi",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "The artists' own schedule sheet (mychennaicity.in, 8 Dec 2026) gives 5 pm – check the time. Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "skgs-2026-12-19-1600",
   "date": "2026-12-19",
   "start": "16:00",
@@ -18658,34 +18964,8 @@
   "area": "Nanganallur",
   "source_url": "https://ragaflow.com/season/2026/organizer/naadhabrahmam",
   "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
+  "note": "Programme from RagaFlow's December Season 2026 listing – check with the organiser before going.",
   "fetched": "2026-12-07"
- },
- {
-  "id": "as-2026-12-19-1700-saisisters",
-  "date": "2026-12-19",
-  "start": "17:00",
-  "end": "",
-  "slot": "Evening",
-  "main_artist": "Sai Sisters - Kiran & Nivi",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal duet",
-  "performers": [
-   {
-    "name": "Sai Sisters - Kiran & Nivi",
-    "instrument": "Vocal Duet",
-    "role": "main"
-   }
-  ],
-  "entry": "Not stated",
-  "organisation": "SASTRA Satsangh",
-  "festival": "Margazhi Mela",
-  "venue": "SASTRA Chennai Campus, AVM Road, Vadapalani",
-  "area": "Vadapalani",
-  "source_url": "https://mychennaicity.in/chennai-local-events/kiran-nivi-sastra-satsangh-december-2026",
-  "source_label": "mychennaicity.in listing",
-  "note": "From the artists' \"Margazhi Concert Schedule 2026-2027\" sheet as listed on mychennaicity.in (Sat 19 Dec, 5 pm, \"Sastra Satsangh\"; read 8 Dec 2026). Hall not printed – taken from Ramana Balachandhran's site for the same series; accompanists and entry not printed.",
-  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-19-1800-ashwathnar",
@@ -19087,6 +19367,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "sas-2026-12-19-1830",
+  "date": "2026-12-19",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Ganesh & Kumaresh",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Ganesh & Kumaresh",
+    "instrument": "Violin Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "spss-2026-12-19-1830",
   "date": "2026-12-19",
   "start": "18:30",
@@ -19273,13 +19579,13 @@
    }
   ],
   "entry": "Ticketed",
-  "organisation": "Organiser not stated",
+  "organisation": "Tamil Cultural Academy",
   "festival": "31st year Celebration – Mega Isai Vizha",
   "venue": "Image Auditorium, MRC Nagar, Raja Annamalaipuram",
   "area": "R.A. Puram",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Printed \"31st year Celebration – Mega Isai Vizha – Mahakavi Padalkal – Live – For Tickets/Pass visit www.mdnd.in\", Sat 19 Dec, 7 pm, Image Auditorium (watcher snapshot of 2 Dec 2026, read 3 Dec 2026). No organiser printed (NatyaNetwork lists the same \"31st Year Celebrations\" at Image Auditorium under Tamil Cultural Academy – not assumed). A concert of Mahakavi Bharathi's songs.",
+  "note": "Printed \"31st year Celebration – Mega Isai Vizha – Mahakavi Padalkal – Live – For Tickets/Pass visit www.mdnd.in\", Sat 19 Dec, 7 pm, Image Auditorium (watcher snapshot of 2 Dec 2026, read 3 Dec 2026). No organiser printed (NatyaNetwork lists the same \"31st Year Celebrations\" at Image Auditorium under Tamil Cultural Academy – not assumed). A concert of Mahakavi Bharathi's songs. Organiser found 9 Dec 2026: RagaFlow lists it under Tamil Cultural Academy (Chennaiyil Mega Isai Vizha; it credits the organiser's posters) as \"Perumalin Perumai\" – the theme differs between listings, so check the programme.",
   "fetched": "2026-10-12"
  },
  {
@@ -20688,6 +20994,32 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "sas-2026-12-20-1600",
+  "date": "2026-12-20",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Pooja & Supraja Suresh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Pooja & Supraja Suresh",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "skgs-2026-12-20-1600",
   "date": "2026-12-20",
   "start": "16:00",
@@ -21075,6 +21407,32 @@
   "fetched": "2026-11-12"
  },
  {
+  "id": "as-2026-12-20-1800-sreeranjan",
+  "date": "2026-12-20",
+  "start": "18:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sreeranjane Kaushik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sreeranjane Kaushik",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Giri Showroom, Kamakoti Nagar, Pallikaranai",
+  "area": "Pallikaranai",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Music Season Concert – Vocal Event\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "skgk-2026-12-20-1800",
   "date": "2026-12-20",
   "start": "18:00",
@@ -21363,6 +21721,47 @@
   "source_label": "MDnD listing",
   "note": "Ticketed (tickets and season pass on MDnD; no prices printed). Accompanists not listed.",
   "fetched": "2026-11-20"
+ },
+ {
+  "id": "nbm-2026-12-20-1830",
+  "date": "2026-12-20",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "O.S. Arun",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "O.S. Arun",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "V.V. Srinivasa Rao",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sherthalai R. Ananthakrishnan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "H. Sivaramakrishnan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Naadhabrahmam",
+  "festival": "Silver Jubilee Sangeetha Raga Mahothsavam",
+  "venue": "Sri Krishna Premi Maharaj Auditorium, Chellammal Vidyalaya, Nanganallur",
+  "area": "Nanganallur",
+  "source_url": "https://ragaflow.com/season/2026/organizer/naadhabrahmam",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing – check with the organiser before going.",
+  "fetched": "2026-12-07"
  },
  {
   "id": "as-2026-12-20-1830-shashanksu",
@@ -23593,7 +23992,7 @@
   "area": "Vadapalani",
   "source_url": "https://sunithi2000-lab.github.io/kutcheri/sources/posters/ramana-balachandhran-2026-27.jpg",
   "source_label": "Artist's poster",
-  "note": "Listed as \"Sastra Satsangh\"; venue not printed on the poster. From the artist's season poster \"Margazhi Music Season – Ramana Balachandhran\" (social-media post, sent in by the site owner 19 Nov 2026; copy kept with the site's sources). The poster lists co-artists without instruments; instruments given here are each artist's usual instrument. Details updated 22 Nov 2026 from the artist's website (ramanabalachandhran.com/events/margazhi-2026): SASTRA Chennai Campus, AVM Road, Vadapalani, Mon 6.30 pm, with Praveen Sparsh and Anirudh Athreya, free entry.",
+  "note": "Listed as \"Sastra Satsangh\"; venue not printed on the poster. From the artist's season poster \"Margazhi Music Season – Ramana Balachandhran\" (social-media post, sent in by the site owner 19 Nov 2026; copy kept with the site's sources). The poster lists co-artists without instruments; instruments given here are each artist's usual instrument. Details updated 22 Nov 2026 from the artist's website (ramanabalachandhran.com/events/margazhi-2026): SASTRA Chennai Campus, AVM Road, Vadapalani, Mon 6.30 pm, with Praveen Sparsh and Anirudh Athreya, free entry. Also in SASTRA Satsangh's Margazhi Mela programme (RagaFlow, 9 Dec 2026), 6.30 pm.",
   "fetched": "2026-10-12"
  },
  {
@@ -25978,6 +26377,47 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "nbm-2026-12-22-1830",
+  "date": "2026-12-22",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Ashwath Narayanan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Ashwath Narayanan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B.V. Raghavendra Rao",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Thiruvarur Bakthavathsalam",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Nerkunam S. Sankar",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Naadhabrahmam",
+  "festival": "Silver Jubilee Sangeetha Raga Mahothsavam",
+  "venue": "Sri Krishna Premi Maharaj Auditorium, Chellammal Vidyalaya, Nanganallur",
+  "area": "Nanganallur",
+  "source_url": "https://ragaflow.com/season/2026/organizer/naadhabrahmam",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing – check with the organiser before going.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "ngs-2026-12-22-1830",
   "date": "2026-12-22",
   "start": "18:30",
@@ -26002,6 +26442,32 @@
   "source_label": "MDnD listing",
   "note": "",
   "fetched": "2026-11-12"
+ },
+ {
+  "id": "sas-2026-12-22-1830",
+  "date": "2026-12-22",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "J.A. Jayant",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "J.A. Jayant",
+    "instrument": "Flute",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "spss-2026-12-22-1830",
@@ -28572,6 +29038,32 @@
   "source_label": "MDnD listing",
   "note": "",
   "fetched": "2026-11-12"
+ },
+ {
+  "id": "sas-2026-12-23-1830",
+  "date": "2026-12-23",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Somasundaram Venkateswaran",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Somasundaram Venkateswaran",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "spss-2026-12-23-1830",
@@ -31781,6 +32273,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "sas-2026-12-24-1830",
+  "date": "2026-12-24",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Gayatri Satya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Gayatri Satya",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "as-2026-12-24-1830-sanjaysubr",
   "date": "2026-12-24",
   "start": "18:30",
@@ -34676,6 +35194,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-25-1700-shashankga",
+  "date": "2026-12-25",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Shashank Ganeshan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shashank Ganeshan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "Margazhi Mahotsav 2026–27",
+  "venue": "Youth Hostel Auditorium, Indira Nagar, Adyar",
+  "area": "Adyar",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Margazhi Mahotsav – 2026–2027 – Carnatic Vocal Event\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). With Shreelakshmi S. Bhat (instrument not printed). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "scibvb-2026-12-25-1715",
   "date": "2026-12-25",
   "start": "17:15",
@@ -35041,6 +35585,83 @@
   "source_label": "MDnD listing",
   "note": "Ticketed (tickets and season pass on MDnD; no prices printed). Accompanists not listed.",
   "fetched": "2026-11-20"
+ },
+ {
+  "id": "nbm-2026-12-25-1830",
+  "date": "2026-12-25",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vinaya Karthik Rajan & Vidya Kalyanaraman & S. Saindhavi & B. Suchitra Balasubramaniam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vinaya Karthik Rajan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Vidya Kalyanaraman",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "S. Saindhavi",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B. Suchitra Balasubramaniam",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Thirucherai B. Karthik",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "A.V. Manikandan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Naadhabrahmam",
+  "festival": "Silver Jubilee Sangeetha Raga Mahothsavam",
+  "venue": "Sri Krishna Premi Maharaj Auditorium, Chellammal Vidyalaya, Nanganallur",
+  "area": "Nanganallur",
+  "source_url": "https://ragaflow.com/season/2026/organizer/naadhabrahmam",
+  "source_label": "RagaFlow listing",
+  "note": "Printed \"Iraiisai Amudham by V2S2\" – a themed vocal concert by four singers. Programme from RagaFlow's December Season 2026 listing – check with the organiser before going.",
+  "fetched": "2026-12-07"
+ },
+ {
+  "id": "sas-2026-12-25-1830",
+  "date": "2026-12-25",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Ashwath Narayanan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Ashwath Narayanan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "as-2026-12-25-1830-sanjaysubr",
@@ -37572,6 +38193,32 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "sas-2026-12-26-1600",
+  "date": "2026-12-26",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Arya Suriyanarayanan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Arya Suriyanarayanan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "skgs-2026-12-26-1600",
   "date": "2026-12-26",
   "start": "16:00",
@@ -39503,6 +40150,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2026-12-27-1115-shashankga",
+  "date": "2026-12-27",
+  "start": "11:15",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Shashank Ganeshan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shashank Ganeshan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Giri Fine Arts (Lakshmi Giri Convention Hall), Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Music Season Concert – 2026–2027 – Carnatic Vocal\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "scibvb-2026-12-27-1145",
   "date": "2026-12-27",
   "start": "11:45",
@@ -40947,6 +41620,37 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "sas-2026-12-27-1600",
+  "date": "2026-12-27",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sanjay Suresh & Arjun Suresh",
+  "main_instrument": "Violin",
+  "concert_type": "Duet",
+  "performers": [
+   {
+    "name": "Sanjay Suresh",
+    "instrument": "Violin",
+    "role": "main"
+   },
+   {
+    "name": "Arjun Suresh",
+    "instrument": "Chitravina",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "skgs-2026-12-27-1600",
   "date": "2026-12-27",
   "start": "16:00",
@@ -41854,6 +42558,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Printed \"Violin Solo\" (6.30 pm). Listed with Trichy Sankaran, K.V. Gopalakrishnan. Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "sas-2026-12-27-1830",
+  "date": "2026-12-27",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "S. Mahathi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S. Mahathi",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "spss-2026-12-27-1830",
@@ -44234,6 +44964,32 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "rasa-2026-12-28-1600",
+  "date": "2026-12-28",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "V. Shanmugasundaram",
+  "main_instrument": "Nagaswaram",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "V. Shanmugasundaram",
+    "instrument": "Nagaswaram",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "RASA – Ramana Sunritya Aalaya",
+  "festival": "27th Kala RASA Mahotsavam",
+  "venue": "Bapalal Bhavan, 15/9 1st Seaward Road, Thiruvanmiyur",
+  "area": "Thiruvanmiyur",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kala-rasa",
+  "source_label": "RagaFlow listing",
+  "note": "Printed \"Mangala Isai\" – the nagaswaram–thavil tradition; instrument not printed. Programme from RagaFlow's listing (it credits the festival's programme schedule) – check before going. Accompanists not listed.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "skgs-2026-12-28-1600",
   "date": "2026-12-28",
   "start": "16:00",
@@ -44647,6 +45403,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "rasa-2026-12-28-1700",
+  "date": "2026-12-28",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Hemalatha Mani",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Hemalatha Mani",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "RASA – Ramana Sunritya Aalaya",
+  "festival": "27th Kala RASA Mahotsavam",
+  "venue": "Bapalal Bhavan, 15/9 1st Seaward Road, Thiruvanmiyur",
+  "area": "Thiruvanmiyur",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kala-rasa",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the festival's programme schedule) – check before going. Accompanists not listed.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "scibvb-2026-12-28-1715",
   "date": "2026-12-28",
   "start": "17:15",
@@ -44935,6 +45717,58 @@
   "source_label": "MDnD listing",
   "note": "",
   "fetched": "2026-11-12"
+ },
+ {
+  "id": "as-2026-12-28-1830-shashankga",
+  "date": "2026-12-28",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Shashank Ganeshan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shashank Ganeshan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Kumaran Kundram (Sri Swaminatha Swamy Temple), Chromepet",
+  "area": "Chromepet",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Music Season Concert – Vocal Event\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). With Ranjani Parthasarathy and Saketh Prabha (instruments not printed). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "sas-2026-12-28-1830",
+  "date": "2026-12-28",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Chinmaya Sisters",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Chinmaya Sisters",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "as-2026-12-28-1830-sanjaysubr",
@@ -47883,6 +48717,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "rasa-2026-12-29-1700",
+  "date": "2026-12-29",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Papanasam Ashok Ramani",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Papanasam Ashok Ramani",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "RASA – Ramana Sunritya Aalaya",
+  "festival": "27th Kala RASA Mahotsavam",
+  "venue": "Bapalal Bhavan, 15/9 1st Seaward Road, Thiruvanmiyur",
+  "area": "Thiruvanmiyur",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kala-rasa",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the festival's programme schedule) – check before going. Accompanists not listed.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "scibvb-2026-12-29-1715",
   "date": "2026-12-29",
   "start": "17:15",
@@ -48264,6 +49124,32 @@
   "source_label": "MDnD listing",
   "note": "Accompanists per the artist's season poster: Anantha R. Krishnan (mridangam), G. Guruprasanna (kanjira).",
   "fetched": "2026-11-12"
+ },
+ {
+  "id": "sas-2026-12-29-1830",
+  "date": "2026-12-29",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "J.B. Sruthi Sagar",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "J.B. Sruthi Sagar",
+    "instrument": "Flute",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "spss-2026-12-29-1830",
@@ -50706,6 +51592,32 @@
   "fetched": "2026-11-21"
  },
  {
+  "id": "as-2026-12-30-1600-shashankga",
+  "date": "2026-12-30",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Shashank Ganeshan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shashank Ganeshan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace (Music & Events Hall), Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Music Season concert – Carnatic Vocal\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "skgs-2026-12-30-1600",
   "date": "2026-12-30",
   "start": "16:00",
@@ -51049,6 +51961,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Carnatic Mandolin Concert by Saigovind Vijayaraghavan\" (5 pm, free, offline) — one of a series of free concerts at 5 pm and 6.30 pm, 25–30 Dec; organiser, venue and accompanists not printed in the listing.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "rasa-2026-12-30-1700",
+  "date": "2026-12-30",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. Gayathri Girish",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. Gayathri Girish",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "RASA – Ramana Sunritya Aalaya",
+  "festival": "27th Kala RASA Mahotsavam",
+  "venue": "Bapalal Bhavan, 15/9 1st Seaward Road, Thiruvanmiyur",
+  "area": "Thiruvanmiyur",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kala-rasa",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the festival's programme schedule) – check before going. Accompanists not listed.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "as-2026-12-30-1700-krishnysha",
@@ -51512,6 +52450,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "sas-2026-12-30-1830",
+  "date": "2026-12-30",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Kannan Balakrishnan",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Kannan Balakrishnan",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "spss-2026-12-30-1830",
   "date": "2026-12-30",
   "start": "18:30",
@@ -51690,6 +52654,58 @@
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
   "note": "\"Nadha Laya Mahotsavam – 2026 – 2027\" (30 Dec – 3 Jan) at Sri Durga Lakshmi Saraswathi Temple, Madanandapuram, from chennaievent.com's season listing (watcher snapshot 26 Nov 2026; read 27 Nov 2026). Inaugural concert, printed \"Flute Recital\". Listed with V.V. Srinivasarao, R. Ramesh, H. Prasanna (instruments not printed). No organiser or ticket line printed. Organiser and entry found 3 Dec 2026: chennaievent.com's event pages for the series print the organiser \"Jai Sathguru Fine Arts - Regd. Porur\" and \"Free\" (e.g. https://www.chennaievent.com/event-view.php?event_id=NTY5MTM=).",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-31-0700-sreeranjan",
+  "date": "2026-12-31",
+  "start": "07:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Sreeranjane Kaushik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sreeranjane Kaushik",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Sri Kanchi Mahaperiyava Aalayam, Pichupillai Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Music Season Concert – 2026–2027 – Carnatic Vocal\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-31-0830-jayalakshm",
+  "date": "2026-12-31",
+  "start": "08:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Jayalakshmi Sekhar",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Jayalakshmi Sekhar",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Hayagrivar Temple (Sri Lakshmi Hayavadhana Perumal), Nanganallur",
+  "area": "Nanganallur",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Strings Concert – Veena Recital\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). No organiser or ticket line printed – check before going.",
   "fetched": "2026-10-12"
  },
  {
@@ -53885,6 +54901,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "rasa-2026-12-31-1700",
+  "date": "2026-12-31",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Geetha Raja",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Geetha Raja",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "RASA – Ramana Sunritya Aalaya",
+  "festival": "27th Kala RASA Mahotsavam",
+  "venue": "Bapalal Bhavan, 15/9 1st Seaward Road, Thiruvanmiyur",
+  "area": "Thiruvanmiyur",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kala-rasa",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the festival's programme schedule) – check before going. Accompanists not listed.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "as-2026-12-31-1730-abilashgir",
   "date": "2026-12-31",
   "start": "17:30",
@@ -54132,6 +55174,58 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sikkil Gurucharan\", Thu 31 Dec 2026, 6.30 pm, free (watcher snapshot read 7 Dec 2026); organiser, venue and accompanists not printed – check before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-31-1830-sreeranjan",
+  "date": "2026-12-31",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sreeranjane Kaushik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sreeranjane Kaushik",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Sringeri Jagadguru Pravachana Mandiram, Raja Annamalaipuram",
+  "area": "R.A. Puram",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Music Season Concert – 2026–2027 – Carnatic Vocal\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "sas-2026-12-31-1830",
+  "date": "2026-12-31",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "N. Vijay Siva",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "N. Vijay Siva",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "as-2026-12-31-1830-prameelama",
@@ -56333,6 +57427,32 @@
   "fetched": "2026-11-21"
  },
  {
+  "id": "sas-2027-01-02-1600",
+  "date": "2027-01-02",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "V. Deepika & V. Nandhika",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "V. Deepika & V. Nandhika",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Printed \"Deepika Nandika\". Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "skgs-2027-01-02-1600",
   "date": "2027-01-02",
   "start": "16:00",
@@ -56709,6 +57829,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "sas-2027-01-02-1830",
+  "date": "2027-01-02",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Trichur Brothers",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Trichur Brothers",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "spss-2027-01-02-1830",
   "date": "2027-01-02",
   "start": "18:30",
@@ -56991,6 +58137,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "NRI Music Festival. Listed with Chetana Shekar, Siddhanth Girish (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "as-2027-01-03-1130-sreeranjan",
+  "date": "2027-01-03",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Sreeranjane Kaushik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sreeranjane Kaushik",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Music Season Concert – 2026–2027 – Vocal Event\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ni-2027-01-03-1145",
@@ -57380,6 +58552,32 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "sas-2027-01-03-1600",
+  "date": "2027-01-03",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Rithuu Rajendran",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Rithuu Rajendran",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "as-2027-01-03-1600-shashankga",
   "date": "2027-01-03",
   "start": "16:00",
@@ -57540,6 +58738,32 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "rasa-2027-01-03-1700",
+  "date": "2027-01-03",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sukanya Ramgopal",
+  "main_instrument": "Ghatam",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Sukanya Ramgopal",
+    "instrument": "Ghatam",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "RASA – Ramana Sunritya Aalaya",
+  "festival": "27th Kala RASA Mahotsavam",
+  "venue": "Bapalal Bhavan, 15/9 1st Seaward Road, Thiruvanmiyur",
+  "area": "Thiruvanmiyur",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kala-rasa",
+  "source_label": "RagaFlow listing",
+  "note": "Printed \"Percussion ensemble\"; other players not named. Programme from RagaFlow's listing (it credits the festival's programme schedule) – check before going. Accompanists not listed.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "as-2027-01-03-1700-sjjananiy",
   "date": "2027-01-03",
   "start": "17:00",
@@ -57695,6 +58919,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2027-01-03-1815-sreeranjan",
+  "date": "2027-01-03",
+  "start": "18:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sreeranjane Kaushik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sreeranjane Kaushik",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Nandalala (NGGS), Dr. Ranga Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Music Season Concert – 2026–2027 – Vocal Event\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "kfa-2027-01-03-1830",
   "date": "2027-01-03",
   "start": "18:30",
@@ -57760,6 +59010,32 @@
   "source_label": "MDnD listing",
   "note": "Presented by Live4You (MDnD listing). Festival and venue from indian-heritage.org's 2026–27 season page: Live4You \"Jyothirgamaya – Diya Dhvani Season 2\", 29 Dec 2026 – 3 Jan 2027, Museum Theatre, Pantheon Road, Egmore. Accompanists from the artist's website (listed there as \"Jyothirgamaya 2026\", Museum Theatre, Egmore).",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "sas-2027-01-03-1830",
+  "date": "2027-01-03",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Palghat R. Ramprasad",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Palghat R. Ramprasad",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "as-2027-01-03-1830-shashanksu",
@@ -58509,6 +59785,32 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "rasa-2027-01-04-1700",
+  "date": "2027-01-04",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "R.K. Shriramkumar",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "R.K. Shriramkumar",
+    "instrument": "Violin",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "RASA – Ramana Sunritya Aalaya",
+  "festival": "27th Kala RASA Mahotsavam",
+  "venue": "Bapalal Bhavan, 15/9 1st Seaward Road, Thiruvanmiyur",
+  "area": "Thiruvanmiyur",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kala-rasa",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the festival's programme schedule) – check before going. Accompanists not listed.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "asam-2027-01-04-1730",
   "date": "2027-01-04",
   "start": "17:30",
@@ -58610,6 +59912,32 @@
   "source_label": "Organiser's website",
   "note": "Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-11-21"
+ },
+ {
+  "id": "sas-2027-01-04-1830",
+  "date": "2027-01-04",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Ramnath Bhagavath",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Ramnath Bhagavath",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "as-2027-01-04-1845-drnjnandin",
@@ -59230,7 +60558,7 @@
   "fetched": "2026-11-21"
  },
  {
-  "id": "as-2027-01-05-1830-sankarikri",
+  "id": "sas-2027-01-05-1830",
   "date": "2027-01-05",
   "start": "18:30",
   "end": "",
@@ -59246,14 +60574,14 @@
    }
   ],
   "entry": "Free",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sankari Krishnan\", Tue 5 Jan 2027, 6.30 pm, free (watcher snapshot of 2 Dec 2026, read 3 Dec 2026); organiser, venue and accompanists not printed – check before going.",
-  "fetched": "2026-10-12"
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Free on MDnD, where a concert by her at the same date and time is listed without an organiser or venue (taken to be this one). Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "as-2027-01-05-1830-harishsiva",
@@ -59930,6 +61258,32 @@
   "fetched": "2026-11-21"
  },
  {
+  "id": "sas-2027-01-06-1830",
+  "date": "2027-01-06",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. B. Vijayagopal",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Dr. B. Vijayagopal",
+    "instrument": "Flute",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "as-2027-01-06-1845-usharajago",
   "date": "2027-01-06",
   "start": "18:45",
@@ -60530,6 +61884,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Carnatic Vocal Concert by Ramakrishnan Murthy\", Thu 7 Jan 2027, 6.30 pm, free (watcher snapshot read 7 Dec 2026); organiser, venue and accompanists not printed – check before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "sas-2027-01-07-1830",
+  "date": "2027-01-07",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Shreya Devnath",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Shreya Devnath",
+    "instrument": "Violin",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "as-2027-01-07-1845-trichurbro",
@@ -61140,6 +62520,32 @@
   "fetched": "2026-12-08"
  },
  {
+  "id": "sas-2027-01-08-1830",
+  "date": "2027-01-08",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sunil R. Gargyan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sunil R. Gargyan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "as-2027-01-08-1845-sidsriram",
   "date": "2027-01-08",
   "start": "18:45",
@@ -61726,6 +63132,32 @@
   "fetched": "2026-11-21"
  },
  {
+  "id": "sas-2027-01-09-1600",
+  "date": "2027-01-09",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Delhi Sisters",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Delhi Sisters",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "ni-2027-01-09-1745",
   "date": "2027-01-09",
   "start": "17:45",
@@ -61865,7 +63297,7 @@
   "fetched": "2026-10-12"
  },
  {
-  "id": "as-2027-01-09-1830-sikkilguru",
+  "id": "sas-2027-01-09-1830",
   "date": "2027-01-09",
   "start": "18:30",
   "end": "",
@@ -61881,14 +63313,14 @@
    }
   ],
   "entry": "Free",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sikkil Gurucharan\", Sat 9 Jan 2027, 6.30 pm, free (watcher snapshot read 7 Dec 2026); organiser, venue and accompanists not printed – check before going.",
-  "fetched": "2026-10-12"
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Free on MDnD, where a concert by him at the same date and time is listed without an organiser or venue (taken to be this one). Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "as-2027-01-09-1830-sudharagun",
@@ -62458,6 +63890,32 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "sas-2027-01-10-1600",
+  "date": "2027-01-10",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "E.R. Anirudh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "E.R. Anirudh",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "bk-2027-01-10-1630-carnaticab",
   "date": "2027-01-10",
   "start": "16:30",
@@ -62585,6 +64043,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as a Chennaiyil Sangeeth Utsav concert (6.30 pm, ticketed); venue R.K Convention Centre, Neelankarai, from indian-heritage.org's 2026–27 season page (\"Chennaiyil Sangeeth Utsav Season 5, 9–14 Jan 2027, 6:30 PM\"). Accompanists not listed. chennaievent.com (21 Nov 2026) lists L. Ramakrishnan, Thiruvarur Bakthavathsalam and Dr. S. Karthick with him (instruments not printed). Venue check (5 Dec 2026): indian-heritage.org's season page now gives \"AMRK Banquet Hall, Neelankarai, ECR\" for Season 5, while NatyaNetwork prints \"RK Convention Centre, ECR\" – check the hall before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "sas-2027-01-10-1830",
+  "date": "2027-01-10",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "S. Sowmya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S. Sowmya",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "as-2027-01-10-1845-tmkrishna",
@@ -62798,6 +64282,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "sas-2027-01-11-1830",
+  "date": "2027-01-11",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. Brindha Manickavasakan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. Brindha Manickavasakan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
+ },
+ {
   "id": "nsu-2027-01-12-1430",
   "date": "2027-01-12",
   "start": "14:30",
@@ -62956,6 +64466,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as a Chennaiyil Sangeeth Utsav concert (6.30 pm, ticketed); venue R.K Convention Centre, Neelankarai, from indian-heritage.org's 2026–27 season page (\"Chennaiyil Sangeeth Utsav Season 5, 9–14 Jan 2027, 6:30 PM\"). Accompanists not listed. Venue check (5 Dec 2026): indian-heritage.org's season page now gives \"AMRK Banquet Hall, Neelankarai, ECR\" for Season 5, while NatyaNetwork prints \"RK Convention Centre, ECR\" – check the hall before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "sas-2027-01-12-1830",
+  "date": "2027-01-12",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Gayathri Kamakoti",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Gayathri Kamakoti",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "nsu-2027-01-13-1430",
@@ -63141,6 +64677,32 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as a Chennaiyil Sangeeth Utsav concert (6.30 pm, ticketed); venue R.K Convention Centre, Neelankarai, from indian-heritage.org's 2026–27 season page (\"Chennaiyil Sangeeth Utsav Season 5, 9–14 Jan 2027, 6:30 PM\"). Accompanists not listed. Accompanists from chennaievent.com's artist page (21 Nov 2026). Venue check (5 Dec 2026): indian-heritage.org's season page now gives \"AMRK Banquet Hall, Neelankarai, ECR\" for Season 5, while NatyaNetwork prints \"RK Convention Centre, ECR\" – check the hall before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "sas-2027-01-13-1830",
+  "date": "2027-01-13",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "R. Kashyap Mahesh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "R. Kashyap Mahesh",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "SASTRA Satsangh",
+  "festival": "Margazhi Mela 2026–27",
+  "venue": "SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani",
+  "area": "Vadapalani",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.",
+  "fetched": "2026-12-09"
  },
  {
   "id": "bk-2027-01-16-1030-atulkumar",

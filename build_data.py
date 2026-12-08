@@ -535,7 +535,8 @@ lineup_halls("raw_omr_margazhi_festival_2026.txt", "OMR Margazhi Festival", "OMR
 lineup_halls("raw_ohmargazhi_2026.txt", "Lasya – The Culture Hub", "OhMaRgazhi 2026", "ohm", "https://www.ohmargazhi.com/", "Organiser's website",
              {"": ("Janaki Ammal Auditorium, APL Global School, Thoraipakkam (OMR)", "Thoraipakkam")}, "From the festival's website; entry not printed.")
 lineup_halls("raw_naadhabrahmam_2026.txt", "Naadhabrahmam", "Silver Jubilee Sangeetha Raga Mahothsavam", "nbm", RF + "naadhabrahmam", RFL,
-             {"": ("Sri Krishna Premi Maharaj Auditorium, Chellammal Vidyalaya, Nanganallur", "Nanganallur")}, CHK)
+             {"": ("Sri Krishna Premi Maharaj Auditorium, Chellammal Vidyalaya, Nanganallur", "Nanganallur")},
+             "Programme from RagaFlow's December Season 2026 listing – check with the organiser before going.")
 lineup_halls("raw_hamsadhwani_nri_2026.txt", "Hamsadhwani", "31st NRI Festival of Music & Dance", "hdn", RF + "hamsadhwani", RFL,
              {"": ("Youth Hostel Auditorium, Indira Nagar, Adyar", "Adyar")}, CHK)
 NSH = {"": ("Sri Ganapathi Sachchidananda Ashram Hall, Seshadripuram, Baby Nagar, Velachery", "Velachery")}
@@ -553,6 +554,17 @@ lineup_halls("raw_msgi_kalotsav_2026.txt", "Meenakshi Sundararajan Group of Inst
 lineup_halls("raw_asthika_samajam_2026.txt", "Asthika Samajam", "Margazhi Music Festival", "asam", "https://chennaievent.com/index_search.php?q=Kamarajar", "chennaievent.com listing",
              {"": ("Asthika Samajam (Naimisaranya Mandapam), Venus Colony, Alwarpet", TTK)},
              "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.", "2026-12-08")
+
+# 2026-12-09: three programmes newly on RagaFlow's listing (SASTRA Satsangh, Kauvery Hospital, Kala RASA Mahotsavam), compiled there from the organisers' schedule images
+lineup_halls("raw_sastra_satsangh_2026.txt", "SASTRA Satsangh", "Margazhi Mela 2026–27", "sas", RF + "sastra-satsangh", RFL,
+             {"": ("SASTRA Chennai Campus, AVM Road, behind AVM Theatre, Vadapalani", "Vadapalani")},
+             "Programme from RagaFlow's listing (it credits SASTRA Satsangh's own programme schedule) – check before going.", "2026-12-09")
+lineup_halls("raw_kauvery_2026.txt", "Kauvery Hospital, Vadapalani", "Kauvery Margazhi Maha Utsavam (Edition 4)", "kmu", RF + "kauvery-hospital", RFL,
+             {"": ("Kauvery Hospital – OPD & Speciality Block, 2nd floor, Vadapalani", "Vadapalani")},
+             "Programme from RagaFlow's listing (it credits the hospital's posters); details 044-4000 6000. Accompanists not listed.", "2026-12-09")
+lineup_halls("raw_kala_rasa_2026.txt", "RASA – Ramana Sunritya Aalaya", "27th Kala RASA Mahotsavam", "rasa", RF + "kala-rasa", RFL,
+             {"": ("Bapalal Bhavan, 15/9 1st Seaward Road, Thiruvanmiyur", "Thiruvanmiyur")},
+             "Programme from RagaFlow's listing (it credits the festival's programme schedule) – check before going. Accompanists not listed.", "2026-12-09")
 
 # Artists' own websites / listings: concerts not in any organiser schedule
 for line in (ROOT / "raw_artist_sites_2026.txt").read_text().splitlines():
@@ -593,7 +605,7 @@ for line in (ROOT / "raw_accompanists_2026.txt").read_text().splitlines():
     got = []
     if accs and not any(p["role"] == "accompanist" for p in c["performers"]):
         c["performers"] += [dict(name=n, instrument=i, role="accompanist") for n, i in accs]
-        c["note"] = re.sub(r"\s*Accompanists? (?:and entry )?not (?:listed|printed)\.", "", c["note"]).strip()
+        c["note"] = re.sub(r"\s*Accompanists? (?:and entry )?not (?:listed|printed)\.", "", c["note"]).replace(" Accompanists are printed but could not be matched to each concert.", "").strip()
         got.append("accompanists")
     if entry and c["entry"] == "Not stated":
         c["entry"] = entry

@@ -1,5 +1,9 @@
-# Naadhabrahmam – Silver Jubilee Sangeetha Raga Mahothsavam, 19 Dec 2026, Nanganallur (Carnatic music only).
+# Naadhabrahmam – Silver Jubilee Sangeetha Raga Mahothsavam, 19–25 Dec 2026, Nanganallur (Carnatic music only).
 # Source: https://ragaflow.com/season/2026/organizer/naadhabrahmam (source given there: The Hindu, 1 Dec 2026); read 7 Dec 2026.
-# Not included: 6.05 pm Vishaka Hari discourse.
+# 20, 22 and 25 Dec added 9 Dec 2026 from RagaFlow's day pages ("Free – all are welcome").
+# Not included: 19 Dec 6.05 pm Vishaka Hari discourse; 21 Dec bhajan.
 # date|start|end|entry|hall|main artist(s)|accompanists|note
 2026-12-19|17:00||Not stated||Melkote M.S. Anand (Nagaswaram)|Raghul S. Venkatesh (Violin), Phanindra Bhaskara (Mridangam), R.D. Abhishek (Thavil)|
+2026-12-20|18:30||Free||O.S. Arun (Vocal)|V.V. Srinivasa Rao (Violin), Sherthalai R. Ananthakrishnan (Mridangam), H. Sivaramakrishnan (Ghatam)|
+2026-12-22|18:30||Free||Ashwath Narayanan (Vocal)|B.V. Raghavendra Rao (Violin), Thiruvarur Bakthavathsalam (Mridangam), Nerkunam S. Sankar (Kanjira)|
+2026-12-25|18:30||Free||Vinaya Karthik Rajan (Vocal), Vidya Kalyanaraman (Vocal), S. Saindhavi (Vocal), B. Suchitra Balasubramaniam (Vocal)|Thirucherai B. Karthik (Violin), A.V. Manikandan (Mridangam)|Printed "Iraiisai Amudham by V2S2" – a themed vocal concert by four singers.
