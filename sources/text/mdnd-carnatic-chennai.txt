@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-07T19:34Z
+# fetched 2026-12-08T05:46Z
 Select Language
 English
 Tamil
@@ -10,18 +10,6 @@ Malayalam
 Select Location
 0
 Filter
-4.30 PM Carnatic Vocal by K. Bharat Sundar | 6.45 PM Carnatic Vocal by Trichur Brothers | Kartik Fine Arts
-Mon, 7th Dec 2026 | 4:30 PM
-Ticketed | Offline
-Carnatic Vocal by Amrutha Venkatesh | N Vijay Siva | Margazhi Maha Utsavam
-Mon, 7th Dec 2026 | 4:45 PM
-Free | Offline
-Carnatic Vocal by Vivek Moozhikulam | Carnatic Violin Duet by Vittal Ramamurthy & Srihari Vittal
-Mon, 7th Dec 2026 | 5:00 PM
-Free | Offline
-Carnatic Vocal Concert by Ramakrishnan Murthy
-Mon, 7th Dec 2026 | 7:30 PM
-Free | Offline
 4.30 PM Carnatic Vocal by Sikkil C. Gurucharan | 6.45 PM Carnatic Vocal by Malladi Brothers | Kartik Fine Arts
 Tue, 8th Dec 2026 | 4:30 PM
 Ticketed | Offline
