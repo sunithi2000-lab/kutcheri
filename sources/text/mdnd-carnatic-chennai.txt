@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-08T05:46Z
+# fetched 2026-12-08T19:31Z
 Select Language
 English
 Tamil
@@ -19,9 +19,6 @@ Free | Offline
 Carnatic Vocal by Pathangi Brothers- Dathre S Pathangi, Dhruv S Pathangi | Samanvitha Sasidharan
 Tue, 8th Dec 2026 | 5:00 PM
 Free | Offline
-A Presentation by Amritha Murali and Team - SUNAADALAHARI
-Tue, 8th Dec 2026 | 6:30 PM
-Ticketed | Offline
 Carnatic Vocal Concert by KS Vishnudev
 Wed, 9th Dec 2026 | 4:30 PM
 Free | Offline
@@ -421,6 +418,9 @@ Free | Offline
 Carnatic Veena Concert by Vijayanti Pappu
 Mon, 21st Dec 2026 | 10:00 AM
 Free | Offline
+Carnatic Veena Concert by Veena Venkatramani
+Mon, 21st Dec 2026 | 12:30 PM
+Free | Offline
 A Carnatic Shot - Raga Saga by Ashwath Narayanan
 Mon, 21st Dec 2026 | 2:30 PM
 Ticketed | Offline
@@ -573,6 +573,9 @@ Thu, 24th Dec 2026 | 10:00 AM
 Free | Offline
 Carnatic Vocal by N. Sivaganesh, Aathreyee Krishna, Uma Ramakrishnan, N.S. Kamakshi, Carnatic Mandolin by Vishwas Hari
 Thu, 24th Dec 2026 | 1:00 PM
+Free | Offline
+Carnatic Veena Concert by Veena Venkatramani
+Thu, 24th Dec 2026 | 2:20 PM
 Free | Offline
 A Carnatic Shot - Unscripted by G Ravikiran
 Thu, 24th Dec 2026 | 2:30 PM
@@ -896,6 +899,9 @@ Carnatic Vocal Concert by Karthik Raju
 Tue, 29th Dec 2026 | 2:00 PM
 Free | Offline
 29th December 2026 | Carnatic IPL T-20
+Tue, 29th Dec 2026 | 2:00 PM
+Free | Offline
+Carnatic Veena Concert by Veena Venkatramani
 Tue, 29th Dec 2026 | 2:00 PM
 Free | Offline
 Carnatic Vocal by Venkatesan, Kanmoni Sasi, Carnatic Guitar by Vignesh Shankar, Carnatic Keyboard by Dr. Srivaralaxmi Maya Abhishek

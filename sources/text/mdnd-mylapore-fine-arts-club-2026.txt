@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2293
-# fetched 2026-12-08T05:46Z
+# fetched 2026-12-08T19:31Z
 Select Language
 English
 Tamil
@@ -12,7 +12,7 @@ Select Location
 Ticketed
 Season Tickets
 75th Year Art Festival | Season Pass | The Mylapore Fine Arts Club
-Dec 17, 2026 – Jan 14, 2027
+Dec 17, 2026 – Jan 16, 2027
 Multiple Passes
 Select Events and buy at one go
 Multiple Tickets | Mylapore Fine Arts Club

@@ -1,5 +1,5 @@
 # https://kalaverse.com/events
-# fetched 2026-12-08T05:46Z
+# fetched 2026-12-08T19:31Z
 Toggle menu
 K
 ·
@@ -11,11 +11,6 @@ Sign in
 EVENTS · BAY AREA
 Find your next experience
 Date
-Classical Music
-Classical Dance
-Devotional
-Folk
-Theatre
 Filter
 0 events
 Cards
@@ -83,6 +78,7 @@ Malappuram
 Mangaluru
 Mattannur
 Mavelikkara
+Mayiladuthurai
 Moodbidri
 Mumbai
 Mysuru
@@ -94,6 +90,7 @@ Puttur
 Satara
 Sivakasi
 Solapur
+Sri Vijaya Puram
 Sringeri
 Thanjavur
 Thiruvananthapuram
@@ -101,6 +98,7 @@ Thrissur
 Tiruchirappalli
 Tirupati
 Udupi
+Vadodara
 Vaikom
 Varanasi
 Visakhapatnam

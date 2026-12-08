@@ -1,24 +1,24 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-08T05:46Z
+# fetched 2026-12-08T19:31Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(345)
-, 345 concerts
+(343)
+, 343 concerts
 Today
-(3)
-, 3 concerts
+(5)
+, 5 concerts
 This weekend
 (15)
 , 15 concerts
 This week
-(31)
-, 31 concerts
+(28)
+, 28 concerts
 All cities
 Chennai
-(345)
-, 345 concerts
+(343)
+, 343 concerts
 Bengaluru
 (56)
 , 56 concerts
@@ -26,23 +26,6 @@ Free only
 (off)
 List
 WhatsApp text
-Tue, 8 Dec(3)
-, 3 events
-4:30 pm IST
-4.30 PM Carnatic Vocal by Sikkil C. Gurucharan | 6.45 PM Carnatic Vocal by Malladi Brothers | Kartik Fine Arts
-Narada Gana Sabha
-Sikkil Gurucharan (vocal), L Ramakrishnan, Neyveli R. Narayanan, Anirudh Athreya (kanjira)
-Ticketed
-4:30 pm IST
-Vishwasl Hari - Mandolin
-Srinivasa Shastri Hall
-Vishwasl Hari (mandolin), Madurai Sundar (mridangam), Sunil Kumar (kanjira)
-Free
-6:45 pm IST
-Anahita & Apoorva - Vocal
-Srinivasa Shastri Hall
-Anahita & Apoorva (vocal), Shruti Sarathy (violin), Sridhar Chari (mridangam), Sunil Kumar (kanjira)
-Free
 Wed, 9 Dec(5)
 , 5 events
 4:30 pm IST
@@ -976,8 +959,8 @@ Dr Padma Subrahmanyam | Bharatanatyam | Bharat Kalachar
 Bharat Kalachar
 Padma Subramanyam (bharatanatyam)
 Ticketed
-Sat, 26 Dec(15)
-, 15 events
+Sat, 26 Dec(16)
+, 16 events
 9:00 am IST
 Veena: R Parthasarathy (Veena)
 The Music Academy
@@ -1038,6 +1021,11 @@ Soorya Gayathri & Party | Devotional | Bharat Kalachar
 Bharat Kalachar
 Soorya Gayathri (vocal)
 Ticketed
+6:00 pm IST
+Transcending Line and Layam
+The Folly at Amethyst
+Charulatha Chandrasekar (veenai), Gururaghavendra (mridangam), Trichy Murali (ghatam)
+Free
 6:30 pm IST
 Carnatic Vocal by Trichur Brothers | Narada Gana Sabha
 Narada Gana Sabha
@@ -1856,8 +1844,7 @@ Mon, Dec
 no concerts
 8
 Tue, Dec
-3
-concerts
+no concerts
 9
 Wed, Dec
 5
@@ -1928,7 +1915,7 @@ Fri, Dec
 concerts
 26
 Sat, Dec
-15
+16
 concerts
 27
 Sun, Dec

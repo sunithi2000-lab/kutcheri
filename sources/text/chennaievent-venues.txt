@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-08T05:46Z
+# fetched 2026-12-08T19:31Z
 Today's Visitors
-4579
+15047
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -86,11 +86,6 @@ No:27/15, Sambandham Street,
 Devanathan Road, Mandavelli, 9840971562
 December 2026 Events Count
 2
-Giri Fine Arts (Lakshmi Giri Convention Hall)
-Giri Building Basement , North Mada Street
-Mylapore, 044 2464 0376/2495 3820
-December 2026 Events Count
-1
 Giri Showroom
 55, Alankamony Arcade, Street No. 2, next to Indusind Bank,
 Kamakoti Nagar, Pallikaranai,, 080-69798999, 080-69798999
@@ -106,6 +101,11 @@ No 3, Thandavarayan Street
 MRC Nagar , Raja Annamalai Puram, 044-2495 5603
 December 2026 Events Count
 2
+Jyothi Indira Thirumana Mandapam
+Valasaravakkam
+-, 6551342155
+December 2026 Events Count
+1
 Kalaa Srushti Academy
 #3, 3rd Main Road, Pallavapuram
 New Colony, Chromepet,
@@ -124,6 +124,11 @@ December 2026 Events Count
 Kumaran Kundram(Sri Swaminatha Swamy Temple)
 Hastinapuram Main Rd, Nehru Nagar
 Chromepet
+December 2026 Events Count
+1
+Lakshmi Giri Convention Hall
+Giri Building Basement , North Mada Street
+Mylapore, 044 2464 0376/2495 3820
 December 2026 Events Count
 1
 Museum Theatre
@@ -186,6 +191,11 @@ No 5, Rajah Annamalai Mandram, Esplanade Road, Opp to Tiruvalluvar Bus Terminus
 BROADWAY, 044 2534 1958
 December 2026 Events Count
 1
+Ranjani Hall
+15th St, Nanganallur Co-op Society Colony
+Nanganallur, 097102 59729
+December 2026 Events Count
+4
 RR Sabha - Sundareswarar Hall
 No.30/1, Sundareswarar Street Near Lady Sivaswamy School
 Mylapore, 86103 57987, 044 2464 1767
@@ -195,7 +205,7 @@ RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall
 No 30/1, Sundareswarar Street, Mylapore, Near Sivaswamy School
 Mylapore, 9884190454, 044 - 24641767
 December 2026 Events Count
-28
+29
 Sasthri Hall (Srinivasa Sastri Hall - Auditorium)
 Luz Church Rd, Kapali Thottam, Near Mylapore Club Auditorium (044) 24460767, (044) 24997608 Luz Church Road,
 Mylapore, 044 24997608, 044 24460767 or 044 24997608
