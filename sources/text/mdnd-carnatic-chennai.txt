@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-09T02:52Z
+# fetched 2026-12-09T19:31Z
 Select Language
 English
 Tamil
@@ -25,16 +25,16 @@ Free | Offline
 Carnatic Vocal Concert by Amritha Murali
 Wed, 9th Dec 2026 | 6:30 PM
 Free | Offline
-A Presentation by Amrutha Venkatesh and Team - SUNAADALAHARI
-Wed, 9th Dec 2026 | 6:30 PM
-Ticketed | Offline
+Carnatic Veena Concert by Veena Venkatramani
+Thu, 10th Dec 2026 | 4:00 PM
+Free | Offline
 4.30 PM Carnatic Vocal by Vignesh Ishwar | 6.45 PM Carnatic Flute by Shashank Subrahmanyam | Kartik Fine Arts
 Thu, 10th Dec 2026 | 4:30 PM
 Ticketed | Offline
 Carnatic Vocal by Kruthi Bhat | Upanyasam by Dushyant Sridhar with Aditya Madhavan | Margazhi Maha Utsavam
 Thu, 10th Dec 2026 | 4:45 PM
 Free | Offline
-ABISHEK RAGHURAMAN - Vocal | Brahma Gana Sabha
+ABHISHEK RAGHURAM - Vocal | Brahma Gana Sabha
 Thu, 10th Dec 2026 | 6:15 PM
 Ticketed | Offline
 A Presentation by K Gayathri and Team - SUNAADALAHARI
@@ -433,6 +433,9 @@ Ticketed | Offline
 4.30 PM Carnatic Vocal Concert by Amrutha Venkatesh | 7:00 PM QFR fame Subhashree Thanikachalam | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
 Mon, 21st Dec 2026 | 4:30 PM
 Ticketed | Offline
+Carnatic Veena Concert by Veena Venkatramani
+Mon, 21st Dec 2026 | 6:00 PM
+Free | Offline
 GANESH & KUMARESH - Violin | Brahma Gana Sabha
 Mon, 21st Dec 2026 | 6:15 PM
 Ticketed | Offline
@@ -772,10 +775,13 @@ Ticketed | Offline
 Carnatic Vocal Concert by H. Sooryanarayanan
 Sun, 27th Dec 2026 | 10:30 AM
 Free | Offline
-Carnatic Vocal Concert by Rishabh Kaushik
-Sun, 27th Dec 2026 | 2:00 PM
+Carnatic Veena Concert by Veena Venkatramani
+Sun, 27th Dec 2026 | 11:45 AM
 Free | Offline
 27th December 2026 | Carnatic IPL T-20
+Sun, 27th Dec 2026 | 2:00 PM
+Free | Offline
+Carnatic Vocal Concert by Rishabh Kaushik
 Sun, 27th Dec 2026 | 2:00 PM
 Free | Offline
 Laya Chathura - Kanjira Quartet | Narada Gana Sabha
@@ -837,6 +843,9 @@ Mon, 28th Dec 2026 | 2:00 PM
 Free | Offline
 Carnatic Vocal by Sowmya Subramanian, Gokul Namagiripettai, Karaikkal Jaisankar, Carnatic Veena by Nirmala Rajasekar
 Mon, 28th Dec 2026 | 2:15 PM
+Free | Offline
+Carnatic Veena Concert by Veena Venkatramani
+Mon, 28th Dec 2026 | 2:30 PM
 Free | Offline
 Carnatic Vocal by Ashwath Narayanan | Narada Gana Sabha
 Mon, 28th Dec 2026 | 3:30 PM

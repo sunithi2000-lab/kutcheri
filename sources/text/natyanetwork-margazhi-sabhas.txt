@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi/sabhas
-# fetched 2026-12-09T02:52Z
+# fetched 2026-12-09T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -52,6 +52,7 @@ Venues in Chennai
 Explore the season by sabha. Pick one to see its address, map, tickets and every concert, day by day.
 All venues
 Alwarpet
+Ambattur
 Chennai
 Chennai - 600004
 ECR
@@ -61,14 +62,16 @@ Luz
 Main Hall
 Mandaveli-R.A. Puram
 Mylapore
+Nanganallur
 Royapettah
 T-Nagar
 T. Nagar
 Teynampet
 Tharamani
 Thiruvanmiyur
+Triplicane
 Velachery
-34 venues with schedules
+40 venues with schedules
 Search venues
 TM
 The Music Academy
@@ -84,9 +87,12 @@ Chennai · 67 programmes
 NG
 Narada Gana Sabha
 Chennai · 48 programmes
+KF
+Kartik Fine Arts
+Main Hall · 42 programmes
 PS
 Sri Parthasarathy Swami Sabha
-Luz · 41 programmes
+Luz · 42 programmes
 CA
 Charsur Arts Foundation
 Teynampet · 40 programmes
@@ -102,15 +108,12 @@ Velachery · 31 programmes
 TI
 The Indian Fine Arts Society
 Alwarpet · 29 programmes
+BG
+Brahma Gana Sabha
+Mylapore · 27 programmes
 C
 Carnatica
 Thiruvanmiyur · 27 programmes
-BG
-Brahma Gana Sabha
-Mylapore · 25 programmes
-KF
-Kartik Fine Arts
-Main Hall · 23 programmes
 SA
 M.S. Subbulakshmi Arangam
 Tharamani · 15 programmes
@@ -122,14 +125,14 @@ Meenakshi Sundararajan Group of Institutions
 Kodambakkam · 15 programmes
 Kalakshetra
 Thiruvanmiyur · 11 programmes
+Live4You
+Nanganallur · 11 programmes
 S
 Sunaadalahari
 Alwarpet · 10 programmes
 A
 Aalaap
 Alwarpet · 10 programmes
-Live4You
-Egmore · 10 programmes
 RF
 Roshini Fine Arts
 Chennai · 8 programmes
@@ -160,15 +163,33 @@ Chennai - 600004 · 2 programmes
 TC
 Tamil Cultural Academy
 Mandaveli-R.A. Puram · 2 programmes
+AA
+Anusham Arts Academy
+T. Nagar · 2 programmes
 PW
 Pāri Washington
 Royapettah · 1 programmes
+CT
+Chennaiyil Tiruvaiyaaru
+Teynampet · 1 programmes
+SF
+Subham Fine Arts
+Triplicane · 1 programmes
+T
+TTVV
+Teynampet · 1 programmes
+NF
+Neelakantan Fine Arts
+Velachery · 1 programmes
 TB
 Sri Thyaga Brahma Gana Sabha
 T-Nagar · 1 programmes
-AA
-Anusham Arts Academy
-T. Nagar · 1 programmes
+J
+Jyothirgamaya
+Egmore · 1 programmes
+GG
+Gandharva Gana Sabha
+Ambattur · 1 programmes
 SCHEDULES NOT OUT YET
 Mudhra
 Festival 1–27 Dec announced; programme not out yet

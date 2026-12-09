@@ -1,6 +1,5 @@
 # https://season.mylaporetimes.com/sabha-schedule/
-# fetched 2026-12-09T02:52Z
-MARGAZHI 2026 IN MYLAPORE
+# fetched 2026-12-09T19:31Z
 Sabha Schedule
 Sl.No Sabha
 1. Bharatiya Vidya Bhavan
@@ -31,7 +30,7 @@ Sidelights
 Reels
 Contact
 Sabha Schedule
-Copyright © 2026 Mylapore Times
+Copyright © 2026 Mylapore Times · Privacy Policy · Terms of Service
 ===== PDF: https://season.mylaporetimes.com/schedules-2026/Bharatiya-vidya-bhavan.pdf =====
 BHAVAN'S MARGHAZI MAHOTSAV 2026-FIRST EDITION
 IN ASSOCIATION WITH SOUTH ZONE CULTURAL CENTRE

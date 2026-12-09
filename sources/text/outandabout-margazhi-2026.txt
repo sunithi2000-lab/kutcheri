@@ -1,8 +1,8 @@
 # https://outandabouthq.com/margazhi-2026/
-# fetched 2026-12-09T02:52Z
+# fetched 2026-12-09T19:31Z
 Out & About India › Margazhi 2026 schedule
 Margazhi 2026 concert schedule: the Chennai December season, day by day
-1201 concerts · 41 sabhas · 527 free · Tue 17 Nov – Sun 17 Jan 2027
+1286 concerts · 42 sabhas · 612 free · Tue 17 Nov – Sun 17 Jan 2027
 Carnatic vocal and instrumental concerts, Bharatanatyam and dance, lec-dems, harikatha and bhajans from every published sabha schedule, with times, halls and where to buy tickets. Numbers grow as sabhas publish.
 🎶 Open the day planner🛏️ Plan your stay
 Concerts by date
@@ -49,41 +49,41 @@ Sat 5 Dec
 Sun 6 Dec
 8 concerts · 4 free
 Mon 7 Dec
-4 concerts · 2 free
+6 concerts · 4 free
 Tue 8 Dec
-4 concerts · 2 free
+6 concerts · 4 free
 Wed 9 Dec
-5 concerts · 3 free
+7 concerts · 5 free
 Thu 10 Dec
-5 concerts · 2 free
+7 concerts · 4 free
 Fri 11 Dec
-11 concerts · 6 free
+13 concerts · 8 free
 Sat 12 Dec
-19 concerts · 11 free
+21 concerts · 13 free
 Sun 13 Dec
-26 concerts · 8 free
+31 concerts · 13 free
 Mon 14 Dec
-20 concerts · 7 free
+26 concerts · 13 free
 Tue 15 Dec
 27 concerts · 7 free
 Wed 16 Dec
-32 concerts · 14 free
+38 concerts · 20 free
 Thu 17 Dec
-38 concerts · 13 free
+44 concerts · 19 free
 Fri 18 Dec
-42 concerts · 13 free
+48 concerts · 19 free
 Sat 19 Dec
-47 concerts · 15 free
+53 concerts · 21 free
 Sun 20 Dec
-46 concerts · 14 free
+52 concerts · 20 free
 Mon 21 Dec
-42 concerts · 13 free
+48 concerts · 19 free
 Tue 22 Dec
-43 concerts · 15 free
+50 concerts · 22 free
 Wed 23 Dec
-41 concerts · 14 free
+48 concerts · 21 free
 Thu 24 Dec
-45 concerts · 14 free
+51 concerts · 20 free
 Fri 25 Dec
 47 concerts · 15 free
 Sat 26 Dec
@@ -91,13 +91,13 @@ Sat 26 Dec
 Sun 27 Dec
 57 concerts · 16 free
 Mon 28 Dec
-55 concerts · 19 free
+56 concerts · 20 free
 Tue 29 Dec
-57 concerts · 23 free
+58 concerts · 24 free
 Wed 30 Dec
-45 concerts · 19 free
+46 concerts · 20 free
 Thu 31 Dec
-45 concerts · 22 free
+48 concerts · 25 free
 January 2027
 Fri 1 Jan
 35 concerts · 18 free
@@ -139,4 +139,4 @@ Are Margazhi concerts free?
 Where do I buy tickets?
 Which sabhas are covered?
 Where should I stay for the season?
-Schedules as published by the sabhas; last updated 2026-12-03. Times are IST. Line-ups change, so check with the sabha before you travel. Open the interactive planner to filter by sabha, type, time of day and free concerts.
+Schedules as published by the sabhas; last updated 2026-12-09. Times are IST. Line-ups change, so check with the sabha before you travel. Open the interactive planner to filter by sabha, type, time of day and free concerts.

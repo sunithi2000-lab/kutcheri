@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi
-# fetched 2026-12-09T02:52Z
+# fetched 2026-12-09T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -47,13 +47,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 907 concerts from 34 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 937 concerts from 40 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
-169
+190
 Music
-677
+686
 Everything
-907
+937
 Sabhas
 Artists
 Add your programme
@@ -125,22 +125,22 @@ Sri Krishna Gana Sabha
 Bharat Kalachar
 Mylapore Fine Arts Club (Regd)
 Narada Gana Sabha
+Kartik Fine Arts
 Sri Parthasarathy Swami Sabha
 Charsur Arts Foundation
 Swaminathan
 Anujan Broadcasts and Sri Dayaa Trust
 Nada Sudha
 The Indian Fine Arts Society
-Carnatica
 Brahma Gana Sabha
-Kartik Fine Arts
+Carnatica
 M.S. Subbulakshmi Arangam
 INDIAN STAGE
 Meenakshi Sundararajan Group of Institutions
 Kalakshetra
+Live4You
 Sunaadalahari
 Aalaap
-Live4You
 Roshini Fine Arts
 Beachville Coffee Roasters
 Chennaiyil Sangeeth Utsav
@@ -151,30 +151,39 @@ Tamil Isai Sangam
 Minnaminni (Mélange Fest)
 Paadarivom Padipparivom
 Tamil Cultural Academy
-Pāri Washington
-Sri Thyaga Brahma Gana Sabha
 Anusham Arts Academy
+Pāri Washington
+Chennaiyil Tiruvaiyaaru
+Subham Fine Arts
+TTVV
+Neelakantan Fine Arts
+Sri Thyaga Brahma Gana Sabha
+Jyothirgamaya
+Gandharva Gana Sabha
 Neighbourhood
 All areas
 Alwarpet (70)
+Ambattur (1)
 Bengaluru (1)
 Chennai (199)
 Chennai - 600004 (2)
 Chennai -42 (11)
 ECR (6)
-Egmore (10)
+Egmore (11)
 Kodambakkam (15)
 Luz (2)
 Main Hall (1)
 Mandaveli-R.A. Puram (2)
-Mylapore (263)
+Mylapore (285)
+Nanganallur (1)
 Royapettah (1)
 T-Nagar (1)
-T. Nagar (227)
-Teynampet (40)
+T. Nagar (228)
+Teynampet (42)
 Tharamani (18)
 Thiruvanmiyur (18)
-Velachery (20)
+Triplicane (1)
+Velachery (21)
 Artist
 All artists
 "Agre Pashyami" by Anithaguha's Bharathanjali
@@ -187,6 +196,7 @@ All artists
 31st Year Celebrations - Mega Isai Vizha - Perumalin Perumai
 4 :00 PM
 5 :45 PM
+50 students of Guru Krishnakumari Narendran
 A S Murali
 A. Kanyakumari
 A.S.Murali
@@ -197,6 +207,7 @@ Abhishek Raghuram - Vocal
 Abhishek Raghuram and S S Shashank
 Abhishek Raghuram and Sruti Sagar
 Abhishek Ravishankar
+Abhyasa Ensemble and Lavanya Sankar
 Abilash Giriprasad
 Abishek Raghuraman - Vocal
 Adiitya Sridhar (Memphis Murali Raghavan)
@@ -204,6 +215,7 @@ Adithyanarayanan S and Anirudh Venkatesh - Vocal
 Aditya Madhavan
 Aditya Narayanan
 Aditya Ravidas for Anandha Margazhi
+Aishwarya Ananth Karthik
 Aishwarya Balasubramanian
 Aishwarya Shankar
 Aishwarya Valli Kakulapati & Harini N S
@@ -251,6 +263,7 @@ Arushi Mudgal
 Ashok Ramani
 Ashwath Narayanan
 Ashwath Narayanan - Vocal
+Ashwini Sam Paul Vishwanathan
 Atul Kumar
 Award Function
 B J Madhuri Kaushik
@@ -258,6 +271,7 @@ B Kannan and Party
 B. Suchithra
 B.K.Shafeekudeen & Shabana
 B.V. Balasai
+Bala Devi Chandrashekar
 Bala Kala Vaibhavam by Bala Kala Bharthy Awardees
 Baladevi Chandrasekaran
 Bangalore Brothers
@@ -344,16 +358,21 @@ Dr. K. Gayatri
 Dr. K.Gayatri
 DR. N.J. Nandini
 Dr. N.Jayakrishnan Unni
+Dr. Narthaki Nataraj
 Dr. Neena Prasad
 Dr. Nithyashree Mahadevan - Vocal
 Dr. Nithyasree Mahadevan
 Dr. Pantula Rama - Vocal
+Dr. Preetha Sampath
 Dr. Renganatha Sharma
+Dr. S. Divyasena
 Dr. Sheela Unnikrishnan - Bharatanatyam
 Dr. Sriram Parasuram
 Dr. Subha Ganesan - Vocal
 Dr. Sudha Ragunathan
+Dr. Sweta Ravisankar from Portland, OR, Usa
 Dr. V Subashri
+Dr. Vyshnavie Sainath
 Dr.K. Gayatri
 Dr.M Narmadha - Violin
 Dr.N.J. Nandini
@@ -425,6 +444,7 @@ K. R. Manasvini
 K.Bharat Sundar
 K.S. Vishnudev
 K.S.Vishnudev
+Kaavya Ravi Shankar
 Kalakshetra Foundation
 Kalakshetra Foundation presents ‘Rukmini Kalyanam’
 Kalyanapuram S Aravind
@@ -438,6 +458,7 @@ Kanyakumari
 Karthik Raju - USA
 Kasi Ayşola
 Kathadi Ramamurthy
+Kavitha Ramu
 Kiranmayee Madupu
 Kolkata Padmavathi Saranathan
 Kripas Centre for Fine Arts presents Munna oru kaalaththula
@@ -460,6 +481,7 @@ Kunnakudi M Balamuralikrishna & Shashank Subramanyam
 Kunnakudi M. Balamuralikrishna
 Kunnakudi M.Balamuralikrishna
 Lakshmi Parthasarathy Athreya
+Lakshmi Parthasarathy Athreya and Pravaaha Centre for Movement
 Lakshmi Ramaswamy
 Lalgudi Duo
 Lalgudi G.J.R.Krishnan and Lalgudi Vijayalakshmi - Violin
@@ -537,6 +559,7 @@ Nithyasree Mahadevan
 Nivrithi Mahesh
 NJ Nandhini - Vocal
 NJ Nandini
+Nrithodaya the Academy of Performing Arts, Mumbai
 Nrithyakshethra Dance Academy presents Madurai R Muralidharans Sri Krishna Leela
 Nritya - Namasankeerthanam a dance ballet in Bhajan Sampradaya
 Nrityagram
@@ -578,6 +601,7 @@ Prince Rama Varma
 Prince Rama Varma - Vocal
 Pritam Das
 Priya Krishnamurthy
+Priya Murle
 Priyadarshini Govind
 Priyadarsini Govind
 Priyadarsini Govind - Bharatanatyam
@@ -683,6 +707,7 @@ Seetha Narayanan
 Senkottai Harihara Bhagavatar
 Shabin Bright
 Shankar Kandasamy
+Shankarananda Kalakshetra
 Shanmuga Sundaram
 Shanthala Subramaniam
 Sharmatha Viswanath
@@ -695,6 +720,7 @@ Shijith Nambiar & Parvathy Menon
 Shishir Kumar
 Shivamohanam - Mosalikanti's School of Kuchipudi
 Shobana
+Shobana Bhalchandra
 Shobhana
 Shreema Upadhyaya
 Shreya Devnath
@@ -794,6 +820,7 @@ Urmila Sathyanarayanan
 V Deepika & V Nandhika
 V Krupaa Lakshmi
 V Venkatanagarajan - Vocal
+V. Balagurunathan
 V.Deepika & V. Nandhika
 V.Venkatanagarajan
 Vaibhav Arekar
@@ -803,6 +830,7 @@ Vaishnavi Ramdos
 Vaishnavi Vitthal Dhore
 VAK Ranga Rao, Dushyanth Sridhar and G Srikanth
 Vani Ramamurthi
+Varsha Akhouri, alumni of kalakshetra
 Vasudha Ravi
 Vasudha Ravi - Vocal
 Veena Venkatramani
@@ -864,16 +892,24 @@ Search
 Next up
 Free entry only
 4:30 pm
-in 7 h 52 min
-Dr.K. Gayatri
+in 15 h 13 min
+Vignesh Ishwar
 Kartik Fine Arts · Chennai
+6:15 pm
+in 16 h 58 min
+Abishek Raghuraman - Vocal
+Brahma Gana Sabha · Mylapore
 6:30 pm
-in 9 h 52 min
+in 17 h 13 min
+G. Ravikiran
+Swaminathan · Chennai
+6:30 pm
+in 17 h 13 min
 A Presentation
 Sunaadalahari · Alwarpet
 6:45 pm
-in 10 h 7 min
-Kunnakudi M. Balamuralikrishna
+in 17 h 28 min
+Shashank Subrahmanyam
 Kartik Fine Arts · Chennai
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
@@ -996,16 +1032,30 @@ Sat
 Jan 23
 Sun
 Jan 24
-Wednesday, 9 December
-3 CONCERTS FOUND
+Thursday, 10 December
+5 CONCERTS FOUND
 Free
 Ticketed
 4:30 pm
 Music
-Dr.K. Gayatri
+Vignesh Ishwar
 VOCAL
 Kartik Fine Arts
 Narada Gana Sabha, Chennai
+Ticketed
+6:15 pm
+Music
+Abishek Raghuraman - Vocal
+VOCAL
+Brahma Gana Sabha
+Rasika Ranjani Sabha, Mylapore
+Ticketed
+6:30 pm
+Music
+G. Ravikiran
+VOCAL
+Swaminathan
+Vani Mahal, Chennai
 Ticketed
 6:30 pm
 Music
@@ -1015,8 +1065,8 @@ Indira Ranganathan Trust, Alwarpet
 Ticketed
 6:45 pm
 Music
-Kunnakudi M. Balamuralikrishna
-VOCAL
+Shashank Subrahmanyam
+INSTRUMENTAL
 Kartik Fine Arts
 Narada Gana Sabha, Chennai
 Ticketed
