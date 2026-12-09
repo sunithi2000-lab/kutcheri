@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-08T19:31Z
+# fetched 2026-12-09T02:52Z
 Today's Visitors
-15047
+2606
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -17,7 +17,7 @@ Arkay Convention Center
 No 146/3 OMS Lakshana, Royapettah High Road, Corner Landmark:Near Luz,
 Mylapore, 9381007317 , 044-2466 1130, 044-6642 1453
 December 2026 Events Count
-18
+26
 Arulmighu Ashtalakshmi Temple
 1, Mahalakshmi Kovil Street,
 Kalakshetra Colony, ,Besant Nagar
@@ -165,7 +165,7 @@ Narada Gana Sabha - Swami Haridhos Giri - Mini Hall
 314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-19
+21
 P.S. Dakshinamurthy Hall
 No 215 P S Higher Secondary School Complex, R K Mutt Road, Opposite Ramakrishna Mutt
 Mylapore , 044-2461 4696

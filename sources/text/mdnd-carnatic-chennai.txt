@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-08T19:31Z
+# fetched 2026-12-09T02:52Z
 Select Language
 English
 Tamil
@@ -10,15 +10,6 @@ Malayalam
 Select Location
 0
 Filter
-4.30 PM Carnatic Vocal by Sikkil C. Gurucharan | 6.45 PM Carnatic Vocal by Malladi Brothers | Kartik Fine Arts
-Tue, 8th Dec 2026 | 4:30 PM
-Ticketed | Offline
-Carnatic Vocal by Carnatica Brothers | Sriranjani Tapasya Santhanagopalan | Margazhi Maha Utsavam
-Tue, 8th Dec 2026 | 4:45 PM
-Free | Offline
-Carnatic Vocal by Pathangi Brothers- Dathre S Pathangi, Dhruv S Pathangi | Samanvitha Sasidharan
-Tue, 8th Dec 2026 | 5:00 PM
-Free | Offline
 Carnatic Vocal Concert by KS Vishnudev
 Wed, 9th Dec 2026 | 4:30 PM
 Free | Offline

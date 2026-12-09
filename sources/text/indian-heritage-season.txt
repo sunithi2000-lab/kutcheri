@@ -1,5 +1,5 @@
 # https://www.indian-heritage.org/musicseason/sch.html
-# fetched 2026-12-08T19:31Z
+# fetched 2026-12-09T02:52Z
 Music Season
 Schedule
 Awards
@@ -159,7 +159,7 @@ Schedule ; Info
 Venue: Srinivasa Sastri Hall, Luz Church Road, Mylapore, Chennai
 RASOHAM
 Kutty Kutchery Festival 2026 (12 - 21 Dec 2026)
-Schedule ; Info
+Schedule ; All posters (pdf) ; Info
 Venue: 28 Murray’s Gate Road, Alwarpet, Chennai
 SciArtsRUs
 7th edition of Margazhi Matram 2026 (23-29 Dec 2026)
@@ -415,6 +415,7 @@ BHAVAN'S MARGAZHI MAHOTSAV 2026 - FIRST EDITION
 Venue : BHAVAN’S POTTIPATI GNANAMBA OBUL REDDY AUDITORIUM
 18,20,22, East Mada Street, Mylapore, Chennai-600 004
 IN ASSOCIATION WITH SOUTH ZONE CULTURAL CENTRE
+===== PDF: https://www.indian-heritage.org/musicseason/2627/kuttykutchery.pdf ===== [skipped: status 200, 20639313 bytes]
 ===== PDF: https://krishnaganasabha.com/assets/images/nkc/margazhimela2026/MM_schedule(2026).pdf =====
 70th Margazhi Mela
 Saturday 12.12.26
@@ -869,4 +870,3 @@ Trivandrum Rajagopal (Kanjira)
 Revival ‘Jaya Jaya Devi’- choreographed by
 Guru Rhadha (Bharatanatyam) (TICKETED CONCERT)
 ===== PDF: https://www.indian-heritage.org/musicseason/2627/tbgs1.pdf ===== [skipped: status 200, 9140813 bytes]
-===== PDF: https://www.indian-heritage.org/musicseason/2627/iccr.pdf =====

@@ -1,5 +1,5 @@
 # https://chennai2go.in/events/music
-# fetched 2026-12-08T19:31Z
+# fetched 2026-12-09T02:52Z
 Skip to content
 chennai
 2
@@ -16,7 +16,7 @@ Today
 Tomorrow
 This Weekend
 This Week
-Tomorrow
+Today
 Wednesday 9 December
 Mahakavi Bharathiyar Tribute Concert
 6:00 PM · Bharathiyar Illam
@@ -280,8 +280,8 @@ Guindy
 Nandambakkam
 T. Nagar
 Vadapalani & Kodambakkam
-Anna Nagar
 East Coast Road (ECR)
+Anna Nagar
 All areas
 Venues
 CHENNAI2GO
@@ -297,6 +297,9 @@ About
 Contact
 Privacy
 Terms
+Get the City2Go app:
+iPhone
+Android
 More cities:
 Delhi
 Mumbai
