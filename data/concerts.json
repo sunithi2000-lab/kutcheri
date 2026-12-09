@@ -6864,6 +6864,32 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "as-2026-12-12-1600-sreeranjan",
+  "date": "2026-12-12",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sreeranjane Kaushik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sreeranjane Kaushik",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "ER Rajanikanth Old Age Home, near Bharat Engineering College, Selaiyur",
+  "area": "Selaiyur",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Music Season Concerts – 2026–2027 – Carnatic Vocal\", Sat 12 Dec, 4 pm (watcher snapshot of 9 Dec 2026, read 10 Dec 2026). No organiser, accompanists or ticket line printed – at an old age home, so check that visitors are welcome before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "stbgs-2026-12-12-1600",
   "date": "2026-12-12",
   "start": "16:00",
@@ -7037,6 +7063,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Mysore V. Srikanth, Praveen Sparsh, G. Guru Prasanna (kanjira) (instruments not printed except where shown). Season and daily tickets on MDnD.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "as-2026-12-12-1630-umakumar",
+  "date": "2026-12-12",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Uma Kumar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Uma Kumar",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "Nanganallur Margazhi Kala Sangamam",
+  "venue": "Ranjani Hall, Nanganallur",
+  "area": "Nanganallur",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Nanganallur Margazhi Kala Sangamam – Vocal Event\", Sat 12 Dec, 4.30 pm, with R. Srikriti, Delhi Rajasubramanian and G. Ganapathy (instruments not printed) (watcher snapshot of 9 Dec 2026, read 10 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ngsp-2026-12-12-1700",
@@ -24296,6 +24348,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-22-0915-shashankga",
+  "date": "2026-12-22",
+  "start": "09:15",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Shashank Ganeshan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shashank Ganeshan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "Ananda Margazhi Kalai Vizha",
+  "venue": "Anandam (a free home for senior citizens), Kallikuppam, Ambattur",
+  "area": "Ambattur",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Ananda Margazhi Kalai Vizha – Vocal Event\", Tue 22 Dec, 9.15 am (watcher snapshot of 9 Dec 2026, read 10 Dec 2026). No organiser, accompanists or ticket line printed – at a home for senior citizens, so check that visitors are welcome before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "cfa-2026-12-22-0930",
   "date": "2026-12-22",
   "start": "09:30",
@@ -26074,6 +26152,32 @@
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
   "note": "Printed \"Musical Evening – Vocal Event\" in the \"66th Year Mandala Pooja\" series (21–26 Dec; its other evening items are namasankeerthanam, not listed here), chennaievent.com's season listing (watcher snapshot 26 Nov 2026; read 27 Nov 2026). Listed with Neela Jayakumar, V.R. Jayakumar (instruments not printed). No organiser or ticket line printed. Organiser and entry found 3 Dec 2026 on chennaievent.com's event page for the series: \"Ayyappa Baktha Samajam (Regd No:13), Mandavelipakkam\", Free.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-22-1730-shashankga",
+  "date": "2026-12-22",
+  "start": "17:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Shashank Ganeshan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shashank Ganeshan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "Jyothi Indra Yuva Utsavam 2026",
+  "venue": "Jyothi Indira Thirumana Mandapam, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Jyothi Indra Yuva Utsavam – 2026 – Carnatic Concert – Vocal Event\", Tue 22 Dec, 5.30 pm, with Sudarshan Prasanna (USA) and Arnav Sudharshan (instruments not printed) (watcher snapshot of 9 Dec 2026, read 10 Dec 2026). No organiser printed (the Jyothi Indira Margazhi Yuvautsav is run by Lalitha Jewellery – not assumed); area as given for the hall in the Sabhas list. No ticket line printed.",
   "fetched": "2026-10-12"
  },
  {

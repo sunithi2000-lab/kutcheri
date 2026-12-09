@@ -567,7 +567,9 @@ lineup_halls("raw_kala_rasa_2026.txt", "RASA – Ramana Sunritya Aalaya", "27th 
              "Programme from RagaFlow's listing (it credits the festival's programme schedule) – check before going. Accompanists not listed.", "2026-12-09")
 
 # Artists' own websites / listings: concerts not in any organiser schedule
-for line in (ROOT / "raw_artist_sites_2026.txt").read_text().splitlines():
+# 2026-12-10: raw_artist_sites_more_2026.txt holds later one-off finds in the same format (so the large file need not be rewritten for a few lines)
+ARTIST_SITES = "\n".join((ROOT / f).read_text() for f in ("raw_artist_sites_2026.txt", "raw_artist_sites_more_2026.txt"))
+for line in ARTIST_SITES.splitlines():
     if not line or line.startswith("#"):
         continue
     date, start, end, entry, org, fest, venue, area, musicians, url, label, note = line.split("|")
