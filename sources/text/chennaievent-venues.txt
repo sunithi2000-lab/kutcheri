@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-09T19:31Z
+# fetched 2026-12-10T07:04Z
 Today's Visitors
-14098
+10263
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -125,7 +125,7 @@ Kumaran Kundram(Sri Swaminatha Swamy Temple)
 Hastinapuram Main Rd, Nehru Nagar
 Chromepet
 December 2026 Events Count
-1
+2
 Lakshmi Giri Convention Hall
 Giri Building Basement , North Mada Street
 Mylapore, 044 2464 0376/2495 3820
@@ -170,7 +170,7 @@ Narada Gana Sabha - Swami Haridhos Giri - Mini Hall
 314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-21
+24
 P.S. Dakshinamurthy Hall
 No 215 P S Higher Secondary School Complex, R K Mutt Road, Opposite Ramakrishna Mutt
 Mylapore , 044-2461 4696
@@ -291,6 +291,11 @@ Bus Terminus, n54, Burkit Rd
 Parthasarathy Puram, 044 2434 2551
 December 2026 Events Count
 1
+Tattvaloka Sri Abhinava Vidyatirtha Memorial Hall
+76, Eldams Rd
+Teynampet, 24328124/25/26
+December 2026 Events Count
+1
 The Kalyan Nagar Association Hall
 29, T.M. Soundarajan Salai - West Circular Road, Mandavelipakkam
 Mandaveli, 044 2495 2997
@@ -305,12 +310,12 @@ Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditor
 103, Gopathi Narayanaswami Chetty Rd, Parthasarathi Puram, T. Nagar
 T. Nagar, 044 2815 2166
 December 2026 Events Count
-41
+40
 Vani Mahal - Sri P. Obul Reddy Hall
 103, Gopathi Narayanaswami Chetty Rd, Parthasarathi Puram
 T. Nagar, 09840619255, 09840619255
 December 2026 Events Count
-5
+6
 Vidya Bharathi Kalyana Mandapam
 55, Bheema Sena Garden St, Rangaiah Garden
 Mylapore, 044 2499 1248

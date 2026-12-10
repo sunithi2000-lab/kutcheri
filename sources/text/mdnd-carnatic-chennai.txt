@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-09T19:31Z
+# fetched 2026-12-10T07:04Z
 Select Language
 English
 Tamil
@@ -10,21 +10,6 @@ Malayalam
 Select Location
 0
 Filter
-Carnatic Vocal Concert by KS Vishnudev
-Wed, 9th Dec 2026 | 4:30 PM
-Free | Offline
-4.30 PM Carnatic Vocal by Dr.K. Gayatri | 6.45 PM Carnatic Vocal by Kunnakudi M. Balamuralikrishna | Kartik Fine Arts
-Wed, 9th Dec 2026 | 4:30 PM
-Ticketed | Offline
-Carnatic Flute by Jayant J A | Carnatic Vocal by Sandeep Narayan | Margazhi Maha Utsavam
-Wed, 9th Dec 2026 | 4:45 PM
-Free | Offline
-Carnatic Vocal Concert by Ashwath Narayanan
-Wed, 9th Dec 2026 | 6:00 PM
-Free | Offline
-Carnatic Vocal Concert by Amritha Murali
-Wed, 9th Dec 2026 | 6:30 PM
-Free | Offline
 Carnatic Veena Concert by Veena Venkatramani
 Thu, 10th Dec 2026 | 4:00 PM
 Free | Offline
@@ -55,8 +40,8 @@ Ticketed | Offline
 4.00 PM Carnatic Violin by Mysore brothers | 6.15 PM Jaya Jaya Devi a Sangita Nritya Natakam | Kartik Fine Arts
 Fri, 11th Dec 2026 | 4:00 PM
 Ticketed | Offline
-4.30 PM Carnatic Violin by Charumathi Raghuraman | 6.45 PM Saraswati Veena by Nirmala Rajasekar | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
-Fri, 11th Dec 2026 | 4:30 PM
+4.00 PM Carnatic Violin by Charumathi Raghuraman | 6.45 PM Saraswati Veena by Nirmala Rajasekar | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
+Fri, 11th Dec 2026 | 4:00 PM
 Ticketed | Offline
 Carnatic LecDem by VK Manimaran & Madhusudhanan Kalaichelvan | Margazhi Maha Utsavam
 Fri, 11th Dec 2026 | 4:45 PM
@@ -103,6 +88,9 @@ Ticketed | Offline
 Carnatic Vocal by Sandeep Narayan | Sri Thyaga Brahma Gana Sabha
 Sat, 12th Dec 2026 | 6:30 PM
 Ticketed | Offline
+Carnatic Vocal Concert by Ranjani Radha V - Online watch | LIVE Streaming
+Sat, 12th Dec 2026 | 9:55 AM
+Free | Online
 Carnatic Mandolin Concert by Raghav Krishna
 Sun, 13th Dec 2026 | 10:00 AM
 Free | Offline
@@ -136,6 +124,9 @@ Ticketed | Offline
 Carnatic Vocal by Ranjani & Gayatri | Sri Thyaga Brahma Gana Sabha
 Sun, 13th Dec 2026 | 6:30 PM
 Ticketed | Offline
+Carnatic Mandolin Concert by Raghav Krishna - Online watch | LIVE Streaming
+Sun, 13th Dec 2026 | 9:55 AM
+Free | Online
 3.30 PM Carnatic Vocal by Amrutha Venkatesh | 6.30 PM Carnatic Violin by Lalgudi Duo | Narada Gana Sabha
 Mon, 14th Dec 2026 | 3:30 PM
 Ticketed | Offline
@@ -184,6 +175,9 @@ Ticketed | Offline
 Carnatic Vocal by Gayathri Venkataraghavan | Sri Thyaga Brahma Gana Sabha
 Tue, 15th Dec 2026 | 6:30 PM
 Ticketed | Offline
+Carnatic Vocal Concert by E R Anirudh - Online watch | LIVE Streaming
+Tue, 15th Dec 2026 | 9:55 AM
+Free | Online
 Carnatic Flute Concert by Medha Udupa
 Wed, 16th Dec 2026 | 10:00 AM
 Free | Offline
@@ -214,6 +208,9 @@ Ticketed | Offline
 Carnatic Vocal by Kunnakkudi M Balamuralikrishna | Sri Thyaga Brahma Gana Sabha
 Wed, 16th Dec 2026 | 6:30 PM
 Ticketed | Offline
+Carnatic Flute Concert by Medha Udupa - Online watch | LIVE Streaming
+Wed, 16th Dec 2026 | 9:55 AM
+Free | Online
 Carnatic Vocal Concert by Nachikethan Vivek Srinivasan
 Thu, 17th Dec 2026 | 10:00 AM
 Free | Offline
@@ -238,6 +235,9 @@ Ticketed | Offline
 LALGUDI G.J.R.KRISHNAN and LALGUDI VIJAYALAKSHMI - Violin | Brahma Gana Sabha
 Thu, 17th Dec 2026 | 6:15 PM
 Ticketed | Offline
+Carnatic Veena Concert by Rajhesh Vaidhya
+Thu, 17th Dec 2026 | 6:30 PM
+Free | Offline
 U Rajesh and Anil Srinivasan | Mandolin and Piano Fusion | Bharat Kalachar
 Thu, 17th Dec 2026 | 6:30 PM
 Ticketed | Offline
@@ -343,6 +343,9 @@ Ticketed | Offline
 31st Year Celebrations - Mega Isai Vizha - Perumalin Perumai
 Sat, 19th Dec 2026 | 7:00 PM
 Ticketed | Offline
+Carnatic Veena Concert by Rajhesh Vaidhya
+Sat, 19th Dec 2026 | 7:00 PM
+Free | Offline
 Carnatic Vocal Concert by Vishruthi Girish
 Sat, 19th Dec 2026 | 7:30 PM
 Free | Offline
@@ -610,6 +613,9 @@ Ticketed | Offline
 Carnatic Vocal by K.S.Vishnudev | Sri Thyaga Brahma Gana Sabha
 Thu, 24th Dec 2026 | 6:30 PM
 Ticketed | Offline
+Carnatic Veena Concert by Rajhesh Vaidhya
+Thu, 24th Dec 2026 | 6:45 PM
+Free | Offline
 Carnatic Vocal by Pavetasri Sakthivel, Suchithra BalaSubramanian, Carnatic Violin Solo by Amatra Jagannathan
 Thu, 24th Dec 2026 | 9:00 AM
 Free | Offline
@@ -823,6 +829,9 @@ Ticketed | Offline
 Carnatic Vocal Concert by Sankari Krishnan
 Sun, 27th Dec 2026 | 6:15 PM
 Free | Offline
+Carnatic Veena Concert by Rajhesh Vaidhya
+Sun, 27th Dec 2026 | 6:30 PM
+Free | Offline
 Carnatic Vocal Concert by Unnikrishnan & Uthara Unnikrishnan
 Sun, 27th Dec 2026 | 6:30 PM
 Free | Offline
@@ -955,6 +964,9 @@ Ticketed | Offline
 Carnatic Vocal by Akkarai Sisters | Sri Thyaga Brahma Gana Sabha
 Tue, 29th Dec 2026 | 6:30 PM
 Ticketed | Offline
+Carnatic Veena Concert by Rajhesh Vaidhya
+Tue, 29th Dec 2026 | 8:00 PM
+Free | Offline
 Carnatic Vocal by Natesan. S, Kruthi Bhat, Saarang Arun
 Tue, 29th Dec 2026 | 9:00 AM
 Free | Offline
@@ -1126,6 +1138,9 @@ Ticketed | Offline
 Strings Attached by Dr. Jayanthi Kumaresh & R. Kumaresh | Sri Thyaga Brahma Gana Sabha
 Sat, 2nd Jan 2027 | 6:30 PM
 Ticketed | Offline
+Carnatic Veena Concert by Rajhesh Vaidhya
+Sat, 2nd Jan 2027 | 7:00 AM
+Free | Offline
 Carnatic Saxophone by Shishir Kumar & Guitar by Vignesh Shankar
 Sun, 3rd Jan 2027 | 10:30 AM
 Free | Offline
@@ -1255,6 +1270,9 @@ Ticketed | Offline
 Carnatic Vocal Concert by Padma Bhushan Dr. Sudha Ragunathan | Chennaiyil Sangeeth Utsav
 Wed, 13th Jan 2027 | 6:30 PM
 Ticketed | Offline
+Carnatic Veena Concert by Rajhesh Vaidhya
+Fri, 15th Jan 2027 | 6:00 AM
+Free | Offline
 Carnatic Vocal Concert by Vishruthi Girish
 Sat, 16th Jan 2027 | 4:00 PM
 Free | Offline

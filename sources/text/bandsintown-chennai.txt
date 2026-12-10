@@ -1,5 +1,5 @@
 # https://www.bandsintown.com/c/chennai-india
-# fetched 2026-12-08T19:31Z
+# fetched 2026-12-10T07:04Z
 Get app
 Venues
 Cities
@@ -32,30 +32,30 @@ GKS Convention Centre
 Sid Sriram
 Sun, Dec 20 • 4 PM
 Bharat Kalachar
-Kanav
-Sun, Dec 20 • 5 PM
-Aura Studios
+Sanjay Subrahmanyan
+Thu, Dec 24 • 6:30 PM
+Muthamizh Peravai ,T.N Rajarathinam Kalai Arangam
 Sivasri Skandaprasad
 Fri, Dec 25 • 4:30 PM
 Bharat Kalachar
 Rajhesh Vaidhya
 Sat, Dec 26 • 10:30 AM
 Bharat Kalachar
-Flute Jayanth
-Sat, Dec 26 • 10:30 AM
-Bharat Kalachar
 Lydian Nadhaswaram
 Sat, Dec 26 • 6 PM
 Sir Mutha Venkatasubba Rao Concert Hall
-S. J. Jananiy
-Sat, Dec 26 • 7 PM
-Bharatiya Vidya Bhavan
-Sanjay Subrahmanyan
-Mon, Dec 28 • 6:30 PM
-M. S. Subbulakshmi Auditorium
 Ganesh Kumaresh
 Fri, Jan 1, 2027 • 10:30 AM
 Bharat Kalachar
+Siennor
+Sat, Jan 2, 2027 • 6:30 PM
+Aura Studios
+S. J. Jananiy
+Sun, Jan 3, 2027 • 5 PM
+Panigraha
+Saindhavi
+Fri, Jan 15, 2027 • 7 PM
+Kamarajar Arangam
 Harris Jayaraj
 Sat, Feb 27, 2027 • 7 PM
 YMCA Ground
@@ -66,30 +66,54 @@ Shreya Ghoshal
 Sat, Mar 20, 2027 • 6 PM
 YMCA Ground
 Recently announced
-Kanav
-Sun, Dec 20 • 5 PM
+Sid Sriram
+Sun, Jan 17, 2027 • 4 PM
+Kamarajar Arangam
+Saindhavi
+Fri, Jan 15, 2027 • 7 PM
+Kamarajar Arangam
+Siennor
+Sat, Jan 2, 2027 • 6:30 PM
 Aura Studios
-Anbu Maanthra Naarayana Potri
-Sat, Jan 9, 2027 • 5 PM
-YMCA Royapettah
-Perception Delta
-Fri, Dec 18 • 6 PM
-The Madras Seva Sadan
-Ghibran
-Sat, Jan 9, 2027 • 5 PM
-YMCA Royapettah
-Amit Tandon
-Sun, Dec 20 • 6 PM
-Sir Mutha Venkatasubba Rao Concert Hall
-M. G. Sreekumar
-Sat, Jan 9, 2027 • 6:30 PM
-Sir Mutha Venkatasubba Rao Concert Hall
-S. P. Sailaja
-Sun, Dec 13 • 6:30 PM
-Raja Annamalai Mandram
-Akaash Singh
-Fri, Jan 22, 2027 • 8:30 PM
-Sir Mutha Venkatasubba Rao Concert Hall
+Vishaka Hari
+Sun, Jan 17, 2027 • 7 PM
+Kamarajar Arangam
+Sandeep Narayan
+Sat, Jan 16, 2027 • 7 PM
+Kamarajar Arangam
+S.P. Charan
+Sat, Jan 9, 2027 • 7 PM
+Kamarajar Arangam
+Sooryagayathri
+Wed, Jan 13, 2027 • 4 PM
+Kamarajar Arangam
+Sivasri Skandaprasad
+Sat, Jan 16, 2027 • 4 PM
+Kamarajar Arangam
+Trichur Brothers
+Wed, Jan 13, 2027 • 7 PM
+Kamarajar Arangam
+KiLLATK
+Sat, Dec 19 • 6 PM
+Mirabilis
+Uthara Unnikrishnan
+Tue, Jan 12, 2027 • 7 PM
+Kamarajar Arangam
+Unnikrishnan
+Tue, Jan 12, 2027 • 7 PM
+Kamarajar Arangam
+Rajhesh Vaidhya
+Thu, Jan 14, 2027 • 7 PM
+Kamarajar Arangam
+Nithyasree Mahadevan
+Thu, Jan 14, 2027 • 4 PM
+Kamarajar Arangam
+Haricharan
+Fri, Jan 15, 2027 • 7 PM
+Kamarajar Arangam
+Ranjani-Gayatri
+Fri, Jan 15, 2027 • 4 PM
+Kamarajar Arangam
 Chennai venue map
 View all
 YMCA Royapettah
@@ -101,6 +125,9 @@ YMCA Ground
 Sir Mutha Venkatasubba Rao Concert Hall
 5 events coming up
 236 followers
+Kamarajar Arangam
+16 events coming up
+156 followers
 Narada Gana Sabha
 2 events coming up
 108 followers
@@ -108,7 +135,7 @@ Bharat Kalachar
 18 events coming up
 86 followers
 Aura Studios
-1 events coming up
+2 events coming up
 82 followers
 Vani Mahal
 1 events coming up
@@ -131,6 +158,9 @@ GKS Convention Centre
 Raja Annamalai Mandram
 1 events coming up
 0 followers
+Mirabilis
+1 events coming up
+0 followers
 Featured festivals
 SOI Spring 2027
 February 6 – 21, 2027
@@ -151,8 +181,6 @@ Indian Institute Of Technology–Madras (IIT–Madras) - Chennai, India
 Circus Bangalore 2026
 December 18 – 19, 2026
 District Arena @ Terraform - Bengaluru, India
-ADVERTISEMENT
-SCROLL TO CONTINUE READING
 Concerts near Chennai, India
 Tiruvottiyur, India
 Manali, India
@@ -196,7 +224,7 @@ Trichur Brothers Present Classical Concert
 Veeramani Raju
 Tue, Dec 15 • 5:00 PM
 Pallikattu Sabarimalaikku Veeramani Raju
-Mandolin U Rajesh
+Anil Srinivasan
 Thu, Dec 17 • 6:30 PM
 Mandolin Day: U Rajesh & Anil Srinivasan
 View all
@@ -207,8 +235,8 @@ Chennai is home to many different event venues and has something for everyone, n
 YMCA Royapettah
 YMCA Ground
 Sir Mutha Venkatasubba Rao Concert Hall
+Kamarajar Arangam
 Narada Gana Sabha
-Bharat Kalachar
 Which artists have tour dates in Chennai this year?
 +
 How many upcoming concerts are there happening in Chennai?
