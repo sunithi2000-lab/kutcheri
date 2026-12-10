@@ -1,48 +1,31 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-10T07:04Z
+# fetched 2026-12-10T19:33Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(338)
-, 338 concerts
+(335)
+, 335 concerts
 Today
-(3)
-, 3 concerts
+(5)
+, 5 concerts
 This weekend
 (15)
 , 15 concerts
 This week
-(23)
-, 23 concerts
+(20)
+, 20 concerts
 All cities
 Chennai
-(338)
-, 338 concerts
+(335)
+, 335 concerts
 Bengaluru
-(50)
-, 50 concerts
+(49)
+, 49 concerts
 Free only
 (off)
 List
 WhatsApp text
-Thu, 10 Dec(3)
-, 3 events
-4:30 pm IST
-4.30 PM Carnatic Vocal by Vignesh Ishwar | 6.45 PM Carnatic Flute by Shashank Subrahmanyam | Kartik Fine Arts
-Narada Gana Sabha
-Vignesh Ishwar (vocal), Vittal Rangan, Delhi Sairam, S. Sunil Kumar (kanjira)
-Ticketed
-4:30 pm IST
-Sriranjani Venkatesan - Vocal
-Srinivasa Shastri Hall
-Sriranjani Venkatesan (vocal), Kailasapathy (violin), Vilangudi Sridharan (mridangam)
-Free
-6:45 pm IST
-Sruthi Sagar - Flute
-Srinivasa Shastri Hall
-Sruthi Sagar (flute), RK Shriram Kumar (violin), Ganapathiraman (mridangam), N Guruprasad (ghatam)
-Free
 Fri, 11 Dec(5)
 , 5 events
 4:00 pm IST
@@ -1823,8 +1806,7 @@ Wed, Dec
 no concerts
 10
 Thu, Dec
-3
-concerts
+no concerts
 11
 Fri, Dec
 5

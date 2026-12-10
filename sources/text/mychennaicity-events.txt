@@ -1,5 +1,5 @@
 # https://mychennaicity.in/chennai-local-events
-# fetched 2026-12-10T07:04Z
+# fetched 2026-12-10T19:33Z
 Monsoon prep: GCC desilting and ward helplines — follow our Chennai civic desk for updates.
 Civic & GCC news
 MC
@@ -33,17 +33,17 @@ See all
 Eyes of Madras 8.0 — Chennai PhotoWalk exhibition at Lalit Kala Akademi (7–13 Dec 2026)
 7 Dec 2026 · Lalit Kala Akademi, Regional Centre, Chennai · Thousand Lights
 02
-Dr. Subhashree Sivaramakrishna — RR Sabha (10 Dec 2026)
-Thu, 10 Dec, 2:20 pm · RR Sabha · Chennai
+Fujifilm Spectrum — Victoria Public Hall, Chennai (11–13 Dec 2026)
+Fri, 11 Dec, 11:00 am · Victoria Public Hall · Park Town
 03
-Kruthi Bhat - "Raga Ratnamalika" (10 Dec 2026)
-Thu, 10 Dec, 4:45 pm · Youth Hostel Auditorium · Indra Nagar
+Charumathi Raghuraman — Carnatica Global Heritage Fest (11 Dec 2026)
+Fri, 11 Dec, 4:30 pm · Sri Sankara Vidyashramam Auditorium · Chennai
 04
-Dr. Subhashree Sivaramakrishna — Raghavendra Mutt, T. Nagar (10 Dec 2026)
-Thu, 10 Dec, 6:00 pm · Raghavendra Mutt, T. Nagar · T. Nagar
+V K Manimaran & Madhusudhanan Kalaichelvan - Chozham (11 Dec 2026)
+Fri, 11 Dec, 4:45 pm · Youth Hostel Auditorium · Indra Nagar
 05
-G. Ravikiran - Vocal (10 Dec 2026)
-Thu, 10 Dec, 6:30 pm · Vani Mahal · T-Nagar
+Sikkil C Gurucharan - Vocal (11 Dec 2026)
+Fri, 11 Dec, 6:30 pm · Vani Mahal · T-Nagar
 Browse Chennai events
 Filter by Today, This weekend, or type — then open a card for venue, time, and booking notes. Confirm with the organiser before you travel.
 Today filter
@@ -69,26 +69,6 @@ Tue, 15 Dec
 See details
 Carnatica & Parthasarathy Swami Sabha — Nagai R. Muralidharan violin & Palghat Ramprasad vocal (15 Dec 2026)
 Sri Sankara Vidhyashramam Mat. Hr. Sec. School Auditorium, West Mambalam
-Thu, 10 Dec
-See details
-Dr. Subhashree Sivaramakrishna — RR Sabha (10 Dec 2026)
-RR Sabha, Chennai
-Thu, 10 Dec
-See details
-Kruthi Bhat - "Raga Ratnamalika" (10 Dec 2026)
-Youth Hostel Auditorium, Indra Nagar
-Thu, 10 Dec
-See details
-Dr. Subhashree Sivaramakrishna — Raghavendra Mutt, T. Nagar (10 Dec 2026)
-Raghavendra Mutt, T. Nagar, T. Nagar
-Thu, 10 Dec
-See details
-G. Ravikiran - Vocal (10 Dec 2026)
-Vani Mahal, T-Nagar
-Thu, 10 Dec
-See details
-Dushyant Sridhar - 'Silapathigaram' (10 Dec 2026)
-Youth Hostel Auditorium, Indra Nagar
 Fri, 11 Dec
 See details
 Charumathi Raghuraman — Carnatica Global Heritage Fest (11 Dec 2026)
@@ -227,20 +207,20 @@ Dr. Subhashree Sivaramakrishna — Karthik Fine Arts (20 Dec 2026)
 Karthik Fine Arts, Chennai
 Sun, 20 Dec
 See details
-Ramana Balachandran — Carnatica (20 Dec 2026)
-Carnatica, Chennai
-Sun, 20 Dec
-See details
 Charumathi Raghuraman — Arkay Convention Centre (20 Dec 2026)
 Arkay Convention Centre, Mylapore
 Sun, 20 Dec
 See details
-Palaghat Dr. R. Ramprasad - Vocal (20 Dec 2026)
-Vani Mahal, T-Nagar
+Ramana Balachandran — Carnatica (20 Dec 2026)
+Carnatica, Chennai
 Sun, 20 Dec
 See details
 Dr Jayanthi Kumaresh — Mylapore Fine Arts (20 Dec 2026)
 Mylapore Fine Arts, Mylapore
+Sun, 20 Dec
+See details
+Palaghat Dr. R. Ramprasad - Vocal (20 Dec 2026)
+Vani Mahal, T-Nagar
 Mon, 21 Dec
 See details
 Kolkata Padmavathi Saranathan — vocal, Music Academy, 21 Dec 2026
@@ -351,20 +331,20 @@ Dr. Subhashree Sivaramakrishna — Brahma Gana Sabha (26 Dec 2026)
 PS High School, Chennai
 Sat, 26 Dec
 See details
-Spoorthi Rao — Brahma Gana Sabha (26 Dec 2026)
-RR Sabha, Chennai
-Sat, 26 Dec
-See details
 Dr Jayanthi Kumaresh — Music Academy (26 Dec 2026)
 Music Academy, Chennai
 Sat, 26 Dec
 See details
-S.Mahathi - Vocal (26 Dec 2026)
-Vani Mahal, T-Nagar
+Spoorthi Rao — Brahma Gana Sabha (26 Dec 2026)
+RR Sabha, Chennai
 Sat, 26 Dec
 See details
 Ramana Balachandran — BGS at RR Sabha (26 Dec 2026)
 RR Sabha, Chennai
+Sat, 26 Dec
+See details
+S.Mahathi - Vocal (26 Dec 2026)
+Vani Mahal, T-Nagar
 Sun, 27 Dec
 See details
 Kiran & Nivi — Narada Gana Sabha (27 Dec 2026)
@@ -377,68 +357,88 @@ Sun, 27 Dec
 See details
 Spoorthi Rao — Carnatica Paddhathi Fest (27 Dec 2026)
 Vedanta Desikar Hall, Chennai
+Sun, 27 Dec
+See details
+Ramakrishnan Murthy - Vocal (27 Dec 2026)
+Vani Mahal, T-Nagar
+Mon, 28 Dec
+See details
+Dr. Subhashree Sivaramakrishna — Indian Fine Arts Society (28 Dec 2026)
+Indian Fine Arts Society, Chennai
+Mon, 28 Dec
+See details
+Dr. Subhashree Sivaramakrishna — Nandalala Temple (28 Dec 2026)
+Nandalala Temple, Mylapore
+Mon, 28 Dec
+See details
+Malladi Brothers (Sreerama Prasad & Dr.Ravikumar) - Vocal (28 Dec 2026)
+Vani Mahal, T-Nagar
+Mon, 28 Dec
+See details
+Ramana Balachandran — Charsur Arts Foundation (28 Dec 2026)
+Charsur Arts Foundation, Chennai
 Upcoming in Chennai — plain list
 For Chennai local events this week, open https://mychennaicity.in/chennai-local-events. The calendar lists upcoming concerts, comedy, exhibitions, sabhas and temple programmes, workshops, and neighbourhood gatherings when organisers share the date. Browsing is free. Tickets and entry stay with each organiser — confirm on their page before you pay or travel.
 1.
 Eyes of Madras 8.0 — Chennai PhotoWalk exhibition at Lalit Kala Akademi (7–13 Dec 2026)
 7 Dec 2026 · Lalit Kala Akademi, Regional Centre, Chennai · Thousand Lights
 2.
-Dr. Subhashree Sivaramakrishna — RR Sabha (10 Dec 2026)
-10 Dec 2026, 2:20 pm · RR Sabha · Chennai
-3.
-Kruthi Bhat - "Raga Ratnamalika" (10 Dec 2026)
-10 Dec 2026, 4:45 pm · Youth Hostel Auditorium · Indra Nagar
-4.
-Dr. Subhashree Sivaramakrishna — Raghavendra Mutt, T. Nagar (10 Dec 2026)
-10 Dec 2026, 6:00 pm · Raghavendra Mutt, T. Nagar · T. Nagar
-5.
-G. Ravikiran - Vocal (10 Dec 2026)
-10 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
-6.
-Dushyant Sridhar - 'Silapathigaram' (10 Dec 2026)
-10 Dec 2026, 6:45 pm · Youth Hostel Auditorium · Indra Nagar
-7.
 Fujifilm Spectrum — Victoria Public Hall, Chennai (11–13 Dec 2026)
 11 Dec 2026, 11:00 am · Victoria Public Hall · Park Town
-8.
+3.
 Charumathi Raghuraman — Carnatica Global Heritage Fest (11 Dec 2026)
 11 Dec 2026, 4:30 pm · Sri Sankara Vidyashramam Auditorium · Chennai
-9.
+4.
 V K Manimaran & Madhusudhanan Kalaichelvan - Chozham (11 Dec 2026)
 11 Dec 2026, 4:45 pm · Youth Hostel Auditorium · Indra Nagar
-10.
+5.
 Sikkil C Gurucharan - Vocal (11 Dec 2026)
 11 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
-11.
+6.
 Subhasree Thanikachalam - BHARA"THEE", The Multifacets of Mahakavi (11 Dec 2026)
 11 Dec 2026, 6:45 pm · Youth Hostel Auditorium · Indra Nagar
-12.
+7.
 Go JobSync Mega Job Fair 2026 at Dr. M.G.R. University, Maduravoyal (12 Dec)
 12 Dec 2026 · Dr. M.G.R. Educational and Research Institute · Maduravoyal
-13.
+8.
 Dr.N.J. Nandini - 'Isai Chudar' (12 Dec 2026)
 12 Dec 2026, 4:30 pm · Narada Gana Sabha Main Hall · Chennai
-14.
+9.
 Sandeep Narayan - Vocal (12 Dec 2026)
 12 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
-15.
+10.
 Dr. Sudha Ragunathan - 'Isai Peroli' (12 Dec 2026)
 12 Dec 2026, 6:45 pm · Narada Gana Sabha Main Hall · Chennai
-16.
+11.
 Ranjani & Gayatri - Vocal (13 Dec 2026)
 13 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
-17.
+12.
 Spoorthi Rao — SoulFest (13 Dec 2026)
 13 Dec 2026, 10:30 pm · MS Subbulakshmi Arangam · Chennai
-18.
+13.
 Kiran & Nivi — RR Sabha & Brahma Gana Sabha (14 Dec 2026)
 14 Dec 2026, 1:00 pm · RR Sabha & Brahma Gana Sabha · Chennai
-19.
+14.
 Dr. Subhashree Sivaramakrishna — Narada Gana Sabha (14 Dec 2026)
 14 Dec 2026, 2:00 pm · Narada Gana Sabha · Chennai
-20.
+15.
 Sanjay Subramaniam - Vocal (14 Dec 2026)
 14 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
+16.
+Dr. Subhashree Sivaramakrishna — Arangam 360 (15 Dec 2026)
+15 Dec 2026, 11:15 am · Sri Ramanujar Millennium Hall · Chennai
+17.
+Dr. Subhashree Sivaramakrishna — Brahma Gana Sabha (15 Dec 2026)
+15 Dec 2026, 1:15 pm · PS High School · Chennai
+18.
+Kiran & Nivi — Vani mahal (mini hall) (15 Dec 2026)
+15 Dec 2026, 2:15 pm · Vani mahal (mini hall) · Chennai
+19.
+Dr Jayanthi Kumaresh — Music Conference Inauguration (15 Dec 2026)
+15 Dec 2026, 4:00 pm · Music Academy · Chennai
+20.
+Dr. Subhashree Sivaramakrishna — Margazhi Kala Utsav (15 Dec 2026)
+15 Dec 2026, 4:00 pm · Meenakshi College · Chennai
 CHENNAI LOCAL EVENTS
 Where to find what’s on
 Plain summary for residents planning a weekend in Chennai.

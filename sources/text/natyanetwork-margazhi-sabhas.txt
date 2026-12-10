@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi/sabhas
-# fetched 2026-12-10T07:04Z
+# fetched 2026-12-10T19:33Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -61,6 +61,7 @@ Kodambakkam
 Luz
 Main Hall
 Mandaveli-R.A. Puram
+Mini Hall
 Mylapore
 Nanganallur
 Royapettah
@@ -71,7 +72,7 @@ Tharamani
 Thiruvanmiyur
 Triplicane
 Velachery
-40 venues with schedules
+41 venues with schedules
 Search venues
 TM
 The Music Academy
@@ -99,21 +100,21 @@ Teynampet · 40 programmes
 S
 Swaminathan
 Chennai · 38 programmes
+NS
+Nada Sudha
+Chennai · 35 programmes
 AB
 Anujan Broadcasts and Sri Dayaa Trust
 Mylapore · 33 programmes
-NS
-Nada Sudha
-Velachery · 31 programmes
 TI
 The Indian Fine Arts Society
 Alwarpet · 29 programmes
+C
+Carnatica
+Thiruvanmiyur · 28 programmes
 BG
 Brahma Gana Sabha
 Mylapore · 27 programmes
-C
-Carnatica
-Thiruvanmiyur · 27 programmes
 SA
 M.S. Subbulakshmi Arangam
 Tharamani · 15 programmes
@@ -142,6 +143,9 @@ Alwarpet · 6 programmes
 CS
 Chennaiyil Sangeeth Utsav
 ECR · 6 programmes
+CC
+Crazy Creations
+Mini Hall · 5 programmes
 M
 MDnD
 Mylapore · 5 programmes

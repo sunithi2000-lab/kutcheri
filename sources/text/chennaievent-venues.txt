@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-10T07:04Z
+# fetched 2026-12-10T19:33Z
 Today's Visitors
-10263
+27255
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -60,7 +60,7 @@ December 2026 Events Count
 Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel
 -
 December 2026 Events Count
-9
+10
 Desiga Vidya Bhavanam
 27, Venkatesa Agraharam Road (Diagonally opp. to Sai Baba Temple)
 Mylapore, 99406 18269 94440 18269, 044 2461 0042
@@ -116,6 +116,11 @@ No 492, Near E 3 Police Station, Anna Salai
 Teynampet, 9790770149, 044-24349040
 December 2026 Events Count
 3
+Kauvery Hospital - Vadapalani
+23/1 Arcot Road,
+Vadapalani, 98409 86146
+December 2026 Events Count
+5
 Krishna Gana Sabha (Dr.Nalli GanaVihar)
 20, Maharajapuram Santhanam Road (Opp. Muppathamman Koil)
 T. Nagar, 044 2814 0806 ext 2
@@ -170,7 +175,7 @@ Narada Gana Sabha - Swami Haridhos Giri - Mini Hall
 314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-24
+23
 P.S. Dakshinamurthy Hall
 No 215 P S Higher Secondary School Complex, R K Mutt Road, Opposite Ramakrishna Mutt
 Mylapore , 044-2461 4696
@@ -190,7 +195,7 @@ Ragasudha Hall
 85/ Near Nageshwararao Park, 3/2, Luz Ave, Bhaskarapuram
 Mylapore, 044 2499 2672 , 044 2499 2672
 December 2026 Events Count
-28
+31
 Rajah Annamalai Mandram
 No 5, Rajah Annamalai Mandram, Esplanade Road, Opp to Tiruvalluvar Bus Terminus
 BROADWAY, 044 2534 1958
@@ -205,7 +210,7 @@ RR Sabha - Sundareswarar Hall
 No.30/1, Sundareswarar Street Near Lady Sivaswamy School
 Mylapore, 86103 57987, 044 2464 1767
 December 2026 Events Count
-12
+16
 RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall
 No 30/1, Sundareswarar Street, Mylapore, Near Sivaswamy School
 Mylapore, 9884190454, 044 - 24641767
@@ -240,7 +245,7 @@ Sri Ganapathi Sachchidananda Ashram Hall (A/c)
 Sachchidananda Nagar Main Road (Taramani Link Road)
 Seshadripuram, Baby Nagar, Velachery, 98410 70390
 December 2026 Events Count
-28
+29
 Sri Kanchi Mahaperiyava Aalayam
 New No. 4, Old No. 23,
 Pichupillai Street, Mylapore, 8610214138
@@ -315,7 +320,7 @@ Vani Mahal - Sri P. Obul Reddy Hall
 103, Gopathi Narayanaswami Chetty Rd, Parthasarathi Puram
 T. Nagar, 09840619255, 09840619255
 December 2026 Events Count
-6
+13
 Vidya Bharathi Kalyana Mandapam
 55, Bheema Sena Garden St, Rangaiah Garden
 Mylapore, 044 2499 1248

@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi?day=all&type=music
-# fetched 2026-12-10T07:04Z
+# fetched 2026-12-10T19:33Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -51,13 +51,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 937 concerts from 40 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 947 concerts from 41 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 190
 Music
-686
+696
 Everything
-937
+947
 Sabhas
 Artists
 Add your programme
@@ -133,11 +133,11 @@ Kartik Fine Arts
 Sri Parthasarathy Swami Sabha
 Charsur Arts Foundation
 Swaminathan
-Anujan Broadcasts and Sri Dayaa Trust
 Nada Sudha
+Anujan Broadcasts and Sri Dayaa Trust
 The Indian Fine Arts Society
-Brahma Gana Sabha
 Carnatica
+Brahma Gana Sabha
 M.S. Subbulakshmi Arangam
 INDIAN STAGE
 Meenakshi Sundararajan Group of Institutions
@@ -148,6 +148,7 @@ Aalaap
 Roshini Fine Arts
 Beachville Coffee Roasters
 Chennaiyil Sangeeth Utsav
+Crazy Creations
 MDnD
 Gems of Margazhi - From the House of Meenu Subbiah
 Kutcheri Labs by Voxguru
@@ -169,7 +170,7 @@ All areas
 Alwarpet (70)
 Ambattur (1)
 Bengaluru (1)
-Chennai (199)
+Chennai (203)
 Chennai - 600004 (2)
 Chennai -42 (11)
 ECR (6)
@@ -178,6 +179,7 @@ Kodambakkam (15)
 Luz (2)
 Main Hall (1)
 Mandaveli-R.A. Puram (2)
+Mini Hall (5)
 Mylapore (285)
 Nanganallur (1)
 Royapettah (1)
@@ -185,7 +187,7 @@ T-Nagar (1)
 T. Nagar (228)
 Teynampet (42)
 Tharamani (18)
-Thiruvanmiyur (18)
+Thiruvanmiyur (19)
 Triplicane (1)
 Velachery (21)
 Artist
@@ -310,6 +312,7 @@ Charumathi Raghuraman
 Charumathi Raghuraman - Violin
 Chennayil 31st Year Celbrations - Spoorthi Rao- Tribute to the Female Trinity
 Chinmaya Sisters - Vocal
+Chocolate Krishna
 Christopher Gurusamy
 Classical Expressions
 Cotah Sisters
@@ -355,6 +358,7 @@ Dr. Aishwarya Shankar
 Dr. Baby Sreeram
 Dr. Brinda Manickavasagan - Vocal
 Dr. Gayathri Girish
+Dr. Gayathri Girish - Carnatic Vocal
 Dr. Jayanthi Kumaresh
 Dr. Jayanthi Kumaresh - Veena
 Dr. Jayanthi Kumaresh & R. Kumaresh
@@ -493,12 +497,16 @@ Leela Samson and Rama Vaidyanathan
 Leela Samson’s Spanda Dance Company
 Lekha Prasad
 M Oviya
+Maadhu +2
 Madhavi & Vaishnavi Sitaraman (Delhi Sisters) for Anandha Margazhi
+Madhil Mel Maadhu
 Madhusudhanan Kalaichelvan
 Madhuvanthi Badri
+Madurai T N S Krishna - Carnatic Vocal
 Madurai T.N.S.Krishna
 Maharajapuram Ganesh Viswanathan - Vocal
 Maharajapuram S.Ganesh Viswanathan
+Maharajapuram S.Ganesh Viswanathan - Carnatic Vocal
 Mahathi
 Mahathi Kannan presents "Ramaya Thubhyam Namaha"
 Mahati Kannan
@@ -518,6 +526,7 @@ Mambalam S Santhanam
 Mambalam Sisters - Vocal
 Mandolin Day - U Rajesh and Party
 Mandolin Siblings Samhitha Shivram & Shreyas Shivram
+Marriage Made in Saloon
 Master Vittal Prasad
 Mavin Khoo
 Medha Hari
@@ -527,6 +536,7 @@ Meenakshi Chittaranjan
 Meenakshi Sreenivasan
 Meenakshi Srinivasan
 Meera Sreenarayanan
+Meesai Aanaalum Manaivi
 Mohammed Rafi 102 Night
 Mohan Santhanam
 Mother Creations
@@ -717,6 +727,7 @@ Shanthala Subramaniam
 Sharmatha Viswanath
 Shashank Subrahmanyam
 Shashank Subramanyam
+Shashank Subramanyam - Carnatic Flute
 Shatavadhani Dr R Ganesh
 Sheela Unnikrishnan
 Shenkottai Harihara Subramaniam - Vocal
@@ -895,26 +906,30 @@ Dance
 Search
 Next up
 Free entry only
-4:30 pm
-in 3 h 42 min
-Vignesh Ishwar
+10:30 am
+in 9 h 14 min
+Soulfest 2026
+M.S. Subbulakshmi Arangam · Tharamani
+4:00 pm
+in 14 h 44 min
+Mysore brothers
 Kartik Fine Arts · Chennai
+4:00 pm
+in 14 h 44 min
+Charumathi Raghuraman
+Carnatica · Thiruvanmiyur
+4:30 pm
+in 15 h 14 min
+Charumathi Raghuraman
+Carnatica · Thiruvanmiyur
 6:15 pm
-in 5 h 27 min
-Abishek Raghuraman - Vocal
+in 16 h 59 min
+K S Vishnudev - Vocal
 Brahma Gana Sabha · Mylapore
 6:30 pm
-in 5 h 42 min
-G. Ravikiran
+in 17 h 14 min
+Sikkil C Gurucharan
 Swaminathan · Chennai
-6:30 pm
-in 5 h 42 min
-A Presentation
-Sunaadalahari · Alwarpet
-6:45 pm
-in 5 h 57 min
-Shashank Subrahmanyam
-Kartik Fine Arts · Chennai
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -1036,9 +1051,9 @@ Sat
 Jan 23
 Sun
 Jan 24
-All music 686
-Vocal 375
-Instrumental 102
+All music 696
+Vocal 378
+Instrumental 104
 Harikatha & Namasankeerthanam 35
 Lec-dems & talks 2
 Light & Fusion 8
@@ -1046,7 +1061,7 @@ Concert (type not listed) 61
 Students' music performance 2
 Devotional music 2
 The whole season
-686 CONCERTS FOUND
+696 CONCERTS FOUND
 Free
 Ticketed
 SUN 15 NOV
@@ -1412,6 +1427,14 @@ Mysore brothers
 INSTRUMENTAL
 Kartik Fine Arts
 Narada Gana Sabha, Chennai
+Ticketed
+FRI 11 DEC
+4:00 pm
+Music
+Charumathi Raghuraman
+INSTRUMENTAL
+Carnatica
+SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM, Thiruvanmiyur
 Ticketed
 FRI 11 DEC
 4:30 pm
@@ -2843,6 +2866,14 @@ Brahma Gana Sabha
 Rasika Ranjani Sabha, Mylapore
 Ticketed
 SAT 19 DEC
+6:15 pm
+Music
+Dr. Gayathri Girish - Carnatic Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathy Sachchidananda Ashram Hall, Chennai
+Ticketed
+SAT 19 DEC
 6:30 pm
 Music
 Unnikrishnan and Utththara Unnikrishnan and Party
@@ -2909,6 +2940,13 @@ Kunnakudi M. Balamuralikrishna
 VOCAL
 Carnatica
 SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
+Ticketed
+SAT 19 DEC
+7:00 pm
+Music
+Marriage Made in Saloon
+Crazy Creations
+Vani Mahal, Mini Hall
 Ticketed
 SAT 19 DEC
 7:00 pm
@@ -3128,6 +3166,14 @@ Brahma Gana Sabha
 Rasika Ranjani Sabha, Mylapore
 Ticketed
 SUN 20 DEC
+6:15 pm
+Music
+Shashank Subramanyam - Carnatic Flute
+INSTRUMENTAL
+Nada Sudha
+Sri Ganapathy Sachchidananda Ashram Hall, Chennai
+Ticketed
+SUN 20 DEC
 6:30 pm
 Music
 J B Sruthi Sagar
@@ -3191,6 +3237,13 @@ Visakha Hari (SRI RANGA MAHATHMYAM)
 HARIKATHA & NAMASANKEERTHANAM
 Bharat Kalachar
 Sri YGP Auditorium, T. Nagar
+Ticketed
+SUN 20 DEC
+7:00 pm
+Music
+Meesai Aanaalum Manaivi
+Crazy Creations
+Vani Mahal, Mini Hall
 Ticketed
 SUN 20 DEC
 7:00 pm
@@ -3381,6 +3434,14 @@ Ganesh & Kumaresh - Violin
 INSTRUMENTAL
 Brahma Gana Sabha
 Rasika Ranjani Sabha, Mylapore
+Ticketed
+MON 21 DEC
+6:15 pm
+Music
+Madurai T N S Krishna - Carnatic Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathy Sachchidananda Ashram Hall, Chennai
 Ticketed
 MON 21 DEC
 6:30 pm
@@ -3855,6 +3916,14 @@ Bharath Sundar - Vocal
 VOCAL
 Brahma Gana Sabha
 Rasika Ranjani Sabha, Mylapore
+Ticketed
+WED 23 DEC
+6:15 pm
+Music
+Maharajapuram S.Ganesh Viswanathan - Carnatic Vocal
+VOCAL
+Nada Sudha
+Sri Ganapathy Sachchidananda Ashram Hall, Chennai
 Ticketed
 WED 23 DEC
 6:30 pm
@@ -4642,6 +4711,13 @@ Ticketed
 SAT 26 DEC
 7:00 pm
 Music
+Madhil Mel Maadhu
+Crazy Creations
+Vani Mahal, Mini Hall
+Ticketed
+SAT 26 DEC
+7:00 pm
+Music
 Sid Sriram - Vocal
 VOCAL
 The Indian Fine Arts Society
@@ -4879,6 +4955,13 @@ VOCAL
 Indian singer
 The Music Academy
 Music Academy, TTK Auditorium, Mylapore
+Ticketed
+SUN 27 DEC
+7:00 pm
+Music
+Maadhu +2
+Crazy Creations
+Vani Mahal, Mini Hall
 Ticketed
 SUN 27 DEC
 7:00 pm
@@ -5996,6 +6079,13 @@ Carnatic Flute by J A Jayanth and Veena by
 INSTRUMENTAL
 Swaminathan
 Vani Mahal, Chennai
+Ticketed
+FRI 1 JAN
+7:00 pm
+Music
+Chocolate Krishna
+Crazy Creations
+Vani Mahal, Mini Hall
 Ticketed
 FRI 1 JAN
 7:00 pm
