@@ -1,9 +1,12 @@
 # Asthika Samajam – Margazhi Music Festival, 2–8 Jan 2027, Naimisaranya Mandapam, Venus Colony, Alwarpet (Carnatic music only).
 # Source: chennaievent.com's season listing https://chennaievent.com/index_search.php?q=Kamarajar (watcher snapshot chennaievent-listing, run 2026-12-06 23:33Z; read twice 8 Dec 2026).
 # Kunnakudi M. Balamuralikrishna 8 Jan moved here from raw_artist_sites_2026.txt (MDnD, free, organiser was not stated). K.S. Vishnudev 11 Jan (poster, free on MDnD) stays there.
+# 2026-12-11: 2 Jan 6.30 pm main artist "A.S. Murali" → Amritha Murali: her own concert page (watcher snapshot artist-amritha-murali, 10 Dec 2026) lists
+#   "Astika Samajam, Venus Colony", Sat 2 Jan 6.30 pm, with exactly this line-up (R.K. Shriramkumar, N.C. Bharadwaj, K.V. Gopalakrishnan), and MDnD lists her
+#   at 6.30 pm that day (free); chennaievent.com still prints "A. S. Murali". The MDnD row without organiser is dropped (raw_overrides_2026.txt). Entry Free from MDnD.
 # Weekdays checked (2 Jan 2027 = Sat, 8 Jan 2027 = Fri).
 # date|start|end|entry|hall|main artist(s)|accompanists|note
-2027-01-02|18:30||Not stated||A.S. Murali (Vocal)|R.K. Shriramkumar (Violin), N.C. Bharadwaj (Mridangam), K.V. Gopalakrishnan (Kanjira)|Printed "Inauguration followed by Vocal Concert", 6.30 pm – the concert starts after the inauguration.
+2027-01-02|18:30||Free||Amritha Murali (Vocal)|R.K. Shriramkumar (Violin), N.C. Bharadwaj (Mridangam), K.V. Gopalakrishnan (Kanjira)|Printed "Inauguration followed by Vocal Concert", 6.30 pm – the concert starts after the inauguration. Artist changed 11 Dec 2026: chennaievent.com prints "A. S. Murali", but Amritha Murali's own concert page lists this concert (Astika Samajam, Venus Colony, Sat 6.30 pm) with the same accompanists, and MDnD lists her that evening (free) – check before going.
 2027-01-03|17:30||Not stated||Aditi Subramanian (Vocal)|Vivek Dinesh (Violin), Jeyendra Kumar (Mridangam)|
 2027-01-03|19:00||Not stated||Archana & Samanvi (Vocal Duet)|Aashrith Aravind (Mridangam)|Printed "Archana and Samanvi (Lathangi Sisters)".
 2027-01-04|17:30||Not stated||Rasika Murali (Vocal)|Thirucherai Karthik (Violin), Trissur K. Sudev (Mridangam)|

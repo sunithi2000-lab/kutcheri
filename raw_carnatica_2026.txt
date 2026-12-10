@@ -9,10 +9,12 @@
 #   Anil Srinivasan piano items); 21 Dec 7 pm "QFR fame Subhashree Thanikachalam" (film/light music); 19 Dec 4.30 pm "Katha Kutchery" (Tulasidasa Charithram) by Dushyanth Sridhar & R.P. Shravan (harikatha).
 # 2026-11-18: 19 Dec 6.45 pm Kunnakudi M. Balamuralikrishna added from NatyaNetwork's listing for Carnatica (natyanetwork.com/margazhi; not in the MDnD snapshot of 15 Nov).
 # 2026-12-04: 14 Dec rows – chennaievent.com's season listing (watcher snapshot 2 Dec 2026) prints 4.30 pm and 6.45 pm (the series' usual slots); MDnD printed 4 pm / 6.30 pm. Times kept, notes added.
+# 2026-12-11: 11 Dec Charumathi Raghuraman – the festival's own MDnD page (watcher snapshot mdnd-carnatica-global-heritage-2026, run 2026-12-10 07:04Z) now prints 4:00 PM;
+#   MDnD's general listing and RagaFlow still print 4.30 pm, so 4.30 pm is kept (same id, saved favourites keep working) with a "check the time" note.
 # Already listed (raw_artist_sites_2026.txt): 17 Dec 4.30 pm K.S. Vishnudev (artist's poster, "Carnatica Global").
 # Names normalised to the spellings used elsewhere in the dataset; weekdays checked (11 Dec = Fri, 22 Dec = Tue).
 # date|start|entry|artist|form|note   (form "A & B" = duet of two instruments, first named first)
-2026-12-11|16:30|Ticketed|Charumathi Raghuraman|Violin|Accompanists per the artist's season poster: Anirudh Raj (mridangam), Prasanna Hariharan (ghatam).
+2026-12-11|16:30|Ticketed|Charumathi Raghuraman|Violin|Accompanists per the artist's season poster: Anirudh Raj (mridangam), Prasanna Hariharan (ghatam). Note 11 Dec 2026: the festival's own MDnD page now prints 4 pm for this concert (MDnD's general listing and RagaFlow: 4.30 pm) – check the time before going.
 2026-12-11|18:45|Ticketed|Nirmala Rajasekar|Veena|Listed as "Saraswati Veena by Nirmala Rajasekar".
 2026-12-12|16:30|Ticketed|J.A. Jayant & Mylai Karthikeyan|Flute & Nagaswaram|Listed as "Carnatic Flute and Nadaswaram Concert by J.A. Jayanth and Mylai Karthikeyan".
 2026-12-12|18:45|Ticketed|Abhishek Raghuram & J.B. Sruti Sagar|Vocal & Flute|Listed as "Carnatic Vocal and Flute Concert by Abhishek Raghuram and Sruti Sagar".

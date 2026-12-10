@@ -461,10 +461,29 @@ upd("Naadhabrahmam", fest="Silver Jubilee Sangeetha Raga Mahothsavam · 19–25 
 upd("Tamil Cultural Academy", base="Spoorthi Rao's \"Tribute to the Female Trinity\" (19 Dec, 2 pm) and Nithyasree Mahadevan's 19 Dec 7 pm concert (Mega Isai Vizha; organiser found 9 Dec 2026).", add="Bhajan and film-hits shows (20 Dec) are not listed here.")
 upd("Bharatiya Vidya Bhavan, Chennai Kendra", add="Mylapore Times (8 Dec 2026) announces a second part, 13 Dec – 1 Jan, with 75 concerts, but names no artists; Kartik Fine Arts' festival runs in the Bhavan's halls on the same dates and is listed under that society.")
 upd("Meenakshi Sundararajan Group of Institutions", add="Free passes at the campus, 363 Arcot Road (Mylapore Times season site, 7 Dec 2026).")
+# 2026-12-11: Tamil Isai Sangam's full season programme (RagaFlow), YADA's Margazhi Yuva Utsav and R.A. Puram Bhakta Jana Sabha added; VVS Foundation's
+#   five festivals (Mylapore Times, 9 Dec 2026) recorded; Asthika Samajam 2 Jan artist; Abbas Cultural note. Later updates can go in
+#   organisations_updates_2026.py (run at the end of this file if present), so this file need not be rewritten for a few lines.
+ORGS += [
+    ("YADA", FEST, PUB, "West Mambalam", "Sri Ram Samaj, Ayodhya Mandapam, West Mambalam; Sri Thiagaraja Sangeetha Vidwath Samajam, Mylapore",
+     "7th Margazhi Yuva Utsav · 20–25 Dec 2026",
+     "Youth Artists Development Association. Evening concerts by young musicians, 20–21 Dec at Sri Thiagaraja Sangeetha Vidwath Samajam, Mylapore, and 22–25 Dec at Sri Ram Samaj, Ayodhya Mandapam, West Mambalam, from RagaFlow's listing of YADA's schedule PDF (yadatv.org, read 11 Dec 2026). Entry not printed. A 25 Dec lecture-demonstration, the 21 Dec Yuva Pancharatna Seva and the 22 Dec Thiruppavai procession are not listed here.",
+     RF + "yada"),
+    ("R.A. Puram Bhakta Jana Sabha", OTHER, PUB, "R.A. Puram", "",
+     "Concert · 8 Jan 2027",
+     "Printed \"RA Puram Bhakta Jana Sabha\" for Amritha Murali's 8 Jan 6.15 pm concert on her own concert page (11 Dec 2026). Hall and programme not found.",
+     "https://amrithamurali.com/concerts.html"),
+]
+upd("Tamil Isai Sangam", status=PUB, fest="December Season 2026–27 · 21 Dec 2026 – 1 Jan 2027", url=RF + "tamil-isai-sangam", venue="Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road",
+    base="", add="Full programme from RagaFlow's listing (read 11 Dec 2026; it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026): concerts at 4.30 or 4.45 pm and 6.30 pm, 21 Dec – 1 Jan, incl. nagaswaram on 21 Dec and 1 Jan. Season ticket Rs 2,000 / Rs 1,500; tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm. Thirumurai Isai and Divya Prabandham recitals by Odhuvars, a discourse (23 Dec), a veena-with-keyboards programme (24 Dec) and folk singer Pushpavanam Kuppusamy (26 Dec) are not listed here.")
+upd("Asthika Samajam", add="2 Jan 6.30 pm: the inaugural concert is listed as Amritha Murali (her own concert page and MDnD; chennaievent.com prints \"A. S. Murali\") – changed 11 Dec 2026, check before going.")
+upd("Abbas Cultural", add="Note 11 Dec 2026: Bandsintown lists a run of evenings at Kamarajar Arangam, 12–17 Jan 2027 (4 pm and 7 pm; incl. Trichur Brothers at 7 pm on 13 Jan, Nithyasree Mahadevan and Rajhesh Vaidhya on 14 Jan, Ranjani–Gayatri on 15 Jan, Sid Sriram on 17 Jan, and film and light-music singers) without an organiser or programme type, so they are not listed until a programme is published.")
+upd("VVS Foundation & SaMaa Arts", status=ANN, fest="Five festivals · 13 Dec 2026 – 15 Jan 2027",
+    base="", add="Mylapore Times season site (9 Dec 2026) announces five festivals with \"over 520 artistes\": Tamizh Isai Virundhu, 13 Dec, 9 am – 9 pm (Vedanta Desikar Bhavanam); Ekaantha Sangeetha Seva, 16 Dec – 15 Jan, 6–7.30 am, and the Swagatham series, 16 Dec – 5 Jan, 5–8.15 pm (Sri Raghavendra temple near R.R. Sabha); Naadhaarpanam, 27–30 Dec, 4.15–8.45 pm (Sri Kapaleeswarar Temple); Mangala Isai Vizha, 3–12 Jan, 8–10 am (Sri Srinivasa Perumal Temple). No programme published; the concerts listed here come from artists' own pages and posters.",
+    url="https://season.mylaporetimes.com/five-music-fests-all-in-mylapore/")
 # organisers whose individual dates appear on artists' websites, before their own schedule is out
 for i, row in enumerate(ORGS):
     if row[0] in {
-                  "VVS Foundation & SaMaa Arts",
                   "TTVV Trust & Cleveland Thyagaraja Festival",
                   "Sri Rama Bhaktha Jana Samaj",
                   }:
@@ -476,6 +495,10 @@ for i, row in enumerate(ORGS):
         ORGS[i] = row[:6] + ("November concert(s) only, so none are listed here (this list covers December and January). " + row[6],) + row[7:]
     elif row[0] in {"Bharatiya Vidya Bhavan, Chennai Kendra", "Madhuradhwani"}:
         ORGS[i] = row[:6] + (row[6] + " November concerts are not listed (this list covers December and January).",) + row[7:]
+# 2026-12-11: hook for later small updates (ORGS += [...] / upd(...) lines) without rewriting this file
+_more = Path(__file__).parent / "organisations_updates_2026.py"
+if _more.exists():
+    exec(_more.read_text())
 out = [dict(name=n, group=g, status=s, area=a, venue=v, festival_2026=f, note=note, url=u)
        for n, g, s, a, v, f, note, u in ORGS]
 assert len({o["name"] for o in out}) == len(out), "duplicate organisation"

@@ -1,0 +1,14 @@
+# YADA (Youth Artists Development Association) – 7th Margazhi Yuva Utsav, 20–25 Dec 2026 (Carnatic music only).
+# Source: RagaFlow's listing https://ragaflow.com/season/2026/organizer/yada (read 11 Dec 2026; 7 programmes), which credits YADA's schedule PDF
+#   https://yadatv.org/wp-content/uploads/2026/12/YADA_MYU2026_Schedule.pptx-17-1.pdf ; halls confirmed on yadatv.org (20–21 Dec at Sri Thiagaraja
+#   Sangeetha Vidwath Samajam, Mylapore; 22–25 Dec at Sri Ram Samaj Ayodhya Mandapam, West Mambalam). Entry not printed.
+# Not included: 25 Dec 8 am lecture-demonstration by Palghat R. Ramprasad; the 21 Dec Yuva Pancharatna Seva and the 22 Dec Thiruppavai procession.
+# Hall codes: STS = Sri Thiagaraja Sangeetha Vidwath Samajam, Mylapore; SRS = Sri Ram Samaj, Ayodhya Mandapam, West Mambalam.
+# Weekdays checked (20 Dec 2026 = Sun, 25 Dec 2026 = Fri).
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-20|19:00||Not stated|STS|Ganesh Kumar (Kanjira), Vignesh Shankar (Guitar)|Durai Srinivasan (Violin), Sarvesh Shankar (Ghatam), Triplicane K. Sekar (Thavil)|Titled "Soulful Strings".
+2026-12-21|19:00||Not stated|STS|Harish Venkataraman (Vocal)|B.V. Raghavendra Rao (Violin), S.V. Ramani (Mridangam), Srikrishna Prasannan (Ghatam)|Instrument of the main artist not printed – vocal assumed; check before going.
+2026-12-22|20:00||Not stated|SRS|Atul Kumar (Flute)|Sumedha Mahesh (Violin), Myan Sudharsanan (Mridangam), Sathya Ganesan (Ghatam)|Instrument of the main artist not printed – flute, as in his other season listings; check before going.
+2026-12-23|19:00||Not stated|SRS|Vaibhav Prakash (Vocal)|B.V. Raghavendra Rao (Violin), S.V. Ramani (Mridangam), Trichy K. Murali (Ghatam)|Instrument of the main artist not printed – vocal assumed.
+2026-12-24|19:00||Not stated|SRS|Surya Ganesan (Vocal), Sathya Ganesan (Vocal)|Pappu Gyandev (Violin), B. Sivaraman (Mridangam), N. Guruprasad (Ghatam)|Instruments of the main artists not printed – vocal duet assumed.
+2026-12-25|19:00||Not stated|SRS|Vishal Sapuram (Chitravina), Saigovind Vijayaraghavan (Mandolin), Ragasudha Balasubramaniam (Vocal)|Krish Mohan (Mridangam), Rahul Musti (Mridangam), Srikrishna Prasannan (Ghatam)|"YADA Youth Artists collaboration showcase".

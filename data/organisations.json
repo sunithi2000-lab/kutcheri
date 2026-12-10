@@ -122,12 +122,12 @@
  {
   "name": "Tamil Isai Sangam",
   "group": "Major sabha",
-  "status": "Dates announced",
+  "status": "Schedule published",
   "area": "George Town",
-  "venue": "Rajah Annamalai Mandram, Esplanade Road",
-  "festival_2026": "Annual music festival · December 2026",
-  "note": "Ticketed 6.30 pm concerts on 22, 23 and 30 Dec listed on MDnD under \"Tamil Isai Sangam\" (read 29 Nov 2026; no venue printed – the Sangam's hall is Raja Annamalai Mandram). Full programme not yet seen.",
-  "url": ""
+  "venue": "Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road",
+  "festival_2026": "December Season 2026–27 · 21 Dec 2026 – 1 Jan 2027",
+  "note": "Full programme from RagaFlow's listing (read 11 Dec 2026; it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026): concerts at 4.30 or 4.45 pm and 6.30 pm, 21 Dec – 1 Jan, incl. nagaswaram on 21 Dec and 1 Jan. Season ticket Rs 2,000 / Rs 1,500; tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm. Thirumurai Isai and Divya Prabandham recitals by Odhuvars, a discourse (23 Dec), a veena-with-keyboards programme (24 Dec) and folk singer Pushpavanam Kuppusamy (26 Dec) are not listed here.",
+  "url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam"
  },
  {
   "name": "Hamsadhwani",
@@ -146,7 +146,7 @@
   "area": "Alwarpet",
   "venue": "Naimisaranya Mandapam, Venus Colony",
   "festival_2026": "Margazhi Music Festival · 2–8 Jan 2027",
-  "note": "Concerts at 5.30 and 7 pm (6.30 pm on 2, 7 and 8 Jan) from chennaievent.com's season listing (read 8 Dec 2026); entry printed only for 8 Jan (free, MDnD). K.S. Vishnudev's 11 Jan concert is from his poster. \"Shri Kanchi Mahaswamy Sangeetha Samarpanam\", 24–27 Dec, is also announced at the samajam – artists not published.",
+  "note": "Concerts at 5.30 and 7 pm (6.30 pm on 2, 7 and 8 Jan) from chennaievent.com's season listing (read 8 Dec 2026); entry printed only for 8 Jan (free, MDnD). K.S. Vishnudev's 11 Jan concert is from his poster. \"Shri Kanchi Mahaswamy Sangeetha Samarpanam\", 24–27 Dec, is also announced at the samajam – artists not published. 2 Jan 6.30 pm: the inaugural concert is listed as Amritha Murali (her own concert page and MDnD; chennaievent.com prints \"A. S. Murali\") – changed 11 Dec 2026, check before going.",
   "url": "https://chennaievent.com/index_search.php?q=Kamarajar"
  },
  {
@@ -552,12 +552,12 @@
  {
   "name": "VVS Foundation & SaMaa Arts",
   "group": "Festival / arts organisation",
-  "status": "Some dates via artists' websites",
+  "status": "Dates announced",
   "area": "Mylapore",
   "venue": "Raghavendra Swami Mutt, Salai Street; Sri Srikara Anjaneya Raghavendra Swamy Sannidhanam, near R.R. Sabha",
-  "festival_2026": "Ekaantha Sangeetha Seva (early-morning concerts)",
-  "note": "Own schedule not yet published; dates found on artists' websites.",
-  "url": ""
+  "festival_2026": "Five festivals · 13 Dec 2026 – 15 Jan 2027",
+  "note": "Mylapore Times season site (9 Dec 2026) announces five festivals with \"over 520 artistes\": Tamizh Isai Virundhu, 13 Dec, 9 am – 9 pm (Vedanta Desikar Bhavanam); Ekaantha Sangeetha Seva, 16 Dec – 15 Jan, 6–7.30 am, and the Swagatham series, 16 Dec – 5 Jan, 5–8.15 pm (Sri Raghavendra temple near R.R. Sabha); Naadhaarpanam, 27–30 Dec, 4.15–8.45 pm (Sri Kapaleeswarar Temple); Mangala Isai Vizha, 3–12 Jan, 8–10 am (Sri Srinivasa Perumal Temple). No programme published; the concerts listed here come from artists' own pages and posters.",
+  "url": "https://season.mylaporetimes.com/five-music-fests-all-in-mylapore/"
  },
  {
   "name": "Kauvery Hospital, Vadapalani",
@@ -926,7 +926,7 @@
   "area": "Teynampet",
   "venue": "Kamarajar Arangam, Anna Salai",
   "festival_2026": "Kalai Vizha · January 2027",
-  "note": "Trichur Brothers, 13 Jan 6.30 pm (from mridangist R. Akshay Ram's site). Sandeep Narayan's 16 Jan ensemble show (flute, keyboard, percussion) is not listed here. Full programme not seen.",
+  "note": "Trichur Brothers, 13 Jan 6.30 pm (from mridangist R. Akshay Ram's site). Sandeep Narayan's 16 Jan ensemble show (flute, keyboard, percussion) is not listed here. Full programme not seen. Note 11 Dec 2026: Bandsintown lists a run of evenings at Kamarajar Arangam, 12–17 Jan 2027 (4 pm and 7 pm; incl. Trichur Brothers at 7 pm on 13 Jan, Nithyasree Mahadevan and Rajhesh Vaidhya on 14 Jan, Ranjani–Gayatri on 15 Jan, Sid Sriram on 17 Jan, and film and light-music singers) without an organiser or programme type, so they are not listed until a programme is published.",
   "url": ""
  },
  {
@@ -978,5 +978,25 @@
   "festival_2026": "27th Kala RASA Mahotsavam · 28 Dec 2026 – 4 Jan 2027",
   "note": "Free concerts at 5 pm (and a mangala isai at 4 pm on 28 Dec), from RagaFlow's listing of the festival's programme (9 Dec 2026). A musical discourse (1 Jan) and an abhang evening (2 Jan) are not listed here.",
   "url": "https://ragaflow.com/season/2026/organizer/kala-rasa"
+ },
+ {
+  "name": "YADA",
+  "group": "Festival / arts organisation",
+  "status": "Schedule published",
+  "area": "West Mambalam",
+  "venue": "Sri Ram Samaj, Ayodhya Mandapam, West Mambalam; Sri Thiagaraja Sangeetha Vidwath Samajam, Mylapore",
+  "festival_2026": "7th Margazhi Yuva Utsav · 20–25 Dec 2026",
+  "note": "Youth Artists Development Association. Evening concerts by young musicians, 20–21 Dec at Sri Thiagaraja Sangeetha Vidwath Samajam, Mylapore, and 22–25 Dec at Sri Ram Samaj, Ayodhya Mandapam, West Mambalam, from RagaFlow's listing of YADA's schedule PDF (yadatv.org, read 11 Dec 2026). Entry not printed. A 25 Dec lecture-demonstration, the 21 Dec Yuva Pancharatna Seva and the 22 Dec Thiruppavai procession are not listed here.",
+  "url": "https://ragaflow.com/season/2026/organizer/yada"
+ },
+ {
+  "name": "R.A. Puram Bhakta Jana Sabha",
+  "group": "Other sabha",
+  "status": "Schedule published",
+  "area": "R.A. Puram",
+  "venue": "",
+  "festival_2026": "Concert · 8 Jan 2027",
+  "note": "Printed \"RA Puram Bhakta Jana Sabha\" for Amritha Murali's 8 Jan 6.15 pm concert on her own concert page (11 Dec 2026). Hall and programme not found.",
+  "url": "https://amrithamurali.com/concerts.html"
  }
 ]

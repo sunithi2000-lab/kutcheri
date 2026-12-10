@@ -1,0 +1,10 @@
+# Corrections to rows in other raw files (added 2026-12-11 so that large raw files need not be rewritten for one-line changes).
+# Applied at the end of build_data.py, after raw_accompanists_2026.txt, to the single row with the same date, start, organisation and main artist.
+# action REMOVE drops the row; SET changes fields: field=value;field=value (fields: organisation, festival, venue, area, entry, start, source_url,
+#   source_label; "accompanists=Name (Instr), Name (Instr)" adds accompanists if the row has none). The last column is appended to the row's note.
+# date|start|organisation|main artist|action|changes|note to append
+# 2026-12-11: Amritha Murali 2 Jan 6.30 pm (MDnD, organiser not stated) is Asthika Samajam's festival inauguration concert – her own concert page (watcher
+#   snapshot artist-amritha-murali, 10 Dec 2026) prints "Astika Samajam, Venus Colony", Sat 6.30 pm, with the line-up printed there; the Asthika row now carries it.
+2027-01-02|18:30|Organiser not stated|Amritha Murali|REMOVE||
+# 2026-12-11: organiser of Amritha Murali 8 Jan 6.15 pm found on her own concert page (watcher snapshot of 10 Dec 2026).
+2027-01-08|18:15|Organiser not stated|Amritha Murali|SET|organisation=R.A. Puram Bhakta Jana Sabha;source_url=https://amrithamurali.com/concerts.html;source_label=Artist's website;accompanists=N. Madan Mohan (Violin), Guruprasad Gopalakrishnan (Mridangam)|Organiser and accompanists found 11 Dec 2026 on the artist's own concert page: "RA Puram Bhakta Jana Sabha", Fri 6.15 pm, violin Madan Mohan, mridangam Guruprasad Gopalakrishnan (hall not printed).

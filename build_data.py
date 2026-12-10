@@ -566,6 +566,15 @@ lineup_halls("raw_kala_rasa_2026.txt", "RASA – Ramana Sunritya Aalaya", "27th 
              {"": ("Bapalal Bhavan, 15/9 1st Seaward Road, Thiruvanmiyur", "Thiruvanmiyur")},
              "Programme from RagaFlow's listing (it credits the festival's programme schedule) – check before going. Accompanists not listed.", "2026-12-09")
 
+# 2026-12-11: Tamil Isai Sangam's season programme and YADA's 7th Margazhi Yuva Utsav (RagaFlow listings, compiled there from the organisers' own schedules)
+lineup_halls("raw_tamil_isai_sangam_2026.txt", "Tamil Isai Sangam", "December Season 2026–27", "tis", RF + "tamil-isai-sangam", RFL,
+             {"": ("Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road, George Town", "George Town")},
+             "Programme from RagaFlow's listing (it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026); season ticket Rs 2,000 / Rs 1,500, tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm – check before going.", "2026-12-11")
+lineup_halls("raw_yada_2026.txt", "YADA", "7th Margazhi Yuva Utsav", "yada", RF + "yada", RFL,
+             {"STS": ("Sri Thiagaraja Sangeetha Vidwath Samajam, Thyagarajapuram, Mylapore", MYL),
+              "SRS": ("Sri Ram Samaj, Ayodhya Mandapam, West Mambalam", "West Mambalam")},
+             "YADA (Youth Artists Development Association) – programme from RagaFlow's listing of YADA's schedule PDF (yadatv.org); entry not printed – check before going.", "2026-12-11")
+
 # Artists' own websites / listings: concerts not in any organiser schedule
 # 2026-12-10: raw_artist_sites_more_2026.txt holds later one-off finds in the same format (so the large file need not be rewritten for a few lines)
 ARTIST_SITES = "\n".join((ROOT / f).read_text() for f in ("raw_artist_sites_2026.txt", "raw_artist_sites_more_2026.txt"))
@@ -618,6 +627,31 @@ for line in (ROOT / "raw_accompanists_2026.txt").read_text().splitlines():
         c["source_url"], c["source_label"] = url, label
         c["note"] = re.sub(r"(?:Listing \(re-read 22 Nov 2026\) prints \"Season Donor pass\"\. )?\bWith [^()]*\(instruments? not printed\)\.\s*", "", c["note"])
         c["note"] = re.sub(r"Organiser not printed on the listing; .*? 12 Jan concerts\)\.\s*", "", c["note"]).replace(CHK, "").replace("  ", " ").strip()
+
+# 2026-12-11: corrections to single rows from raw_overrides_2026.txt (REMOVE a row, or SET fields), matched on date, start, organisation and main artist
+for line in (ROOT / "raw_overrides_2026.txt").read_text().splitlines():
+    if not line or line.startswith("#"):
+        continue
+    date, start, org, main, action, changes, add_note = (line.split("|") + [""] * 2)[:7]
+    hits = [c for c in concerts if (c["date"], c["start"], c["organisation"], c["main_artist"]) == (date, start, org, main)]
+    if len(hits) != 1:
+        print("raw_overrides: no single match for", line)
+        continue
+    c = hits[0]
+    if action == "REMOVE":
+        concerts.remove(c)
+        continue
+    for kv in filter(None, changes.split(";")):
+        k, v = kv.split("=", 1)
+        if k == "accompanists":
+            if not any(p["role"] == "accompanist" for p in c["performers"]):
+                c["performers"] += [dict(name=n, instrument=i, role="accompanist") for n, i in split_people(v)]
+        elif k == "start":
+            c["start"], c["slot"] = v, slot(v)
+        else:
+            c[k] = v
+    if add_note:
+        c["note"] = (c["note"] + " " + add_note).strip()
 
 # 2026-11-19 (owner's decision): the website shows December and January only. November rows stay in the raw files
 # (for the record) but are left out of the published data.

@@ -6009,7 +6009,7 @@
   "area": "Thiruvanmiyur",
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
-  "note": "Accompanists per the artist's season poster: Anirudh Raj (mridangam), Prasanna Hariharan (ghatam). Presented by Carnatica and Sri Parthasarathy Swami Sabha (MDnD listing); festival name and venue from indian-heritage.org's 2026–27 season page. Accompanists not listed.",
+  "note": "Accompanists per the artist's season poster: Anirudh Raj (mridangam), Prasanna Hariharan (ghatam). Note 11 Dec 2026: the festival's own MDnD page now prints 4 pm for this concert (MDnD's general listing and RagaFlow: 4.30 pm) – check the time before going. Presented by Carnatica and Sri Parthasarathy Swami Sabha (MDnD listing); festival name and venue from indian-heritage.org's 2026–27 season page. Accompanists not listed.",
   "fetched": "2026-11-17"
  },
  {
@@ -22002,6 +22002,52 @@
   "note": ""
  },
  {
+  "id": "yadasts-2026-12-20-1900",
+  "date": "2026-12-20",
+  "start": "19:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Ganesh Kumar & Vignesh Shankar",
+  "main_instrument": "Kanjira",
+  "concert_type": "Duet",
+  "performers": [
+   {
+    "name": "Ganesh Kumar",
+    "instrument": "Kanjira",
+    "role": "main"
+   },
+   {
+    "name": "Vignesh Shankar",
+    "instrument": "Guitar",
+    "role": "main"
+   },
+   {
+    "name": "Durai Srinivasan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sarvesh Shankar",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Triplicane K. Sekar",
+    "instrument": "Thavil",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "YADA",
+  "festival": "7th Margazhi Yuva Utsav",
+  "venue": "Sri Thiagaraja Sangeetha Vidwath Samajam, Thyagarajapuram, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/yada",
+  "source_label": "RagaFlow listing",
+  "note": "Titled \"Soulful Strings\". YADA (Youth Artists Development Association) – programme from RagaFlow's listing of YADA's schedule PDF (yadatv.org); entry not printed – check before going.",
+  "fetched": "2026-12-11"
+ },
+ {
   "id": "as-2026-12-21-0715-drvaishnav",
   "date": "2026-12-21",
   "start": "07:15",
@@ -23619,6 +23665,47 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "tis-2026-12-21-1630",
+  "date": "2026-12-21",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Old Washermenpet A.N. Somasundaram & Sivanvoyal S.M. Venkatesan",
+  "main_instrument": "Nagaswaram",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Old Washermenpet A.N. Somasundaram",
+    "instrument": "Nagaswaram",
+    "role": "main"
+   },
+   {
+    "name": "Sivanvoyal S.M. Venkatesan",
+    "instrument": "Nagaswaram",
+    "role": "main"
+   },
+   {
+    "name": "Sivanvoyal S.M. Rajarathinam",
+    "instrument": "Thavil",
+    "role": "accompanist"
+   },
+   {
+    "name": "Thiruninravur S. Velu",
+    "instrument": "Thavil",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed (season ticket)",
+  "organisation": "Tamil Isai Sangam",
+  "festival": "December Season 2026–27",
+  "venue": "Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road, George Town",
+  "area": "George Town",
+  "source_url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026); season ticket Rs 2,000 / Rs 1,500, tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm – check before going.",
+  "fetched": "2026-12-11"
+ },
+ {
   "id": "ohm-2026-12-21-1645",
   "date": "2026-12-21",
   "start": "16:45",
@@ -24203,6 +24290,47 @@
   "fetched": "2026-11-24"
  },
  {
+  "id": "yadasts-2026-12-21-1900",
+  "date": "2026-12-21",
+  "start": "19:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Harish Venkataraman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Harish Venkataraman",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B.V. Raghavendra Rao",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "S.V. Ramani",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Srikrishna Prasannan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "YADA",
+  "festival": "7th Margazhi Yuva Utsav",
+  "venue": "Sri Thiagaraja Sangeetha Vidwath Samajam, Thyagarajapuram, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/yada",
+  "source_label": "RagaFlow listing",
+  "note": "Instrument of the main artist not printed – vocal assumed; check before going. YADA (Youth Artists Development Association) – programme from RagaFlow's listing of YADA's schedule PDF (yadatv.org); entry not printed – check before going.",
+  "fetched": "2026-12-11"
+ },
+ {
   "id": "ct-2026-12-21-1915",
   "date": "2026-12-21",
   "start": "19:15",
@@ -24227,6 +24355,52 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "tis-2026-12-21-1930",
+  "date": "2026-12-21",
+  "start": "19:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sirkazhi G. Sivachidambaram",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sirkazhi G. Sivachidambaram",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Mullaivasal G. Chandramouli",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Valangaiman K. Thiyagarajan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Valangaiman T. Mohanrajan",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ragavendran",
+    "instrument": "Morsing",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Tamil Isai Sangam",
+  "festival": "December Season 2026–27",
+  "venue": "Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road, George Town",
+  "area": "George Town",
+  "source_url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam",
+  "source_label": "RagaFlow listing",
+  "note": "A rhythm pad (Ganesh Munuswamy) is also listed. Programme from RagaFlow's listing (it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026); season ticket Rs 2,000 / Rs 1,500, tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm – check before going.",
+  "fetched": "2026-12-11"
  },
  {
   "id": "ct-2026-12-22-0830",
@@ -26129,6 +26303,47 @@
   "fetched": "2026-11-24"
  },
  {
+  "id": "tis-2026-12-22-1645",
+  "date": "2026-12-22",
+  "start": "16:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "S. Mahanyashree",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S. Mahanyashree",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Parur M.K. Ananthalakshmi",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Abhinav Kailasam",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "J. Ramdas",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed (season ticket)",
+  "organisation": "Tamil Isai Sangam",
+  "festival": "December Season 2026–27",
+  "venue": "Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road, George Town",
+  "area": "George Town",
+  "source_url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026); season ticket Rs 2,000 / Rs 1,500, tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm – check before going.",
+  "fetched": "2026-12-11"
+ },
+ {
   "id": "as-2026-12-22-1700-rajeswaris",
   "date": "2026-12-22",
   "start": "17:00",
@@ -26836,6 +27051,47 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Carnatic Veena Concert by Charulatha Chandrasekar\", Tue 22 Dec 2026, 7.15 pm, free (watcher snapshot of 2 Dec 2026, read 3 Dec 2026); organiser, venue and accompanists not printed – check before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "yadasrs-2026-12-22-2000",
+  "date": "2026-12-22",
+  "start": "20:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Atul Kumar",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Atul Kumar",
+    "instrument": "Flute",
+    "role": "main"
+   },
+   {
+    "name": "Sumedha Mahesh",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Myan Sudharsanan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sathya Ganesan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "YADA",
+  "festival": "7th Margazhi Yuva Utsav",
+  "venue": "Sri Ram Samaj, Ayodhya Mandapam, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/yada",
+  "source_label": "RagaFlow listing",
+  "note": "Instrument of the main artist not printed – flute, as in his other season listings; check before going. YADA (Youth Artists Development Association) – programme from RagaFlow's listing of YADA's schedule PDF (yadatv.org); entry not printed – check before going.",
+  "fetched": "2026-12-11"
  },
  {
   "id": "pmf-2026-12-23-0900",
@@ -29333,6 +29589,47 @@
   "source_label": "Artist's poster",
   "note": "Listed as \"Indian Fine Arts Society\"; venue as printed for the society's 18 Dec concert on Sandeep Narayan's site. From the artist's season poster \"Margazhi Music Season – Ramana Balachandhran\" (social-media post, sent in by the site owner 19 Nov 2026; copy kept with the site's sources). The poster lists co-artists without instruments; instruments given here are each artist's usual instrument. Details updated 23 Nov 2026 from the artist's website (ramanabalachandhran.com/events/margazhi-2026): Ethiraja Kalyana Nilayam, Alwarpet, 7 pm, \"Tickets on mdnd.in\". Details updated 24 Nov 2026 from NatyaNetwork's Margazhi 2026 listing: in The Indian Fine Arts Society's programme (Wed 23 Dec, 7 pm, veena, ticketed, Ethiraja Kalyana Nilayam) – kept here for the accompanists.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "yadasrs-2026-12-23-1900",
+  "date": "2026-12-23",
+  "start": "19:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vaibhav Prakash",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vaibhav Prakash",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B.V. Raghavendra Rao",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "S.V. Ramani",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Trichy K. Murali",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "YADA",
+  "festival": "7th Margazhi Yuva Utsav",
+  "venue": "Sri Ram Samaj, Ayodhya Mandapam, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/yada",
+  "source_label": "RagaFlow listing",
+  "note": "Instrument of the main artist not printed – vocal assumed. YADA (Youth Artists Development Association) – programme from RagaFlow's listing of YADA's schedule PDF (yadatv.org); entry not printed – check before going.",
+  "fetched": "2026-12-11"
  },
  {
   "id": "as-2026-12-23-1915-sudharagun",
@@ -32646,6 +32943,52 @@
   "fetched": "2026-11-24"
  },
  {
+  "id": "yadasrs-2026-12-24-1900",
+  "date": "2026-12-24",
+  "start": "19:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Surya Ganesan & Sathya Ganesan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Surya Ganesan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sathya Ganesan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Pappu Gyandev",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B. Sivaraman",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "N. Guruprasad",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "YADA",
+  "festival": "7th Margazhi Yuva Utsav",
+  "venue": "Sri Ram Samaj, Ayodhya Mandapam, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/yada",
+  "source_label": "RagaFlow listing",
+  "note": "Instruments of the main artists not printed – vocal duet assumed. YADA (Youth Artists Development Association) – programme from RagaFlow's listing of YADA's schedule PDF (yadatv.org); entry not printed – check before going.",
+  "fetched": "2026-12-11"
+ },
+ {
   "id": "ct-2026-12-24-1915",
   "date": "2026-12-24",
   "start": "19:15",
@@ -35882,6 +36225,47 @@
   "fetched": "2026-11-27"
  },
  {
+  "id": "tis-2026-12-25-1830",
+  "date": "2026-12-25",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Embar Kannan & K. Satyanarayanan",
+  "main_instrument": "Violin",
+  "concert_type": "Duet",
+  "performers": [
+   {
+    "name": "Embar Kannan",
+    "instrument": "Violin",
+    "role": "main"
+   },
+   {
+    "name": "K. Satyanarayanan",
+    "instrument": "Keyboard",
+    "role": "main"
+   },
+   {
+    "name": "Poongulam S. Subramanian",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ganapathy",
+    "instrument": "Tabla",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Tamil Isai Sangam",
+  "festival": "December Season 2026–27",
+  "venue": "Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road, George Town",
+  "area": "George Town",
+  "source_url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam",
+  "source_label": "RagaFlow listing",
+  "note": "Violin–keyboard duet. Programme from RagaFlow's listing (it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026); season ticket Rs 2,000 / Rs 1,500, tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm – check before going.",
+  "fetched": "2026-12-11"
+ },
+ {
   "id": "gcma-2026-12-25-1845",
   "date": "2026-12-25",
   "start": "18:45",
@@ -36133,6 +36517,57 @@
   "source_label": "NatyaNetwork listing",
   "note": "Printed \"Soorya Gayathri\". Two ticketed concerts a day (4.30 pm and 7 pm) in the society's Annual Music Festival, from NatyaNetwork's Margazhi 2026 listing. Accompanists not listed.",
   "fetched": "2026-11-24"
+ },
+ {
+  "id": "yadasrs-2026-12-25-1900",
+  "date": "2026-12-25",
+  "start": "19:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vishal Sapuram & Saigovind Vijayaraghavan & Ragasudha Balasubramaniam",
+  "main_instrument": "Chitravina",
+  "concert_type": "Instrumental ensemble",
+  "performers": [
+   {
+    "name": "Vishal Sapuram",
+    "instrument": "Chitravina",
+    "role": "main"
+   },
+   {
+    "name": "Saigovind Vijayaraghavan",
+    "instrument": "Mandolin",
+    "role": "main"
+   },
+   {
+    "name": "Ragasudha Balasubramaniam",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Krish Mohan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Rahul Musti",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Srikrishna Prasannan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "YADA",
+  "festival": "7th Margazhi Yuva Utsav",
+  "venue": "Sri Ram Samaj, Ayodhya Mandapam, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/yada",
+  "source_label": "RagaFlow listing",
+  "note": "\"YADA Youth Artists collaboration showcase\". YADA (Youth Artists Development Association) – programme from RagaFlow's listing of YADA's schedule PDF (yadatv.org); entry not printed – check before going.",
+  "fetched": "2026-12-11"
  },
  {
   "id": "pmf-2026-12-26-0800",
@@ -38682,6 +39117,42 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Carnatic Vocal Concert by Vishruthi Girish\" (free, offline; watcher snapshot 26 Nov 2026, read 27 Nov 2026); organiser, venue and accompanists not printed in the listing – check before going.",
   "fetched": "2026-10-12"
+ },
+ {
+  "id": "tis-2026-12-26-1645",
+  "date": "2026-12-26",
+  "start": "16:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Maharajapuram S. Ganesh Viswanathan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Maharajapuram S. Ganesh Viswanathan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "V.L. Kumar",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "N.K. Mahesh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed (season ticket)",
+  "organisation": "Tamil Isai Sangam",
+  "festival": "December Season 2026–27",
+  "venue": "Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road, George Town",
+  "area": "George Town",
+  "source_url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026); season ticket Rs 2,000 / Rs 1,500, tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm – check before going.",
+  "fetched": "2026-12-11"
  },
  {
   "id": "as-2026-12-26-1700-dharinikal",
@@ -42126,6 +42597,47 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "tis-2026-12-27-1645",
+  "date": "2026-12-27",
+  "start": "16:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "S. Aishwarya & S. Saundarya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "S. Aishwarya",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "S. Saundarya",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Arunachala Karthick",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Burra Sriram",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed (season ticket)",
+  "organisation": "Tamil Isai Sangam",
+  "festival": "December Season 2026–27",
+  "venue": "Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road, George Town",
+  "area": "George Town",
+  "source_url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026); season ticket Rs 2,000 / Rs 1,500, tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm – check before going.",
+  "fetched": "2026-12-11"
+ },
+ {
   "id": "pmf-2026-12-27-1700",
   "date": "2026-12-27",
   "start": "17:00",
@@ -45429,6 +45941,52 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "tis-2026-12-28-1645",
+  "date": "2026-12-28",
+  "start": "16:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Lavanya Sundararaman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Lavanya Sundararaman",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Karaikal Venkatasubramanian",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Kumbakonam Saravanan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Mumbai Swaminathan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Pudukottai Sureshkumar",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed (season ticket)",
+  "organisation": "Tamil Isai Sangam",
+  "festival": "December Season 2026–27",
+  "venue": "Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road, George Town",
+  "area": "George Town",
+  "source_url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026); season ticket Rs 2,000 / Rs 1,500, tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm – check before going.",
+  "fetched": "2026-12-11"
+ },
+ {
   "id": "as-2026-12-28-1700-suriyasath",
   "date": "2026-12-28",
   "start": "17:00",
@@ -45987,6 +46545,52 @@
   "source_label": "MDnD listing",
   "note": "Listed on NatyaNetwork's Margazhi 2026 listing (read 22–23 Nov 2026) at \"Swaminathan Vani Mahal\", 6.30 pm, ticketed. Organiser as printed on MDnD (\"| Sri Thyaga Brahma Gana Sabha\"). Accompanists not listed.",
   "fetched": "2026-11-27"
+ },
+ {
+  "id": "tis-2026-12-28-1830",
+  "date": "2026-12-28",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "T.K.S. Kalaivanan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "T.K.S. Kalaivanan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "V.S.K. Chakrapani",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Tanjore R. Ramachandran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "J. Ramdas",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Chennai R.V.P. Balachandran",
+    "instrument": "Morsing",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Tamil Isai Sangam",
+  "festival": "December Season 2026–27",
+  "venue": "Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road, George Town",
+  "area": "George Town",
+  "source_url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026); season ticket Rs 2,000 / Rs 1,500, tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm – check before going.",
+  "fetched": "2026-12-11"
  },
  {
   "id": "gcma-2026-12-28-1845",
@@ -51964,6 +52568,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "tis-2026-12-30-1645",
+  "date": "2026-12-30",
+  "start": "16:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Gayathri Venkataraghavan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Gayathri Venkataraghavan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Mysore V. Srikanth",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B. Sivaraman",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed (season ticket)",
+  "organisation": "Tamil Isai Sangam",
+  "festival": "December Season 2026–27",
+  "venue": "Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road, George Town",
+  "area": "George Town",
+  "source_url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026); season ticket Rs 2,000 / Rs 1,500, tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm – check before going.",
+  "fetched": "2026-12-11"
+ },
+ {
   "id": "pmf-2026-12-30-1700",
   "date": "2026-12-30",
   "start": "17:00",
@@ -55689,6 +56329,47 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "tis-2027-01-01-1000",
+  "date": "2027-01-01",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Thirukadaiyur T.S. Muralidharan & Thirukadaiyur T.S.M. Umashankar",
+  "main_instrument": "Nagaswaram",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Thirukadaiyur T.S. Muralidharan",
+    "instrument": "Nagaswaram",
+    "role": "main"
+   },
+   {
+    "name": "Thirukadaiyur T.S.M. Umashankar",
+    "instrument": "Nagaswaram",
+    "role": "main"
+   },
+   {
+    "name": "Semponarkovil B. Muthukumar",
+    "instrument": "Thavil",
+    "role": "accompanist"
+   },
+   {
+    "name": "Vedaranyam L. Harish",
+    "instrument": "Thavil",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed (season ticket)",
+  "organisation": "Tamil Isai Sangam",
+  "festival": "December Season 2026–27",
+  "venue": "Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road, George Town",
+  "area": "George Town",
+  "source_url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026); season ticket Rs 2,000 / Rs 1,500, tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm – check before going.",
+  "fetched": "2026-12-11"
+ },
+ {
   "id": "bk-2027-01-01-1030-ganeshkuma",
   "date": "2027-01-01",
   "start": "10:30",
@@ -56590,6 +57271,52 @@
   "source_label": "MDnD listing",
   "note": "Listed as \"Carnatic Flute by J A Jayanth and Veena by Nirmala Rajasekhar\". Venue not printed on MDnD (the sabha's 6.30 pm concerts are at Vani Mahal). Organiser as printed on MDnD (\"| Sri Thyaga Brahma Gana Sabha\"). Details updated 8 Dec 2026 from Nirmala Rajasekar's website (accompanists).",
   "fetched": "2026-11-27"
+ },
+ {
+  "id": "tis-2027-01-01-1830",
+  "date": "2027-01-01",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Seshampatti T. Sivalingam & Thirumayilai K. Selvam",
+  "main_instrument": "Nagaswaram",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Seshampatti T. Sivalingam",
+    "instrument": "Nagaswaram",
+    "role": "main"
+   },
+   {
+    "name": "Thirumayilai K. Selvam",
+    "instrument": "Nagaswaram",
+    "role": "main"
+   },
+   {
+    "name": "Pikampatti B.R. Venkatesh",
+    "instrument": "Thavil",
+    "role": "accompanist"
+   },
+   {
+    "name": "Mylai Gajendran",
+    "instrument": "Thavil",
+    "role": "accompanist"
+   },
+   {
+    "name": "Kozhipakkam M. Subramaniyan",
+    "instrument": "Thavil",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Tamil Isai Sangam",
+  "festival": "December Season 2026–27",
+  "venue": "Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road, George Town",
+  "area": "George Town",
+  "source_url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's listing (it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026); season ticket Rs 2,000 / Rs 1,500, tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm – check before going.",
+  "fetched": "2026-12-11"
  },
  {
   "id": "as-2027-01-02-0600-sandeepnar",
@@ -57804,12 +58531,12 @@
   "start": "18:30",
   "end": "",
   "slot": "Evening",
-  "main_artist": "A.S. Murali",
+  "main_artist": "Amritha Murali",
   "main_instrument": "Vocal",
   "concert_type": "Vocal",
   "performers": [
    {
-    "name": "A.S. Murali",
+    "name": "Amritha Murali",
     "instrument": "Vocal",
     "role": "main"
    },
@@ -57829,14 +58556,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
+  "entry": "Free",
   "organisation": "Asthika Samajam",
   "festival": "Margazhi Music Festival",
   "venue": "Asthika Samajam (Naimisaranya Mandapam), Venus Colony, Alwarpet",
   "area": "Alwarpet / TTK Road",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Printed \"Inauguration followed by Vocal Concert\", 6.30 pm – the concert starts after the inauguration. Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.",
+  "note": "Printed \"Inauguration followed by Vocal Concert\", 6.30 pm – the concert starts after the inauguration. Artist changed 11 Dec 2026: chennaievent.com prints \"A. S. Murali\", but Amritha Murali's own concert page lists this concert (Astika Samajam, Venus Colony, Sat 6.30 pm) with the same accompanists, and MDnD lists her that evening (free) – check before going. Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.",
   "fetched": "2026-12-08"
  },
  {
@@ -57904,32 +58631,6 @@
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
   "note": "Presented by Live4You (MDnD listing). Festival and venue from indian-heritage.org's 2026–27 season page: Live4You \"Jyothirgamaya – Diya Dhvani Season 2\", 29 Dec 2026 – 3 Jan 2027, Museum Theatre, Pantheon Road, Egmore. The artists' website now also lists 6.30 pm (read 27 Nov 2026), with co-artists M. Rajeev, N. Manoj Siva and S. Krishna (instruments: their usual violin, mridangam, ghatam).",
-  "fetched": "2026-10-12"
- },
- {
-  "id": "as-2027-01-02-1830-amrithamur",
-  "date": "2027-01-02",
-  "start": "18:30",
-  "end": "",
-  "slot": "Evening",
-  "main_artist": "Amritha Murali",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Amritha Murali",
-    "instrument": "Vocal",
-    "role": "main"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Amritha Murali\", Sat 2 Jan 2027, 6.30 pm, free (watcher snapshot read 7 Dec 2026); organiser, venue and accompanists not printed – check before going.",
   "fetched": "2026-10-12"
  },
  {
@@ -62570,16 +63271,26 @@
     "name": "Amritha Murali",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "N. Madan Mohan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Guruprasad Gopalakrishnan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
    }
   ],
   "entry": "Free",
-  "organisation": "Organiser not stated",
+  "organisation": "R.A. Puram Bhakta Jana Sabha",
   "festival": "—",
   "venue": "Not stated",
   "area": "Not stated",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Amritha Murali\", Fri 8 Jan 2027, 6.15 pm, free (watcher snapshot read 7 Dec 2026); organiser, venue and accompanists not printed – check before going.",
+  "source_url": "https://amrithamurali.com/concerts.html",
+  "source_label": "Artist's website",
+  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Amritha Murali\", Fri 8 Jan 2027, 6.15 pm, free (watcher snapshot read 7 Dec 2026); organiser, venue and accompanists not printed – check before going. Organiser and accompanists found 11 Dec 2026 on the artist's own concert page: \"RA Puram Bhakta Jana Sabha\", Fri 6.15 pm, violin Madan Mohan, mridangam Guruprasad Gopalakrishnan (hall not printed).",
   "fetched": "2026-10-12"
  },
  {
@@ -64250,6 +64961,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "as-2027-01-11-1000-amrithamur",
+  "date": "2027-01-11",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Amritha Murali",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Amritha Murali",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "R.K. Shriramkumar",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "K. Arun Prakash",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "V. Anirudh Athreya",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Bharathi Vidyalaya",
+  "area": "Not stated",
+  "source_url": "https://amrithamurali.com/concerts.html",
+  "source_label": "Artist's website",
+  "note": "Printed \"Bharathi Vidyalaya\", Mon 10 am, violin RK Shriramkumar, mridangam K Arun Prakash, kanjira Anirudh Athreya, on the artist's concert page (watcher snapshot of 10 Dec 2026); MDnD lists \"Carnatic Vocal Concert by Amritha Murali\", Mon 11 Jan 2027, 10 am, free, without organiser or venue. Area not printed (Anahita & Apoorva's 8 Jan concert is at Bharathi Vidyalaya School, Perumbakkam – possibly the same school). A school venue – check that visitors are welcome before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "nsu-2027-01-11-1430",

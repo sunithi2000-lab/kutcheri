@@ -1,0 +1,21 @@
+# Tamil Isai Sangam – December Season 2026–27, 21 Dec 2026 – 1 Jan 2027, Raja Annamalai Mandram (Rajah Annamalai Chettiar Hall), Esplanade Road, George Town (Carnatic music only).
+# Source: RagaFlow's listing https://ragaflow.com/season/2026/organizer/tamil-isai-sangam (read 11 Dec 2026; 29 programmes; it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026).
+#   Season ticket Rs 2,000 (first class) / Rs 1,500 (second class); tickets for selected 6.30 pm programmes at Rajah Annamalai Mandram, 11 am – 6 pm.
+#   Entry: "Ticketed" where RagaFlow shows a per-concert ticket link, "Ticketed (season ticket)" where it shows none.
+# Already listed (raw_artist_sites_2026.txt, MDnD): 22 Dec 6.30 pm Nithyasree Mahadevan, 23 Dec 6.30 pm Rajhesh Vaidhya, 30 Dec 6.30 pm Sanjay Subrahmanyan – not repeated here.
+# Not included: eleven Thirumurai Isai / Nalayira Divya Prabandha Isai recitals by Odhuvars (22–25 Dec mornings and afternoons), the 23 Dec 4.45 pm discourse
+#   (Madhusudhanan Kalaichelvan & Madurai N. Sivaganesh), the 24 Dec 4.45 pm veena programme by Revathi Krishna with keyboards and rhythm pad (light-music line-up)
+#   and the 26 Dec 6.30 pm programme by folk singer Pushpavanam Kuppusamy. No programmes on 29 and 31 Dec.
+# Weekdays checked (21 Dec 2026 = Mon, 1 Jan 2027 = Fri).
+# date|start|end|entry|hall|main artist(s)|accompanists|note
+2026-12-21|16:30||Ticketed (season ticket)||Old Washermenpet A.N. Somasundaram (Nagaswaram), Sivanvoyal S.M. Venkatesan (Nagaswaram)|Sivanvoyal S.M. Rajarathinam (Thavil), Thiruninravur S. Velu (Thavil)|
+2026-12-21|19:30||Ticketed||Sirkazhi G. Sivachidambaram (Vocal)|Mullaivasal G. Chandramouli (Violin), Valangaiman K. Thiyagarajan (Mridangam), Valangaiman T. Mohanrajan (Kanjira), Ragavendran (Morsing)|A rhythm pad (Ganesh Munuswamy) is also listed.
+2026-12-22|16:45||Ticketed (season ticket)||S. Mahanyashree (Vocal)|Parur M.K. Ananthalakshmi (Violin), Abhinav Kailasam (Mridangam), J. Ramdas (Kanjira)|
+2026-12-25|18:30||Ticketed||Embar Kannan (Violin), K. Satyanarayanan (Keyboard)|Poongulam S. Subramanian (Mridangam), Ganapathy (Tabla)|Violin–keyboard duet.
+2026-12-26|16:45||Ticketed (season ticket)||Maharajapuram S. Ganesh Viswanathan (Vocal)|V.L. Kumar (Violin), N.K. Mahesh (Mridangam)|
+2026-12-27|16:45||Ticketed (season ticket)||S. Aishwarya (Vocal), S. Saundarya (Vocal)|Arunachala Karthick (Violin), Burra Sriram (Mridangam)|
+2026-12-28|16:45||Ticketed (season ticket)||Lavanya Sundararaman (Vocal)|Karaikal Venkatasubramanian (Violin), Kumbakonam Saravanan (Mridangam), Mumbai Swaminathan (Ghatam), Pudukottai Sureshkumar (Kanjira)|
+2026-12-28|18:30||Ticketed||T.K.S. Kalaivanan (Vocal)|V.S.K. Chakrapani (Violin), Tanjore R. Ramachandran (Mridangam), J. Ramdas (Ghatam), Chennai R.V.P. Balachandran (Morsing)|
+2026-12-30|16:45||Ticketed (season ticket)||Gayathri Venkataraghavan (Vocal)|Mysore V. Srikanth (Violin), B. Sivaraman (Mridangam)|
+2027-01-01|10:00||Ticketed (season ticket)||Thirukadaiyur T.S. Muralidharan (Nagaswaram), Thirukadaiyur T.S.M. Umashankar (Nagaswaram)|Semponarkovil B. Muthukumar (Thavil), Vedaranyam L. Harish (Thavil)|
+2027-01-01|18:30||Ticketed||Seshampatti T. Sivalingam (Nagaswaram), Thirumayilai K. Selvam (Nagaswaram)|Pikampatti B.R. Venkatesh (Thavil), Mylai Gajendran (Thavil), Kozhipakkam M. Subramaniyan (Thavil)|
