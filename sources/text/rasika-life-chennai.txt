@@ -1,61 +1,34 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-11T08:38Z
+# fetched 2026-12-11T19:31Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(335)
-, 335 concerts
+(330)
+, 330 concerts
 Today
-(5)
-, 5 concerts
+(8)
+, 8 concerts
 This weekend
 (15)
 , 15 concerts
 This week
-(20)
-, 20 concerts
-All cities
-Chennai
-(335)
-, 335 concerts
-Bengaluru
-(54)
-, 54 concerts
-Mylapore
 (15)
 , 15 concerts
+All cities
+Chennai
+(330)
+, 330 concerts
+Bengaluru
+(46)
+, 46 concerts
+Mylapore
+(12)
+, 12 concerts
 Free only
 (off)
 List
 WhatsApp text
-Fri, 11 Dec(5)
-, 5 events
-4:00 pm IST
-4.00 PM Carnatic Violin by Mysore brothers | 6.15 PM Jaya Jaya Devi a Sangita Nritya Natakam | Kartik Fine Arts
-Narada Gana Sabha
-Mysore Brothers (violin), Patri Satish Kumar (mridangam), Suresh Vaidyanathan (ghatam)
-Ticketed
-4:30 pm IST
-Carnatic Violin Concert by Charumathi Raghuraman
-Sri Sankara Vidhyashramam Mat. Hr. Sec. School Auditorium
-Vid. Charumathi Raghuraman (violin), Vid. Anirudh Raj (mridangam), Vid. H. Prasanna (ghatam)
-Free
-4:30 pm IST
-Shivani Lakshman - Vocal
-Srinivasa Shastri Hall
-Shivani Lakshman (vocal), CV Sruthi (violin), Bombay Sriram (mridangam)
-Free
-6:45 pm IST
-Aditya Narayanan - Vocal
-Srinivasa Shastri Hall
-Aditya Narayanan (vocal), Madan Mohan (violin), Arun Prakash (mridangam), K V Gopalakrishnan (kanjira)
-Free
-6:45 pm IST
-Festival Inauguration & Saraswathi Veena Concert
-Sri Sankara Vidhyashramam Mat. Hr. Sec. School Auditorium
-Vid. Nirmala Rajasekar (saraswathi veena), Vid. Usha Rajagopal (violin), Vid. Ranjani Venkatesh (mridangam), Vid. Latha Ramachar (khanjira) and 1 more
-Free
 Sat, 12 Dec(8)
 , 8 events
 10:00 am IST
@@ -1812,8 +1785,7 @@ Thu, Dec
 no concerts
 11
 Fri, Dec
-5
-concerts
+no concerts
 12
 Sat, Dec
 8

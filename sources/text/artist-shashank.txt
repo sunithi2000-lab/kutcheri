@@ -1,11 +1,7 @@
 # https://www.shashank.org/tours
-# fetched 2026-12-11T08:38Z
+# fetched 2026-12-11T19:31Z
 Skip to Main Content
 Upcoming Concerts
-Chennai, India
-Thu, 10 Dec
-More info
-Details
 Chennai, India
 Fri, 18 Dec
 More info
@@ -35,6 +31,10 @@ Sun, 03 Jan
 More info
 Details
 Past Concerts
+Chennai, India
+Thu, 10 Dec
+More info
+Details
 London, UK
 Sat, 05 Dec
 More info
@@ -101,10 +101,6 @@ More info
 Details
 Copenhagen, Denmark
 Sat, 04 Jul
-More info
-Details
-Haltern Am See, Germany
-Wed, 01 Jul
 More info
 Details
 Haltern Am See, Germany

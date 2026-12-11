@@ -1,5 +1,5 @@
 # https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27
-# fetched 2026-12-11T08:38Z
+# fetched 2026-12-11T19:31Z
 RāgaRasa
 Back to Events
 View full poster
@@ -165,34 +165,25 @@ Palghat Ramprasad
 Arkay Convention Centre (ACC), Chennai, Tamil Nadu
 View Details
 3 Days
-Carnatic Instrumental
-Carnatic Vocal
-Classical Dance
-Aradhana 2026 – Celebrating Art (Ambalam Foundation)
-C.N. Chandrasekhar
-09 Dec – 11 Dec 2026
-Seva Sadan, Bengaluru, Karnataka
-View Details
-3 Days
-Carnatic Folk Music
 Carnatic Devotional Music
 Carnatic Instrumental
 Carnatic Vocal
 Classical Dance
+Carnatic Folk Music
 70th Margazhi Mela 2026 – Dr. Nalli Gana Vihar Concerts
 Tumkur B. Ravishankar
 12 Dec – 14 Dec 2026
 Dr. Nalli Gana Vihar, Chennai, Tamil Nadu
 View Details
 10 Days
-Fusion
-Hindustani Classical Music
-Carnatic Vocal
 Carnatic Instrumental
-Folk Dance
+Carnatic Vocal
 Folk Percussion
+Folk Dance
 Classical Dance
 Folk Music
+Fusion
+Hindustani Classical Music
 Kutty Kutchery Festival 2026 – Rasoham, Alwarpet
 G. Ramanathan
 12 Dec – 21 Dec 2026
@@ -205,10 +196,10 @@ Sun, 13 Dec 2026 · 2:30 PM
 M S Subbulakshmi Auditorium, Asian College of Journalism, Chennai, Tamil Nadu
 View Details
 10 Days
+Carnatic Vocal
+Classical Dance
 Carnatic Folk Music
 Carnatic Instrumental
-Classical Dance
-Carnatic Vocal
 Narada Gana Sabha – Isai Natya Nataka Vizha 2026
 Abhishek Raghuram
 13 Dec – 22 Dec 2026
@@ -221,8 +212,8 @@ Sun, 13 Dec 2026 · 5:30 PM
 Bangalore Gayana Samaja, Bengaluru, Karnataka
 View Details
 17 Days
-Carnatic Vocal
 Carnatic Devotional Music
+Carnatic Vocal
 Carnatic Instrumental
 Charsur December Season Music Festival 2026 – Dvayam (Sounds of Duality)
 Vittal Rangan
@@ -263,16 +254,16 @@ Fri, 18 Dec 2026 · 4:00 PM
 Vidya Bharathi Auditorium, Chennai, Tamil Nadu
 View Details
 Carnatic Vocal
-Bolava Vitthala – Spiritual Discourse by Sri U.Ve. Dushyanth Sridhar
-Dushyanth Sridhar
-Fri, 18 Dec 2026 · 6:30 PM
-Bharat Kalachar, Chennai, Tamil Nadu
-View Details
-Carnatic Vocal
 N. Vijay Siva - Carnatic Vocal
 N. Vijay Siva
 Fri, 18 Dec 2026 · 6:30 PM
 Vidya Bharathi Auditorium, Chennai, Tamil Nadu
+View Details
+Carnatic Vocal
+Bolava Vitthala – Spiritual Discourse by Sri U.Ve. Dushyanth Sridhar
+Dushyanth Sridhar
+Fri, 18 Dec 2026 · 6:30 PM
+Bharat Kalachar, Chennai, Tamil Nadu
 View Details
 Carnatic Vocal
 Trivandrum N.J. Nandini - Carnatic Vocal

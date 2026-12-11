@@ -1,5 +1,5 @@
 # https://sandeepnarayan.in/concerts
-# fetched 2026-12-11T08:38Z
+# fetched 2026-12-11T19:31Z
 Skip to Main Content
 Upcoming
 Concerts
@@ -135,7 +135,7 @@ Rajeev Mukundan (violin)
 KU Jayachandra Rao (mrudangam)
 G Guruprasanna (kanjira)
 S Krishna (ghatam)
-Tickets TBA
+Tickets
 Jan 16
 7:00 PM
 Chennai
@@ -147,5 +147,5 @@ Lalit Talluri (flute)
 Marshall (keyboard)
 Sai Giridhar (mrudangam & percussions)
 Sunil Kumar (thavil & percussions)
-Tickets TBA
+Tickets
 ​Copyright © 2025 sandeepnarayan.in All rights reserved.
