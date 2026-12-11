@@ -1,0 +1,37 @@
+# Small updates to organisations.py's ORGS, run at the end of organisations.py (hook added 2026-12-11), so that file need not be rewritten.
+# Uses ORGS, upd, PUB, ANN, AW from organisations.py.
+# 2026-12-12: Abbas Cultural (Kalai Vizha 2027 programme on RagaFlow and Kalaverse), TTVV Trust (13th Margazhi Music & Dance Mela programme on RagaFlow),
+#   Madhuradhwani (January evenings), Brahma Gana Sabha (schedule PDF now readable: Hall 3 at 2.30 pm, 16 Dec change), Asthika Samajam, Sumanasa Foundation.
+
+def _note(who, old, new):
+    i = next(i for i, r in enumerate(ORGS) if r[0] == who)
+    r = ORGS[i]
+    assert old in r[6], (who, old)
+    ORGS[i] = r[:6] + (r[6].replace(old, new),) + r[7:]
+
+def _append(who, text):
+    i = next(i for i, r in enumerate(ORGS) if r[0] == who)
+    r = ORGS[i]
+    ORGS[i] = r[:6] + ((r[6] + " " + text).strip(),) + r[7:]
+
+def _set(who, **k):
+    i = next(i for i, r in enumerate(ORGS) if r[0] == who)
+    f = dict(zip(("name", "group", "status", "area", "venue", "fest", "note", "url"), ORGS[i]))
+    f.update(k)
+    ORGS[i] = tuple(f.values())
+
+_set("Abbas Cultural", status=PUB, fest="35th Kalai Vizha 2027 · 9–17 Jan 2027", venue="Kamarajar Arangam, 492 Anna Salai",
+     url="https://ragaflow.com/season/2026/organizer/kalai-vizha")
+_note("Abbas Cultural",
+      "Trichur Brothers, 13 Jan 6.30 pm (from mridangist R. Akshay Ram's site). Sandeep Narayan's 16 Jan ensemble show (flute, keyboard, percussion) is not listed here. Full programme not seen.",
+      "Programme published (RagaFlow's listing, read 12 Dec 2026; it credits The Hindu, 1 Dec, and the MDnD organiser page; Kalaverse agrees): three shows a day at Kamarajar Arangam, 2 pm (free), 4 pm and 7 pm (ticketed, BookMyShow and MDnD from 6 Dec), 9–17 Jan. The Carnatic concerts 11–17 Jan are listed (Trichur Brothers 13 Jan now 7 pm, ticketed); film-song, devotional, bhajan, fusion and tribute shows and a harikatha are not listed here – several singers appear in both kinds of show, so check the programme before going.")
+_note("Abbas Cultural",
+      "without an organiser or programme type, so they are not listed until a programme is published.",
+      "without an organiser or programme type; Abbas Cultural's own programme (12 Dec 2026) now covers them.")
+_set("TTVV Trust & Cleveland Thyagaraja Festival", status=PUB, fest="13th Annual Margazhi Music & Dance Mela · 23 Dec 2026 – 1 Jan 2027",
+     venue="Tattvaloka Hall, 76 Eldams Road; Arkay Convention Center (1 Jan)", url="https://ragaflow.com/season/2026/organizer/ttvv",
+     note="Two concerts a day, 5.15 pm and 7.15 pm, 23–27 Dec at Tattvaloka Hall, Teynampet, and two on 1 Jan (6.10 pm and 7.30 pm) at the Arkay Convention Center, with full line-ups, from RagaFlow's listing of the trust's programme (read 12 Dec 2026; it links a Facebook photo of it). Entry not printed (phone +91 99411 67862).")
+_append("Madhuradhwani", "Added 12 Dec 2026 from RagaFlow's listing (111 programmes to 5 Jan): 6.30 pm concerts on 31 Dec (J.B. Keerthana), 2 Jan (Padmashree Srinivasan) and 4 Jan (Ashwath Narayanan), printed in the same slot as a lecture-demonstration – check the time; the 6.30 pm lecture-demonstrations (31 Dec – 5 Jan) are not listed here.")
+_append("Brahma Gana Sabha", "Updated 12 Dec 2026: the sabha's own schedule PDF is now readable for 9–31 Dec – Hall 3's second afternoon concert is at 2.30 pm (not 2.40 pm; RagaFlow now agrees), and the 16 Dec 1 pm Hall 2 concert is Mridula Krishna. Its January pages list only the dance festival (1–8 Jan). Not listed here: the 24 Dec 6.15 pm piano–flute–narration programme, the 25 Dec 4 pm \"Sant Pravagam\", and the 27 and 28 Dec 6.15 pm narration and tribute programmes.")
+_append("Asthika Samajam", "The Kanchi Mahaswamy Sangeetha Samarpanam (24–27 Dec) is listed at 5 pm daily (chennai2go.in, allevents.in, read 12 Dec 2026) – artists still not published.")
+_append("Sumanasa Foundation", "Mylapore Times' e-paper (5 Dec 2026) dates the festival 5–11 Dec 2026.")

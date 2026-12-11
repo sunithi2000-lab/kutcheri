@@ -556,7 +556,12 @@
    {"slug": "mylapore-times-bhavans-part2-2026", "kind": "news", "url": "https://www.mylaporetimes.com/2026/12/december-season-bhavans-second-part-of-music-concerts-from-dec-13/", "follow_pdfs": true},
    {"slug": "ragaflow-yada", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/yada", "follow_pdfs": false},
    {"slug": "yadatv-home", "kind": "sabha", "url": "https://yadatv.org/", "follow_pdfs": true},
-   {"slug": "yadatv-myu-2026-schedule", "kind": "sabha", "url": "https://yadatv.org/wp-content/uploads/2026/12/YADA_MYU2026_Schedule.pptx-17-1.pdf", "follow_pdfs": true}
+   {"slug": "yadatv-myu-2026-schedule", "kind": "sabha", "url": "https://yadatv.org/wp-content/uploads/2026/12/YADA_MYU2026_Schedule.pptx-17-1.pdf", "follow_pdfs": true},
+   {"slug": "karnatikbuzz-season", "kind": "aggregator", "url": "https://karnatikbuzz.com/", "follow_pdfs": false},
+   {"slug": "ragaflow-kalai-vizha", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/kalai-vizha", "follow_pdfs": false},
+   {"slug": "ragaflow-ttvv", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/ttvv", "follow_pdfs": false},
+   {"slug": "ragaflow-sanjay-sabha-live", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/sanjay-sabha-live", "follow_pdfs": false},
+   {"slug": "kalaverse-abbas-kalai-vizha-2027", "kind": "aggregator", "url": "https://www.kalaverse.com/festivals/abbas-kalai-vizha-2027", "follow_pdfs": false}
  ],
  "_blocked_note": "BookMyShow, District, Bandsintown and chennaidecemberseason.com refuse automated visits (403/429); the research job checks them by web search instead."
 }

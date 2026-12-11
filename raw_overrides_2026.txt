@@ -8,3 +8,37 @@
 2027-01-02|18:30|Organiser not stated|Amritha Murali|REMOVE||
 # 2026-12-11: organiser of Amritha Murali 8 Jan 6.15 pm found on her own concert page (watcher snapshot of 10 Dec 2026).
 2027-01-08|18:15|Organiser not stated|Amritha Murali|SET|organisation=R.A. Puram Bhakta Jana Sabha;source_url=https://amrithamurali.com/concerts.html;source_label=Artist's website;accompanists=N. Madan Mohan (Violin), Guruprasad Gopalakrishnan (Mridangam)|Organiser and accompanists found 11 Dec 2026 on the artist's own concert page: "RA Puram Bhakta Jana Sabha", Fri 6.15 pm, violin Madan Mohan, mridangam Guruprasad Gopalakrishnan (hall not printed).
+# 2026-12-12: Brahma Gana Sabha's Hall 3 afternoon slot is 2.30 pm, not 2.40 pm – the sabha's own schedule PDF (season.mylaporetimes.com/schedules-2026/Brahma-Gana-Sabha.pdf,
+#   watcher snapshot mylapore-times-brahma-gana-sabha-2026, 11 Dec 2026, now readable for 10–31 Dec) prints "2.30 p.m." for every day, and RagaFlow's listing now agrees.
+#   Start changed for all 22 Hall 3 second-slot rows (ids kept, so saved favourites keep working).
+2026-12-10|14:40|Brahma Gana Sabha|Bharadwaj Subramaniam|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-11|14:40|Brahma Gana Sabha|Maithrayee Narayanan|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-12|14:40|Brahma Gana Sabha|Ramnath Venkat Bhagavath|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-13|14:40|Brahma Gana Sabha|V Giridharan|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-14|14:40|Brahma Gana Sabha|G Soorya|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-15|14:40|Brahma Gana Sabha|Madhumitha Doraiswamy|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-16|14:40|Brahma Gana Sabha|Karthik Raju|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-17|14:40|Brahma Gana Sabha|Thirumarugal S. Ganesh Kumar & Thirumarugal S. Dinesh Kumar|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-18|14:40|Brahma Gana Sabha|Medha Manjunath|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-19|14:40|Brahma Gana Sabha|V Subashri|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-20|14:40|Brahma Gana Sabha|Archana & Samanvi|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-21|14:40|Brahma Gana Sabha|C. Ramakrishna|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-22|14:40|Brahma Gana Sabha|Gayathri Sathya|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-23|14:40|Brahma Gana Sabha|Meenakshi Kannan|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-24|14:40|Brahma Gana Sabha|Vaishnavi Ramadas|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-25|14:40|Brahma Gana Sabha|E.R. Anirudh|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-26|14:40|Brahma Gana Sabha|Aditya Mohan|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-27|14:40|Brahma Gana Sabha|Arya Vrinda|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-28|14:40|Brahma Gana Sabha|Sanjana Krishna Prasadh|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-29|14:40|Brahma Gana Sabha|Akshay Ramanathan|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-30|14:40|Brahma Gana Sabha|Deeptha Vasudevan & Shwetha Vasudevan|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+2026-12-31|14:40|Brahma Gana Sabha|Anirudh Raja|SET|start=14:30|Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.
+# 2026-12-12: 16 Dec 1 pm (Hall 2) – the sabha's schedule PDF and RagaFlow's listing now print Mridula Krishna (same violinist and mridangist) instead of
+#   Ramya Kiranmayi; the old row is removed and the corrected one is in raw_artist_sites_more_2026.txt.
+2026-12-16|13:00|Brahma Gana Sabha|Ramya Kiranmayi|REMOVE||
+# 2026-12-12: TTVV Trust's 13th Annual Margazhi Music & Dance Mela programme (RagaFlow's listing of the trust's programme, read 12 Dec 2026) covers two rows:
+2026-12-23|17:15|TTVV Trust & Cleveland Thyagaraja Festival|K.S. Vishnudev|SET|festival=13th Annual Margazhi Music & Dance Mela;venue=Tattvaloka Hall, 76 Eldams Road, Teynampet;accompanists=VSP Gayatri Sivani (Violin), Akshanan Mayuran (Mridangam), Sathya Ganesan (Ghatam)|Details updated 12 Dec 2026 from RagaFlow's listing of TTVV Trust's programme (13th Annual Margazhi Music & Dance Mela, Tattvaloka Hall, 5.15 pm): accompanists VSP Gayatri Sivani (violin), Akshanan Mayuran (mridangam), Sathya Ganesan (ghatam).
+2026-12-25|19:00|TTVV Trust & Cleveland Thyagaraja Festival|Dr. R. Suryaprakash|SET|start=19:15;festival=13th Annual Margazhi Music & Dance Mela;venue=Tattvaloka Hall, 76 Eldams Road, Teynampet;accompanists=Sahana Vasudevan (Violin), Rishabh Kalyan (Mridangam), Sathya Ganesan (Ghatam)|Time changed 12 Dec 2026 from 7 pm to 7.15 pm and accompanists added from RagaFlow's listing of TTVV Trust's programme (13th Annual Margazhi Music & Dance Mela; ragarasa.in printed 7 pm) – check the time.
+# 2026-12-12: Abbas Cultural's 35th Kalai Vizha 2027 (9–17 Jan, Kamarajar Arangam) – RagaFlow's listing (it credits The Hindu, 1 Dec, and the MDnD organiser page) and
+#   Kalaverse print the evening concerts at 7 pm, ticketed (BookMyShow and MDnD from 6 Dec); the mridangist's site said 6.30 pm.
+2027-01-13|18:30|Abbas Cultural|Trichur Brothers|SET|start=19:00;entry=Ticketed;festival=35th Kalai Vizha 2027;source_url=https://ragaflow.com/season/2026/organizer/kalai-vizha;source_label=RagaFlow listing|Time changed 12 Dec 2026 from 6.30 pm to 7 pm and entry set to Ticketed: Abbas Cultural's Kalai Vizha 2027 programme on RagaFlow (it credits The Hindu, 1 Dec, and MDnD) prints 7 pm, ticketed (tickets on BookMyShow and MDnD); Bandsintown also prints 7 pm.

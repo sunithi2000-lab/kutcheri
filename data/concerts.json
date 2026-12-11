@@ -4808,7 +4808,7 @@
  {
   "id": "bgshh3-2026-12-10-1440",
   "date": "2026-12-10",
-  "start": "14:40",
+  "start": "14:30",
   "end": "",
   "slot": "Afternoon",
   "main_artist": "Bharadwaj Subramaniam",
@@ -4838,7 +4838,7 @@
   "area": "Mylapore",
   "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
   "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
   "fetched": "2026-12-07"
  },
  {
@@ -5783,7 +5783,7 @@
  {
   "id": "bgshh3-2026-12-11-1440",
   "date": "2026-12-11",
-  "start": "14:40",
+  "start": "14:30",
   "end": "",
   "slot": "Afternoon",
   "main_artist": "Maithrayee Narayanan",
@@ -5813,7 +5813,7 @@
   "area": "Mylapore",
   "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
   "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
   "fetched": "2026-12-07"
  },
  {
@@ -6725,6 +6725,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "bgshh3-2026-12-12-1440",
+  "date": "2026-12-12",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Ramnath Venkat Bhagavath",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Ramnath Venkat Bhagavath",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Pappu Gyandev",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sarvajit Krishna Mohan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "as-2026-12-12-1430-kbharatsun",
   "date": "2026-12-12",
   "start": "14:30",
@@ -6759,42 +6795,6 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Bharat Sundar – vocal\" in \"Soulfest 2026\" (ticketed, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed. Venue as printed for Soulfest 2026 on Charumathi Raghuraman's season poster (the 2025 edition was held there by the Asian College of Journalism – organiser not assumed) – check before going. Organiser M.S. Subbulakshmi Arangam found 7 Dec 2026 (RagaFlow's December Season 2026 listing, from the Arangam's own posters; NatyaNetwork agrees). Details updated 7 Dec 2026 from RagaFlow's listing (accompanists).",
   "fetched": "2026-10-12"
- },
- {
-  "id": "bgshh3-2026-12-12-1440",
-  "date": "2026-12-12",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Ramnath Venkat Bhagavath",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Ramnath Venkat Bhagavath",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Pappu Gyandev",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "Sarvajit Krishna Mohan",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
-  "fetched": "2026-12-07"
  },
  {
   "id": "bgshh1-2026-12-12-1600",
@@ -8020,6 +8020,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "bgshh3-2026-12-13-1440",
+  "date": "2026-12-13",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "V Giridharan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "V Giridharan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Abhishek Balakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Guru Raghavendra",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "as-2026-12-13-1430-amruthaven",
   "date": "2026-12-13",
   "start": "14:30",
@@ -8059,42 +8095,6 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Amrutha Venkatesh – vocal\" in \"Soulfest 2026\" (ticketed, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed. Venue as printed for Soulfest 2026 on Charumathi Raghuraman's season poster (the 2025 edition was held there by the Asian College of Journalism – organiser not assumed) – check before going. Organiser M.S. Subbulakshmi Arangam found 7 Dec 2026 (RagaFlow's December Season 2026 listing, from the Arangam's own posters; NatyaNetwork agrees). Details updated 7 Dec 2026 from RagaFlow's listing (accompanists).",
   "fetched": "2026-10-12"
- },
- {
-  "id": "bgshh3-2026-12-13-1440",
-  "date": "2026-12-13",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "V Giridharan",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "V Giridharan",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Abhishek Balakrishnan",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "Guru Raghavendra",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
-  "fetched": "2026-12-07"
  },
  {
   "id": "md-2026-12-13-1500",
@@ -9440,7 +9440,7 @@
  {
   "id": "bgshh3-2026-12-14-1440",
   "date": "2026-12-14",
-  "start": "14:40",
+  "start": "14:30",
   "end": "",
   "slot": "Afternoon",
   "main_artist": "G Soorya",
@@ -9470,7 +9470,7 @@
   "area": "Mylapore",
   "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
   "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
   "fetched": "2026-12-07"
  },
  {
@@ -10751,7 +10751,7 @@
  {
   "id": "bgshh3-2026-12-15-1440",
   "date": "2026-12-15",
-  "start": "14:40",
+  "start": "14:30",
   "end": "",
   "slot": "Afternoon",
   "main_artist": "Madhumitha Doraiswamy",
@@ -10781,7 +10781,7 @@
   "area": "Mylapore",
   "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
   "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
   "fetched": "2026-12-07"
  },
  {
@@ -11896,17 +11896,17 @@
   "fetched": "2026-12-07"
  },
  {
-  "id": "bgshh2-2026-12-16-1300",
+  "id": "as-2026-12-16-1300-mridulakri",
   "date": "2026-12-16",
   "start": "13:00",
   "end": "",
   "slot": "Afternoon",
-  "main_artist": "Ramya Kiranmayi",
+  "main_artist": "Mridula Krishna",
   "main_instrument": "Vocal",
   "concert_type": "Vocal",
   "performers": [
    {
-    "name": "Ramya Kiranmayi",
+    "name": "Mridula Krishna",
     "instrument": "Vocal",
     "role": "main"
    },
@@ -11926,10 +11926,10 @@
   "festival": "December Art Festival 2026",
   "venue": "Rasika Ranjani Sabha Hall 2, Mylapore",
   "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
-  "fetched": "2026-12-07"
+  "source_url": "https://season.mylaporetimes.com/schedules-2026/Brahma-Gana-Sabha.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Free afternoon concert in Brahma Gana Sabha's December Art Festival, Hall 2 of R.R. Sabha. Changed 12 Dec 2026: the sabha's own schedule PDF (now readable) and RagaFlow's listing print \"Mridula Krishna\" for this slot (earlier listed as Ramya Kiranmayi), with Bhairavi Raman (violin) and Ajeeth Sridhar / Vadlamani (mridangam) – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "skgs-2026-12-16-1300",
@@ -12258,7 +12258,7 @@
  {
   "id": "bgshh3-2026-12-16-1440",
   "date": "2026-12-16",
-  "start": "14:40",
+  "start": "14:30",
   "end": "",
   "slot": "Afternoon",
   "main_artist": "Karthik Raju",
@@ -12293,7 +12293,7 @@
   "area": "Mylapore",
   "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
   "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
   "fetched": "2026-12-07"
  },
  {
@@ -14033,7 +14033,7 @@
  {
   "id": "bgshh3-2026-12-17-1440",
   "date": "2026-12-17",
-  "start": "14:40",
+  "start": "14:30",
   "end": "",
   "slot": "Afternoon",
   "main_artist": "Thirumarugal S. Ganesh Kumar & Thirumarugal S. Dinesh Kumar",
@@ -14068,7 +14068,7 @@
   "area": "Mylapore",
   "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
   "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
   "fetched": "2026-12-07"
  },
  {
@@ -15869,6 +15869,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "bgshh3-2026-12-18-1440",
+  "date": "2026-12-18",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Medha Manjunath",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Medha Manjunath",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Thanmayi Uppangala",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Vinod Shyam Anoor",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "as-2026-12-18-1430-sadithyana",
   "date": "2026-12-18",
   "start": "14:30",
@@ -15908,42 +15944,6 @@
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Adithyanarayanan S and Anirudh Venkatesh – vocal\" in \"Soulfest 2026\" (ticketed, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed. Venue as printed for Soulfest 2026 on Charumathi Raghuraman's season poster (the 2025 edition was held there by the Asian College of Journalism – organiser not assumed) – check before going. Organiser M.S. Subbulakshmi Arangam found 7 Dec 2026 (RagaFlow's December Season 2026 listing, from the Arangam's own posters; NatyaNetwork agrees). Details updated 7 Dec 2026 from RagaFlow's listing (accompanists).",
   "fetched": "2026-10-12"
- },
- {
-  "id": "bgshh3-2026-12-18-1440",
-  "date": "2026-12-18",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Medha Manjunath",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Medha Manjunath",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Thanmayi Uppangala",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "Vinod Shyam Anoor",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
-  "fetched": "2026-12-07"
  },
  {
   "id": "md-2026-12-18-1500",
@@ -18188,6 +18188,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "bgshh3-2026-12-19-1440",
+  "date": "2026-12-19",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "V Subashri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "V Subashri",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sriramya Srinath",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Pazhani V. Balaji",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "as-2026-12-19-1430-vigneshish",
   "date": "2026-12-19",
   "start": "14:30",
@@ -18253,42 +18289,6 @@
   "source_label": "NatyaNetwork listing",
   "note": "Printed 2.30 pm, with the next concert at 3 pm – check the times before going. From NatyaNetwork's Margazhi 2026 listing (8 Dec 2026); festival name from Gayathri Venkataraghavan's site. Accompanists not listed.",
   "fetched": "2026-12-08"
- },
- {
-  "id": "bgshh3-2026-12-19-1440",
-  "date": "2026-12-19",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "V Subashri",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "V Subashri",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Sriramya Srinath",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "Pazhani V. Balaji",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
-  "fetched": "2026-12-07"
  },
  {
   "id": "md-2026-12-19-1500",
@@ -20617,45 +20617,9 @@
   "fetched": "2026-12-07"
  },
  {
-  "id": "as-2026-12-20-1430-kalyanapur",
-  "date": "2026-12-20",
-  "start": "14:30",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Kalyanapuram S. Aravind",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Kalyanapuram S. Aravind",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Vittal Rangan",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "N. C. Bharadwaj",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Ticketed",
-  "organisation": "M.S. Subbulakshmi Arangam",
-  "festival": "Soulfest 2026",
-  "venue": "M.S. Subbulakshmi Arangam, Asian College of Journalism, Taramani",
-  "area": "Taramani",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Kalyanapuram S Aravind – vocal\" in \"Soulfest 2026\" (ticketed, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed. Venue as printed for Soulfest 2026 on Charumathi Raghuraman's season poster (the 2025 edition was held there by the Asian College of Journalism – organiser not assumed) – check before going. Organiser M.S. Subbulakshmi Arangam found 7 Dec 2026 (RagaFlow's December Season 2026 listing, from the Arangam's own posters; NatyaNetwork agrees). Details updated 7 Dec 2026 from RagaFlow's listing (accompanists).",
-  "fetched": "2026-10-12"
- },
- {
   "id": "bgshh3-2026-12-20-1440",
   "date": "2026-12-20",
-  "start": "14:40",
+  "start": "14:30",
   "end": "",
   "slot": "Afternoon",
   "main_artist": "Archana & Samanvi",
@@ -20690,8 +20654,44 @@
   "area": "Mylapore",
   "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
   "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-20-1430-kalyanapur",
+  "date": "2026-12-20",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Kalyanapuram S. Aravind",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kalyanapuram S. Aravind",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Vittal Rangan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "N. C. Bharadwaj",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "M.S. Subbulakshmi Arangam",
+  "festival": "Soulfest 2026",
+  "venue": "M.S. Subbulakshmi Arangam, Asian College of Journalism, Taramani",
+  "area": "Taramani",
+  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
+  "source_label": "MDnD listing",
+  "note": "Listed on MDnD as \"Kalyanapuram S Aravind – vocal\" in \"Soulfest 2026\" (ticketed, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed. Venue as printed for Soulfest 2026 on Charumathi Raghuraman's season poster (the 2025 edition was held there by the Asian College of Journalism – organiser not assumed) – check before going. Organiser M.S. Subbulakshmi Arangam found 7 Dec 2026 (RagaFlow's December Season 2026 listing, from the Arangam's own posters; NatyaNetwork agrees). Details updated 7 Dec 2026 from RagaFlow's listing (accompanists).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "md-2026-12-20-1500",
@@ -23029,6 +23029,42 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "bgshh3-2026-12-21-1440",
+  "date": "2026-12-21",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "C. Ramakrishna",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "C. Ramakrishna",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Chetana Shekar",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Anirudh Raj",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "cfa-2026-12-21-1430",
   "date": "2026-12-21",
   "start": "14:30",
@@ -23062,42 +23098,6 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/chennai-fine-arts",
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's listing (it credits Chennai Fine Arts' schedule banners): \"Free entry\".",
-  "fetched": "2026-12-07"
- },
- {
-  "id": "bgshh3-2026-12-21-1440",
-  "date": "2026-12-21",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "C. Ramakrishna",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "C. Ramakrishna",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Chetana Shekar",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "Anirudh Raj",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
   "fetched": "2026-12-07"
  },
  {
@@ -25523,6 +25523,42 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "bgshh3-2026-12-22-1440",
+  "date": "2026-12-22",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Gayathri Sathya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Gayathri Sathya",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "M. Narmada",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Arjun Ganesh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "cfa-2026-12-22-1430",
   "date": "2026-12-22",
   "start": "14:30",
@@ -25561,42 +25597,6 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/chennai-fine-arts",
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's listing (it credits Chennai Fine Arts' schedule banners): \"Free entry\".",
-  "fetched": "2026-12-07"
- },
- {
-  "id": "bgshh3-2026-12-22-1440",
-  "date": "2026-12-22",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Gayathri Sathya",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Gayathri Sathya",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "M. Narmada",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "Arjun Ganesh",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
   "fetched": "2026-12-07"
  },
  {
@@ -28289,6 +28289,42 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "bgshh3-2026-12-23-1440",
+  "date": "2026-12-23",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Meenakshi Kannan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Meenakshi Kannan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Bhargav Vignesh",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "G. N. Bhuvan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "cfa-2026-12-23-1430",
   "date": "2026-12-23",
   "start": "14:30",
@@ -28322,42 +28358,6 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/chennai-fine-arts",
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's listing (it credits Chennai Fine Arts' schedule banners): \"Free entry\".",
-  "fetched": "2026-12-07"
- },
- {
-  "id": "bgshh3-2026-12-23-1440",
-  "date": "2026-12-23",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Meenakshi Kannan",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Meenakshi Kannan",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Bhargav Vignesh",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "G. N. Bhuvan",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
   "fetched": "2026-12-07"
  },
  {
@@ -28994,16 +28994,31 @@
     "name": "K.S. Vishnudev",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "VSP Gayatri Sivani",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Akshanan Mayuran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sathya Ganesan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
    }
   ],
   "entry": "Free",
   "organisation": "TTVV Trust & Cleveland Thyagaraja Festival",
-  "festival": "—",
-  "venue": "Tattvaloka, Eldams Road, Teynampet",
+  "festival": "13th Annual Margazhi Music & Dance Mela",
+  "venue": "Tattvaloka Hall, 76 Eldams Road, Teynampet",
   "area": "Teynampet",
   "source_url": "https://sunithi2000-lab.github.io/kutcheri/sources/posters/ks-vishnudev-2026-27.png",
   "source_label": "Artist's poster (Facebook)",
-  "note": "Listed under \"TTVV Trust\". From the artist's season poster \"KS Vishnudev – Chennai Margazhi 2026–27\" (posted on his Facebook page, 4 Nov 2026; copy kept with the site's sources). Accompanists not listed. Details updated 7 Dec 2026 from MDnD's Chennai Carnatic listing (same date and time, \"Free\").",
+  "note": "Listed under \"TTVV Trust\". From the artist's season poster \"KS Vishnudev – Chennai Margazhi 2026–27\" (posted on his Facebook page, 4 Nov 2026; copy kept with the site's sources). Accompanists not listed. Details updated 7 Dec 2026 from MDnD's Chennai Carnatic listing (same date and time, \"Free\"). Details updated 12 Dec 2026 from RagaFlow's listing of TTVV Trust's programme (13th Annual Margazhi Music & Dance Mela, Tattvaloka Hall, 5.15 pm): accompanists VSP Gayatri Sivani (violin), Akshanan Mayuran (mridangam), Sathya Ganesan (ghatam).",
   "fetched": "2026-10-12"
  },
  {
@@ -29655,6 +29670,52 @@
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sudha Ragunathan\" (7.15 pm, free, offline); organiser, venue and accompanists not printed in the listing. Organiser and venue found 21 Nov 2026: chennaievent.com's season listing (read 21 Nov 2026) lists it at 7.15 pm, Kamarajar Arangam, under \"Chennaiyil Thiruvaiyaru – 2026 – Season 16\" (Lakshman Sruthi's festival).",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-23-1915-carnaticab",
+  "date": "2026-12-23",
+  "start": "19:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Carnatica Brothers - K.N. Shashikiran & P. Ganesh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Carnatica Brothers - K.N. Shashikiran & P. Ganesh",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "V.V.S. Murari",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Thiruvarur Vaidhyanathan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Navneeth Gopinath",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "N. Sundar",
+    "instrument": "Morsing",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "TTVV Trust & Cleveland Thyagaraja Festival",
+  "festival": "13th Annual Margazhi Music & Dance Mela",
+  "venue": "Tattvaloka Hall, 76 Eldams Road, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/ttvv",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of TTVV Trust's programme (read 12 Dec 2026). Entry not printed – check before going.",
   "fetched": "2026-10-12"
  },
  {
@@ -31336,6 +31397,42 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "bgshh3-2026-12-24-1440",
+  "date": "2026-12-24",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Vaishnavi Ramadas",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vaishnavi Ramadas",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Srinidhi Pennathur",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Pranav Balakrishna",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "cfa-2026-12-24-1430",
   "date": "2026-12-24",
   "start": "14:30",
@@ -31369,42 +31466,6 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/chennai-fine-arts",
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's listing (it credits Chennai Fine Arts' schedule banners): \"Free entry\".",
-  "fetched": "2026-12-07"
- },
- {
-  "id": "bgshh3-2026-12-24-1440",
-  "date": "2026-12-24",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Vaishnavi Ramadas",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Vaishnavi Ramadas",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Srinidhi Pennathur",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "Pranav Balakrishna",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
   "fetched": "2026-12-07"
  },
  {
@@ -32317,6 +32378,47 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-24-1715-abilashgir",
+  "date": "2026-12-24",
+  "start": "17:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Abilash Giriprasad",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Abilash Giriprasad",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Jyotsna Srikanth",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Bhishmar Lakshman",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Banujan Vasanthabalan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "TTVV Trust & Cleveland Thyagaraja Festival",
+  "festival": "13th Annual Margazhi Music & Dance Mela",
+  "venue": "Tattvaloka Hall, 76 Eldams Road, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/ttvv",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of TTVV Trust's programme (read 12 Dec 2026). Entry not printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-24-1730-jayalakshm",
   "date": "2026-12-24",
   "start": "17:30",
@@ -33018,6 +33120,42 @@
   "source_label": "RagaFlow listing",
   "note": "Also known as playback singers – check the programme before going. Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-24-1915-tiruvarurs",
+  "date": "2026-12-24",
+  "start": "19:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Tiruvarur S. Girish",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Tiruvarur S. Girish",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sahana Vasudevan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Arjun Ramachandran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "TTVV Trust & Cleveland Thyagaraja Festival",
+  "festival": "13th Annual Margazhi Music & Dance Mela",
+  "venue": "Tattvaloka Hall, 76 Eldams Road, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/ttvv",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of TTVV Trust's programme (read 12 Dec 2026). Entry not printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ct-2026-12-25-0700",
@@ -34753,6 +34891,42 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "bgshh3-2026-12-25-1440",
+  "date": "2026-12-25",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "E.R. Anirudh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "E.R. Anirudh",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "S.R.Karthikeya",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Anirudh Raj",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "cfa-2026-12-25-1430",
   "date": "2026-12-25",
   "start": "14:30",
@@ -34823,42 +34997,6 @@
   "source_label": "Organiser's website",
   "note": "Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-11-21"
- },
- {
-  "id": "bgshh3-2026-12-25-1440",
-  "date": "2026-12-25",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "E.R. Anirudh",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "E.R. Anirudh",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "S.R.Karthikeya",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "Anirudh Raj",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
-  "fetched": "2026-12-07"
  },
  {
   "id": "ct-2026-12-25-1445",
@@ -35693,6 +35831,47 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-25-1715-kalyanapur",
+  "date": "2026-12-25",
+  "start": "17:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Kalyanapuram S. Aravind",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kalyanapuram S. Aravind",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Balu Raghuraman",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Myan Sudharsanan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "G. Ganapathy",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "TTVV Trust & Cleveland Thyagaraja Festival",
+  "festival": "13th Annual Margazhi Music & Dance Mela",
+  "venue": "Tattvaloka Hall, 76 Eldams Road, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/ttvv",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of TTVV Trust's programme (read 12 Dec 2026). Entry not printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "ngs-2026-12-25-1800",
   "date": "2026-12-25",
   "start": "18:00",
@@ -36467,32 +36646,6 @@
   "fetched": "2026-12-07"
  },
  {
-  "id": "as-2026-12-25-1900-drrsuryapr",
-  "date": "2026-12-25",
-  "start": "19:00",
-  "end": "",
-  "slot": "Evening",
-  "main_artist": "Dr. R. Suryaprakash",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Dr. R. Suryaprakash",
-    "instrument": "Vocal",
-    "role": "main"
-   }
-  ],
-  "entry": "Not stated",
-  "organisation": "TTVV Trust & Cleveland Thyagaraja Festival",
-  "festival": "—",
-  "venue": "Tattvaloka Hall, Eldams Road, Teynampet",
-  "area": "Teynampet",
-  "source_url": "https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27",
-  "source_label": "Ragarasa listing",
-  "note": "Printed \"TTVV Trust @ Tattvaloka\", Fri 25 Dec, 7 pm. From ragarasa.in's \"R. Suryaprakash – Carnatic music concert schedule 2026–27\" page (read 30 Nov 2026); the page marks it \"Free\" but also says tickets are priced per day, so entry is not stated here. Accompanists not listed.",
-  "fetched": "2026-10-12"
- },
- {
   "id": "ifas-2026-12-25-1900",
   "date": "2026-12-25",
   "start": "19:00",
@@ -36568,6 +36721,47 @@
   "source_label": "RagaFlow listing",
   "note": "\"YADA Youth Artists collaboration showcase\". YADA (Youth Artists Development Association) – programme from RagaFlow's listing of YADA's schedule PDF (yadatv.org); entry not printed – check before going.",
   "fetched": "2026-12-11"
+ },
+ {
+  "id": "as-2026-12-25-1900-drrsuryapr",
+  "date": "2026-12-25",
+  "start": "19:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. R. Suryaprakash",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. R. Suryaprakash",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sahana Vasudevan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Rishabh Kalyan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sathya Ganesan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "TTVV Trust & Cleveland Thyagaraja Festival",
+  "festival": "13th Annual Margazhi Music & Dance Mela",
+  "venue": "Tattvaloka Hall, 76 Eldams Road, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27",
+  "source_label": "Ragarasa listing",
+  "note": "Printed \"TTVV Trust @ Tattvaloka\", Fri 25 Dec, 7 pm. From ragarasa.in's \"R. Suryaprakash – Carnatic music concert schedule 2026–27\" page (read 30 Nov 2026); the page marks it \"Free\" but also says tickets are priced per day, so entry is not stated here. Accompanists not listed. Time changed 12 Dec 2026 from 7 pm to 7.15 pm and accompanists added from RagaFlow's listing of TTVV Trust's programme (13th Annual Margazhi Music & Dance Mela; ragarasa.in printed 7 pm) – check the time.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "pmf-2026-12-26-0800",
@@ -38153,6 +38347,42 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "bgshh3-2026-12-26-1440",
+  "date": "2026-12-26",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Aditya Mohan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aditya Mohan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Chittur Vijayaraghavan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Umayalpuram Kalyanaraman",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "cfa-2026-12-26-1430",
   "date": "2026-12-26",
   "start": "14:30",
@@ -38253,42 +38483,6 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/mdnd",
   "source_label": "RagaFlow listing",
   "note": "20-minute set. Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
-  "fetched": "2026-12-07"
- },
- {
-  "id": "bgshh3-2026-12-26-1440",
-  "date": "2026-12-26",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Aditya Mohan",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Aditya Mohan",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Chittur Vijayaraghavan",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "Umayalpuram Kalyanaraman",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
   "fetched": "2026-12-07"
  },
  {
@@ -39274,6 +39468,47 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-26-1715-nagaimural",
+  "date": "2026-12-26",
+  "start": "17:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Nagai Muralidharan & D. Badri Narayanan",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Nagai Muralidharan",
+    "instrument": "Violin Duet",
+    "role": "main"
+   },
+   {
+    "name": "D. Badri Narayanan",
+    "instrument": "Violin Duet",
+    "role": "main"
+   },
+   {
+    "name": "Navneeth Gopinath",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "K.V. Gopalakrishnan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "TTVV Trust & Cleveland Thyagaraja Festival",
+  "festival": "13th Annual Margazhi Music & Dance Mela",
+  "venue": "Tattvaloka Hall, 76 Eldams Road, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/ttvv",
+  "source_label": "RagaFlow listing",
+  "note": "Violin duet. From RagaFlow's listing of TTVV Trust's programme (read 12 Dec 2026). Entry not printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-26-1800-charulatha",
   "date": "2026-12-26",
   "start": "18:00",
@@ -39985,6 +40220,47 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-26-1915-cherthalak",
+  "date": "2026-12-26",
+  "start": "19:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Cherthala K.N. Renganatha Sharma",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Cherthala K.N. Renganatha Sharma",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B.V. Raghavendra Rao",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "J.P. Suriya Nambisan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sathya Ganesan",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "TTVV Trust & Cleveland Thyagaraja Festival",
+  "festival": "13th Annual Margazhi Music & Dance Mela",
+  "venue": "Tattvaloka Hall, 76 Eldams Road, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/ttvv",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of TTVV Trust's programme (read 12 Dec 2026). Entry not printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "pmf-2026-12-27-0800",
@@ -41612,6 +41888,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "bgshh3-2026-12-27-1440",
+  "date": "2026-12-27",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Arya Vrinda",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Arya Vrinda",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Indalur Shyam Raghav",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Rohit Prasad",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "cfa-2026-12-27-1430",
   "date": "2026-12-27",
   "start": "14:30",
@@ -41717,42 +42029,6 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/mdnd",
   "source_label": "RagaFlow listing",
   "note": "20-minute set. Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
-  "fetched": "2026-12-07"
- },
- {
-  "id": "bgshh3-2026-12-27-1440",
-  "date": "2026-12-27",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Arya Vrinda",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Arya Vrinda",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Indalur Shyam Raghav",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "Rohit Prasad",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
   "fetched": "2026-12-07"
  },
  {
@@ -42752,6 +43028,47 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-27-1715-kruthibhat",
+  "date": "2026-12-27",
+  "start": "17:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Kruthi Bhat",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kruthi Bhat",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Keshav Mohankumar",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Myan Sudharsanan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "V. Sai Subramaniam",
+    "instrument": "Morsing",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "TTVV Trust & Cleveland Thyagaraja Festival",
+  "festival": "13th Annual Margazhi Music & Dance Mela",
+  "venue": "Tattvaloka Hall, 76 Eldams Road, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/ttvv",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of TTVV Trust's programme (read 12 Dec 2026). Entry not printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-27-1730-vishruthig",
   "date": "2026-12-27",
   "start": "17:30",
@@ -43438,6 +43755,47 @@
   "source_label": "RagaFlow listing",
   "note": "Printed only \"Karthick\", vocal – check the programme before going. Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-27-1915-dharinikal",
+  "date": "2026-12-27",
+  "start": "19:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dharini Kalyanaraman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dharini Kalyanaraman",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sameth Sitaram",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Abhinav Ganesan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Anirudh Ganesan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "TTVV Trust & Cleveland Thyagaraja Festival",
+  "festival": "13th Annual Margazhi Music & Dance Mela",
+  "venue": "Tattvaloka Hall, 76 Eldams Road, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/ttvv",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of TTVV Trust's programme (read 12 Dec 2026). Entry not printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-28-0800-alaaprag",
@@ -45022,6 +45380,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "bgshh3-2026-12-28-1440",
+  "date": "2026-12-28",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sanjana Krishna Prasadh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sanjana Krishna Prasadh",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "G. Sreenivasan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B.Subramanin",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "cfa-2026-12-28-1430",
   "date": "2026-12-28",
   "start": "14:30",
@@ -45122,42 +45516,6 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/mdnd",
   "source_label": "RagaFlow listing",
   "note": "20-minute set. Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
-  "fetched": "2026-12-07"
- },
- {
-  "id": "bgshh3-2026-12-28-1440",
-  "date": "2026-12-28",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Sanjana Krishna Prasadh",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Sanjana Krishna Prasadh",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "G. Sreenivasan",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "B.Subramanin",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
   "fetched": "2026-12-07"
  },
  {
@@ -48382,6 +48740,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "bgshh3-2026-12-29-1440",
+  "date": "2026-12-29",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Akshay Ramanathan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Akshay Ramanathan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Srinidhi Pennathur",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Prajwal Bharadwaj",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "cfa-2026-12-29-1430",
   "date": "2026-12-29",
   "start": "14:30",
@@ -48482,42 +48876,6 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/mdnd",
   "source_label": "RagaFlow listing",
   "note": "20-minute set. Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
-  "fetched": "2026-12-07"
- },
- {
-  "id": "bgshh3-2026-12-29-1440",
-  "date": "2026-12-29",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Akshay Ramanathan",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Akshay Ramanathan",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Srinidhi Pennathur",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "Prajwal Bharadwaj",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
   "fetched": "2026-12-07"
  },
  {
@@ -51758,6 +52116,47 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "bgshh3-2026-12-30-1440",
+  "date": "2026-12-30",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Deeptha Vasudevan & Shwetha Vasudevan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Deeptha Vasudevan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Shwetha Vasudevan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Bhargav Vignesh",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "G. N. Bhuvan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Brahma Gana Sabha",
+  "festival": "December Art Festival 2026",
+  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
+  "fetched": "2026-12-07"
+ },
+ {
   "id": "cfa-2026-12-30-1430",
   "date": "2026-12-30",
   "start": "14:30",
@@ -51858,47 +52257,6 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/mdnd",
   "source_label": "RagaFlow listing",
   "note": "20-minute set. Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
-  "fetched": "2026-12-07"
- },
- {
-  "id": "bgshh3-2026-12-30-1440",
-  "date": "2026-12-30",
-  "start": "14:40",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Deeptha Vasudevan & Shwetha Vasudevan",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal duet",
-  "performers": [
-   {
-    "name": "Deeptha Vasudevan",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Shwetha Vasudevan",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "Bhargav Vignesh",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "G. N. Bhuvan",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Brahma Gana Sabha",
-  "festival": "December Art Festival 2026",
-  "venue": "Rasika Ranjani Sabha Hall 3, Mylapore",
-  "area": "Mylapore",
-  "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
-  "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
   "fetched": "2026-12-07"
  },
  {
@@ -54840,40 +55198,9 @@
   "fetched": "2026-12-07"
  },
  {
-  "id": "nsu-2026-12-31-1430",
-  "date": "2026-12-31",
-  "start": "14:30",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Sanjay Suresh & Arjun Suresh",
-  "main_instrument": "Violin",
-  "concert_type": "Duet",
-  "performers": [
-   {
-    "name": "Sanjay Suresh & Arjun Suresh",
-    "instrument": "Violin & Chitravina",
-    "role": "main"
-   },
-   {
-    "name": "Rohith Ashok",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Not stated",
-  "organisation": "Nada Sudha",
-  "festival": "28th Annual Music Festival",
-  "venue": "Sri Ganapathi Sachchidananda Ashram Hall, Seshadripuram, Baby Nagar, Velachery",
-  "area": "Velachery",
-  "source_url": "https://nadasudha.in/#/events",
-  "source_label": "Organiser's website",
-  "note": "Listed as \"Strings Concert – Violin & Chitravina\". Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
-  "fetched": "2026-11-21"
- },
- {
   "id": "bgshh3-2026-12-31-1440",
   "date": "2026-12-31",
-  "start": "14:40",
+  "start": "14:30",
   "end": "",
   "slot": "Afternoon",
   "main_artist": "Anirudh Raja",
@@ -54903,8 +55230,39 @@
   "area": "Mylapore",
   "source_url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
   "source_label": "RagaFlow listing",
-  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
+  "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website). Time changed 12 Dec 2026 from 2.40 pm to 2.30 pm: the sabha's own schedule PDF and RagaFlow's listing now print 2.30 pm.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "nsu-2026-12-31-1430",
+  "date": "2026-12-31",
+  "start": "14:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sanjay Suresh & Arjun Suresh",
+  "main_instrument": "Violin",
+  "concert_type": "Duet",
+  "performers": [
+   {
+    "name": "Sanjay Suresh & Arjun Suresh",
+    "instrument": "Violin & Chitravina",
+    "role": "main"
+   },
+   {
+    "name": "Rohith Ashok",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Nada Sudha",
+  "festival": "28th Annual Music Festival",
+  "venue": "Sri Ganapathi Sachchidananda Ashram Hall, Seshadripuram, Baby Nagar, Velachery",
+  "area": "Velachery",
+  "source_url": "https://nadasudha.in/#/events",
+  "source_label": "Organiser's website",
+  "note": "Listed as \"Strings Concert – Violin & Chitravina\". Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
+  "fetched": "2026-11-21"
  },
  {
   "id": "gfa-2026-12-31-1500",
@@ -55840,6 +56198,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "29th Tamil Isai Vizha (inaugurated 26 Dec, 5.30 pm). Listed with Madurai M. Vijayaganesh, Kumbakonam Swaminathan, D.V. Venkatasubramaniam (ghatam). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Mini Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "as-2026-12-31-1830-jbkeerthan",
+  "date": "2026-12-31",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "J.B. Keerthana",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "J.B. Keerthana",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/madhuradhwani",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing (read 12 Dec 2026), printed at 6.30 pm in the same slot as a lecture-demonstration – check the time. Free. Accompanists not listed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-31-1830-ashokraman",
@@ -57087,6 +57471,42 @@
   "note": "Details updated 8 Dec 2026 from Bharat Kalachar's own page (accompanists)."
  },
  {
+  "id": "as-2027-01-01-1810-vkarunkuma",
+  "date": "2027-01-01",
+  "start": "18:10",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "V.K. Arun Kumar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "V.K. Arun Kumar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "M. Shrikanth",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "J.P. Suriya Nambisan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "TTVV Trust & Cleveland Thyagaraja Festival",
+  "festival": "13th Annual Margazhi Music & Dance Mela",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/ttvv",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of TTVV Trust's programme (read 12 Dec 2026). Entry not printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "ni-2027-01-01-1815",
   "date": "2027-01-01",
   "start": "18:15",
@@ -57317,6 +57737,47 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's listing (it credits the Sangam's season-ticket page and The Hindu, 10 Dec 2026); season ticket Rs 2,000 / Rs 1,500, tickets for selected 6.30 pm programmes at the hall, 11 am – 6 pm – check before going.",
   "fetched": "2026-12-11"
+ },
+ {
+  "id": "as-2027-01-01-1930-vittalrama",
+  "date": "2027-01-01",
+  "start": "19:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vittal Ramamurthy & V.V.S. Murari",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Vittal Ramamurthy",
+    "instrument": "Violin Duet",
+    "role": "main"
+   },
+   {
+    "name": "V.V.S. Murari",
+    "instrument": "Viola Duet",
+    "role": "main"
+   },
+   {
+    "name": "Thiruvarur Vaidhyanathan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "N. Guruprasad",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "TTVV Trust & Cleveland Thyagaraja Festival",
+  "festival": "13th Annual Margazhi Music & Dance Mela",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/ttvv",
+  "source_label": "RagaFlow listing",
+  "note": "Violin and viola duet. From RagaFlow's listing of TTVV Trust's programme (read 12 Dec 2026). Entry not printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2027-01-02-0600-sandeepnar",
@@ -58631,6 +59092,32 @@
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
   "note": "Presented by Live4You (MDnD listing). Festival and venue from indian-heritage.org's 2026–27 season page: Live4You \"Jyothirgamaya – Diya Dhvani Season 2\", 29 Dec 2026 – 3 Jan 2027, Museum Theatre, Pantheon Road, Egmore. The artists' website now also lists 6.30 pm (read 27 Nov 2026), with co-artists M. Rajeev, N. Manoj Siva and S. Krishna (instruments: their usual violin, mridangam, ghatam).",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2027-01-02-1830-padmashree",
+  "date": "2027-01-02",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Padmashree Srinivasan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Padmashree Srinivasan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/madhuradhwani",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing (read 12 Dec 2026), printed at 6.30 pm in the same slot as a lecture-demonstration – check the time. Free. Accompanists not listed.",
   "fetched": "2026-10-12"
  },
  {
@@ -60717,6 +61204,32 @@
   "source_label": "Organiser's website",
   "note": "Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-11-21"
+ },
+ {
+  "id": "as-2027-01-04-1830-ashwathnar",
+  "date": "2027-01-04",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Ashwath Narayanan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Ashwath Narayanan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Madhuradhwani",
+  "festival": "Madhuradhwani's Season Concert Series 2026",
+  "venue": "Arkay Convention Center, Luz, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://ragaflow.com/season/2026/organizer/madhuradhwani",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing (read 12 Dec 2026), printed at 6.30 pm in the same slot as a lecture-demonstration – check the time. Free. Accompanists not listed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "sas-2027-01-04-1830",
@@ -65004,6 +65517,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2027-01-11-1400-rakshanasa",
+  "date": "2027-01-11",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Rakshana Saisree",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Rakshana Saisree",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Abbas Cultural",
+  "festival": "35th Kalai Vizha 2027",
+  "venue": "Kamarajar Arangam, 492 Anna Salai, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "nsu-2027-01-11-1430",
   "date": "2027-01-11",
   "start": "14:30",
@@ -65164,6 +65703,32 @@
   "fetched": "2026-12-09"
  },
  {
+  "id": "as-2027-01-11-1900-sudharagun",
+  "date": "2027-01-11",
+  "start": "19:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sudha Ragunathan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sudha Ragunathan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Abbas Cultural",
+  "festival": "35th Kalai Vizha 2027",
+  "venue": "Kamarajar Arangam, 492 Anna Salai, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "nsu-2027-01-12-1430",
   "date": "2027-01-12",
   "start": "14:30",
@@ -65198,6 +65763,32 @@
   "source_label": "Organiser's website",
   "note": "Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-11-21"
+ },
+ {
+  "id": "as-2027-01-12-1600-jayashreev",
+  "date": "2027-01-12",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Jayashree Vaidyanathan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Jayashree Vaidyanathan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Abbas Cultural",
+  "festival": "35th Kalai Vizha 2027",
+  "venue": "Kamarajar Arangam, 492 Anna Salai, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "nsu-2027-01-12-1600",
@@ -65350,6 +65941,32 @@
   "fetched": "2026-12-09"
  },
  {
+  "id": "as-2027-01-12-1900-punnikrish",
+  "date": "2027-01-12",
+  "start": "19:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "P. Unnikrishnan & Uthra Unnikrishnan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "P. Unnikrishnan & Uthra Unnikrishnan",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Abbas Cultural",
+  "festival": "35th Kalai Vizha 2027",
+  "venue": "Kamarajar Arangam, 492 Anna Salai, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going. Bharat Kalachar billed their 19 Dec concert \"Light Classical\".",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "nsu-2027-01-13-1430",
   "date": "2027-01-13",
   "start": "14:30",
@@ -65463,37 +66080,6 @@
   "fetched": "2026-11-21"
  },
  {
-  "id": "as-2027-01-13-1830-trichurbro",
-  "date": "2027-01-13",
-  "start": "18:30",
-  "end": "",
-  "slot": "Evening",
-  "main_artist": "Trichur Brothers",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal duet",
-  "performers": [
-   {
-    "name": "Trichur Brothers",
-    "instrument": "Vocal Duet",
-    "role": "main"
-   },
-   {
-    "name": "R. Akshay Ram",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Not stated",
-  "organisation": "Abbas Cultural",
-  "festival": "Kalai Vizha",
-  "venue": "Kamarajar Arangam, Anna Salai, Teynampet",
-  "area": "Teynampet",
-  "source_url": "https://akshayrammridangam.com/upcoming-events/",
-  "source_label": "Accompanist's website",
-  "note": "Printed \"Abbas Kalai Vizha, Kamarajar Arangam\". From mridangist R. Akshay Ram's concert list (read 7 Dec 2026). Other accompanists and entry not printed.",
-  "fetched": "2026-10-12"
- },
- {
   "id": "as-2027-01-13-1830-sudharagun",
   "date": "2027-01-13",
   "start": "18:30",
@@ -65561,6 +66147,115 @@
   "fetched": "2026-12-09"
  },
  {
+  "id": "as-2027-01-13-1830-trichurbro",
+  "date": "2027-01-13",
+  "start": "19:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Trichur Brothers",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Trichur Brothers",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "R. Akshay Ram",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Abbas Cultural",
+  "festival": "35th Kalai Vizha 2027",
+  "venue": "Kamarajar Arangam, Anna Salai, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
+  "source_label": "RagaFlow listing",
+  "note": "Printed \"Abbas Kalai Vizha, Kamarajar Arangam\". From mridangist R. Akshay Ram's concert list (read 7 Dec 2026). Other accompanists and entry not printed. Time changed 12 Dec 2026 from 6.30 pm to 7 pm and entry set to Ticketed: Abbas Cultural's Kalai Vizha 2027 programme on RagaFlow (it credits The Hindu, 1 Dec, and MDnD) prints 7 pm, ticketed (tickets on BookMyShow and MDnD); Bandsintown also prints 7 pm.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2027-01-14-1400-yvritvik",
+  "date": "2027-01-14",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Y.V. Ritvik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Y.V. Ritvik",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Abbas Cultural",
+  "festival": "35th Kalai Vizha 2027",
+  "venue": "Kamarajar Arangam, 492 Anna Salai, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2027-01-14-1600-nithyasree",
+  "date": "2027-01-14",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Nithyasree Mahadevan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Nithyasree Mahadevan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Abbas Cultural",
+  "festival": "35th Kalai Vizha 2027",
+  "venue": "Kamarajar Arangam, 492 Anna Salai, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going. Titled \"Tribute to Carnatic Legends\".",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2027-01-15-1600-ranjanigay",
+  "date": "2027-01-15",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Ranjani & Gayatri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Ranjani & Gayatri",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Abbas Cultural",
+  "festival": "35th Kalai Vizha 2027",
+  "venue": "Kamarajar Arangam, 492 Anna Salai, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "bk-2027-01-16-1030-atulkumar",
   "date": "2027-01-16",
   "start": "10:30",
@@ -65595,6 +66290,32 @@
   "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
   "note": "Details updated 8 Dec 2026 from Bharat Kalachar's own page (accompanists)."
+ },
+ {
+  "id": "as-2027-01-16-1400-gurupriyav",
+  "date": "2027-01-16",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Guru Priya Vinayakram",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Guru Priya Vinayakram",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Abbas Cultural",
+  "festival": "35th Kalai Vizha 2027",
+  "venue": "Kamarajar Arangam, 492 Anna Salai, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "bk-2027-01-16-1400-samhithash",
@@ -65651,6 +66372,32 @@
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as \"Carnatic Vocal Concert by Vishruthi Girish\" (4 pm, free, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed in the listing – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2027-01-16-1900-sandeepnar",
+  "date": "2027-01-16",
+  "start": "19:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sandeep Narayan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sandeep Narayan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed (Rs 300 on BookMyShow)",
+  "organisation": "Abbas Cultural",
+  "festival": "35th Kalai Vizha 2027",
+  "venue": "Kamarajar Arangam, 492 Anna Salai, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going. Kalaverse: \"Carnatic Vocal\", Rs 300 on BookMyShow; his own site earlier described a 16 Jan ensemble show – check.",
   "fetched": "2026-10-12"
  },
  {
@@ -65729,5 +66476,31 @@
   "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
   "note": "Details updated 8 Dec 2026 from Bharat Kalachar's own page (accompanists)."
+ },
+ {
+  "id": "as-2027-01-17-1600-sidsriram",
+  "date": "2027-01-17",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sid Sriram",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sid Sriram",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Ticketed",
+  "organisation": "Abbas Cultural",
+  "festival": "35th Kalai Vizha 2027",
+  "venue": "Kamarajar Arangam, 492 Anna Salai, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going.",
+  "fetched": "2026-10-12"
  }
 ]
