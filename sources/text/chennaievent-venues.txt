@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-10T19:33Z
+# fetched 2026-12-11T08:38Z
 Today's Visitors
-27255
+9668
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -19,8 +19,8 @@ Mylapore, 9381007317 , 044-2466 1130, 044-6642 1453
 December 2026 Events Count
 26
 Arulmighu Ashtalakshmi Temple
-1, Mahalakshmi Kovil Street,
-Kalakshetra Colony, ,Besant Nagar
+1, Mahalakshmi Kovil Street, Kalakshetra Colony
+Besant Nagar
 December 2026 Events Count
 1
 Arulmigu Karpagambal-Kapaleeswarar Temple
@@ -56,7 +56,7 @@ Brahmashri Subramania Deekshitar Swamy Home
 4/11, Venkateshwara street, Radhanagaram,
 Chromepet,, 9444060535, 44 22653535
 December 2026 Events Count
-8
+15
 Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel
 -
 December 2026 Events Count
@@ -130,7 +130,7 @@ Kumaran Kundram(Sri Swaminatha Swamy Temple)
 Hastinapuram Main Rd, Nehru Nagar
 Chromepet
 December 2026 Events Count
-2
+3
 Lakshmi Giri Convention Hall
 Giri Building Basement , North Mada Street
 Mylapore, 044 2464 0376/2495 3820
@@ -175,7 +175,7 @@ Narada Gana Sabha - Swami Haridhos Giri - Mini Hall
 314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-23
+25
 P.S. Dakshinamurthy Hall
 No 215 P S Higher Secondary School Complex, R K Mutt Road, Opposite Ramakrishna Mutt
 Mylapore , 044-2461 4696
@@ -190,7 +190,7 @@ R.K.Swamy Auditorium in Sivaswamy Kalalaya
 No 5, Sundareshwarar Koil Street
 Mylapore, 044-24641257, 044-24641257
 December 2026 Events Count
-1
+2
 Ragasudha Hall
 85/ Near Nageshwararao Park, 3/2, Luz Ave, Bhaskarapuram
 Mylapore, 044 2499 2672 , 044 2499 2672
@@ -206,11 +206,11 @@ Ranjani Hall
 Nanganallur, 097102 59729
 December 2026 Events Count
 4
-RR Sabha - Sundareswarar Hall
+Rasika Ranjani Sabha Mini Hall
 No.30/1, Sundareswarar Street Near Lady Sivaswamy School
 Mylapore, 86103 57987, 044 2464 1767
 December 2026 Events Count
-16
+19
 RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall
 No 30/1, Sundareswarar Street, Mylapore, Near Sivaswamy School
 Mylapore, 9884190454, 044 - 24641767
@@ -225,7 +225,7 @@ Sath Sangam Hall
 Sath Sangam Street, Venkatapuram
 Near: Karur Vysya Bank, Ambattur, 9444087452
 December 2026 Events Count
-2
+1
 Shakthi Palace (Music & Events Hall) - https://forms.gle/PrKdskYmLLNQ19bq6
 65 Anbu Nagar, 10th Street
 Valasaravakkam, 9445525825, 044-24862825
@@ -242,8 +242,8 @@ Madanandapuram, 098410 48254, 098410 48254
 December 2026 Events Count
 9
 Sri Ganapathi Sachchidananda Ashram Hall (A/c)
-Sachchidananda Nagar Main Road (Taramani Link Road)
-Seshadripuram, Baby Nagar, Velachery, 98410 70390
+Sachchidananda Nagar Main Road (Taramani Link Road), Seshadripuram, Baby Nagar,
+Velachery, 98410 70390
 December 2026 Events Count
 29
 Sri Kanchi Mahaperiyava Aalayam

@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2302
-# fetched 2026-12-10T19:33Z
+# fetched 2026-12-11T08:38Z
 Select Language
 English
 Tamil
@@ -11,20 +11,11 @@ Select Location
 0
 Free
 Ticketed
-Season Tickets
-Season Pass | Sri Thyaga Brahma Gana Sabha
-Dec 10, 2026
-❖
 Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-39 days shown
-10 December 2026
-Thursday
-Carnatic Vocal by G. Ravikiran | Sri Thyaga Brahma Gana Sabha
-Vani Mahal, Chennai
-6:30 PM
+38 days shown
 11 December 2026
 Friday
 Carnatic Vocal by Sikkil C Gurucharan | Sri Thyaga Brahma Gana Sabha

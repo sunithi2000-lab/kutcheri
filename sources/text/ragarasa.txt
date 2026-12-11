@@ -1,5 +1,5 @@
 # https://ragarasa.in/
-# fetched 2026-12-10T19:33Z
+# fetched 2026-12-11T08:38Z
 RāgaRasa
 INDIAN CLASSICAL ARTS
 Stop Missing Classical Music Performances
@@ -77,8 +77,8 @@ View Details
 Hindustani Classical Music
 Fusion
 Classical Dance
-Folk Dance
 Folk Percussion
+Folk Dance
 Carnatic Instrumental
 Folk Music
 Carnatic Vocal

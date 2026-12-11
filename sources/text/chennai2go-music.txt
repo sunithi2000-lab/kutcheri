@@ -1,5 +1,5 @@
 # https://chennai2go.in/events/music
-# fetched 2026-12-10T19:33Z
+# fetched 2026-12-11T08:38Z
 Skip to content
 chennai
 2
@@ -9,14 +9,14 @@ Categories
 Music
 MUSIC
 Live Music, Concerts & Kutcheris in Chennai
-51 events coming up across Chennai: mostly music (51). 3 are free.
+53 events coming up across Chennai: mostly music (53). 3 are free.
 Follow
 All upcoming
 Today
 Tomorrow
 This Weekend
 This Week
-Tomorrow
+Today
 Friday 11 December
 M
 Chennai December Season 2026
@@ -30,10 +30,13 @@ Six founders.
 No pitching.
 A supper club for founders and business owners, over Sunday lunch in Chennai. Stages and sectors are mixed, and nobody pitches.
 See how it works
-Saturday
-12 December
+Tomorrow
+Saturday 12 December
 Rajinikanth Songs: Tamil Singing Show
 3:00 PM · Chennai
+BT Studio: Love on Shuffle
+6:00 PM · The Beach Terrace - Bay | Bar | Kitchen, East Coast Road (ECR)
+₹500
 MedioKrithi Live - Chennai
 6:00 PM · Aura Studios
 ₹499+
@@ -143,6 +146,11 @@ Malladi Brothers Present Classical Concert
 4:30 PM · Bharat Kalachar, T. Nagar
 Thursday
 31 December
+M
+New Year 2027 Phoenix Mall: Sensation Vol X
+7:00 PM · Phoenix Marketcity, Velachery
+Runs until Fri 1 Jan
+₹94+
 M
 Technical Hitch - Live in Chennai (GENESIS 2027)
 Chennai
@@ -281,12 +289,12 @@ All categories
 WHERE
 Adyar
 Nandanam
-Guindy
 Nandambakkam
+Guindy
 T. Nagar
 Vadapalani & Kodambakkam
-East Coast Road (ECR)
 Anna Nagar
+East Coast Road (ECR)
 All areas
 Venues
 CHENNAI2GO

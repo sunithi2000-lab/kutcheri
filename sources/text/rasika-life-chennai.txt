@@ -1,5 +1,5 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-10T19:33Z
+# fetched 2026-12-11T08:38Z
 Skip to main content
 Open menu
 Concerts in Chennai
@@ -20,8 +20,11 @@ Chennai
 (335)
 , 335 concerts
 Bengaluru
-(49)
-, 49 concerts
+(54)
+, 54 concerts
+Mylapore
+(15)
+, 15 concerts
 Free only
 (off)
 List
