@@ -11463,17 +11463,17 @@
   "fetched": "2026-11-12"
  },
  {
-  "id": "as-2026-12-15-1830-gayathrive",
+  "id": "as-2026-12-15-1830-njnandini",
   "date": "2026-12-15",
   "start": "18:30",
   "end": "",
   "slot": "Evening",
-  "main_artist": "Gayathri Venkataraghavan",
+  "main_artist": "NJ Nandini",
   "main_instrument": "Vocal",
   "concert_type": "Vocal",
   "performers": [
    {
-    "name": "Gayathri Venkataraghavan",
+    "name": "NJ Nandini",
     "instrument": "Vocal",
     "role": "main"
    }
@@ -11485,8 +11485,8 @@
   "area": "T. Nagar",
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
-  "note": "Listed on NatyaNetwork's Margazhi 2026 listing (read 22–23 Nov 2026) at \"Swaminathan Vani Mahal\", 6.30 pm, ticketed; the artist's website (gayathrivenkataraghavan.com/schedule) also lists \"Sri Thyaga Gana Brahma Sabha, Vani Mahal\", 15 Dec 2026. Organiser as printed on MDnD (\"| Sri Thyaga Brahma Gana Sabha\"). Accompanists not listed.",
-  "fetched": "2026-11-27"
+  "note": "Changed 13 Dec 2026: MDnD now prints \"Carnatic Vocal by NJ Nandini – Sri Thyaga Brahma Gana Sabha\", Tue 15 Dec, 6.30 pm, Vani Mahal, in the slot earlier listed as Gayathri Venkataraghavan (her own schedule page still shows this date – check before going). Accompanists not listed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "cg-2026-12-15-1845",
@@ -11782,13 +11782,13 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
+  "entry": "Free",
   "organisation": "Sri Krishna Gana Sabha",
   "festival": "70th Margazhi Mela",
   "venue": "Dr. Nalli Gana Vihar, Sri Krishna Gana Sabha, 20 Maharajapuram Santhanam Salai, T. Nagar, Chennai 600017",
   "area": "T. Nagar",
   "source_url": "https://krishnaganasabha.com/assets/images/nkc/margazhimela2026/MM_schedule(2026).pdf",
-  "note": "",
+  "note": "Entry updated 13 Dec 2026: MDnD lists this concert as free.",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
  },
@@ -14847,17 +14847,17 @@
   "fetched": "2026-12-09"
  },
  {
-  "id": "spss-2026-12-17-1830",
+  "id": "as-2026-12-17-1830-pantularam",
   "date": "2026-12-17",
   "start": "18:30",
   "end": "",
   "slot": "Evening",
-  "main_artist": "Gayathri Venkataraghavan",
+  "main_artist": "Pantula Rama",
   "main_instrument": "Vocal",
   "concert_type": "Vocal",
   "performers": [
    {
-    "name": "Gayathri Venkataraghavan",
+    "name": "Pantula Rama",
     "instrument": "Vocal",
     "role": "main"
    }
@@ -14869,8 +14869,8 @@
   "area": "Mylapore",
   "source_url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304",
   "source_label": "MDnD listing",
-  "note": "Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
-  "fetched": "2026-10-25"
+  "note": "Changed 13 Dec 2026: the sabha's MDnD festival page now prints \"4.00 PM Dr. RENGANATHA SHARMA (Vocal) / 6.30 PM PANTULA RAMA (Vocal)\" for Thu 17 Dec, replacing Gayathri Venkataraghavan at 6.30 pm (her own schedule page still shows this date – check before going). Accompanists not listed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-17-1830-kbharatsun",
@@ -16841,18 +16841,18 @@
   "fetched": "2026-12-08"
  },
  {
-  "id": "mfac-2026-12-18-1830",
+  "id": "as-2026-12-18-1830-sikkilmala",
   "date": "2026-12-18",
   "start": "18:30",
   "end": "",
   "slot": "Evening",
-  "main_artist": "Gayathri Venkataraghavan",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
+  "main_artist": "Sikkil Mala Chandrasekhar",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
   "performers": [
    {
-    "name": "Gayathri Venkataraghavan",
-    "instrument": "Vocal",
+    "name": "Sikkil Mala Chandrasekhar",
+    "instrument": "Flute",
     "role": "main"
    }
   ],
@@ -16863,8 +16863,8 @@
   "area": "Mylapore",
   "source_url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2293",
   "source_label": "MDnD listing",
-  "note": "Ticketed (tickets and season pass on MDnD; no prices printed). Accompanists not listed.",
-  "fetched": "2026-11-20"
+  "note": "Changed 13 Dec 2026: the club's MDnD page now prints \"Dr. B. VIJAYAGOPAL - Flute, 4:00 PM; SIKKIL MALA CHANDRASEKHAR - Flute, 6:30 PM\" for Fri 18 Dec, replacing Gayathri Venkataraghavan at 6.30 pm (her own schedule page still shows this date – check before going). Ticketed (tickets and season pass on MDnD). Accompanists not listed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ngs-2026-12-18-1830",

@@ -42,3 +42,12 @@
 # 2026-12-12: Abbas Cultural's 35th Kalai Vizha 2027 (9–17 Jan, Kamarajar Arangam) – RagaFlow's listing (it credits The Hindu, 1 Dec, and the MDnD organiser page) and
 #   Kalaverse print the evening concerts at 7 pm, ticketed (BookMyShow and MDnD from 6 Dec); the mridangist's site said 6.30 pm.
 2027-01-13|18:30|Abbas Cultural|Trichur Brothers|SET|start=19:00;entry=Ticketed;festival=35th Kalai Vizha 2027;source_url=https://ragaflow.com/season/2026/organizer/kalai-vizha;source_label=RagaFlow listing|Time changed 12 Dec 2026 from 6.30 pm to 7 pm and entry set to Ticketed: Abbas Cultural's Kalai Vizha 2027 programme on RagaFlow (it credits The Hindu, 1 Dec, and MDnD) prints 7 pm, ticketed (tickets on BookMyShow and MDnD); Bandsintown also prints 7 pm.
+# 2026-12-13: Gayathri Venkataraghavan's 6.30 pm concerts on 15 Dec (Sri Thyaga Brahma Gana Sabha, Vani Mahal), 17 Dec (Sri Parthasarathy Swami Sabha, Vidya Bharathi)
+#   and 18 Dec (Mylapore Fine Arts Club) are no longer on the organisers' own MDnD pages (watcher run 12 Dec 2026 08:55Z): the same slots now print NJ Nandini (15 Dec),
+#   Pantula Rama (17 Dec) and Sikkil Mala Chandrasekhar, flute (18 Dec). Her own schedule page (same run) still lists the three dates. Old rows removed; the
+#   replacement rows are in raw_artist_sites_more_2026.txt.
+2026-12-15|18:30|Sri Thyaga Brahma Gana Sabha|Gayathri Venkataraghavan|REMOVE||
+2026-12-17|18:30|Sri Parthasarathy Swami Sabha|Gayathri Venkataraghavan|REMOVE||
+2026-12-18|18:30|Mylapore Fine Arts Club|Gayathri Venkataraghavan|REMOVE||
+# 2026-12-13: entry details printed on listings (watcher run 12 Dec 2026 08:55Z).
+2026-12-16|11:00|Sri Krishna Gana Sabha|Vishruthi Girish|SET|entry=Free|Entry updated 13 Dec 2026: MDnD lists this concert as free.
