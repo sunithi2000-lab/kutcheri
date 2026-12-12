@@ -1,5 +1,5 @@
 # https://mychennaicity.in/chennai-local-events
-# fetched 2026-12-12T08:55Z
+# fetched 2026-12-12T19:31Z
 Monsoon prep: GCC desilting and ward helplines — follow our Chennai civic desk for updates.
 Civic & GCC news
 MC
@@ -36,14 +36,14 @@ Fri, 11 Dec, 11:00 am · Victoria Public Hall · Park Town
 Eyes of Madras 8.0 — Chennai PhotoWalk exhibition at Lalit Kala Akademi (7–13 Dec 2026)
 7 Dec 2026 · Lalit Kala Akademi, Regional Centre, Chennai · Thousand Lights
 03
-Go JobSync Mega Job Fair 2026 at Dr. M.G.R. University, Maduravoyal (12 Dec)
-12 Dec 2026 · Dr. M.G.R. Educational and Research Institute · Maduravoyal
+Ranjani & Gayatri - Vocal (13 Dec 2026)
+Sun, 13 Dec, 6:30 pm · Vani Mahal · T-Nagar
 04
-Dr.N.J. Nandini - 'Isai Chudar' (12 Dec 2026)
-Sat, 12 Dec, 4:30 pm · Narada Gana Sabha Main Hall · Chennai
+Spoorthi Rao — SoulFest (13 Dec 2026)
+Sun, 13 Dec, 10:30 pm · MS Subbulakshmi Arangam · Chennai
 05
-Sandeep Narayan - Vocal (12 Dec 2026)
-Sat, 12 Dec, 6:30 pm · Vani Mahal · T-Nagar
+Kiran & Nivi — RR Sabha & Brahma Gana Sabha (14 Dec 2026)
+Mon, 14 Dec, 1:00 pm · RR Sabha & Brahma Gana Sabha · Chennai
 Browse Chennai events
 Filter by Today, This weekend, or type — then open a card for venue, time, and booking notes. Confirm with the organiser before you travel.
 Today filter
@@ -69,22 +69,6 @@ Tue, 15 Dec
 See details
 Carnatica & Parthasarathy Swami Sabha — Nagai R. Muralidharan violin & Palghat Ramprasad vocal (15 Dec 2026)
 Sri Sankara Vidhyashramam Mat. Hr. Sec. School Auditorium, West Mambalam
-Sat, 12 Dec
-See details
-Go JobSync Mega Job Fair 2026 at Dr. M.G.R. University, Maduravoyal (12 Dec)
-Dr. M.G.R. Educational and Research Institute, Maduravoyal
-Sat, 12 Dec
-See details
-Dr.N.J. Nandini - 'Isai Chudar' (12 Dec 2026)
-Narada Gana Sabha Main Hall, Chennai
-Sat, 12 Dec
-See details
-Sandeep Narayan - Vocal (12 Dec 2026)
-Vani Mahal, T-Nagar
-Sat, 12 Dec
-See details
-Dr. Sudha Ragunathan - 'Isai Peroli' (12 Dec 2026)
-Narada Gana Sabha Main Hall, Chennai
 Sun, 13 Dec
 See details
 Ranjani & Gayatri - Vocal (13 Dec 2026)
@@ -119,12 +103,12 @@ Kiran & Nivi — Vani mahal (mini hall) (15 Dec 2026)
 Vani mahal (mini hall), Chennai
 Tue, 15 Dec
 See details
-Dr. Subhashree Sivaramakrishna — Margazhi Kala Utsav (15 Dec 2026)
-Meenakshi College, Chennai
-Tue, 15 Dec
-See details
 Dr Jayanthi Kumaresh — Music Conference Inauguration (15 Dec 2026)
 Music Academy, Chennai
+Tue, 15 Dec
+See details
+Dr. Subhashree Sivaramakrishna — Margazhi Kala Utsav (15 Dec 2026)
+Meenakshi College, Chennai
 Tue, 15 Dec
 See details
 Spoorthi Rao — Kartik Fine Arts (15 Dec 2026)
@@ -147,11 +131,11 @@ Kunnakkudi M Balamuralikrishna - Vocal (16 Dec 2026)
 Vani Mahal, T-Nagar
 Thu, 17 Dec
 See details
-K. Bharat Sundar - Vocal (17 Dec 2026)
+Dummies Drama - "KAANAL NEERO" by Sreevathson (17 Dec 2026)
 Vani Mahal, T-Nagar
 Thu, 17 Dec
 See details
-Dummies Drama - "KAANAL NEERO" by Sreevathson (17 Dec 2026)
+K. Bharat Sundar - Vocal (17 Dec 2026)
 Vani Mahal, T-Nagar
 Fri, 18 Dec
 See details
@@ -191,20 +175,20 @@ Dr. Subhashree Sivaramakrishna — Karthik Fine Arts (20 Dec 2026)
 Karthik Fine Arts, Chennai
 Sun, 20 Dec
 See details
-Dr Jayanthi Kumaresh — Mylapore Fine Arts (20 Dec 2026)
-Mylapore Fine Arts, Mylapore
+Charumathi Raghuraman — Arkay Convention Centre (20 Dec 2026)
+Arkay Convention Centre, Mylapore
 Sun, 20 Dec
 See details
-Palaghat Dr. R. Ramprasad - Vocal (20 Dec 2026)
-Vani Mahal, T-Nagar
+Dr Jayanthi Kumaresh — Mylapore Fine Arts (20 Dec 2026)
+Mylapore Fine Arts, Mylapore
 Sun, 20 Dec
 See details
 Ramana Balachandran — Carnatica (20 Dec 2026)
 Carnatica, Chennai
 Sun, 20 Dec
 See details
-Charumathi Raghuraman — Arkay Convention Centre (20 Dec 2026)
-Arkay Convention Centre, Mylapore
+Palaghat Dr. R. Ramprasad - Vocal (20 Dec 2026)
+Vani Mahal, T-Nagar
 Mon, 21 Dec
 See details
 Kolkata Padmavathi Saranathan — vocal, Music Academy, 21 Dec 2026
@@ -215,16 +199,16 @@ Dr. Subhashree Sivaramakrishna — Sri Parthasarathy Swami Sabha (21 Dec 2026)
 Sanskrit College, Chennai
 Mon, 21 Dec
 See details
-Charumathi Raghuraman — Sri Parthasarathi Swami Sabha (21 Dec 2026)
-Madras Sanskrit College, Mylapore
+S. Saketharaman - Vocal (21 Dec 2026)
+Vani Mahal, T-Nagar
 Mon, 21 Dec
 See details
 Ramana Balachandran — Sastra Satsangh (21 Dec 2026)
 Sastra Satsangh, Chennai
 Mon, 21 Dec
 See details
-S. Saketharaman - Vocal (21 Dec 2026)
-Vani Mahal, T-Nagar
+Charumathi Raghuraman — Sri Parthasarathi Swami Sabha (21 Dec 2026)
+Madras Sanskrit College, Mylapore
 Tue, 22 Dec
 See details
 Spoorthi Rao — Chennaiyil Thiruvaiyaru (22 Dec 2026)
@@ -299,12 +283,12 @@ Dr. Subhashree Sivaramakrishna — GCMA (25 Dec 2026)
 GCMA, Adambakkam
 Fri, 25 Dec
 See details
-Rajhesh Vaidhya & U Rajesh - Veena & Mandolin (25 Dec 2026)
-Vani Mahal, T-Nagar
-Fri, 25 Dec
-See details
 Ramana Balachandran — Nadasudha (25 Dec 2026)
 Nadasudha, Chennai
+Fri, 25 Dec
+See details
+Rajhesh Vaidhya & U Rajesh - Veena & Mandolin (25 Dec 2026)
+Vani Mahal, T-Nagar
 Sat, 26 Dec
 See details
 Dr. Subhashree Sivaramakrishna — Karthik Fine Arts (26 Dec 2026)
@@ -323,12 +307,12 @@ Spoorthi Rao — Brahma Gana Sabha (26 Dec 2026)
 RR Sabha, Chennai
 Sat, 26 Dec
 See details
-Ramana Balachandran — BGS at RR Sabha (26 Dec 2026)
-RR Sabha, Chennai
-Sat, 26 Dec
-See details
 S.Mahathi - Vocal (26 Dec 2026)
 Vani Mahal, T-Nagar
+Sat, 26 Dec
+See details
+Ramana Balachandran — BGS at RR Sabha (26 Dec 2026)
+RR Sabha, Chennai
 Sun, 27 Dec
 See details
 Kiran & Nivi — Narada Gana Sabha (27 Dec 2026)
@@ -355,24 +339,24 @@ Dr. Subhashree Sivaramakrishna — Nandalala Temple (28 Dec 2026)
 Nandalala Temple, Mylapore
 Mon, 28 Dec
 See details
-Ramana Balachandran — Charsur Arts Foundation (28 Dec 2026)
-Charsur Arts Foundation, Chennai
-Mon, 28 Dec
-See details
 Malladi Brothers (Sreerama Prasad & Dr.Ravikumar) - Vocal (28 Dec 2026)
 Vani Mahal, T-Nagar
+Mon, 28 Dec
+See details
+Ramana Balachandran — Charsur Arts Foundation (28 Dec 2026)
+Charsur Arts Foundation, Chennai
 Tue, 29 Dec
 See details
 Dr Jayanthi Kumaresh — Charsur (29 Dec 2026)
 Charsur, Chennai
 Tue, 29 Dec
 See details
-Akkarai Sisters (S Subhalakshmi & S Sornlatha) - Vocal (29 Dec 2026)
-Vani Mahal, T-Nagar
-Tue, 29 Dec
-See details
 Ramana Balachandran — Narada Gana Sabha (29 Dec 2026)
 Narada Gana Sabha, Chennai
+Tue, 29 Dec
+See details
+Akkarai Sisters (S Subhalakshmi & S Sornlatha) - Vocal (29 Dec 2026)
+Vani Mahal, T-Nagar
 Wed, 30 Dec
 See details
 Ramana Balachandran — Parthasarathi Swami Sabha (30 Dec 2026)
@@ -403,12 +387,12 @@ Dr. Subhashree Sivaramakrishna — Sakthi Sangeetha Sabha (31 Dec 2026)
 Sakthi Sangeetha Sabha, Chennai
 Thu, 31 Dec
 See details
-Charumathi Raghuraman — Krishna Gana Sabha (31 Dec 2026)
-Krishna Gana Sabha, T. Nagar
-Thu, 31 Dec
-See details
 Ramana Balachandran — Krishna Gana Sabha (31 Dec 2026)
 Krishna Gana Sabha, Chennai
+Thu, 31 Dec
+See details
+Charumathi Raghuraman — Krishna Gana Sabha (31 Dec 2026)
+Krishna Gana Sabha, T. Nagar
 Thu, 31 Dec
 See details
 Abhishek Raghuram - Vocal (31 Dec 2026)
@@ -507,12 +491,12 @@ Shruthe Raammohan — Mylapore Festival — Tirupugazh (8 Jan 2027)
 Kapali Temple, Mylapore
 Sat, 9 Jan
 See details
-Spoorthi Rao — Chennaiyil Sangeet Utsav (9 Jan 2027)
-AMRK Convention Centre, ECR
-Sat, 9 Jan
-See details
 Sudha Raghunathan - Vocal (9 Jan 2027)
 Vani Mahal, T-Nagar
+Sat, 9 Jan
+See details
+Spoorthi Rao — Chennaiyil Sangeet Utsav (9 Jan 2027)
+AMRK Convention Centre, ECR
 Sun, 10 Jan
 See details
 Dr. Subhashree Sivaramakrishna — Periyava Kovil (10 Jan 2027)
@@ -537,6 +521,22 @@ Tue, 12 Jan
 See details
 Charumathi Raghuraman — Nada Sudha (12 Jan 2027)
 Sri Ganapathi Sachchidananda Ashram Hall, Velachery
+Tue, 12 Jan
+See details
+Sri Sai Nrithyalaya - "Hari Hara Nandhan" by H N Nandhini Suresh, bharathanatyam dance drama (12 Jan 2027)
+Vani Mahal, T-Nagar
+Wed, 13 Jan
+See details
+Kripa's centre for fine arts - Munma oru kaalaththula (once upon a time..), a thematic natya presentation (13 Jan 2027)
+Vani Mahal, T-Nagar
+Thu, 14 Jan
+See details
+Stage creations - Kathadi Sri Ramamurthy in Pillayar Pidikka by Sri SL Naanu (14 Jan 2027)
+Vani Mahal, T-Nagar
+Fri, 15 Jan
+See details
+Crazy Creations - Maadhu Balaji & his Crazy Team in "Madhil Mel Maadhu" (15 Jan 2027)
+Vani Mahal, T-Nagar
 Upcoming in Chennai — plain list
 For Chennai local events this week, open https://mychennaicity.in/chennai-local-events. The calendar lists upcoming concerts, comedy, exhibitions, sabhas and temple programmes, workshops, and neighbourhood gatherings when organisers share the date. Browsing is free. Tickets and entry stay with each organiser — confirm on their page before you pay or travel.
 1.
@@ -546,59 +546,59 @@ Eyes of Madras 8.0 — Chennai PhotoWalk exhibition at Lalit Kala Akademi (7–1
 Fujifilm Spectrum — Victoria Public Hall, Chennai (11–13 Dec 2026)
 11 Dec 2026, 11:00 am · Victoria Public Hall · Park Town
 3.
-Go JobSync Mega Job Fair 2026 at Dr. M.G.R. University, Maduravoyal (12 Dec)
-12 Dec 2026 · Dr. M.G.R. Educational and Research Institute · Maduravoyal
-4.
-Dr.N.J. Nandini - 'Isai Chudar' (12 Dec 2026)
-12 Dec 2026, 4:30 pm · Narada Gana Sabha Main Hall · Chennai
-5.
-Sandeep Narayan - Vocal (12 Dec 2026)
-12 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
-6.
-Dr. Sudha Ragunathan - 'Isai Peroli' (12 Dec 2026)
-12 Dec 2026, 6:45 pm · Narada Gana Sabha Main Hall · Chennai
-7.
 Ranjani & Gayatri - Vocal (13 Dec 2026)
 13 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
-8.
+4.
 Spoorthi Rao — SoulFest (13 Dec 2026)
 13 Dec 2026, 10:30 pm · MS Subbulakshmi Arangam · Chennai
-9.
+5.
 Kiran & Nivi — RR Sabha & Brahma Gana Sabha (14 Dec 2026)
 14 Dec 2026, 1:00 pm · RR Sabha & Brahma Gana Sabha · Chennai
-10.
+6.
 Dr. Subhashree Sivaramakrishna — Narada Gana Sabha (14 Dec 2026)
 14 Dec 2026, 2:00 pm · Narada Gana Sabha · Chennai
-11.
+7.
 Sanjay Subramaniam - Vocal (14 Dec 2026)
 14 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
-12.
+8.
 Dr. Subhashree Sivaramakrishna — Arangam 360 (15 Dec 2026)
 15 Dec 2026, 11:15 am · Sri Ramanujar Millennium Hall · Chennai
-13.
+9.
 Dr. Subhashree Sivaramakrishna — Brahma Gana Sabha (15 Dec 2026)
 15 Dec 2026, 1:15 pm · PS High School · Chennai
-14.
+10.
 Kiran & Nivi — Vani mahal (mini hall) (15 Dec 2026)
 15 Dec 2026, 2:15 pm · Vani mahal (mini hall) · Chennai
-15.
-Dr. Subhashree Sivaramakrishna — Margazhi Kala Utsav (15 Dec 2026)
-15 Dec 2026, 4:00 pm · Meenakshi College · Chennai
-16.
+11.
 Dr Jayanthi Kumaresh — Music Conference Inauguration (15 Dec 2026)
 15 Dec 2026, 4:00 pm · Music Academy · Chennai
-17.
+12.
+Dr. Subhashree Sivaramakrishna — Margazhi Kala Utsav (15 Dec 2026)
+15 Dec 2026, 4:00 pm · Meenakshi College · Chennai
+13.
 Carnatica & Parthasarathy Swami Sabha — Nagai R. Muralidharan violin & Palghat Ramprasad vocal (15 Dec 2026)
 15 Dec 2026, 4:30 pm · Sri Sankara Vidhyashramam Mat. Hr. Sec. School Auditorium · West Mambalam
-18.
+14.
 Spoorthi Rao — Kartik Fine Arts (15 Dec 2026)
 15 Dec 2026, 5:00 pm · Bharatiya Vidya Bhavan (BVB) Main Hall · Chennai
-19.
+15.
 Gayathri Venkataraghavan - Vocal (15 Dec 2026)
 15 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
-20.
+16.
 Music Academy Madras academic sessions, 16 Dec 2026–1 Jan 2027
 16 Dec 2026, 8:00 am · Kasturi Srinivasan Hall, The Music Academy Madras · Chennai
+17.
+Dr. Subhashree Sivaramakrishna — Bharatiya Vidya Bhavan (16 Dec 2026)
+16 Dec 2026, 11:30 am · Bharatiya Vidya Bhavan · Chennai
+18.
+Kunnakkudi M Balamuralikrishna - Vocal (16 Dec 2026)
+16 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
+19.
+Dummies Drama - "KAANAL NEERO" by Sreevathson (17 Dec 2026)
+17 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
+20.
+K. Bharat Sundar - Vocal (17 Dec 2026)
+17 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
 CHENNAI LOCAL EVENTS
 Where to find what’s on
 Plain summary for residents planning a weekend in Chennai.

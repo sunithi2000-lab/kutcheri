@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-12T08:55Z
+# fetched 2026-12-12T19:31Z
 Today's Visitors
-10138
+22920
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -17,7 +17,7 @@ Arkay Convention Center
 No 146/3 OMS Lakshana, Royapettah High Road, Corner Landmark:Near Luz,
 Mylapore, 9381007317 , 044-2466 1130, 044-6642 1453
 December 2026 Events Count
-26
+30
 Arulmighu Ashtalakshmi Temple
 1, Mahalakshmi Kovil Street, Kalakshetra Colony
 Besant Nagar
@@ -60,7 +60,7 @@ December 2026 Events Count
 Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel
 -
 December 2026 Events Count
-12
+15
 Desiga Vidya Bhavanam
 27, Venkatesa Agraharam Road (Diagonally opp. to Sai Baba Temple)
 Mylapore, 99406 18269 94440 18269, 044 2461 0042
@@ -125,7 +125,7 @@ Krishna Gana Sabha (Dr.Nalli GanaVihar)
 20, Maharajapuram Santhanam Road (Opp. Muppathamman Koil)
 T. Nagar, 044 2814 0806 ext 2
 December 2026 Events Count
-107
+104
 Kumaran Kundram(Sri Swaminatha Swamy Temple)
 Hastinapuram Main Rd, Nehru Nagar
 Chromepet
@@ -210,12 +210,12 @@ Rasika Ranjani Sabha Mini Hall
 No.30/1, Sundareswarar Street Near Lady Sivaswamy School
 Mylapore, 86103 57987, 044 2464 1767
 December 2026 Events Count
-21
+22
 RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall
 No 30/1, Sundareswarar Street, Mylapore, Near Sivaswamy School
 Mylapore, 9884190454, 044 - 24641767
 December 2026 Events Count
-31
+33
 Sasthri Hall (Srinivasa Sastri Hall - Auditorium)
 Luz Church Rd, Kapali Thottam, Near Mylapore Club Auditorium (044) 24460767, (044) 24997608 Luz Church Road,
 Mylapore, 044 24997608, 044 24460767 or 044 24997608
@@ -325,7 +325,7 @@ Vani Mahal - Sri P. Obul Reddy Hall
 103, Gopathi Narayanaswami Chetty Rd, Parthasarathi Puram
 T. Nagar, 09840619255, 09840619255
 December 2026 Events Count
-13
+15
 Vidya Bharathi Kalyana Mandapam
 55, Bheema Sena Garden St, Rangaiah Garden
 Mylapore, 044 2499 1248

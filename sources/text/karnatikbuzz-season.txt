@@ -1,17 +1,17 @@
 # https://karnatikbuzz.com/
-# fetched 2026-12-12T08:55Z
+# fetched 2026-12-12T19:31Z
 Chennai Music Season 2026-27
 Margazhi Utsavam - A Rasika's Ready Reckoner · 2025-26 archive
 Collated from multiple sources using AI
 80
 Days
-78
+79
 Sabhas
-64
+65
 Festivals
-2448
+2455
 Events
-1706
+1709
 Artists
 October 31, 2026
 to
@@ -53,12 +53,12 @@ Mon, Dec 7 (17)
 Tue, Dec 8 (17)
 Wed, Dec 9 (21)
 Thu, Dec 10 (16)
-Fri, Dec 11 (23)
+Fri, Dec 11 (24)
 Sat, Dec 12 (31)
 Sun, Dec 13 (31)
 Mon, Dec 14 (28)
-Tue, Dec 15 (34)
-Wed, Dec 16 (48)
+Tue, Dec 15 (37)
+Wed, Dec 16 (51)
 Thu, Dec 17 (58)
 Fri, Dec 18 (66)
 Sat, Dec 19 (77)
@@ -99,69 +99,69 @@ Fri, Jan 22 (9)
 Sat, Jan 23 (9)
 Sun, Jan 24 (9)
 Mon, Jan 25 (3)
-Sat, 12 Dec
-8:30 AM · Bharathiyar Vizha · Dance/Dance Drama · Bharatiya Vidya Bhavan · Bhavan's Pottipati Gnanamba Obul Reddy Auditorium, Mylapore
-9:00 AM · Triplicane Rajoo Bhagavathar · Bhakti Sangeet · Dr. Leelavathi Center · Dr. Leelavathi Center, Norton 2nd Street, Mandaveli
-10:00 AM · Dr. Arvind Ranganathan · Lec-Dem · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
-10:00 AM · V. Sreevathson · Drama · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
-10:00 AM · Ranjani Radha V. · Vocal · Indian Stage · MDnD Performance Centre, Mylapore
-10:30 AM · Prasanna · Special · Bharatiya Vidya Bhavan · Bhavan's Pottipati Gnanamba Obul Reddy Auditorium, Mylapore
-2:00 PM · Ashwin Kumar Bhagavathar · Bhakti Sangeet · Dr. Leelavathi Center · Dr. Leelavathi Center, Norton 2nd Street, Mandaveli
+Sun, 13 Dec
+7:00 AM · Namasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj · Bhakti Sangeet · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+9:30 AM · Thiruvisanallur Ramakrishna Bhagavathar · Bhakti Sangeet · Dr. Leelavathi Center · Dr. Leelavathi Center, Norton 2nd Street, Mandaveli
+10:00 AM · R. K. Shriramkumar · Lec-Dem · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
+10:00 AM · Sangeetha Mummoorthigal · Drama · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
+10:00 AM · Carnatic mandolin concert · Mandolin · Indian Stage · MDnD Performance Centre, Mylapore
+10:30 AM · Soulfest 2026 concert · Vocal · M.S. Subbulakshmi Arangam · Chamber Music Sadas, Tharamani
+11:00 AM · E. R. Anirudh · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+1:00 PM · Anahita & Apoorva · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
 2:30 PM · Soulfest 2026 concert · Vocal · M.S. Subbulakshmi Arangam · ACJ - M.S. Subbulakshmi Auditorium, Tharamani, Tharamani
-4:00 PM · Anahitha & Apoorva · Vocal · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
-4:30 PM · Dr. Nirmala Rajasekar · Veena · Bharatiya Vidya Bhavan · Bhavan's Pottipati Gnanamba Obul Reddy Auditorium, Mylapore
-4:30 PM · Carnatic flute and nadaswaram concert · Special · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
-4:30 PM · Dr. N. J. Nandini · Vocal · Kartik Fine Arts · Narada Gana Sabha Main Hall, Mylapore
-4:30 PM · Uma Kumar · Vocal · Live4You · Ranjani Hall, Nanganallur
-4:30 PM · Abhishek Ravishankar · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
-5:00 PM · Inauguration of 70th Margazhi Mela · Special · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
-5:00 PM · Akshay Padmanabhan · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
-5:00 PM · M. Shrikanth · Vocal · Psiog & UKS E Gurukulam · Srinivasa Sastri Hall, Mylapore
-6:00 PM · Soulfest 2026 concert · Vocal · M.S. Subbulakshmi Arangam · ACJ - M.S. Subbulakshmi Auditorium, Tharamani, Tharamani
-6:00 PM · Lalita Sharma · Hindustani · Rasoham · Rasoham, 28 Murrays Gate Road, Alwarpet
-6:15 PM · S. Saketharaman · Vocal · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
-6:15 PM · C. R. Vaidyanathan · Vocal · Mudhra · PaalamTV & Mudhra Bhaskar YouTube Channel, Online @ PaalamTV
-6:30 PM · C. S. Subramanian · Bhakti Sangeet · Dr. Leelavathi Center · Dr. Leelavathi Center, Norton 2nd Street, Mandaveli
-6:30 PM · Dr. T. V. Gopalakrishnan · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
-6:30 PM · Sandeep Narayan · Vocal · Sri Thyaga Brahma Gana Sabha · Vani Mahal, T. Nagar
-6:45 PM · Dr. Pantula Rama · Vocal · Bharatiya Vidya Bhavan · Bhavan's Pottipati Gnanamba Obul Reddy Auditorium, Mylapore
-6:45 PM · Abhishek Raghuram & J B Sruthi Sagar · Special · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
-6:45 PM · Dr. Sudha Raghunathan · Vocal · Kartik Fine Arts · Narada Gana Sabha Main Hall, Mylapore
-6:45 PM · Dr. Umayalpuram K. Sivaraman · Special · Psiog & UKS E Gurukulam · Srinivasa Sastri Hall, Mylapore
-7:00 PM · Renjith Babu & Vijna Vasudevan · Dance/Dance Drama · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
-7:00 PM · Jayalakshmi Sekar · Veena · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
-9:00 PM · Srivanchiyam Murali Bhagavathar · Bhakti Sangeet · Dr. Leelavathi Center · Dr. Leelavathi Center, Norton 2nd Street, Mandaveli
-8:30 AM · Bharathiyar Vizha · Dance/Dance Drama · Bharatiya Vidya Bhavan · Bhavan's Pottipati Gnanamba Obul Reddy Auditorium, Mylapore
-9:00 AM · Triplicane Rajoo Bhagavathar · Bhakti Sangeet · Dr. Leelavathi Center · Dr. Leelavathi Center, Norton 2nd Street, Mandaveli
-10:00 AM · Dr. Arvind Ranganathan · Lec-Dem · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
-10:00 AM · V. Sreevathson · Drama · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
-10:00 AM · Ranjani Radha V. · Vocal · Indian Stage · MDnD Performance Centre, Mylapore
-10:30 AM · Prasanna · Special · Bharatiya Vidya Bhavan · Bhavan's Pottipati Gnanamba Obul Reddy Auditorium, Mylapore
-2:00 PM · Ashwin Kumar Bhagavathar · Bhakti Sangeet · Dr. Leelavathi Center · Dr. Leelavathi Center, Norton 2nd Street, Mandaveli
+3:00 PM · Archana & Samanvi · Vocal · Krishna Gana Sabha · Kamakoti Hall, T. Nagar
+4:00 PM · Dr. V. Balaji, B. Anantha Krishnan, B. Anantaraman · Violin · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
+4:00 PM · Vishakha Hari & party · Harikatha · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+4:15 PM · Students of Thapasya School of Dance · Dance/Dance Drama · Bharat Kalachar · Sri YGP Auditorium, T. Nagar
+4:15 PM · Inaugural programme · Special · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
+4:30 PM · Carnatic violin and viola concert · Violin · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
+4:30 PM · Sunil Gargyan · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
+4:30 PM · P. Vikram · Vocal · Psiog & UKS E Gurukulam · Srinivasa Sastri Hall, Mylapore
+5:00 PM · Award function · Special · Guruvayur Dorai Trust · Dakshinamurthy Auditorium, R. K. Mutt Road, Mylapore
+6:00 PM · Mala Ramadorai & Party · Vocal · Krishna Gana Sabha · Kamakoti Hall, T. Nagar
+6:00 PM · Soulfest 2026 concert · Special · M.S. Subbulakshmi Arangam · ACJ - M.S. Subbulakshmi Auditorium, Tharamani, Tharamani
+6:00 PM · Rathna Kumar · Dance/Dance Drama · Rasoham · Rasoham, 28 Murrays Gate Road, Alwarpet
+6:00 PM · Sanjay Subrahmanyan · Vocal · Sanjay Sabha · Rasika Ranjani Sabha Hall, Mylapore
+6:00 PM · Valedictory Function · Special · Psiog & UKS E Gurukulam · Srinivasa Sastri Hall, Mylapore
+6:15 PM · T. V. S. Mahadevan · Vocal · Mudhra · PaalamTV & Mudhra Bhaskar YouTube Channel, Online @ PaalamTV
+6:30 PM · Award function · Special · Bharat Kalachar · Sri YGP Auditorium, T. Nagar
+6:30 PM · Gayathri Girish · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
+6:30 PM · A. Kanyakumari · Violin · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
+6:30 PM · Ranjani & Gayatri · Vocal · Sri Thyaga Brahma Gana Sabha · Vani Mahal, T. Nagar
+6:45 PM · Sid Sriram · Vocal · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
+6:45 PM · Aditya Madhavan · Vocal · Psiog & UKS E Gurukulam · Srinivasa Sastri Hall, Mylapore
+7:00 PM · Leela Samson's Spanda Dance Company · Dance/Dance Drama · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+7:00 AM · Namasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj · Bhakti Sangeet · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+9:30 AM · Thiruvisanallur Ramakrishna Bhagavathar · Bhakti Sangeet · Dr. Leelavathi Center · Dr. Leelavathi Center, Norton 2nd Street, Mandaveli
+10:00 AM · R. K. Shriramkumar · Lec-Dem · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
+10:00 AM · Sangeetha Mummoorthigal · Drama · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
+10:00 AM · Carnatic mandolin concert · Mandolin · Indian Stage · MDnD Performance Centre, Mylapore
+10:30 AM · Soulfest 2026 concert · Vocal · M.S. Subbulakshmi Arangam · Chamber Music Sadas, Tharamani
+11:00 AM · E. R. Anirudh · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+1:00 PM · Anahita & Apoorva · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
 2:30 PM · Soulfest 2026 concert · Vocal · M.S. Subbulakshmi Arangam · ACJ - M.S. Subbulakshmi Auditorium, Tharamani, Tharamani
-4:00 PM · Anahitha & Apoorva · Vocal · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
-4:30 PM · Dr. Nirmala Rajasekar · Veena · Bharatiya Vidya Bhavan · Bhavan's Pottipati Gnanamba Obul Reddy Auditorium, Mylapore
-4:30 PM · Carnatic flute and nadaswaram concert · Special · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
-4:30 PM · Dr. N. J. Nandini · Vocal · Kartik Fine Arts · Narada Gana Sabha Main Hall, Mylapore
-4:30 PM · Uma Kumar · Vocal · Live4You · Ranjani Hall, Nanganallur
-4:30 PM · Abhishek Ravishankar · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
-5:00 PM · Inauguration of 70th Margazhi Mela · Special · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
-5:00 PM · Akshay Padmanabhan · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
-5:00 PM · M. Shrikanth · Vocal · Psiog & UKS E Gurukulam · Srinivasa Sastri Hall, Mylapore
-6:00 PM · Soulfest 2026 concert · Vocal · M.S. Subbulakshmi Arangam · ACJ - M.S. Subbulakshmi Auditorium, Tharamani, Tharamani
-6:00 PM · Lalita Sharma · Hindustani · Rasoham · Rasoham, 28 Murrays Gate Road, Alwarpet
-6:15 PM · S. Saketharaman · Vocal · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
-6:15 PM · C. R. Vaidyanathan · Vocal · Mudhra · PaalamTV & Mudhra Bhaskar YouTube Channel, Online @ PaalamTV
-6:30 PM · C. S. Subramanian · Bhakti Sangeet · Dr. Leelavathi Center · Dr. Leelavathi Center, Norton 2nd Street, Mandaveli
-6:30 PM · Dr. T. V. Gopalakrishnan · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
-6:30 PM · Sandeep Narayan · Vocal · Sri Thyaga Brahma Gana Sabha · Vani Mahal, T. Nagar
-6:45 PM · Dr. Pantula Rama · Vocal · Bharatiya Vidya Bhavan · Bhavan's Pottipati Gnanamba Obul Reddy Auditorium, Mylapore
-6:45 PM · Abhishek Raghuram & J B Sruthi Sagar · Special · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
-6:45 PM · Dr. Sudha Raghunathan · Vocal · Kartik Fine Arts · Narada Gana Sabha Main Hall, Mylapore
-6:45 PM · Dr. Umayalpuram K. Sivaraman · Special · Psiog & UKS E Gurukulam · Srinivasa Sastri Hall, Mylapore
-7:00 PM · Renjith Babu & Vijna Vasudevan · Dance/Dance Drama · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
-7:00 PM · Jayalakshmi Sekar · Veena · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
-9:00 PM · Srivanchiyam Murali Bhagavathar · Bhakti Sangeet · Dr. Leelavathi Center · Dr. Leelavathi Center, Norton 2nd Street, Mandaveli
+3:00 PM · Archana & Samanvi · Vocal · Krishna Gana Sabha · Kamakoti Hall, T. Nagar
+4:00 PM · Dr. V. Balaji, B. Anantha Krishnan, B. Anantaraman · Violin · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
+4:00 PM · Vishakha Hari & party · Harikatha · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+4:15 PM · Students of Thapasya School of Dance · Dance/Dance Drama · Bharat Kalachar · Sri YGP Auditorium, T. Nagar
+4:15 PM · Inaugural programme · Special · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
+4:30 PM · Carnatic violin and viola concert · Violin · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
+4:30 PM · Sunil Gargyan · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
+4:30 PM · P. Vikram · Vocal · Psiog & UKS E Gurukulam · Srinivasa Sastri Hall, Mylapore
+5:00 PM · Award function · Special · Guruvayur Dorai Trust · Dakshinamurthy Auditorium, R. K. Mutt Road, Mylapore
+6:00 PM · Mala Ramadorai & Party · Vocal · Krishna Gana Sabha · Kamakoti Hall, T. Nagar
+6:00 PM · Soulfest 2026 concert · Special · M.S. Subbulakshmi Arangam · ACJ - M.S. Subbulakshmi Auditorium, Tharamani, Tharamani
+6:00 PM · Rathna Kumar · Dance/Dance Drama · Rasoham · Rasoham, 28 Murrays Gate Road, Alwarpet
+6:00 PM · Sanjay Subrahmanyan · Vocal · Sanjay Sabha · Rasika Ranjani Sabha Hall, Mylapore
+6:00 PM · Valedictory Function · Special · Psiog & UKS E Gurukulam · Srinivasa Sastri Hall, Mylapore
+6:15 PM · T. V. S. Mahadevan · Vocal · Mudhra · PaalamTV & Mudhra Bhaskar YouTube Channel, Online @ PaalamTV
+6:30 PM · Award function · Special · Bharat Kalachar · Sri YGP Auditorium, T. Nagar
+6:30 PM · Gayathri Girish · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
+6:30 PM · A. Kanyakumari · Violin · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
+6:30 PM · Ranjani & Gayatri · Vocal · Sri Thyaga Brahma Gana Sabha · Vani Mahal, T. Nagar
+6:45 PM · Sid Sriram · Vocal · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
+6:45 PM · Aditya Madhavan · Vocal · Psiog & UKS E Gurukulam · Srinivasa Sastri Hall, Mylapore
+7:00 PM · Leela Samson's Spanda Dance Company · Dance/Dance Drama · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
 Supported by
 This website is developed and supported by Suraja Technologies and Jignyashika Consulting
 ✦ Sponsors are welcome to place their name here — WhatsApp +91 98409 23764 ✦
@@ -171,6 +171,14 @@ This website is developed and supported by Suraja Technologies and Jignyashika C
 ✦ Sponsors are welcome to place their name here — WhatsApp +91 98409 23764 ✦
 This website is developed and supported by Suraja Technologies and Jignyashika Consulting
 ✦ Sponsors are welcome to place their name here — WhatsApp +91 98409 23764 ✦
+🎵
+Quiz
+No quiz today. Look out for tomorrow's question!
+The answer is on this site. Find it and reply in the KarnatikBuzz WhatsApp group.
+Previous quiz: What is the theme of this year's Lecdem Mela at the Tagore NDFC Auditorium (Adyar Music College campus)? Answer: Manodharma (Lecdem Mela 2026 by Sruti & The Music Forum, 15-16 Dec)
+No quiz today. Look out for tomorrow's question!
+The answer is on this site. Find it and reply in the KarnatikBuzz WhatsApp group.
+Previous quiz: What is the theme of this year's Lecdem Mela at the Tagore NDFC Auditorium (Adyar Music College campus)? Answer: Manodharma (Lecdem Mela 2026 by Sruti & The Music Forum, 15-16 Dec)
 Filters & Search
 All Times
 12:00 AM
@@ -339,6 +347,7 @@ Jai Sathguru Fine Arts
 Kalaa Srushti Academy
 Sree Ayyappa Bhakta Sabha
 Gayatri Fine Arts Academy, Secunderabad
+Sruti & The Music Forum
 Meenakshi Sundararajan Group of Institutions
 Nalina Nadha Sabha
 Bombay Gnanam Arts Academy & Mahalakshmi Ladies Drama Group
@@ -407,6 +416,7 @@ OMR Margazhi Festival
 Margazhi Utsav
 OhMaRgazhi 2026
 3rd Year Prakrityotsavam
+Lecdem Mela 2026: Manodharma
 Margazhi Kala Utsav 2026
 December Cultural Festival 2026
 All Venues
@@ -476,6 +486,7 @@ Suvee Shankara Hall, Lakeview Street
 TAG Auditorium
 TAG Centre
 TAG MFAC Auditorium
+Tagore NDFC Auditorium (inside Adyar Music College campus)
 Tattvaloka Hall
 The Folly at Amethyst
 The Madras Sanskrit College
@@ -503,6 +514,7 @@ Online @ PaalamTV
 Pammal
 Porur
 Raja Annamalai Puram
+Raja Annamalaipuram
 Royapettah
 Sholinganallur
 Siruseri
@@ -670,6 +682,7 @@ Arjun & Anish Neervannan
 Arjun Chandran and Daddy Jake uP and Party
 Arrthami Siva Kuruvinth
 Aruna Prabha Ranganathan
+Aruna Sairam in conversation with Rakesh Raghunathan
 Arushi Mudgal
 Arya Nagarajan
 Ashok Ramani
@@ -712,6 +725,7 @@ Bharadwaj Subramaniam
 Bharadwaj Subramanian
 Bharat Narayanan
 Bharat Sundar
+Bharat Sunder
 Bharata Nrtyam: The Jathis in the Bani of Dr Padma Subrahmanyam
 Bharatanatyam concert
 Bharath Narayan
@@ -832,7 +846,6 @@ Divya Ravi
 Divya Yanmantra
 Divyanjali Dance School
 Dr B Balasubrahmaniyan
-Dr R Hemalatha
 Dr Srinidhi Chidambaram
 Dr Subhashini Parthasarathy
 Dr Sudha R. S. Iyer & Dr Srividhya R. S. Iyer
@@ -888,6 +901,7 @@ Dr. Preetha Sampath
 Dr. Prema Rangarajan
 Dr. Pushpavanam Kuppusamy
 Dr. R. Ganesh
+Dr. R. Hemalatha
 Dr. R. Lakshmi Priya
 Dr. R. S. Jayalakshmi
 Dr. R. Suryaprakash
@@ -1005,6 +1019,7 @@ Ikkāla Jathi: A Contemporary Jaṭhi
 Iluppapattu B Vinodh & Thiruthuraipoondi S Poornachandran (Nagaswaram)
 Inaugural programme
 Inauguration
+Inauguration and Music Forum Annual Awards 2026
 Inauguration and award function
 Inauguration of 70th Margazhi Mela
 Inauguration of Bhavan's Margazhi Mahotsav 2026
@@ -4197,6 +4212,11 @@ Soulfest 2026 concert
 M.S. Subbulakshmi Arangam • Tharamani
 ☆
 04:00 PM
+Lec-Dem
+Aruna Sairam in conversation with Rakesh Raghunathan
+Beachville Coffee Roasters • Alwarpet
+☆
+04:00 PM
 Flute
 Mysore V. Vamshidhar
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
@@ -4798,6 +4818,11 @@ V. K. Manimaran
 V. V. S. Murari (Violin), Trivandrum Balaji (Mridangam), N. Guruprasad (Ghatam)
 Narada Gana Sabha • Alwarpet
 ☆
+09:30 AM
+Special
+Inauguration and Music Forum Annual Awards 2026
+Sruti & The Music Forum • Raja Annamalaipuram
+☆
 10:00 AM
 Lec-Dem
 Dr. Nithya and Dr. Vidya
@@ -4807,6 +4832,11 @@ Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 Vocal
 E. R. Anirudh
 Indian Stage • Mylapore
+☆
+10:30 AM
+Lec-Dem
+Dr. R. Hemalatha
+Sruti & The Music Forum • Raja Annamalaipuram
 ☆
 11:00 AM
 Vocal
@@ -4830,6 +4860,11 @@ Krishna Gana Sabha • T. Nagar
 Dance/Dance Drama
 Sneha Mahesh
 Narada Gana Sabha • Mylapore
+☆
+01:00 PM
+Lec-Dem
+Dr. K. Gayatri
+Sruti & The Music Forum • Raja Annamalaipuram
 ☆
 02:00 PM
 Vocal
@@ -5013,6 +5048,11 @@ Bharathi Ramasubban
 Sruthi Sarathy (Violin), Kishore Ramesh (Mridangam), Nerkunam Shankar (Kanjira)
 Narada Gana Sabha • Alwarpet
 ☆
+09:30 AM
+Lec-Dem
+Dr. S. Sunder
+Sruti & The Music Forum • Raja Annamalaipuram
+☆
 10:00 AM
 Lec-Dem
 Dr. Sumithra Vasudev
@@ -5028,6 +5068,11 @@ Vocal
 Vishruthi Girish
 Haritha Narayanan (Violin), Jayendra Kumar (Mridangam)
 Krishna Gana Sabha • T. Nagar
+☆
+11:00 AM
+Lec-Dem
+Dr. Sriram Parasuram
+Sruti & The Music Forum • Raja Annamalaipuram
 ☆
 11:45 AM - 01:15 PM
 Vocal
@@ -5051,6 +5096,12 @@ Krishna Gana Sabha • T. Nagar
 Dance/Dance Drama
 Sahana Sridhar
 Narada Gana Sabha • Mylapore
+☆
+01:00 PM
+Lec-Dem
+Bharat Sunder
+Sai Rakshith (Violin), S. Kalaichelvan (Mridangam)
+Sruti & The Music Forum • Raja Annamalaipuram
 ☆
 01:30 PM - 03:30 PM
 Vocal
@@ -6368,7 +6419,7 @@ Mylapore Fine Arts Club • Mylapore
 ☆
 09:10 AM - 09:55 AM
 Lec-Dem
-Dr R Hemalatha
+Dr. R. Hemalatha
 Music Academy • Alwarpet
 ☆
 09:15 AM - 10:45 AM
