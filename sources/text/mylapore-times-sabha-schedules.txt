@@ -1,5 +1,5 @@
 # https://season.mylaporetimes.com/sabha-schedule/
-# fetched 2026-12-11T19:31Z
+# fetched 2026-12-12T08:55Z
 Sabha Schedule
 Sl.No Sabha
 1. Bharatiya Vidya Bhavan
@@ -20,9 +20,10 @@ Sl.No Sabha
 16. Sunaadalahari
 17. The Mylapore Fine Arts Club
 18. Tamil Isai Sangam
-19. The Music Academy – Academic sessions
-20. The Music Academy – concerts
-21. The Music Academy – Dance
+19. The Indian Fine Arts Society
+20. The Music Academy – Academic sessions
+21. The Music Academy – concerts
+22. The Music Academy – Dance
 Home
 News
 Music

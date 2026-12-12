@@ -1,5 +1,5 @@
 # https://www.vanimahal.com/events.php
-# fetched 2026-12-11T19:31Z
+# fetched 2026-12-12T08:55Z
 Toggle navigation
 47th ISAI IYAL NATAKA VIZHA
 2026-27
@@ -23,8 +23,6 @@ Mon Tue Wed Thu Fri Sat Sun
 14 15 16 17 18 19 20
 21 22 23 24 25 26 27
 28 29 30 31
-11-12-2026
-Carnatic Vocal By Sikkil C Gurucharan
 12-12-2026
 Carnatic Vocal By Sandeep Narayan
 13-12-2026

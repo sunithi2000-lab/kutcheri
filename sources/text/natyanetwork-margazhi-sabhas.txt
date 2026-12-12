@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi/sabhas
-# fetched 2026-12-11T19:31Z
+# fetched 2026-12-12T08:55Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -72,7 +72,7 @@ Tharamani
 Thiruvanmiyur
 Triplicane
 Velachery
-41 venues with schedules
+43 venues with schedules
 Search venues
 TM
 The Music Academy
@@ -93,7 +93,7 @@ Kartik Fine Arts
 Main Hall · 44 programmes
 PS
 Sri Parthasarathy Swami Sabha
-Luz · 42 programmes
+Luz · 43 programmes
 CA
 Charsur Arts Foundation
 Teynampet · 40 programmes
@@ -124,6 +124,9 @@ Mylapore · 15 programmes
 MS
 Meenakshi Sundararajan Group of Institutions
 Kodambakkam · 15 programmes
+AC
+Abbas Cultural
+Chennai · 15 programmes
 Kalakshetra
 Thiruvanmiyur · 11 programmes
 Live4You
@@ -149,6 +152,9 @@ Mini Hall · 5 programmes
 M
 MDnD
 Mylapore · 5 programmes
+AM
+Anandha Margazhi
+Chennai · 4 programmes
 GO
 Gems of Margazhi - From the House of Meenu Subbiah
 Tharamani · 3 programmes

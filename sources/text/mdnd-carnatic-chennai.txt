@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-11T19:31Z
+# fetched 2026-12-12T08:55Z
 Select Language
 English
 Tamil
@@ -10,27 +10,6 @@ Malayalam
 Select Location
 0
 Filter
-4.00 PM Carnatic Violin by Mysore brothers | 6.15 PM Jaya Jaya Devi a Sangita Nritya Natakam | Kartik Fine Arts
-Fri, 11th Dec 2026 | 4:00 PM
-Ticketed | Offline
-4.00 PM Carnatic Violin by Charumathi Raghuraman | 6.45 PM Saraswati Veena by Nirmala Rajasekar | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
-Fri, 11th Dec 2026 | 4:00 PM
-Ticketed | Offline
-Carnatic LecDem by VK Manimaran & Madhusudhanan Kalaichelvan | Margazhi Maha Utsavam
-Fri, 11th Dec 2026 | 4:45 PM
-Free | Offline
-K S VISHNUDEV - Vocal | Brahma Gana Sabha
-Fri, 11th Dec 2026 | 6:15 PM
-Ticketed | Offline
-Carnatic Vocal Concert by Ashwath Narayanan
-Fri, 11th Dec 2026 | 6:15 PM
-Free | Offline
-Carnatic Vocal by Sikkil C Gurucharan | Sri Thyaga Brahma Gana Sabha
-Fri, 11th Dec 2026 | 6:30 PM
-Ticketed | Offline
-Carnatic Vocal Concert by Sankari Krishnan
-Fri, 11th Dec 2026 | 7:00 PM
-Free | Offline
 Carnatic Vocal Concert by Ranjani Radha V
 Sat, 12th Dec 2026 | 10:00 AM
 Free | Offline
@@ -148,7 +127,7 @@ Ticketed | Offline
 Carnatic Vocal by Bharat Sundar | Anujan Broadcasts and Sri Dayaa Trust
 Tue, 15th Dec 2026 | 6:30 PM
 Ticketed | Offline
-Carnatic Vocal by Gayathri Venkataraghavan | Sri Thyaga Brahma Gana Sabha
+Carnatic Vocal by NJ Nandini | Sri Thyaga Brahma Gana Sabha
 Tue, 15th Dec 2026 | 6:30 PM
 Ticketed | Offline
 Carnatic Vocal Concert by E R Anirudh - Online watch | LIVE Streaming
@@ -199,7 +178,7 @@ Ticketed | Offline
 4.00 PM | Vidya Kalyanaraman | 6.30 PM | Rithvik Raja - Charsur Arts Foundation
 Thu, 17th Dec 2026 | 4:00 PM
 Ticketed | Offline
-4.00 PM Dr. RENGANATHA SHARMA (Vocal) | 6.30 PM GAYATHRI VENKATARAGHAVAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA
+4.00 PM Dr. RENGANATHA SHARMA (Vocal) | 6.30 PM PANTULA RAMA (Vocal) | SRI PARTHASARATHY SWAMI SABHA
 Thu, 17th Dec 2026 | 4:00 PM
 Ticketed | Offline
 Carnatic Vocal by Swarathmika Srikanth | Anujan Broadcasts and Sri Dayaa Trust
@@ -253,7 +232,7 @@ Ticketed | Offline
 Carnatic Vocal by Veena Venkatramani | Anujan Broadcasts and Sri Dayaa Trust
 Fri, 18th Dec 2026 | 4:00 PM
 Ticketed | Offline
-Dr. B. VIJAYAGOPAL - Flute | 4 :00 PM | GAYATHRI VENKATARAGHAVAN - Vocal | 6:30 PM | Mylapore Fine Arts Club
+Dr. B. VIJAYAGOPAL - Flute | 4 :00 PM | SIKKIL MALA CHANDRASEKHAR - Flute | 6:30 PM | Mylapore Fine Arts Club
 Fri, 18th Dec 2026 | 4:00 PM
 Ticketed | Offline
 4.30 PM Carnatic Vocal Concert by S. Saketharaman | 6.45 PM Concert by Anil Srinivasan & Sikkil C. Gurucharan with Madhan Karky| CARNATICA AND SRI PARTHASARATHY SWAMI SABHA

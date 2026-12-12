@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-11T19:31Z
+# fetched 2026-12-12T08:55Z
 Today's Visitors
-20271
+10138
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -80,7 +80,7 @@ Ethiraj Kalyana Mandapam
 No. 87 Alwarpet, TTKrishnamachari Rd
 Alwarpet, 94447 74325
 December 2026 Events Count
-31
+34
 Ganamritha Hall
 No:27/15, Sambandham Street,
 Devanathan Road, Mandavelli, 9840971562
@@ -210,7 +210,7 @@ Rasika Ranjani Sabha Mini Hall
 No.30/1, Sundareswarar Street Near Lady Sivaswamy School
 Mylapore, 86103 57987, 044 2464 1767
 December 2026 Events Count
-19
+21
 RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall
 No 30/1, Sundareswarar Street, Mylapore, Near Sivaswamy School
 Mylapore, 9884190454, 044 - 24641767
@@ -315,7 +315,7 @@ The Madras Sanskrit College Auditorium
 84 Royapettah High Road (R.H.Road)
 Mylapore, 044 2498 0421
 December 2026 Events Count
-6
+7
 Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium
 103, Gopathi Narayanaswami Chetty Rd, Parthasarathi Puram, T. Nagar
 T. Nagar, 044 2815 2166
