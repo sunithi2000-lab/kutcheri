@@ -1,5 +1,5 @@
 # https://ragaflow.com/season/2026/organizers
-# fetched 2026-12-13T07:00Z
+# fetched 2026-12-13T19:31Z
 Skip to main content
 ragaflow
 Search for any Carnatic music raga or song
@@ -24,7 +24,7 @@ Beachville Coffee Roasters
 Alwarpet · 21 Dec to 26 Dec
 6
 Bharat Kalachar
-T. Nagar · 14 Dec to 17 Jan
+T. Nagar · 14 Dec to 17 Jan · 1 today
 47
 Bharatiya Vidya Bhavan
 Mylapore · 1 Dec to 12 Dec
@@ -72,10 +72,10 @@ Kalakshetra
 20 Dec to 27 Dec
 2
 Kartik Fine Arts
-Mylapore · Alwarpet · 1 Dec to 3 Jan · 7 today
+Mylapore · Alwarpet · 1 Dec to 3 Jan · 5 today
 132
 Kauvery Hospital
-Vadapalani · 5 Dec to 13 Dec · 2 today
+Vadapalani · 5 Dec to 13 Dec
 16
 Sri Krishna Gana Sabha
 T. Nagar · 13 Dec to 3 Jan · 5 today
@@ -87,7 +87,7 @@ Live4You
 Egmore · 29 Dec to 3 Jan
 6
 M. S. Subbulakshmi Arangam
-Taramani · 11 Dec to 20 Dec · 3 today
+Taramani · 11 Dec to 20 Dec
 14
 Madhuradhwani
 Mylapore · 1 Dec to 5 Jan · 6 today
@@ -99,7 +99,7 @@ MDnD
 Mylapore · 26 Dec to 30 Dec
 25
 Meenakshi Sundararajan Group of Institutions
-Kodambakkam · 14 Dec to 20 Dec
+Kodambakkam · 14 Dec to 20 Dec · 2 today
 15
 Mudhra
 T. Nagar · 1 Dec to 27 Dec · 1 today
@@ -120,7 +120,7 @@ Nada Sudha
 Velachery · 19 Dec to 13 Jan
 120
 Narada Gana Sabha
-Alwarpet · 1 Dec to 1 Jan · 1 today
+Alwarpet · 1 Dec to 1 Jan · 5 today
 117
 OMR Margazhi Festival
 Sholinganallur · 17 Dec to 20 Dec
@@ -132,7 +132,7 @@ RASA (Ramana Sunritya Aalaya)
 Thiruvanmiyur · 28 Dec to 4 Jan
 9
 Rasoham
-Alwarpet · 12 Dec to 21 Dec
+Alwarpet · 12 Dec to 21 Dec · 1 today
 6
 Rotary Club of Madras Coromandel
 Royapettah · 3 Dec
@@ -147,13 +147,13 @@ SciArtsRUs
 Mylapore · Nanganallur · 23 Dec to 29 Dec
 44
 Srothovaham
-Mylapore · 5 Dec to 13 Dec · 2 today
+Mylapore · 5 Dec to 13 Dec
 18
 Sruthi Laya Kendra
 Mylapore · 26 Dec to 27 Dec
 5
 Sunaada Lahari
-Alwarpet · 4 Dec to 13 Dec · 2 today
+Alwarpet · 4 Dec to 13 Dec
 20
 Tamil Cultural Academy
 Raja Annamalaipuram · 19 Dec to 20 Dec

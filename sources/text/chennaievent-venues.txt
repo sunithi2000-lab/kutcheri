@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-13T07:00Z
+# fetched 2026-12-13T19:31Z
 Today's Visitors
-7753
+19666
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -17,7 +17,7 @@ Arkay Convention Center
 No 146/3 OMS Lakshana, Royapettah High Road, Corner Landmark:Near Luz,
 Mylapore, 9381007317 , 044-2466 1130, 044-6642 1453
 December 2026 Events Count
-30
+48
 Arulmighu Ashtalakshmi Temple
 1, Mahalakshmi Kovil Street, Kalakshetra Colony
 Besant Nagar
@@ -51,7 +51,7 @@ Bharatiya Vidya Bhavan - Mini Hall
 East Mada Street, next to Radha silks
 Mylapore
 December 2026 Events Count
-36
+44
 Bharatiya Vidya Bhavan - Mini Hall (1 FLOOR)
 East Mada Street Next to Radha Silk Emporium
 Mylapore, 2464 0811
@@ -75,7 +75,7 @@ Desiga Vidya Bhavanam
 27, Venkatesa Agraharam Road (Diagonally opp. to Sai Baba Temple)
 Mylapore, 99406 18269 94440 18269, 044 2461 0042
 December 2026 Events Count
-8
+14
 Dr. Leelavathi Center
 No:1, Norton 2nd Street
 Mandaveli,
@@ -90,7 +90,7 @@ Ethiraj Kalyana Mandapam
 No. 87 Alwarpet, TTKrishnamachari Rd
 Alwarpet, 94447 74325
 December 2026 Events Count
-34
+37
 Ganamritha Hall
 No:27/15, Sambandham Street,
 Devanathan Road, Mandavelli, 9840971562
@@ -210,7 +210,7 @@ Ragasudha Hall
 85/ Near Nageshwararao Park, 3/2, Luz Ave, Bhaskarapuram
 Mylapore, 044 2499 2672 , 044 2499 2672
 December 2026 Events Count
-36
+42
 Rajah Annamalai Mandram
 No 5, Rajah Annamalai Mandram, Esplanade Road, Opp to Tiruvalluvar Bus Terminus
 BROADWAY, 044 2534 1958
@@ -230,7 +230,7 @@ Rasika Ranjani Sabha Mini Hall
 No.30/1, Sundareswarar Street Near Lady Sivaswamy School
 Mylapore, 86103 57987, 044 2464 1767
 December 2026 Events Count
-22
+25
 RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall
 No 30/1, Sundareswarar Street, Mylapore, Near Sivaswamy School
 Mylapore, 9884190454, 044 - 24641767
@@ -350,7 +350,7 @@ Vani Mahal - Sri P. Obul Reddy Hall
 103, Gopathi Narayanaswami Chetty Rd, Parthasarathi Puram
 T. Nagar, 09840619255, 09840619255
 December 2026 Events Count
-15
+18
 Vidya Bharathi Kalyana Mandapam
 55, Bheema Sena Garden St, Rangaiah Garden
 Mylapore, 044 2499 1248

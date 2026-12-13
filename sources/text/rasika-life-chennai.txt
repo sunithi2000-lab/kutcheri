@@ -1,70 +1,34 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-13T07:00Z
+# fetched 2026-12-13T19:31Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(322)
-, 322 concerts
+(316)
+, 316 concerts
 Today
-(7)
-, 7 concerts
+(6)
+, 6 concerts
 This weekend
-(7)
-, 7 concerts
+(32)
+, 32 concerts
 This week
-(7)
-, 7 concerts
+(78)
+, 78 concerts
 All cities
 Chennai
-(322)
-, 322 concerts
+(316)
+, 316 concerts
 Bengaluru
-(41)
-, 41 concerts
+(31)
+, 31 concerts
 Mylapore
-(9)
-, 9 concerts
+(6)
+, 6 concerts
 Free only
 (off)
 List
 WhatsApp text
-Sun, 13 Dec(7)
-, 7 events
-10:00 am IST
-Sangeetha Mummoorthigal - Iyal - Isai - Naattiyam
-Sri Sankara Vidhyashramam Mat. Hr. Sec. School Auditorium
-Sri. T.V. Varadarajen (director / actor), Vid. Bombay Jayashri (music)
-Free
-4:00 pm IST
-Musical Discourse by Vishakha Hari & Party
-Krishna Gana Sabha
-Vishakha Hari (musical discourse)
-Ticketed
-4:30 pm IST
-P Vikram - Vocal
-Srinivasa Shastri Hall
-P Vikram (vocal), Shyam Raghav (violin), Arvind Shankar (mridangam)
-Free
-6:00 pm IST
-Vocal: Sanjay Subrahmanyan
-Sundareswarar Hall (RR Sabha)
-Sanjay Subrahmanyan
-Ticketed
-6:00 pm IST
-Valedictory Function
-Srinivasa Shastri Hall
-Free
-6:45 pm IST
-Aditya Madhavan - Vocal
-Srinivasa Shastri Hall
-Aditya Madhavan (vocal), L Ramakrishnan (violin), Padmabhushan Awardee Umayalpuram K Sivaraman (mridangam), BS Purushottam (kanjira)
-Free
-7:00 pm IST
-Nritya Choodamani - Bharatanatyam by Leela Samson's Spanda Dance Company
-Krishna Gana Sabha
-Leela Samson's Spanda Dance Company (bharatanatyam)
-Ticketed
 Mon, 14 Dec(6)
 , 6 events
 3:30 pm IST
@@ -752,8 +716,8 @@ Bharatanatyam by Indira Kadambi
 Krishna Gana Sabha
 Indira Kadambi (bharatanatyam)
 Ticketed
-Fri, 25 Dec(19)
-, 19 events
+Fri, 25 Dec(20)
+, 20 events
 9:00 am IST
 Vocal: Sangita Kalanidhi T.M. Krishna (Vocal)
 The Music Academy
@@ -798,6 +762,11 @@ Ticketed
 4.00 PM | Flute J A Jayant (Flute Solo) | 6.30 PM | Amrutha Venkatesh | Charsur Arts Foundation
 My Bungalow
 J A Jayanth (flute)
+Ticketed
+4:00 pm IST
+Dr. V Subashri Carnatic Vocal Concert
+Sri Ramanujar Millennium Hall
+Dr. V Subashri (vocal), G Kailasapathy (violin), Aduthurai Guruprasad (mridangam), K R Sivaramakrishna (kanjira)
 Ticketed
 4:00 pm IST
 Carnatic Vocal Concert by Sid Sriram
@@ -1749,8 +1718,7 @@ Sat, Dec
 no concerts
 13
 Sun, Dec
-7
-concerts
+no concerts
 14
 Mon, Dec
 6
@@ -1797,7 +1765,7 @@ Thu, Dec
 concerts
 25
 Fri, Dec
-19
+20
 concerts
 26
 Sat, Dec

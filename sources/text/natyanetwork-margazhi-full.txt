@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi
-# fetched 2026-12-13T07:00Z
+# fetched 2026-12-13T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -920,29 +920,12 @@ All types
 Music
 Dance
 Search
-Happening now
+Next up
 Free entry only
-11:00 am
-On now
-ER Anirudh
+7:00 am
+in 5 h 43 min
+Namasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj
 Sri Krishna Gana Sabha · T. Nagar · Free
-STARTING NEXT
-1:00 pm
-in 15 min
-Anahita & Apoorva
-Sri Krishna Gana Sabha · T. Nagar · Free
-2:30 pm
-in 1 h 45 min
-Soulfest 2026
-M.S. Subbulakshmi Arangam · Tharamani
-3:30 pm
-in 2 h 45 min
-Inauguration, then Kanyakumari (Violin)
-Narada Gana Sabha · Alwarpet
-4:00 pm
-in 3 h 15 min
-Musical Discourse by Vishakha Hari & party
-Sri Krishna Gana Sabha · T. Nagar
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -1064,8 +1047,8 @@ Sat
 Jan 23
 Sun
 Jan 24
-Sunday, 13 December
-18 CONCERTS FOUND
+Monday, 14 December
+16 CONCERTS FOUND
 Free
 Ticketed
 7:00 am
@@ -1075,119 +1058,113 @@ HARIKATHA & NAMASANKEERTHANAM
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. NagarFree
 NB
-10:00 am
-Other
-Sangeetha Mummoorthigal
-DRAMA
-Carnatica
-SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM, Thiruvanmiyur
-Ticketed
+9:55 am
+Music
+Harikatha
+HARIKATHA & NAMASANKEERTHANAM
+Anandha Margazhi
+MDnD Performance Centre, 1st Floor, Mylapore, ChennaiFree
+H
 10:00 am
 Music
-Carnatic Mandolin Concert
-INSTRUMENTAL
+Harikatha Concert
+HARIKATHA & NAMASANKEERTHANAM
 INDIAN STAGE
 MDnD Performance Centre, MylaporeFree
-10:30 am
-Music
-Soulfest 2026
-VOCAL
-M.S. Subbulakshmi Arangam
-Chamber Music Sadas, Tharamani
-Ticketed
 11:00 am
 Music
-ER Anirudh
+Anirudh Subramanian
 VOCALS
 with Violin · Mridangam
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. NagarFree
 1:00 pm
 Music
-Anahita & Apoorva
-VOCAL DUET
-with Violin · Mridangam · Kanjira
+Archana Rao
+VOCALS
+with Violin · Mridangam · Ghatam
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. NagarFree
-2:30 pm
-Music
-Soulfest 2026
-VOCAL
-M.S. Subbulakshmi Arangam
-M S Subbulakshmi Auditorium, Tharamani
-Ticketed
 3:30 pm
 Music
-Inauguration, then Kanyakumari (Violin)
-VIOLIN
+Amrutha Venkatesh
+CONCERT (TYPE NOT LISTED)
+Carnatic musician
 Narada Gana Sabha
 Narada Gana Sabha, TTK Road, Alwarpet
 Ticketed
+AV
 4:00 pm
 Music
-Musical Discourse by Vishakha Hari & party
-HARIKATHA & NAMASANKEERTHANAM
+K Gayatri & Amritha Murali
+VOCAL DUET
+with Violin · Mridangam duet
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. Nagar
 Ticketed
-4:30 pm
+GA
+4:00 pm
 Music
-Carnatic Violin and Viola Concert
+Ashwath Narayanan
 INSTRUMENTAL
 Carnatica
 SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
 Ticketed
-CV
-6:00 pm
+4:30 pm
 Music
-Soulfest 2026
+U. Rajesh (Mandolin), Anil Srinivasan (Piano)
 INSTRUMENTAL
-M.S. Subbulakshmi Arangam
-M S Subbulakshmi Auditorium, Tharamani
-Ticketed
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+RM
 6:15 pm
 Music
-Sanjay Subrahmanyan - Vocal
+Sikkil Gurucharan - Vocal
 VOCAL
 Brahma Gana Sabha
 Rasika Ranjani Sabha, Mylapore
 Ticketed
 6:30 pm
-Other
-Award Function
-CEREMONY & AWARDS
+Music
+Trichur Brothers
+VOCAL
+Indian Carnatic classical musician duo
 Bharat Kalachar
 Sri YGP Auditorium, T. Nagar
+Ticketed
 6:30 pm
 Music
-A. Kanyakumari
-INSTRUMENTAL
+Lalgudi Duo
+VIOLIN DUET
 Narada Gana Sabha
-Chennai
+Narada Gana Sabha, TTK Road, Alwarpet
 Ticketed
+LD
 6:30 pm
 Music
-Ranjani & Gayatri
-VOCAL
-Swaminathan
-Vani Mahal, Chennai
-Ticketed
-6:30 pm
-Music
-A Presentation
-Sunaadalahari
-Indira Ranganathan Trust, Alwarpet
-Ticketed
-6:45 pm
-Music
-Sid Sriram
+Rajhesh Vaidya
 INSTRUMENTAL
 Carnatica
 SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
 Ticketed
+RV
+6:30 pm
+Music
+S. Mahathi
+VOCAL
+Meenakshi Sundararajan Group of Institutions
+KodambakkamFree
+M
+6:30 pm
+Music
+Sanjay Subrahmanyan
+VOCAL
+Swaminathan
+Vani Mahal, Chennai
+Ticketed
 7:00 pm
 Dance
-Leela Samson’s Spanda Dance Company
+Praveen Kumar & Ensemble presents “Tyagaraja Hruth Sadana”
 BHARATANATYAM · GROUP
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. Nagar
