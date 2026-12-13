@@ -1,5 +1,6 @@
 # Small updates to organisations.py's ORGS, run at the end of organisations.py (hook added 2026-12-11), so that file need not be rewritten.
 # Uses ORGS, upd, PUB, ANN, AW from organisations.py.
+# 2026-12-14: Rasika Ranjani Sabha (combined season with Brahma Gana Sabha, chennaidecemberseason.com) and a Brahma Gana Sabha note – block at the end.
 # 2026-12-12: Abbas Cultural (Kalai Vizha 2027 programme on RagaFlow and Kalaverse), TTVV Trust (13th Margazhi Music & Dance Mela programme on RagaFlow),
 #   Madhuradhwani (January evenings), Brahma Gana Sabha (schedule PDF now readable: Hall 3 at 2.30 pm, 16 Dec change), Asthika Samajam, Sumanasa Foundation.
 
@@ -35,3 +36,12 @@ _append("Madhuradhwani", "Added 12 Dec 2026 from RagaFlow's listing (111 program
 _append("Brahma Gana Sabha", "Updated 12 Dec 2026: the sabha's own schedule PDF is now readable for 9–31 Dec – Hall 3's second afternoon concert is at 2.30 pm (not 2.40 pm; RagaFlow now agrees), and the 16 Dec 1 pm Hall 2 concert is Mridula Krishna. Its January pages list only the dance festival (1–8 Jan). Not listed here: the 24 Dec 6.15 pm piano–flute–narration programme, the 25 Dec 4 pm \"Sant Pravagam\", and the 27 and 28 Dec 6.15 pm narration and tribute programmes.")
 _append("Asthika Samajam", "The Kanchi Mahaswamy Sangeetha Samarpanam (24–27 Dec) is listed at 5 pm daily (chennai2go.in, allevents.in, read 12 Dec 2026) – artists still not published.")
 _append("Sumanasa Foundation", "Mylapore Times' e-paper (5 Dec 2026) dates the festival 5–11 Dec 2026.")
+
+# 2026-12-14: Rasika Ranjani Sabha – chennaidecemberseason.com (post of 8 Dec 2026, read 14 Dec) announces a combined season of Brahma Gana Sabha's December Art
+#   Festival and Rasika Ranjani Sabha's "Music in Perpetuity Festival" at R.R. Sabha's hall, Sundareswarar Street, Mylapore. Its schedule is an image (not readable);
+#   the concerts at R.R. Sabha's halls are already listed under Brahma Gana Sabha.
+_set("Rasika Ranjani Sabha", status=ANN, fest="Music in Perpetuity Festival 2026 (combined with Brahma Gana Sabha's December Art Festival)",
+     venue="Rasika Ranjani Sabha, Sundareswarar Street, Mylapore",
+     url="https://www.chennaidecemberseason.com/2026/12/brahma-gana-sabha-rasika-ranjani-sabha.html",
+     note="chennaidecemberseason.com (8 Dec 2026, read 14 Dec 2026) announces a combined season of Brahma Gana Sabha's December Art Festival and Rasika Ranjani Sabha's \"Music in Perpetuity Festival\" at the R.R. Sabha hall, Mylapore: some concerts \"Open to all\" (free), others ticketed through Brahma Gana Sabha's events page. Its schedule is published only as an image that could not be read; the concerts in R.R. Sabha's halls (main hall, Halls 2 and 3) are listed under Brahma Gana Sabha. The sabha's home page shows a \"Download Program Schedule\" button whose file has not been readable.")
+_append("Brahma Gana Sabha", "Note 14 Dec 2026: chennaidecemberseason.com (8 Dec 2026) presents the December Art Festival as a combined season with Rasika Ranjani Sabha's \"Music in Perpetuity Festival\" at the R.R. Sabha hall (schedule image only; tickets via brahmaganasabha.com/events?series=daf-2026-main).")

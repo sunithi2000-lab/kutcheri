@@ -561,7 +561,9 @@
    {"slug": "ragaflow-kalai-vizha", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/kalai-vizha", "follow_pdfs": false},
    {"slug": "ragaflow-ttvv", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/ttvv", "follow_pdfs": false},
    {"slug": "ragaflow-sanjay-sabha-live", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/sanjay-sabha-live", "follow_pdfs": false},
-   {"slug": "kalaverse-abbas-kalai-vizha-2027", "kind": "aggregator", "url": "https://www.kalaverse.com/festivals/abbas-kalai-vizha-2027", "follow_pdfs": false}
+   {"slug": "kalaverse-abbas-kalai-vizha-2027", "kind": "aggregator", "url": "https://www.kalaverse.com/festivals/abbas-kalai-vizha-2027", "follow_pdfs": false},
+   {"slug": "brahma-gana-sabha-daf-2026-main", "kind": "sabha", "url": "https://www.brahmaganasabha.com/events?series=daf-2026-main", "follow_pdfs": false},
+   {"slug": "chennaidecemberseason-concert-calendar", "kind": "aggregator", "url": "https://www.chennaidecemberseason.com/p/concert-calendar.html", "follow_pdfs": false}
  ],
  "_blocked_note": "BookMyShow, District, Bandsintown and chennaidecemberseason.com refuse automated visits (403/429); the research job checks them by web search instead."
 }
