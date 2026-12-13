@@ -1,10 +1,10 @@
 {
- "run": "2026-12-12T19:31:27Z",
+ "run": "2026-12-13T07:00:25Z",
  "sources": {
   "music-academy": {
    "url": "https://musicacademymadras.in/100th-annual-concerts-2026/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 14690,
    "pdfs": 0
@@ -12,32 +12,32 @@
   "bharat-kalachar": {
    "url": "https://www.bharatkalachar.com/38-bharat-kalachar.html",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
-   "result": "changed",
+   "checked": "2026-12-13T07:00Z",
+   "result": "ok",
    "chars": 11245,
-   "pdfs": 0,
-   "added": 35,
-   "removed": 17
+   "pdfs": 0
   },
   "krishna-gana-sabha": {
    "url": "https://www.krishnaganasabha.org/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 200, 7 characters of text"
   },
   "vani-mahal": {
    "url": "https://www.vanimahal.com/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 5326,
-   "pdfs": 2
+   "checked": "2026-12-13T07:00Z",
+   "result": "changed",
+   "chars": 5281,
+   "pdfs": 2,
+   "added": 0,
+   "removed": 2
   },
   "parthasarathy-swami-sabha": {
    "url": "https://parthasarathyswamisabha.com/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 38588,
    "pdfs": 4
@@ -45,14 +45,17 @@
   "rasika-ranjani-sabha": {
    "url": "https://rrsabha.org/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
-   "result": "failed",
-   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://rrsabha.org/"
+   "checked": "2026-12-13T07:00Z",
+   "result": "changed",
+   "chars": 5056,
+   "pdfs": 0,
+   "added": 0,
+   "removed": 7
   },
   "tamil-isai-sangam": {
    "url": "https://www.tamilisaisangam.in/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1356,
    "pdfs": 0
@@ -60,7 +63,7 @@
   "carnatica": {
    "url": "https://carnatica.net/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 128,
    "pdfs": 0
@@ -68,7 +71,7 @@
   "rasoham": {
    "url": "https://rasoham.org/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 806,
    "pdfs": 0
@@ -76,7 +79,7 @@
   "sunaadalahari": {
    "url": "https://sunaadalahari.org/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 674,
    "pdfs": 0
@@ -84,7 +87,7 @@
   "mdnd-season": {
    "url": "https://www.mdnd.in/seasontickets",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 102,
    "pdfs": 0
@@ -92,7 +95,7 @@
   "mdnd-events": {
    "url": "https://www.mdnd.in/",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 588,
    "pdfs": 0
@@ -100,21 +103,21 @@
   "bookmyshow-carnatic-chennai": {
    "url": "https://in.bookmyshow.com/explore/music-shows-chennai",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 683 characters of text"
   },
   "district-chennai-music": {
    "url": "https://www.district.in/events/music-in-chennai",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 216 characters of text"
   },
   "mylapore-times-season": {
    "url": "https://season.mylaporetimes.com/",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1966,
    "pdfs": 0
@@ -122,85 +125,86 @@
   "mylapore-times-arts": {
    "url": "https://www.mylaporetimes.com/category/arts/",
    "kind": "news",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 8506,
+   "chars": 8475,
    "pdfs": 0,
-   "added": 1,
-   "removed": 1
+   "added": 7,
+   "removed": 7
   },
   "chennai-december-season": {
    "url": "https://chennaidecemberseason.com/",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 1366,
-   "pdfs": 0
+   "checked": "2026-12-13T07:00Z",
+   "result": "failed",
+   "error": "HTTP 429, 285 characters of text"
   },
   "indian-heritage-season": {
    "url": "https://www.indian-heritage.org/musicseason/sch.html",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
-   "result": "changed",
+   "checked": "2026-12-13T07:00Z",
+   "result": "ok",
    "chars": 34390,
-   "pdfs": 4,
-   "added": 6,
-   "removed": 0
+   "pdfs": 4
   },
   "icarnatic": {
    "url": "https://www.icarnatic.org/",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 1851,
-   "pdfs": 0
+   "checked": "2026-12-13T07:00Z",
+   "result": "changed",
+   "chars": 1849,
+   "pdfs": 0,
+   "added": 1,
+   "removed": 1
   },
   "kutcheribuzz": {
    "url": "https://www.kutcheribuzz.com/",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 266 characters of text"
   },
   "ragarasa": {
    "url": "https://ragarasa.in/",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 3811,
+   "chars": 3877,
    "pdfs": 0,
-   "added": 12,
+   "added": 15,
    "removed": 11
   },
   "chennaievent": {
    "url": "https://www.chennaievent.com/",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 12591,
-   "pdfs": 0
+   "checked": "2026-12-13T07:00Z",
+   "result": "changed",
+   "chars": 15301,
+   "pdfs": 0,
+   "added": 349,
+   "removed": 273
   },
   "bandsintown-chennai": {
    "url": "https://www.bandsintown.com/c/chennai-india",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
-   "error": "HTTP 403, 265 characters of text"
+   "error": "HTTP 403, 684 characters of text"
   },
   "the-hindu-friday-review": {
    "url": "https://www.thehindu.com/entertainment/music/",
    "kind": "news",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 5757,
+   "chars": 5835,
    "pdfs": 0,
-   "added": 7,
-   "removed": 7
+   "added": 10,
+   "removed": 10
   },
   "artist-sanjay-subrahmanyan": {
    "url": "https://sanjaysub.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 2735,
    "pdfs": 0
@@ -208,23 +212,27 @@
   "artist-shashank": {
    "url": "https://www.shashank.org/tours",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 8740,
-   "pdfs": 0
+   "checked": "2026-12-13T07:00Z",
+   "result": "changed",
+   "chars": 7095,
+   "pdfs": 0,
+   "added": 0,
+   "removed": 124
   },
   "artist-sandeep-narayan": {
    "url": "https://sandeepnarayan.in/concerts",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 2559,
-   "pdfs": 0
+   "checked": "2026-12-13T07:00Z",
+   "result": "changed",
+   "chars": 2370,
+   "pdfs": 0,
+   "added": 0,
+   "removed": 11
   },
   "artist-ranjani-gayatri": {
    "url": "https://ranjanigayatri.com/schedule",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 5289,
    "pdfs": 0
@@ -232,7 +240,7 @@
   "artist-tm-krishna": {
    "url": "https://www.tmkrishna.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1210,
    "pdfs": 0
@@ -240,17 +248,15 @@
   "artist-jayanthi-kumaresh": {
    "url": "https://www.jayanthikumaresh.com/schedule/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
-   "result": "changed",
+   "checked": "2026-12-13T07:00Z",
+   "result": "ok",
    "chars": 2302,
-   "pdfs": 0,
-   "added": 4,
-   "removed": 8
+   "pdfs": 0
   },
   "artist-aruna-sairam": {
    "url": "https://www.arunasairam.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 779,
    "pdfs": 0
@@ -258,22 +264,24 @@
   "artist-bombay-jayashri": {
    "url": "https://www.bombayjayashri.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 268 characters of text"
   },
   "artist-sudha-ragunathan": {
    "url": "https://www.sudharagunathan.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 1373,
-   "pdfs": 0
+   "checked": "2026-12-13T07:00Z",
+   "result": "changed",
+   "chars": 1372,
+   "pdfs": 0,
+   "added": 4,
+   "removed": 4
   },
   "artist-unnikrishnan": {
    "url": "https://www.unnikrishnan.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 199,
    "pdfs": 0
@@ -281,14 +289,14 @@
   "artist-ganesh-kumaresh": {
    "url": "https://www.ganeshkumaresh.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "Page.goto: net::ERR_CONNECTION_REFUSED at https://www.ganeshkumaresh.com/"
   },
   "artist-trichur-brothers": {
    "url": "https://www.trichurbrothers.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1000,
    "pdfs": 0
@@ -296,24 +304,24 @@
   "artist-malladi-brothers": {
    "url": "https://www.malladibrothers.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 503, 23 characters of text"
   },
   "artist-nithyasree": {
    "url": "https://www.nithyasree.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 2632,
+   "chars": 2873,
    "pdfs": 0,
-   "added": 0,
-   "removed": 3
+   "added": 3,
+   "removed": 0
   },
   "artist-bharat-sundar": {
    "url": "https://www.bharatsundar.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1131,
    "pdfs": 0
@@ -321,7 +329,7 @@
   "artist-gayathri-venkataraghavan": {
    "url": "https://www.gayathrivenkataraghavan.com/schedule",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1223,
    "pdfs": 0
@@ -329,7 +337,7 @@
   "artist-mysore-manjunath": {
    "url": "https://www.mysoremanjunath.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 349,
    "pdfs": 0
@@ -337,37 +345,37 @@
   "mylapore-times-season-2026-tag": {
    "url": "https://www.mylaporetimes.com/tag/december-season-2026",
    "kind": "news",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 5586,
+   "chars": 5555,
    "pdfs": 0,
-   "added": 4,
-   "removed": 4
+   "added": 7,
+   "removed": 7
   },
   "mylapore-times-kartik-fine-arts": {
    "url": "https://www.mylaporetimes.com/tag/kartik-fine-arts/",
    "kind": "news",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 8354,
+   "chars": 8323,
    "pdfs": 0,
-   "added": 1,
-   "removed": 1
+   "added": 7,
+   "removed": 7
   },
   "mylapore-times-narada-gana-sabha": {
    "url": "https://www.mylaporetimes.com/tag/narada-gana-sabha",
    "kind": "news",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 8386,
+   "chars": 8355,
    "pdfs": 0,
-   "added": 1,
-   "removed": 1
+   "added": 7,
+   "removed": 7
   },
   "mylapore-times-sabha-schedules": {
    "url": "https://season.mylaporetimes.com/sabha-schedule/",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 72991,
    "pdfs": 4
@@ -375,40 +383,45 @@
   "vani-mahal-events": {
    "url": "https://www.vanimahal.com/events.php",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 3643,
-   "pdfs": 1
+   "checked": "2026-12-13T07:00Z",
+   "result": "changed",
+   "chars": 3598,
+   "pdfs": 1,
+   "added": 0,
+   "removed": 2
   },
   "rasika-ranjani-sabha-events": {
    "url": "https://rrsabha.org/cevent.html",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
-   "result": "failed",
-   "error": "Page.goto: net::ERR_TIMED_OUT at https://rrsabha.org/cevent.html"
+   "checked": "2026-12-13T07:00Z",
+   "result": "ok",
+   "chars": 5601,
+   "pdfs": 0
   },
   "chennaicentral-events": {
    "url": "https://chennaicentral.in/events/",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 3491,
-   "pdfs": 0
+   "checked": "2026-12-13T07:00Z",
+   "result": "changed",
+   "chars": 3245,
+   "pdfs": 0,
+   "added": 4,
+   "removed": 10
   },
   "mdnd-carnatic-chennai": {
    "url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 49493,
+   "chars": 48679,
    "pdfs": 0,
-   "added": 0,
-   "removed": 6
+   "added": 9,
+   "removed": 27
   },
   "krishna-gana-sabha-mm2026-pdf": {
    "url": "https://krishnaganasabha.com/assets/images/nkc/margazhimela2026/MM_schedule(2026).pdf",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 15307,
    "pdfs": 1
@@ -416,24 +429,24 @@
   "krishna-gana-sabha-com": {
    "url": "https://krishnaganasabha.com/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 200, 7 characters of text"
   },
   "krishna-gana-sabha-tikkl": {
    "url": "https://tikkl.com/krishnaganasabha/c/d6ccf06f/?section=overview",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 2674,
+   "chars": 2709,
    "pdfs": 0,
-   "added": 14,
-   "removed": 14
+   "added": 17,
+   "removed": 17
   },
   "charsur-dvayam-2026": {
    "url": "https://www.indian-heritage.org/musicseason/2627/charsur1.html",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 473,
    "pdfs": 0
@@ -441,7 +454,7 @@
   "kalakshetra-events": {
    "url": "https://kalakshetra.in/others/programs-events/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 52218,
    "pdfs": 4
@@ -449,7 +462,7 @@
   "mdnd-kalakshetra-2026": {
    "url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2420",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 2111,
    "pdfs": 0
@@ -457,27 +470,25 @@
   "ticket9-sanjay-sabha-live": {
    "url": "https://www.theticket9.com/event/sanjay-sabha-live-chennai-dec-24",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
-   "result": "changed",
+   "checked": "2026-12-13T07:00Z",
+   "result": "ok",
    "chars": 2878,
-   "pdfs": 0,
-   "added": 1,
-   "removed": 1
+   "pdfs": 0
   },
   "mylapore-times-bharat-sangeet-utsav": {
    "url": "https://www.mylaporetimes.com/tag/bharat-sangeet-utsav",
    "kind": "news",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 6198,
+   "chars": 6034,
    "pdfs": 0,
-   "added": 1,
-   "removed": 1
+   "added": 7,
+   "removed": 14
   },
   "artist-sikkil-gurucharan": {
    "url": "https://sikkil.com/newsandschedule/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 164,
    "pdfs": 0
@@ -485,21 +496,24 @@
   "brahma-gana-sabha": {
    "url": "https://www.brahmaganasabha.com/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
-   "result": "failed",
-   "error": "Page.goto: Timeout 45000ms exceeded."
+   "checked": "2026-12-13T07:00Z",
+   "result": "changed",
+   "chars": 4595,
+   "pdfs": 0,
+   "added": 4,
+   "removed": 4
   },
   "artist-akkarai-sisters": {
    "url": "https://akkarai.in/schedule/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 500, 92 characters of text"
   },
   "mdnd-narada-gana-sabha-2026": {
    "url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 4267,
    "pdfs": 0
@@ -507,7 +521,7 @@
   "mdnd-narada-gana-sabha-season-pass-2026": {
    "url": "https://mdnd.in/SeasonTickets/Members_Season_Pass_%7C_Narada_Gana_Sabha?ci=c3NrMTAx&se=ZWt5MTY0&r_id=2400&is_multiple=N",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 80,
    "pdfs": 0
@@ -515,7 +529,7 @@
   "mdnd-parthasarathy-swami-sabha-2026": {
    "url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 4246,
    "pdfs": 0
@@ -523,7 +537,7 @@
   "thamizhumnaanum": {
    "url": "https://www.thamizhumnaanum.com/",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1761,
    "pdfs": 0
@@ -531,7 +545,7 @@
   "bhavanschennai-events": {
    "url": "https://www.bhavanschennai.org/events_news.php",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 9175,
    "pdfs": 4
@@ -539,15 +553,17 @@
   "kalaverse-events": {
    "url": "https://kalaverse.com/events",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 861,
-   "pdfs": 0
+   "checked": "2026-12-13T07:00Z",
+   "result": "changed",
+   "chars": 2447,
+   "pdfs": 0,
+   "added": 160,
+   "removed": 2
   },
   "artist-sj-jananiy-site": {
    "url": "https://sjjananiy.com/shows",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1678,
    "pdfs": 0
@@ -555,25 +571,27 @@
   "chennaitop10-entertainment": {
    "url": "https://www.chennaitop10.com/entertainment/",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 3974,
+   "chars": 3628,
    "pdfs": 0,
-   "added": 25,
-   "removed": 23
+   "added": 46,
+   "removed": 45
   },
   "mdnd-carnatica-global-heritage-2026": {
    "url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=30992",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 4503,
-   "pdfs": 0
+   "checked": "2026-12-13T07:00Z",
+   "result": "changed",
+   "chars": 3966,
+   "pdfs": 0,
+   "added": 1,
+   "removed": 9
   },
   "mdnd-anujan-2026": {
    "url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=44564",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 5353,
    "pdfs": 0
@@ -581,17 +599,17 @@
   "natyanetwork-margazhi-music": {
    "url": "https://natyanetwork.com/margazhi?day=all&type=music",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 114838,
+   "chars": 115141,
    "pdfs": 0,
-   "added": 5,
-   "removed": 22
+   "added": 21,
+   "removed": 4
   },
   "natyanetwork-margazhi-sabhas": {
    "url": "https://natyanetwork.com/margazhi/sabhas",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 4319,
    "pdfs": 0
@@ -599,7 +617,7 @@
   "bhavanschennai-margazhi-2026-schedule": {
    "url": "https://www.bhavanschennai.org/assets/images/event/14112026_BHAVANS_Margazhi_Cultural_2026ProgrammeSchedule.pdf",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 3290,
    "pdfs": 1
@@ -607,7 +625,7 @@
   "mdnd-mylapore-fine-arts-club-2026": {
    "url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2293",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 3785,
    "pdfs": 0
@@ -615,17 +633,17 @@
   "mylapore-times-arkay-16th-anniversary-2026": {
    "url": "https://www.mylaporetimes.com/2026/11/music-festival-over-16-days-to-mark-16th-anniversary-of-arkay-center-luz/",
    "kind": "news",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 6311,
+   "chars": 6147,
    "pdfs": 0,
-   "added": 4,
-   "removed": 4
+   "added": 7,
+   "removed": 14
   },
   "artist-charumathi-raghuraman": {
    "url": "https://www.charuraghu.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1034,
    "pdfs": 0
@@ -633,7 +651,7 @@
   "artist-charumathi-raghuraman-events": {
    "url": "https://www.charuraghu.com/events",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1754,
    "pdfs": 0
@@ -641,7 +659,7 @@
   "artist-ranjani-gayatri-concerts": {
    "url": "https://www.ranjanigayatri.com/concerts",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 2003,
    "pdfs": 0
@@ -649,7 +667,7 @@
   "artist-rithvik-raja": {
    "url": "https://www.rithvikraja.com/schedule",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 58,
    "pdfs": 0
@@ -657,37 +675,37 @@
   "livechennai-mudhra-2026": {
    "url": "https://www.livechennai.com/detailnews.asp?newsid=84566",
    "kind": "news",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 6234,
+   "chars": 6180,
    "pdfs": 0,
-   "added": 29,
-   "removed": 15
+   "added": 22,
+   "removed": 22
   },
   "casualwalker-festival-guide-2026": {
    "url": "https://casualwalker.com/complete-guide-to-music-festivals-in-chennai-2025-all-sabha-schedules-season-schedules-kutcheri-schedule-events-carnatic-concerts-classical-performances-margazhi-festival-highlights-chennai-a/",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 27394,
+   "chars": 27279,
    "pdfs": 0,
-   "added": 10,
-   "removed": 0
+   "added": 0,
+   "removed": 10
   },
   "chennaievent-listing": {
    "url": "https://chennaievent.com/index_search.php?q=Kamarajar",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 108387,
+   "chars": 99462,
    "pdfs": 0,
-   "added": 405,
-   "removed": 50
+   "added": 2478,
+   "removed": 2779
   },
   "mudhra": {
    "url": "https://www.mudhra.org/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 6323,
    "pdfs": 0
@@ -695,7 +713,7 @@
   "ifas-annual-music-festival-2026": {
    "url": "https://theindianfineartssociety1932.com/events/music-competition-2026/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 887,
    "pdfs": 1
@@ -703,7 +721,7 @@
   "ramana-balachandhran-margazhi-2026": {
    "url": "https://ramanabalachandhran.com/events/margazhi-2026/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 3218,
    "pdfs": 0
@@ -711,24 +729,24 @@
   "natyanetwork-margazhi-full": {
    "url": "https://natyanetwork.com/margazhi",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 24607,
+   "chars": 24910,
    "pdfs": 0,
-   "added": 76,
-   "removed": 72
+   "added": 21,
+   "removed": 4
   },
   "chennaidecemberseason-sabha-schedules-2026": {
    "url": "https://www.chennaidecemberseason.com/p/season-2026-sabha-schedules-of-concerts.html",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
-   "error": "HTTP 429, 335 characters of text"
+   "error": "HTTP 429, 331 characters of text"
   },
   "indian-heritage-srothovaham-2026": {
    "url": "https://www.indian-heritage.org/musicseason/2627/srothovaham.html",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 381,
    "pdfs": 0
@@ -736,17 +754,17 @@
   "artist-jayalakshmi-sekhar-yathra-2026": {
    "url": "https://www.yathraemagazine.com/jayalakshmi-sekhar-veena-concerts-margazhi-2026-six-chennai-december-season-performances/",
    "kind": "news",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
    "chars": 2600,
    "pdfs": 0,
-   "added": 24,
-   "removed": 3
+   "added": 15,
+   "removed": 15
   },
   "mylapore-times-paddhathi-2026": {
    "url": "https://season.mylaporetimes.com/schedules-2026/Paddhathi-music-fest.pdf",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 16607,
    "pdfs": 1
@@ -754,7 +772,7 @@
   "mylapore-times-brahma-gana-sabha-2026": {
    "url": "https://season.mylaporetimes.com/schedules-2026/Brahma-Gana-Sabha.pdf",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 19805,
    "pdfs": 1
@@ -762,7 +780,7 @@
   "mylapore-times-spss-2026": {
    "url": "https://season.mylaporetimes.com/schedules-2026/Sri-Parthasarathi-Swami-Sabha.pdf",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 18007,
    "pdfs": 1
@@ -770,7 +788,7 @@
   "mylapore-times-narada-gana-sabha-2026": {
    "url": "https://season.mylaporetimes.com/schedules-2026/Narada-Gana-Sabha.pdf",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 10671,
    "pdfs": 1
@@ -778,7 +796,7 @@
   "indian-heritage-2627-dir": {
    "url": "https://www.indian-heritage.org/musicseason/2627/",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 9734,
    "pdfs": 4
@@ -786,42 +804,42 @@
   "ragarasa-suryaprakash-2026-27": {
    "url": "https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
    "chars": 12952,
    "pdfs": 0,
-   "added": 51,
-   "removed": 51
+   "added": 11,
+   "removed": 11
   },
   "madhuradhwani-concerts": {
    "url": "https://madhuradhwani.in/public/concerts.php",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
-   "result": "changed",
+   "checked": "2026-12-13T07:00Z",
+   "result": "ok",
    "chars": 20029,
-   "pdfs": 0,
-   "added": 10,
-   "removed": 0
+   "pdfs": 0
   },
   "vanimahal-programme-booklet-2026": {
    "url": "https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "PDF HTTP 200, 9140813 bytes"
   },
   "mdnd-sri-thyaga-brahma-gana-sabha-2026": {
    "url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2302",
    "kind": "ticketing",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 4942,
-   "pdfs": 0
+   "checked": "2026-12-13T07:00Z",
+   "result": "changed",
+   "chars": 4823,
+   "pdfs": 0,
+   "added": 1,
+   "removed": 6
   },
   "mylapore-times-sunaadalahari-2026": {
    "url": "https://season.mylaporetimes.com/schedules-2026/Sunaadalahari.pdf",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 352,
    "pdfs": 1
@@ -829,17 +847,17 @@
   "sunaadalahari-linktree": {
    "url": "https://linktr.ee/sunaadalahari",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 4167,
+   "chars": 4275,
    "pdfs": 0,
-   "added": 20,
-   "removed": 21
+   "added": 2,
+   "removed": 1
   },
   "mylapore-times-madhuradhwani-2026": {
    "url": "https://season.mylaporetimes.com/schedules-2026/Madhuradhwani.pdf",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 8373,
    "pdfs": 1
@@ -847,7 +865,7 @@
   "mylapore-times-season-buzz": {
    "url": "https://season.mylaporetimes.com/the-buzz/",
    "kind": "news",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1089,
    "pdfs": 0
@@ -855,7 +873,7 @@
   "indian-heritage-gayatrifinearts-2026": {
    "url": "https://www.indian-heritage.org/musicseason/2627/gayatrifinearts.html",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 363,
    "pdfs": 0
@@ -863,7 +881,7 @@
   "indian-heritage-kauvery-2026": {
    "url": "https://www.indian-heritage.org/musicseason/2627/kauvery.html",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 336,
    "pdfs": 0
@@ -871,7 +889,7 @@
   "indian-heritage-sciartsrus-2026": {
    "url": "https://www.indian-heritage.org/musicseason/2627/sciartsrus.html",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 279,
    "pdfs": 0
@@ -879,7 +897,7 @@
   "indian-heritage-sunaadalahari-2026": {
    "url": "https://www.indian-heritage.org/musicseason/2627/sunaadalahari.html",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 406,
    "pdfs": 0
@@ -887,24 +905,24 @@
   "indian-heritage-tbgs-2026-pdf": {
    "url": "https://www.indian-heritage.org/musicseason/2627/tbgs1.pdf",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "PDF HTTP 200, 9140813 bytes"
   },
   "chennaievent-venues": {
    "url": "https://www.chennaievent.com/venues.php?v=1796324681",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 9378,
+   "chars": 10093,
    "pdfs": 0,
-   "added": 7,
-   "removed": 7
+   "added": 29,
+   "removed": 4
   },
   "ppmusic-margazhi-2026": {
    "url": "https://www.ppmusic.in/margazhi",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 12175,
    "pdfs": 0
@@ -912,7 +930,7 @@
   "mylapore-times-palam-silks-2026": {
    "url": "https://season.mylaporetimes.com/concerts-at-sarees-store/",
    "kind": "news",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1312,
    "pdfs": 0
@@ -920,7 +938,7 @@
   "mylapore-times-season-nadaswaram-2026": {
    "url": "https://season.mylaporetimes.com/nadaswaram-thavil-festival/",
    "kind": "news",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1004,
    "pdfs": 0
@@ -928,7 +946,7 @@
   "outandabout-margazhi-2026": {
    "url": "https://outandabouthq.com/margazhi-2026/",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 2855,
    "pdfs": 0
@@ -936,17 +954,17 @@
   "ragarasa-narada-gana-sabha-2026": {
    "url": "https://ragarasa.in/events/narada-gana-sabha-isai-natya-nataka-vizha-2026",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
    "chars": 6563,
    "pdfs": 0,
-   "added": 11,
-   "removed": 11
+   "added": 6,
+   "removed": 6
   },
   "artist-tm-krishna-dec-26": {
    "url": "https://tmkrishna.com/dec-26",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 2751,
    "pdfs": 0
@@ -954,7 +972,7 @@
   "indian-heritage-carnatic-ipl-t20-2026": {
    "url": "https://www.indian-heritage.org/musicseason/2627/carnatica-iplt20.html",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 358,
    "pdfs": 0
@@ -962,90 +980,88 @@
   "kalaverse-brahma-gana-sabha-2026": {
    "url": "https://www.kalaverse.com/festivals/brahma-gana-sabha-margazhi-fest-2026",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 263 characters of text"
   },
   "ragaflow-organizers": {
    "url": "https://ragaflow.com/season/2026/organizers",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 3204,
+   "chars": 3216,
    "pdfs": 0,
-   "added": 9,
-   "removed": 9
+   "added": 2,
+   "removed": 1
   },
   "ragaflow-brahma-gana-sabha": {
    "url": "https://ragaflow.com/season/2026/organizer/brahma-gana-sabha",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "ragaflow-chennaiyil-thiruvaiyaru": {
    "url": "https://ragaflow.com/season/2026/organizer/chennaiyil-thiruvaiyaru",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "ragaflow-nada-sudha": {
    "url": "https://ragaflow.com/season/2026/organizer/nada-sudha",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "ragaflow-madhuradhwani": {
    "url": "https://ragaflow.com/season/2026/organizer/madhuradhwani",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "ragaflow-hamsadhwani": {
    "url": "https://ragaflow.com/season/2026/organizer/hamsadhwani",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "ragaflow-sunaada-lahari": {
    "url": "https://ragaflow.com/season/2026/organizer/sunaada-lahari",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "ragaflow-tamil-isai-sangam": {
    "url": "https://ragaflow.com/season/2026/organizer/tamil-isai-sangam",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "ragaflow-indian-fine-arts-society": {
    "url": "https://ragaflow.com/season/2026/organizer/indian-fine-arts-society",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "rasika-life-chennai": {
    "url": "https://rasika.life/events/chennai",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
-   "result": "changed",
+   "checked": "2026-12-13T07:00Z",
+   "result": "ok",
    "chars": 45315,
-   "pdfs": 0,
-   "added": 15,
-   "removed": 58
+   "pdfs": 0
   },
   "ohmargazhi-2026": {
    "url": "https://www.ohmargazhi.com/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 2738,
    "pdfs": 0
@@ -1053,14 +1069,15 @@
   "nadasudha-events": {
    "url": "https://nadasudha.in/#/events",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
-   "result": "failed",
-   "error": "Page.goto: Timeout 45000ms exceeded."
+   "checked": "2026-12-13T07:00Z",
+   "result": "ok",
+   "chars": 23091,
+   "pdfs": 0
   },
   "chennai-fine-arts-2026": {
    "url": "https://chennaifinearts.com/event/annual-music-festival-2026/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 434,
    "pdfs": 0
@@ -1068,7 +1085,7 @@
   "artist-akshay-ram-mridangam": {
    "url": "https://akshayrammridangam.com/upcoming-events/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 5087,
    "pdfs": 0
@@ -1076,17 +1093,17 @@
   "artist-nirmala-rajasekar": {
    "url": "https://www.nirmalarajasekar.com/schedule",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
    "chars": 5720,
    "pdfs": 0,
    "added": 8,
-   "removed": 0
+   "removed": 8
   },
   "artist-n-vijay-siva-margazhi": {
    "url": "https://www.nvijaysiva.com/margazhi-season",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 141,
    "pdfs": 0
@@ -1094,43 +1111,39 @@
   "chennaidecemberseason-artistes-schedules-2026": {
    "url": "https://www.chennaidecemberseason.com/p/artistes-schedules.html",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 2311,
-   "pdfs": 0
+   "checked": "2026-12-13T07:00Z",
+   "result": "failed",
+   "error": "HTTP 429, 310 characters of text"
   },
   "chennaidecemberseason-sunaadalahari-2026": {
    "url": "https://www.chennaidecemberseason.com/2026/12/sunaadalahari-december-music-season-2026.html",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
-   "result": "ok",
-   "chars": 815,
-   "pdfs": 0
+   "checked": "2026-12-13T07:00Z",
+   "result": "failed",
+   "error": "HTTP 429, 338 characters of text"
   },
   "mychennaicity-events": {
    "url": "https://mychennaicity.in/chennai-local-events",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
-   "result": "changed",
+   "checked": "2026-12-13T07:00Z",
+   "result": "ok",
    "chars": 29204,
-   "pdfs": 0,
-   "added": 91,
-   "removed": 91
+   "pdfs": 0
   },
   "chennai2go-music": {
    "url": "https://chennai2go.in/events/music",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 7938,
+   "chars": 8173,
    "pdfs": 0,
-   "added": 43,
-   "removed": 64
+   "added": 20,
+   "removed": 2
   },
   "kartik-fine-arts-52nd-2026": {
    "url": "https://www.kartikfinearts.in/prog_52nd%20Year%20Art%20Festival%202026.html",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 71,
    "pdfs": 0
@@ -1138,35 +1151,35 @@
   "ragaflow-sastra-satsangh": {
    "url": "https://ragaflow.com/season/2026/organizer/sastra-satsangh",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "ragaflow-kauvery-hospital": {
    "url": "https://ragaflow.com/season/2026/organizer/kauvery-hospital",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "ragaflow-kala-rasa": {
    "url": "https://ragaflow.com/season/2026/organizer/kala-rasa",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "sastra-satsangh": {
    "url": "https://sastrasatsangh.org/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "Page.goto: net::ERR_TIMED_OUT at https://sastrasatsangh.org/"
   },
   "artist-amritha-murali": {
    "url": "https://amrithamurali.com/concerts.html",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 3139,
    "pdfs": 0
@@ -1174,14 +1187,14 @@
   "artist-akkarai-schedule": {
    "url": "https://akkarai.in/schedule/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 500, 92 characters of text"
   },
   "artist-sunil-gargyan": {
    "url": "https://www.sunilgargyan.com/",
    "kind": "artist",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 1398,
    "pdfs": 0
@@ -1189,24 +1202,24 @@
   "mylapore-times-bhavans-part2-2026": {
    "url": "https://www.mylaporetimes.com/2026/12/december-season-bhavans-second-part-of-music-concerts-from-dec-13/",
    "kind": "news",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 55927,
+   "chars": 55896,
    "pdfs": 1,
-   "added": 4,
-   "removed": 4
+   "added": 7,
+   "removed": 7
   },
   "ragaflow-yada": {
    "url": "https://ragaflow.com/season/2026/organizer/yada",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "yadatv-home": {
    "url": "https://yadatv.org/",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 3225,
    "pdfs": 0
@@ -1214,7 +1227,7 @@
   "yadatv-myu-2026-schedule": {
    "url": "https://yadatv.org/wp-content/uploads/2026/12/YADA_MYU2026_Schedule.pptx-17-1.pdf",
    "kind": "sabha",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "ok",
    "chars": 9694,
    "pdfs": 1
@@ -1222,38 +1235,38 @@
   "karnatikbuzz-season": {
    "url": "https://karnatikbuzz.com/",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "changed",
-   "chars": 303028,
+   "chars": 303052,
    "pdfs": 0,
-   "added": 121,
-   "removed": 70
+   "added": 3,
+   "removed": 3
   },
   "ragaflow-kalai-vizha": {
    "url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "ragaflow-ttvv": {
    "url": "https://ragaflow.com/season/2026/organizer/ttvv",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "ragaflow-sanjay-sabha-live": {
    "url": "https://ragaflow.com/season/2026/organizer/sanjay-sabha-live",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 258 characters of text"
   },
   "kalaverse-abbas-kalai-vizha-2027": {
    "url": "https://www.kalaverse.com/festivals/abbas-kalai-vizha-2027",
    "kind": "aggregator",
-   "checked": "2026-12-12T19:31Z",
+   "checked": "2026-12-13T07:00Z",
    "result": "failed",
    "error": "HTTP 403, 263 characters of text"
   }

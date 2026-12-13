@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-12T19:31Z
+# fetched 2026-12-13T07:00Z
 Select Language
 English
 Tamil
@@ -10,27 +10,6 @@ Malayalam
 Select Location
 0
 Filter
-Carnatic Vocal Concert by Ranjani Radha V
-Sat, 12th Dec 2026 | 10:00 AM
-Free | Offline
-4.30 PM Carnatic Vocal by Dr.N.J. Nandini | 6.45 PM Carnatic Vocal by Dr. Sudha Ragunathan | Kartik Fine Arts
-Sat, 12th Dec 2026 | 4:30 PM
-Ticketed | Offline
-4.30 PM Carnatic Flute and Nadaswaram Concert by J.A. Jayanth and Mylai Karthikeyan | 6.45 PM Carnatic Vocal and Flute Concert by Abhishek Raghuram and Sruti Sagar | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
-Sat, 12th Dec 2026 | 4:30 PM
-Ticketed | Offline
-Saketharaman S - Vocal | Brahma Gana Sabha
-Sat, 12th Dec 2026 | 6:15 PM
-Ticketed | Offline
-A Presentation by Vijay Siva and Team - SUNAADALAHARI
-Sat, 12th Dec 2026 | 6:30 PM
-Ticketed | Offline
-Carnatic Vocal by Sandeep Narayan | Sri Thyaga Brahma Gana Sabha
-Sat, 12th Dec 2026 | 6:30 PM
-Ticketed | Offline
-Carnatic Vocal Concert by Ranjani Radha V - Online watch | LIVE Streaming
-Sat, 12th Dec 2026 | 9:55 AM
-Free | Online
 Carnatic Mandolin Concert by Raghav Krishna
 Sun, 13th Dec 2026 | 10:00 AM
 Free | Offline
@@ -47,6 +26,9 @@ J B Sruthi Sagar - Flute | Soulfest 2026
 Sun, 13th Dec 2026 | 6:00 PM
 Ticketed | Offline
 Sanjay Subrahmanyan - Vocal | Brahma Gana Sabha
+Sun, 13th Dec 2026 | 6:15 PM
+Ticketed | Offline
+Sanjay Subrahmanyan - Vocal | Stage Seating | Brahma Gana Sabha
 Sun, 13th Dec 2026 | 6:15 PM
 Ticketed | Offline
 A Presentation by Bharath Sundar and Team - SUNAADALAHARI
@@ -310,15 +292,15 @@ Free | Offline
 Carnatic Vocal Concert by Krishna Vasudevan - Online watch | LIVE Streaming
 Sat, 19th Dec 2026 | 9:55 AM
 Free | Online
-Carnatic Vocal Concert by Anahita & Apoorva
-Sun, 20th Dec 2026 | 10:00 AM
-Free | Offline
 Carnatic Violin Concert by Anushree Iyer
 Sun, 20th Dec 2026 | 10:00 AM
 Free | Offline
 R K Shriramkumar - Lec Dem | Charsur Arts Foundation
 Sun, 20th Dec 2026 | 10:00 AM
 Ticketed | Offline
+Carnatic Vocal Concert by Anahita & Apoorva
+Sun, 20th Dec 2026 | 10:00 AM
+Free | Offline
 Carnatic Vocal Concert by Ritvik Vaddi Rao
 Sun, 20th Dec 2026 | 10:30 AM
 Free | Offline

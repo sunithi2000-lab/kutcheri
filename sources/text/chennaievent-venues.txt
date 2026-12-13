@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-12T19:31Z
+# fetched 2026-12-13T07:00Z
 Today's Visitors
-22920
+7753
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -52,6 +52,16 @@ East Mada Street, next to Radha silks
 Mylapore
 December 2026 Events Count
 36
+Bharatiya Vidya Bhavan - Mini Hall (1 FLOOR)
+East Mada Street Next to Radha Silk Emporium
+Mylapore, 2464 0811
+December 2026 Events Count
+5
+Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Hall (2nd Floor)
+East Mada St
+Mylapore
+December 2026 Events Count
+5
 Brahmashri Subramania Deekshitar Swamy Home
 4/11, Venkateshwara street, Radhanagaram,
 Chromepet,, 9444060535, 44 22653535
@@ -86,6 +96,11 @@ No:27/15, Sambandham Street,
 Devanathan Road, Mandavelli, 9840971562
 December 2026 Events Count
 2
+Gari Care - Mogappair
+3/1, Kamadhenu 2nd Street (Behind Narayana Olympiad School)
+Golden Geroge Nagar, Mogappair - East, 099444 59444, 099444 59444
+December 2026 Events Count
+1
 Giri Showroom
 55, Alankamony Arcade, Street No. 2, next to Indusind Bank,
 Kamakoti Nagar, Pallikaranai,, 080-69798999, 080-69798999
@@ -130,7 +145,7 @@ Kumaran Kundram(Sri Swaminatha Swamy Temple)
 Hastinapuram Main Rd, Nehru Nagar
 Chromepet
 December 2026 Events Count
-3
+4
 Lakshmi Giri Convention Hall
 Giri Building Basement , North Mada Street
 Mylapore, 044 2464 0376/2495 3820
@@ -165,7 +180,7 @@ Mylapore Fine Arts Club Hall - TAG
 New No 45 Old No 16, Musiri Subramanian Road/ Oliver Road, LANDMARK: Next Isabels Hospital
 Mylapore, 044 2499 7755, 044 2499 7755
 December 2026 Events Count
-23
+24
 Narada Gana Sabha - Main Hall
 #314, TTK Road
 Alwarpet, 044 2499 3201
@@ -199,6 +214,11 @@ December 2026 Events Count
 Rajah Annamalai Mandram
 No 5, Rajah Annamalai Mandram, Esplanade Road, Opp to Tiruvalluvar Bus Terminus
 BROADWAY, 044 2534 1958
+December 2026 Events Count
+1
+RamaRau Kala Mantap (Near Vidhyodaya School)
+111, Habibullah Road
+T. Nagar, 09840619255, 044-28343252, 28251229,2483 48
 December 2026 Events Count
 1
 Ranjani Hall
@@ -275,7 +295,7 @@ Sri Thiagaraja Sangeetha Vidwath Samajam (Regd)
 10 (old no:5) (near Madhavaperumal Koil), Near Madhava Perumal Temple Thyarajapuram
 Mylapore , 9841031680 / 9840064292, 044 2498 2270
 December 2026 Events Count
-5
+6
 Sri Vedantha Desikar Devasthanam
 4 Kesavar Perumal Sannathi Street
 Mylapore, , 044 24953799/43863747
@@ -301,6 +321,11 @@ Bus Terminus, n54, Burkit Rd
 Parthasarathy Puram, 044 2434 2551
 December 2026 Events Count
 1
+TAG Center (Alwarpet)
+TT Krishnamachari Rd, CIT Colony
+Alwarpet , 044 24672741 / 9444320292, 044 49856663
+December 2026 Events Count
+2
 Tattvaloka Sri Abhinava Vidyatirtha Memorial Hall
 76, Eldams Rd
 Teynampet, 24328124/25/26

@@ -1,5 +1,5 @@
 # https://chennai2go.in/events/music
-# fetched 2026-12-12T19:31Z
+# fetched 2026-12-13T07:00Z
 Skip to content
 chennai
 2
@@ -9,7 +9,7 @@ Categories
 Music
 MUSIC
 Live Music, Concerts & Kutcheris in Chennai
-49 events coming up across Chennai: mostly music (49). 2 are free.
+55 events coming up across Chennai: mostly music (55). 2 are free.
 Follow
 All upcoming
 Today
@@ -20,6 +20,24 @@ Today
 Sunday 13 December
 Thenisai Saaral
 6:30 PM · Raja Annamalai Mandram, George Town & Fort
+M
+Brahmasri Vittaldas Jayakrishna Deekshithar
+Chennai
+M
+Dr. Shubha Ganesan
+Chennai
+M
+Madhuri Kaushik
+Chennai
+M
+Swathi Srikrishna
+Chennai
+M
+T V Varadarajen & Team – Sangeetha Mummoorthigal
+Chennai
+M
+Thiruvisanallur Ramakrishnan
+Chennai
 PARTNER
 OddFounder
 FOR FOUNDERS · SUNDAYS, 1 PM · CHENNAI
@@ -266,8 +284,8 @@ Kids
 Dance
 All categories
 WHERE
-Adyar
 Nandanam
+Adyar
 Nandambakkam
 Guindy
 T. Nagar
