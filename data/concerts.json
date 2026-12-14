@@ -11105,12 +11105,12 @@
   "start": "16:00",
   "end": "16:55",
   "slot": "Evening",
-  "main_artist": "Iluppapattu B Vinodh & Thiruthuraipoondi S Poornachandran",
+  "main_artist": "Iluppapattu B Vinodh & Bhuvanagiri C. Muthuraman",
   "main_instrument": "Nagaswaram",
   "concert_type": "Instrumental",
   "performers": [
    {
-    "name": "Iluppapattu B Vinodh & Thiruthuraipoondi S Poornachandran",
+    "name": "Iluppapattu B Vinodh & Bhuvanagiri C. Muthuraman",
     "instrument": "Nagaswaram",
     "role": "main"
    },
@@ -41501,8 +41501,13 @@
     "role": "accompanist"
    },
    {
-    "name": "L. Sudarsan Srinivas",
+    "name": "S.Gomathi Shankar",
     "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S.Hari Kishore",
+    "instrument": "Kanjira",
     "role": "accompanist"
    }
   ],
