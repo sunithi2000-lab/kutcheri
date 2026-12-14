@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi
-# fetched 2026-12-14T07:08Z
+# fetched 2026-12-14T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -47,13 +47,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 969 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 971 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 190
 Music
-718
+720
 Everything
-969
+971
 Sabhas
 Artists
 Add your programme
@@ -132,12 +132,12 @@ Swaminathan
 Nada Sudha
 Anujan Broadcasts and Sri Dayaa Trust
 The Indian Fine Arts Society
-Carnatica
 Brahma Gana Sabha
+Carnatica
+Abbas Cultural
 M.S. Subbulakshmi Arangam
 INDIAN STAGE
 Meenakshi Sundararajan Group of Institutions
-Abbas Cultural
 Kalakshetra
 Live4You
 Sunaadalahari
@@ -168,7 +168,7 @@ All areas
 Alwarpet (70)
 Ambattur (1)
 Bengaluru (1)
-Chennai (222)
+Chennai (223)
 Chennai - 600004 (2)
 Chennai -42 (11)
 ECR (6)
@@ -178,7 +178,7 @@ Luz (2)
 Main Hall (1)
 Mandaveli-R.A. Puram (2)
 Mini Hall (5)
-Mylapore (288)
+Mylapore (289)
 Nanganallur (1)
 Royapettah (1)
 T-Nagar (1)
@@ -513,6 +513,7 @@ Maharajapuram S.Ganesh Viswanathan - Carnatic Vocal
 Mahathi
 Mahathi Kannan presents "Ramaya Thubhyam Namaha"
 Mahati Kannan
+Mahesh Kale - Live in Concert
 Mahesh Madhu for Anandha Margazhi
 Malavika Sarukkai
 Malladi Brothers
@@ -564,6 +565,7 @@ Nandhini Subbulakshmi
 Nandhini Suresh & Party
 Narthaki Nataraj
 Natya Kala Conference
+New Year with Sanjay Subrahmanyan
 Neyveli R. Santhanagopalan
 Nirmala Rajasekar
 Nirmala Rajasekhar
@@ -920,29 +922,12 @@ All types
 Music
 Dance
 Search
-Happening now
+Next up
 Free entry only
-11:00 am
-On now
-Anirudh Subramanian
+7:00 am
+in 5 h 44 min
+Namasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj
 Sri Krishna Gana Sabha · T. Nagar · Free
-STARTING NEXT
-1:00 pm
-in 5 min
-Archana Rao
-Sri Krishna Gana Sabha · T. Nagar · Free
-3:30 pm
-in 2 h 35 min
-Amrutha Venkatesh
-Narada Gana Sabha · Alwarpet
-4:00 pm
-in 3 h 5 min
-K Gayatri & Amritha Murali
-Sri Krishna Gana Sabha · T. Nagar
-4:00 pm
-in 3 h 5 min
-Ashwath Narayanan
-Carnatica · Chennai
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -1064,8 +1049,8 @@ Sat
 Jan 23
 Sun
 Jan 24
-Monday, 14 December
-16 CONCERTS FOUND
+Tuesday, 15 December
+23 CONCERTS FOUND
 Free
 Ticketed
 7:00 am
@@ -1077,113 +1062,160 @@ Dr. Nalli Gana Vihar, T. NagarFree
 NB
 9:55 am
 Music
-Harikatha
-HARIKATHA & NAMASANKEERTHANAM
+E R Anirudh - Online watch
+VOCAL
 Anandha Margazhi
 MDnD Performance Centre, 1st Floor, Mylapore, ChennaiFree
-H
+AO
 10:00 am
 Music
-Harikatha Concert
-HARIKATHA & NAMASANKEERTHANAM
+E R Anirudh for Anandha Margazhi
+VOCAL
 INDIAN STAGE
 MDnD Performance Centre, MylaporeFree
 11:00 am
 Music
-Anirudh Subramanian
+Sanjana Harikumar
 VOCALS
 with Violin · Mridangam
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. NagarFree
+SH
 1:00 pm
 Music
-Archana Rao
+Aditya Madhavan
 VOCALS
 with Violin · Mridangam · Ghatam
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. NagarFree
+AM
 3:30 pm
 Music
-Amrutha Venkatesh
+Ravi Kiran G
 CONCERT (TYPE NOT LISTED)
-Carnatic musician
 Narada Gana Sabha
 Narada Gana Sabha, TTK Road, Alwarpet
 Ticketed
-AV
 4:00 pm
 Music
-K Gayatri & Amritha Murali
-VOCAL DUET
-with Violin · Mridangam duet
+Mambalam S Santhanam
+CONCERT (TYPE NOT LISTED)
+Charsur Arts Foundation
+My Bungalow, Teynampet
+Ticketed
+MS
+4:00 pm
+Music
+N Vijay Siva
+VOCALS
+with Violin · Mridangam · Kanjira
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. Nagar
 Ticketed
-GA
 4:00 pm
 Music
-Ashwath Narayanan
+Iluppapattu B Vinodh & Thiruthuraipoondi S Poornachandran
+NAGASWARAM
+with Thavil
+The Music Academy
+Music Academy, TTK Auditorium, Mylapore
+IV
+4:00 pm
+Music
+Anugrah Lakshmanan
+VOCAL
+Anujan Broadcasts and Sri Dayaa Trust
+Sri Ramanujar Millenium Hall, Mylapore
+Ticketed
+4:30 pm
+Music
+Nagai R. Muralidharan
 INSTRUMENTAL
 Carnatica
 SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
 Ticketed
 4:30 pm
 Music
-U. Rajesh (Mandolin), Anil Srinivasan (Piano)
-INSTRUMENTAL
+Shruthi Shankar Kumar
+VOCAL
 Meenakshi Sundararajan Group of Institutions
 KodambakkamFree
-RM
+SS
+5:00 pm
+Other
+Inauguration
+CEREMONY & AWARDS
+The Music Academy
+Music Academy, TTK Auditorium, Mylapore
 6:15 pm
 Music
-Sikkil Gurucharan - Vocal
+Soorya Gayatri - Vocal
 VOCAL
 Brahma Gana Sabha
 Rasika Ranjani Sabha, Mylapore
 Ticketed
 6:30 pm
-Music
-Trichur Brothers
-VOCAL
-Indian Carnatic classical musician duo
+Dance
+Shobhana
+BHARATANATYAM · SOLO
 Bharat Kalachar
 Sri YGP Auditorium, T. Nagar
 Ticketed
 6:30 pm
 Music
-Lalgudi Duo
-VIOLIN DUET
+Malladi Suribabu
+CONCERT (TYPE NOT LISTED)
+Indian Carnatic vocalist
+Charsur Arts Foundation
+My Bungalow, Teynampet
+Ticketed
+6:30 pm
+Music
+Saketharaman
+CONCERT (TYPE NOT LISTED)
 Narada Gana Sabha
 Narada Gana Sabha, TTK Road, Alwarpet
 Ticketed
-LD
 6:30 pm
 Music
-Rajhesh Vaidya
-INSTRUMENTAL
-Carnatica
-SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
-Ticketed
-RV
-6:30 pm
-Music
-S. Mahathi
+Dr Nithyasree Mahadevan
 VOCAL
 Meenakshi Sundararajan Group of Institutions
 KodambakkamFree
-M
+NM
 6:30 pm
 Music
-Sanjay Subrahmanyan
+Bharat Sundar
+VOCAL
+Anujan Broadcasts and Sri Dayaa Trust
+Sri Ramanujar Millenium Hall, Mylapore
+Ticketed
+6:30 pm
+Music
+Gayathri Venkataraghavan
 VOCAL
 Swaminathan
 Vani Mahal, Chennai
 Ticketed
+6:45 pm
+Music
+Palghat Ramprasad
+INSTRUMENTAL
+Carnatica
+SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
+Ticketed
 7:00 pm
 Dance
-Praveen Kumar & Ensemble presents “Tyagaraja Hruth Sadana”
-BHARATANATYAM · GROUP
+Dr Srinidhi Chidambaram
+BHARATANATYAM · SOLO
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. Nagar
 Ticketed
+7:00 pm
+Music
+Vittal Ramamurthy
+VIOLIN
+Indian musician
+The Music Academy
+Music Academy, TTK Auditorium, Mylapore
 Ask about events

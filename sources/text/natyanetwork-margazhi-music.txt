@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi?day=all&type=music
-# fetched 2026-12-14T07:08Z
+# fetched 2026-12-14T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -51,13 +51,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 969 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 971 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 190
 Music
-718
+720
 Everything
-969
+971
 Sabhas
 Artists
 Add your programme
@@ -136,12 +136,12 @@ Swaminathan
 Nada Sudha
 Anujan Broadcasts and Sri Dayaa Trust
 The Indian Fine Arts Society
-Carnatica
 Brahma Gana Sabha
+Carnatica
+Abbas Cultural
 M.S. Subbulakshmi Arangam
 INDIAN STAGE
 Meenakshi Sundararajan Group of Institutions
-Abbas Cultural
 Kalakshetra
 Live4You
 Sunaadalahari
@@ -172,7 +172,7 @@ All areas
 Alwarpet (70)
 Ambattur (1)
 Bengaluru (1)
-Chennai (222)
+Chennai (223)
 Chennai - 600004 (2)
 Chennai -42 (11)
 ECR (6)
@@ -182,7 +182,7 @@ Luz (2)
 Main Hall (1)
 Mandaveli-R.A. Puram (2)
 Mini Hall (5)
-Mylapore (288)
+Mylapore (289)
 Nanganallur (1)
 Royapettah (1)
 T-Nagar (1)
@@ -517,6 +517,7 @@ Maharajapuram S.Ganesh Viswanathan - Carnatic Vocal
 Mahathi
 Mahathi Kannan presents "Ramaya Thubhyam Namaha"
 Mahati Kannan
+Mahesh Kale - Live in Concert
 Mahesh Madhu for Anandha Margazhi
 Malavika Sarukkai
 Malladi Brothers
@@ -568,6 +569,7 @@ Nandhini Subbulakshmi
 Nandhini Suresh & Party
 Narthaki Nataraj
 Natya Kala Conference
+New Year with Sanjay Subrahmanyan
 Neyveli R. Santhanagopalan
 Nirmala Rajasekar
 Nirmala Rajasekhar
@@ -924,29 +926,12 @@ All types
 Music
 Dance
 Search
-Happening now
+Next up
 Free entry only
-11:00 am
-On now
-Anirudh Subramanian
+7:00 am
+in 5 h 47 min
+Namasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj
 Sri Krishna Gana Sabha · T. Nagar · Free
-STARTING NEXT
-1:00 pm
-in 8 min
-Archana Rao
-Sri Krishna Gana Sabha · T. Nagar · Free
-3:30 pm
-in 2 h 38 min
-Amrutha Venkatesh
-Narada Gana Sabha · Alwarpet
-4:00 pm
-in 3 h 8 min
-K Gayatri & Amritha Murali
-Sri Krishna Gana Sabha · T. Nagar
-4:00 pm
-in 3 h 8 min
-Ashwath Narayanan
-Carnatica · Chennai
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -1068,7 +1053,7 @@ Sat
 Jan 23
 Sun
 Jan 24
-All music 718
+All music 720
 Vocal 384
 Instrumental 104
 Harikatha & Namasankeerthanam 39
@@ -1078,7 +1063,7 @@ Concert (type not listed) 61
 Students' music performance 2
 Devotional music 2
 The whole season
-718 CONCERTS FOUND
+720 CONCERTS FOUND
 Free
 Ticketed
 SUN 15 NOV
@@ -6020,6 +6005,13 @@ The Music Academy
 Music Academy, TTK Auditorium, Mylapore
 MN
 FRI 1 JAN
+9:30 am
+Music
+New Year with Sanjay Subrahmanyan
+Brahma Gana Sabha
+Rasika Ranjani Sabha, Mylapore
+Ticketed
+FRI 1 JAN
 10:30 am
 Music
 Ganesh Kumaresh
@@ -6542,6 +6534,13 @@ Music
 Narayana Teertha Krishna Leela Tarangam
 Swaminathan
 Vani Mahal, Chennai
+Ticketed
+MON 11 JAN
+7:00 pm
+Music
+Mahesh Kale - Live in Concert
+Abbas Cultural
+Kamarajar Arangam, Chennai
 Ticketed
 TUE 12 JAN
 4:00 pm

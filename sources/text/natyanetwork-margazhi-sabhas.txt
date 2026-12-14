@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi/sabhas
-# fetched 2026-12-14T07:08Z
+# fetched 2026-12-14T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -109,12 +109,15 @@ Mylapore · 33 programmes
 TI
 The Indian Fine Arts Society
 Alwarpet · 29 programmes
+BG
+Brahma Gana Sabha
+Mylapore · 28 programmes
 C
 Carnatica
 Thiruvanmiyur · 28 programmes
-BG
-Brahma Gana Sabha
-Mylapore · 27 programmes
+AC
+Abbas Cultural
+Chennai · 16 programmes
 SA
 M.S. Subbulakshmi Arangam
 Tharamani · 15 programmes
@@ -124,9 +127,6 @@ Mylapore · 15 programmes
 MS
 Meenakshi Sundararajan Group of Institutions
 Kodambakkam · 15 programmes
-AC
-Abbas Cultural
-Chennai · 15 programmes
 Kalakshetra
 Thiruvanmiyur · 11 programmes
 Live4You

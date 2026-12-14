@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-14T07:08Z
+# fetched 2026-12-14T19:31Z
 Select Language
 English
 Tamil
@@ -469,6 +469,9 @@ Free | Offline
 4.30pm Sangeetha Swaminathan - Vocal | 7.00pm Ramana Balachandhran -Veena | The Indian Fine Arts Society
 Wed, 23rd Dec 2026 | 4:30 PM
 Ticketed | Offline
+Carnatic Vocal Concert by J B Keerthana
+Wed, 23rd Dec 2026 | 4:30 PM
+Free | Offline
 Carnatic Vocal Concert by KS Vishnudev
 Wed, 23rd Dec 2026 | 5:15 PM
 Free | Offline
@@ -895,6 +898,9 @@ Free | Offline
 Carnatic Vocal Concert by KS Vishnudev
 Tue, 29th Dec 2026 | 5:00 PM
 Free | Offline
+Carnatic Vocal Concert by J B Keerthana
+Tue, 29th Dec 2026 | 6:00 AM
+Free | Offline
 D RAGHAVA CHARY-( Hyderabad Brothers) - Vocal | Nada Sudha
 Tue, 29th Dec 2026 | 6:15 PM
 Ticketed | Offline
@@ -1030,6 +1036,9 @@ Free | Offline
 Carnatic Vocal Concert by Sikkil Gurucharan
 Thu, 31st Dec 2026 | 6:30 PM
 Free | Offline
+Carnatic Vocal Concert by J B Keerthana
+Thu, 31st Dec 2026 | 6:30 PM
+Free | Offline
 Carnatic Vocal by Sriranjani Santhanagopalan | Narada Gana Sabha
 Thu, 31st Dec 2026 | 6:30 PM
 Ticketed | Offline
@@ -1062,6 +1071,9 @@ Fri, 1st Jan 2027 | 6:15 PM
 Ticketed | Offline
 Carnatic Veena by Nirmala Rajasekhar and Carnatic Flute by J A Jayanth | Sri Thyaga Brahma Gana Sabha
 Fri, 1st Jan 2027 | 6:30 PM
+Ticketed | Offline
+New Year with Sanjay Subrahmanyan | Brahma Gana Sabha
+Fri, 1st Jan 2027 | 9:30 AM
 Ticketed | Offline
 Carnatic Fusion by Rishabh Ranganathan & Viswas Hari
 Sat, 2nd Jan 2027 | 10:30 AM
@@ -1272,4 +1284,7 @@ Sun, 17th Jan 2027 | 4:00 PM
 Ticketed | Offline
 Carnatic Vocal Concert by K. Gayatri
 Mon, 18th Jan 2027 | 5:00 PM
+Free | Offline
+Carnatic Vocal Concert by J B Keerthana
+Sat, 23rd Jan 2027 | 4:15 PM
 Free | Offline

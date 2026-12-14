@@ -1,5 +1,5 @@
 # https://ragarasa.in/
-# fetched 2026-12-14T07:08Z
+# fetched 2026-12-14T19:31Z
 RāgaRasa
 INDIAN CLASSICAL ARTS
 Stop Missing Classical Music Performances
@@ -50,22 +50,22 @@ Arkay Convention Centre (ACC), Chennai, Tamil Nadu
 View Details
 10 Days
 Hindustani Classical Music
-Fusion
-Carnatic Vocal
-Carnatic Instrumental
-Folk Dance
-Folk Music
-Classical Dance
 Folk Percussion
+Folk Dance
+Classical Dance
+Folk Music
+Fusion
+Carnatic Instrumental
+Carnatic Vocal
 Kutty Kutchery Festival 2026 – Rasoham, Alwarpet
 G. Ramanathan
 12 Dec – 21 Dec 2026
 Rasoham, Chennai, Tamil Nadu
 View Details
 10 Days
+Carnatic Vocal
 Classical Dance
 Carnatic Instrumental
-Carnatic Vocal
 Carnatic Folk Music
 Narada Gana Sabha – Isai Natya Nataka Vizha 2026
 Abhishek Raghuram
@@ -73,18 +73,18 @@ Abhishek Raghuram
 Narada Gana Sabha, Chennai, Tamil Nadu
 View Details
 17 Days
-Carnatic Devotional Music
-Carnatic Instrumental
 Carnatic Vocal
+Carnatic Instrumental
+Carnatic Devotional Music
 Charsur December Season Music Festival 2026 – Dvayam (Sounds of Duality)
 Vittal Rangan
 15 Dec – 31 Dec 2026
 My Bungalow, Chennai, Tamil Nadu
 View Details
-Ghatam
 Mridangam
-Carnatic Instrumental
 Violin
+Ghatam
+Carnatic Instrumental
 Vittal Ramamurthy - Carnatic Violin
 Vittal Ramamurthy
 Tue, 15 Dec 2026 · 7:00 PM
@@ -94,20 +94,20 @@ ARTISTS
 Featured Artists
 Celebrated masters of Indian classical arts
 View all artists
-Gayatri
-VOCAL
-Chennai, Tamil Nadu
-Sudha Ragunathan
-VOCAL
-Chennai, Tamil Nadu
-S. N. Narayana Murthy
+M Bhagyalakshmi Krishna
+MORSING
+Bengaluru, Karnataka
+G.Guru Prasanna
+KANJIRA
+Bengaluru, Karnataka
+R.Karthik
+GHATAM
+Bengaluru, Karnataka
+C. Cheluvaraju
 MRIDANGAM
 Bengaluru, Karnataka
-Vittal Rangan
-VIOLIN
-Chennai, Tamil Nadu
-Vijay Natesan
-MRIDANGAM
+Bangalore B.S. Ramesh Babu
+NADASWARAM
 Bengaluru, Karnataka
 JOIN US
 Ready to Join the

@@ -1,11 +1,11 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-14T07:08Z
+# fetched 2026-12-14T19:31Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(316)
-, 316 concerts
+(310)
+, 310 concerts
 Today
 (6)
 , 6 concerts
@@ -13,54 +13,22 @@ This weekend
 (32)
 , 32 concerts
 This week
-(78)
-, 78 concerts
+(72)
+, 72 concerts
 All cities
 Chennai
-(316)
-, 316 concerts
+(310)
+, 310 concerts
 Bengaluru
-(31)
-, 31 concerts
+(30)
+, 30 concerts
 Mylapore
-(6)
-, 6 concerts
+(3)
+, 3 concerts
 Free only
 (off)
 List
 WhatsApp text
-Mon, 14 Dec(6)
-, 6 events
-3:30 pm IST
-3.30 PM Carnatic Vocal by Amrutha Venkatesh | 6.30 PM Carnatic Violin by Lalgudi Duo | Narada Gana Sabha
-Narada Gana Sabha
-Amrutha Venkatesh (vocal)
-Ticketed
-4:00 pm IST
-Carnatic Vocal Duet by K Gayatri & Amritha Murali
-Krishna Gana Sabha
-K. Gayatri (vocal), Amritha Murali (vocal), Kamalakiran Vinjamuri (violin), Delhi Sairam (mridangam) and 1 more
-Ticketed
-6:30 pm IST
-Carnatic Violin by A. Kanyakumari | Narada Gana Sabha
-Narada Gana Sabha
-A. Kanyakumari (violin)
-Ticketed
-6:30 pm IST
-Trichur Brothers | Carnatic Vocal | Bharat Kalachar
-Bharat Kalachar
-Trichur Brothers (vocal)
-Ticketed
-6:30 pm IST
-Vocal: Sanjay Subrahmanyan
-Vani Mahal
-Sanjay Subrahmanyan
-Ticketed
-7:00 pm IST
-Praveen Kumar & Ensemble presents 'Tyagaraja Hruth Sadana' - Bharatanatyam
-Krishna Gana Sabha
-Praveen Kumar & Ensemble (bharatanatyam)
-Ticketed
 Tue, 15 Dec(6)
 , 6 events
 3:30 pm IST
@@ -1721,8 +1689,7 @@ Sun, Dec
 no concerts
 14
 Mon, Dec
-6
-concerts
+no concerts
 15
 Tue, Dec
 6
