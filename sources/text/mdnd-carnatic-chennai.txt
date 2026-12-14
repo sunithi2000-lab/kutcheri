@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-13T19:31Z
+# fetched 2026-12-14T07:08Z
 Select Language
 English
 Tamil
@@ -10,39 +10,6 @@ Malayalam
 Select Location
 0
 Filter
-Carnatic Mandolin Concert by Raghav Krishna
-Sun, 13th Dec 2026 | 10:00 AM
-Free | Offline
-Amrutha Venkatesh - Vocal | Soulfest 2026
-Sun, 13th Dec 2026 | 2:30 PM
-Ticketed | Offline
-4.30 PM Carnatic Violin and Viola Concert by R.K. Shriramkumar & V.V.S.Murari | 6.45 PM Carnatic Vocal Concert by Sid Sriram | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
-Sun, 13th Dec 2026 | 4:30 PM
-Ticketed | Offline
-Sanjay Subrahmanyan - Vocal | Brahma Gana Sabha
-Sun, 13th Dec 2026 | 6:15 PM
-Ticketed | Offline
-Sanjay Subrahmanyan - Vocal | Stage Seating | Brahma Gana Sabha
-Sun, 13th Dec 2026 | 6:15 PM
-Ticketed | Offline
-Carnatic Vocal Concert by Sikkil Gurucharan
-Sun, 13th Dec 2026 | 6:30 PM
-Free | Offline
-Carnatic Vocal Concert by Ramakrishnan Murthy
-Sun, 13th Dec 2026 | 6:30 PM
-Free | Offline
-PAARVAI 2026 BY Ranjani Sivakumar
-Sun, 13th Dec 2026 | 6:30 PM
-Free | Offline
-Carnatic Violin by A. Kanyakumari | Narada Gana Sabha
-Sun, 13th Dec 2026 | 6:30 PM
-Ticketed | Offline
-Carnatic Vocal by Ranjani & Gayatri | Sri Thyaga Brahma Gana Sabha
-Sun, 13th Dec 2026 | 6:30 PM
-Ticketed | Offline
-Carnatic Mandolin Concert by Raghav Krishna - Online watch | LIVE Streaming
-Sun, 13th Dec 2026 | 9:55 AM
-Free | Online
 3.30 PM Carnatic Vocal by Amrutha Venkatesh | 6.30 PM Carnatic Violin by Lalgudi Duo | Narada Gana Sabha
 Mon, 14th Dec 2026 | 3:30 PM
 Ticketed | Offline
@@ -541,6 +508,9 @@ Free | Offline
 A Carnatic Shot - Unscripted by G Ravikiran
 Thu, 24th Dec 2026 | 2:30 PM
 Ticketed | Offline
+Kruti Kartik
+Thu, 24th Dec 2026 | 3:00 PM
+Free | Offline
 Carnatic Violin by Charumathi Raghuraman | Narada Gana Sabha
 Thu, 24th Dec 2026 | 3:30 PM
 Ticketed | Offline

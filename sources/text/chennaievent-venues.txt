@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-13T19:31Z
+# fetched 2026-12-14T07:08Z
 Today's Visitors
-19666
+5026
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -61,7 +61,7 @@ Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Hall (2nd Floor)
 East Mada St
 Mylapore
 December 2026 Events Count
-5
+8
 Brahmashri Subramania Deekshitar Swamy Home
 4/11, Venkateshwara street, Radhanagaram,
 Chromepet,, 9444060535, 44 22653535
@@ -126,6 +126,11 @@ Kalaa Srushti Academy
 New Colony, Chromepet,
 December 2026 Events Count
 1
+Kamakoti Hall - (Krishna Gana Sabha Mini Hall)
+Sri Krishna Gana Sabha, 20, Maharajapuram Santhanam Salai
+T. Nagar, 09840619255, 044 2814 0806
+December 2026 Events Count
+1
 Kamarajar Arangam Hall
 No 492, Near E 3 Police Station, Anna Salai
 Teynampet, 9790770149, 044-24349040
@@ -145,7 +150,7 @@ Kumaran Kundram(Sri Swaminatha Swamy Temple)
 Hastinapuram Main Rd, Nehru Nagar
 Chromepet
 December 2026 Events Count
-4
+5
 Lakshmi Giri Convention Hall
 Giri Building Basement , North Mada Street
 Mylapore, 044 2464 0376/2495 3820
@@ -185,12 +190,12 @@ Narada Gana Sabha - Main Hall
 #314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-59
+60
 Narada Gana Sabha - Swami Haridhos Giri - Mini Hall
 314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-25
+28
 P.S. Dakshinamurthy Hall
 No 215 P S Higher Secondary School Complex, R K Mutt Road, Opposite Ramakrishna Mutt
 Mylapore , 044-2461 4696
@@ -325,7 +330,7 @@ TAG Center (Alwarpet)
 TT Krishnamachari Rd, CIT Colony
 Alwarpet , 044 24672741 / 9444320292, 044 49856663
 December 2026 Events Count
-2
+4
 Tattvaloka Sri Abhinava Vidyatirtha Memorial Hall
 76, Eldams Rd
 Teynampet, 24328124/25/26
