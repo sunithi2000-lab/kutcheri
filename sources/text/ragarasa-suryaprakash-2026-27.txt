@@ -1,5 +1,5 @@
 # https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27
-# fetched 2026-12-14T19:31Z
+# fetched 2026-12-15T13:26Z
 RāgaRasa
 Back to Events
 View full poster
@@ -165,14 +165,14 @@ Palghat Ramprasad
 Arkay Convention Centre (ACC), Chennai, Tamil Nadu
 View Details
 10 Days
-Folk Dance
-Classical Dance
-Folk Music
-Folk Percussion
-Fusion
-Hindustani Classical Music
 Carnatic Vocal
 Carnatic Instrumental
+Folk Percussion
+Classical Dance
+Folk Dance
+Folk Music
+Fusion
+Hindustani Classical Music
 Kutty Kutchery Festival 2026 – Rasoham, Alwarpet
 G. Ramanathan
 12 Dec – 21 Dec 2026
@@ -180,9 +180,9 @@ Rasoham, Chennai, Tamil Nadu
 View Details
 10 Days
 Classical Dance
-Carnatic Vocal
 Carnatic Folk Music
 Carnatic Instrumental
+Carnatic Vocal
 Narada Gana Sabha – Isai Natya Nataka Vizha 2026
 Abhishek Raghuram
 13 Dec – 22 Dec 2026
@@ -204,8 +204,8 @@ Malladi Brothers
 16 Dec – 01 Jan 2027
 The Music Academy, Chennai, Tamil Nadu
 View Details
-Carnatic Vocal
 Carnatic Instrumental
+Carnatic Vocal
 Vidya Kalyanaraman - Carnatic Vocal
 Anirudh Athreya
 Thu, 17 Dec 2026 · 4:00 PM
@@ -261,8 +261,8 @@ Sun, 20 Dec 2026 · 8:30 AM
 Prestige Centre for Performing Arts, Bengaluru, Karnataka
 View Details
 2 Days
-Carnatic Vocal
 Carnatic Instrumental
+Carnatic Vocal
 S.V.N. Rao Memorial Music Festival 2026 – Birth Centenary of "Flute Mali" T. R. Mahalingam
 Vidyabhushana
 20 Dec – 21 Dec 2026
@@ -401,8 +401,8 @@ Kunnakkudi M.Balamurali Krishna
 Sat, 30 Jan 2027 · 4:00 PM
 Prestige Centre for Performing Arts, Bengaluru, Karnataka
 View Details
-Carnatic Vocal
 Carnatic Instrumental
+Carnatic Vocal
 Dushyanth Sridhar - Nada Katha Tattvam
 Shreelakshmi S.Bhat
 Sun, 31 Jan 2027 · 7:00 PM

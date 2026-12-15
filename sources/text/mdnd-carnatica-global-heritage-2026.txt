@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=30992
-# fetched 2026-12-14T19:31Z
+# fetched 2026-12-15T13:26Z
 Select Language
 English
 Tamil
@@ -25,12 +25,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-9 days shown
-14 December 2026
-Monday
-4.00 PM Carnatic Vocal Concert by Ashwath Narayanan | 6.30 PM Carnatic Veena Concert by Rajhesh Vaidya | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
-SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
-4:00 PM
+8 days shown
 15 December 2026
 Tuesday
 4.30 PM Carnatic Violin Concert by Nagai R. Muralidharan | 6.45 PM Carnatic Vocal Concert by Palghat Ramprasad | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA

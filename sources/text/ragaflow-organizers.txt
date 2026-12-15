@@ -1,5 +1,5 @@
 # https://ragaflow.com/season/2026/organizers
-# fetched 2026-12-14T19:31Z
+# fetched 2026-12-15T13:26Z
 Skip to main content
 ragaflow
 Search for any Carnatic music raga or song
@@ -8,7 +8,7 @@ Raga
 Song
 Composer
 Chennai December Season 2026-2027
-2,393 concerts · 53 organizers ·
+2,396 concerts · 53 organizers ·
 Days
 Artists
 Organizers
@@ -40,10 +40,10 @@ Teynampet · 15 Dec to 31 Dec · 2 today
 40
 Chennai Fine Arts
 Mylapore · 21 Dec to 30 Dec
-48
+47
 Chennaiyil Sangeeth Utsav
-Neelankarai · 9 Jan to 13 Jan
-4
+Neelankarai · 9 Jan to 14 Jan
+6
 Chennaiyil Thiruvaiyaru
 Teynampet · 21 Dec to 27 Dec
 36
@@ -85,7 +85,7 @@ Thoraipakkam · 16 Dec to 30 Dec
 24
 Live4You
 Egmore · 29 Dec to 3 Jan
-6
+9
 M. S. Subbulakshmi Arangam
 Taramani · 11 Dec to 20 Dec
 14
@@ -100,7 +100,7 @@ Mylapore · 26 Dec to 30 Dec
 25
 Meenakshi Sundararajan Group of Institutions
 Kodambakkam · 14 Dec to 20 Dec · 2 today
-15
+14
 Mudhra
 T. Nagar · 1 Dec to 27 Dec · 1 today
 27

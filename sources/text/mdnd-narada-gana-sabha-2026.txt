@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400
-# fetched 2026-12-14T19:31Z
+# fetched 2026-12-15T13:26Z
 Select Language
 English
 Tamil
@@ -25,12 +25,7 @@ Daily Passes & Concerts
 Each day shows the Day Pass first, followed by individual concert passes.
 Filter & search artists
 ▼
-19 days shown
-14 December 2026
-Monday
-3.30 PM Carnatic Vocal by Amrutha Venkatesh | 6.30 PM Carnatic Violin by Lalgudi Duo | Narada Gana Sabha
-Narada Gana Sabha, Chennai
-3:30 PM
+18 days shown
 15 December 2026
 Tuesday
 3.30 PM Carnatic Vocal by Ravi Kiran G | 6.30 PM Carnatic Vocal by Saketharaman S | Narada Gana Sabha

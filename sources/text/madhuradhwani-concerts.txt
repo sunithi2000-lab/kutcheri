@@ -1,5 +1,5 @@
 # https://madhuradhwani.in/public/concerts.php
-# fetched 2026-12-14T19:31Z
+# fetched 2026-12-15T13:26Z
 Madhuradhwani
 Where Music is a Way of Life
 Concerts & Events
@@ -116,6 +116,11 @@ Nov 2026 Sat
 6:30 PM · Arkay Convention Center
 ▶ Watch Live
 Details
+28
+Nov 2026 Sat
+test
+11:20 PM · Arkay Convention Center
+Details
 29
 Nov 2026 Sun
 16th Anniversary Concerts - Spoorthi Rao – Vocal
@@ -187,6 +192,11 @@ Dec 2026 Fri
 ACC 16th Anniversary Concert - Palghat R Ramprasad – Vocal
 6:30 PM · Arkay Convention Center
 ▶ Watch Live
+Details
+5
+Dec 2026 Sat
+MADHURADHWANI'S SEASON CONCERT SERIES 2026-Vivek Sadhasivam Vocal
+7:04 AM · Arkay Convention Center
 Details
 5
 Dec 2026 Sat
@@ -283,6 +293,11 @@ Dec 2026 Sat
 MADHURADHWANI'S SEASON CONCERT SERIES 2026 - Abhishek Ravi Shankar – Vocal
 4:15 PM · Arkay Convention Center
 ▶ Watch Live
+Details
+12
+Dec 2026 Sat
+Madhuradhwani Abhishek Ravi Shankar Vocal
+4:15 PM · Arkay Convention Center
 Details
 12
 Dec 2026 Sat
@@ -757,10 +772,170 @@ MADHURADHWANI'S SEASON CONCERT SERIES 2026 – by Madhusudhanan Kalaiselvan
 6:30 PM · Arkay Convention Center
 ▶ Watch Live
 Details
+2
+Jan 2027 Sat
+Madhuradhwani – Madurai Shri Sisters Vocal Duet
+10:00 AM · Arkay Convention Center
+▶ Watch Live
+Details
+2
+Jan 2027 Sat
+Madhuradhwani – Arvind Balaji – Vocal
+11:30 AM · Arkay Convention Center
+▶ Watch Live
+Details
+2
+Jan 2027 Sat
+Madhuradhwani – Mahanya Shree - Vocal
+1:30 PM · Arkay Convention Center
+▶ Watch Live
+Details
+2
+Jan 2027 Sat
+Madhuradhwani – Anugraha Lakshmanan – Vocal
+3:00 PM · Arkay Convention Center
+▶ Watch Live
+Details
+2
+Jan 2027 Sat
+Madhuradhwani – Vidya Kalyanaraman – Vocal
+4:30 PM · Arkay Convention Center
+▶ Watch Live
+Details
+3
+Jan 2027 Sun
+Madhuradhwani – Taarun Ganesh – Vocal
+10:00 AM · Arkay Convention Center
+Details
+3
+Jan 2027 Sun
+Madhuradhwani – Sreeranjane Kaushik – Vocal
+11:30 AM · Arkay Convention Center
+Details
+3
+Jan 2027 Sun
+Madhuradhwani – Vaishnavi Muddam – Veena
+1:30 PM · Arkay Convention Center
+Details
+3
+Jan 2027 Sun
+Madhuradhwani – Kamala Deepthi – Vocal
+3:00 PM · Arkay Convention Center
+Details
+3
+Jan 2027 Sun
+Madhuradhwani – Pattabhirama Pandit – Vocal
+4:30 PM · Arkay Convention Center
+Details
+3
+Jan 2027 Sun
+Madhuradhwani – மலரும் நினைவுகள் Malarum Ninaivugal – MEMORIES THAT BLOOM
+6:30 PM · Arkay Convention Center
+Details
+4
+Jan 2027 Mon
+Madhuradhwani – Rishabh Rajesh – Vocal
+10:00 AM · Arkay Convention Center
+Details
+4
+Jan 2027 Mon
+Madhuradhwani – Arya Nagarajan – Vocal
+11:30 AM · Arkay Convention Center
+Details
+4
+Jan 2027 Mon
+Madhuradhwani – Srikrupa S - Vocal
+1:30 PM · Arkay Convention Center
+Details
+4
+Jan 2027 Mon
+Madhuradhwani – Nachikethan Vivek Srinivasan – Vocal
+3:00 PM · Arkay Convention Center
+Details
+4
+Jan 2027 Mon
+Madhuradhwani – Jayashree Arvind – Veena
+4:30 PM · Arkay Convention Center
+Details
+5
+Jan 2027 Tue
+Madhuradhwani – Mahati Sudhagar – Vocal
+10:00 AM · Arkay Convention Center
+Details
+5
+Jan 2027 Tue
+Madhuradhwani – Preethi Mahathi Vocal Duet
+11:30 AM · Arkay Convention Center
+Details
+5
+Jan 2027 Tue
+Madhuradhwani – Sriranjani Haran – Vocal
+1:30 PM · Arkay Convention Center
+Details
+5
+Jan 2027 Tue
+Madhuradhwani – Pathangi Brothers - Vocal Duet
+3:00 PM · Arkay Convention Center
+Details
+5
+Jan 2027 Tue
+Madhuradhwani – Ashok Subramaniam – Vocal
+4:30 PM · Arkay Convention Center
+Details
+5
+Jan 2027 Tue
+Madhuradhwani – Beyond Sound – Re-imagining Indian Classical Music as Architecture and Visual Art
+6:30 PM · Arkay Convention Center
+Details
+6
+Jan 2027 Wed
+Madhuradhwani – Gyandev Pappu & Saketh Pantulu Violin Duet
+10:00 AM · Arkay Convention Center
+Details
+6
+Jan 2027 Wed
+Madhuradhwani – V Lavanya – Vocal
+11:30 AM · Arkay Convention Center
+Details
+6
+Jan 2027 Wed
+Madhuradhwani – S R Eshwar – Vocal
+1:30 PM · Arkay Convention Center
+Details
+7
+Jan 2027 Thu
+Madhuradhwani – Ashwat Subbaraman – Vocal
+3:00 PM · Arkay Convention Center
+Details
+7
+Jan 2027 Thu
+Madhuradhwani – Krithika Natarajan – Vocal
+4:30 PM · Arkay Convention Center
+Details
+12
+Jan 2027 Tue
+Madhuradhwani – Vishruthi Girish – Vocal
+4:30 PM · Arkay Convention Center
+Details
+12
+Jan 2027 Tue
+Madhuradhwani – Kamalakiran Vinjamuri – Violin
+6:30 PM · Arkay Convention Center
+Details
 Past Events
 ‹ Previous
 December 2026
 Next ›
+Tuesday, 15 December
+MADHURADHWANI'S SEASON CONCERT SERIES 2026 – Sri Sri Sisters (Sriya & Sreeja Srinivas) Vocal Duet
+1:30 PM · Arkay Convention Center
+View Details
+MADHURADHWANI'S SEASON CONCERT SERIES 2026 – Raga Sudha – Vocal
+11:30 AM · Arkay Convention Center
+View Details
+MADHURADHWANI'S SEASON CONCERT SERIES 2026 – Dhanya Rudrapatnam – Vocal
+10:00 AM · Arkay Convention Center
+View Details
 Monday, 14 December
 MADHURADHWANI'S SEASON CONCERT SERIES 2026 – Dr Baby Sreeram – Vocal
 6:30 PM · Arkay Convention Center
@@ -804,6 +979,9 @@ MADHURADHWANI'S SEASON CONCERT SERIES 2026 - Dr T V Gopalakrishnan – Vocal
 6:30 PM · Arkay Convention Center
 View Details
 MADHURADHWANI'S SEASON CONCERT SERIES 2026 - Abhishek Ravi Shankar – Vocal
+4:15 PM · Arkay Convention Center
+View Details
+Madhuradhwani Abhishek Ravi Shankar Vocal
 4:15 PM · Arkay Convention Center
 View Details
 மதுரத்வனி &சேவாலய பாரதி பிறந்த நாள் சிறப்பு நிகழ்ச்சி
@@ -857,6 +1035,9 @@ ACC 16th Anniversary Concert - K Gayathri – Vocal
 View Details
 ACC 16th Anniversary Concert - Abhiram Bode – Vocal
 4:15 PM · Arkay Convention Center
+View Details
+MADHURADHWANI'S SEASON CONCERT SERIES 2026-Vivek Sadhasivam Vocal
+7:04 AM · Arkay Convention Center
 View Details
 Friday, 4 December
 ACC 16th Anniversary Concert - Palghat R Ramprasad – Vocal

@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-14T19:31Z
+# fetched 2026-12-15T13:26Z
 Today's Visitors
-18366
+11200
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -130,7 +130,7 @@ Kamakoti Hall - (Krishna Gana Sabha Mini Hall)
 Sri Krishna Gana Sabha, 20, Maharajapuram Santhanam Salai
 T. Nagar, 09840619255, 044 2814 0806
 December 2026 Events Count
-1
+3
 Kamarajar Arangam Hall
 No 492, Near E 3 Police Station, Anna Salai
 Teynampet, 9790770149, 044-24349040
@@ -150,7 +150,7 @@ Kumaran Kundram(Sri Swaminatha Swamy Temple)
 Hastinapuram Main Rd, Nehru Nagar
 Chromepet
 December 2026 Events Count
-5
+6
 Lakshmi Giri Convention Hall
 Giri Building Basement , North Mada Street
 Mylapore, 044 2464 0376/2495 3820
@@ -160,7 +160,7 @@ MDnD Performance Centre
 149/1: First Floor
 Luz Church Road
 December 2026 Events Count
-25
+26
 Museum Theatre
 No 406, Pantheon Road
 Egmore, 044 2819 3238, 044 2819 3238
@@ -170,7 +170,7 @@ Music Academy Main Hall (T.T.K. Auditorium)
 Old No. 306, New No. 168, T.T. Krishnamachari Road
 Royapettah, Mylapore, 044 2811 2231 ext 21
 December 2026 Events Count
-79
+80
 Music Academy Mini Hall (Kasthuri Srinivasan Hall)
 Old No. 306, New No. 168, T.T. Krishnamachari Road
 Royapettah, Mylapore, 044 2811 2231, 044 2811 2231
@@ -190,12 +190,17 @@ Narada Gana Sabha - Main Hall
 #314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-60
+61
 Narada Gana Sabha - Swami Haridhos Giri - Mini Hall
 314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-28
+31
+NDFC - Tagore Film Centre
+Music College Road, State Bank of India Colony,,
+Raja Annamalai Puram,, 24622939
+December 2026 Events Count
+2
 P.S. Dakshinamurthy Hall
 No 215 P S Higher Secondary School Complex, R K Mutt Road, Opposite Ramakrishna Mutt
 Mylapore , 044-2461 4696
@@ -225,7 +230,7 @@ RamaRau Kala Mantap (Near Vidhyodaya School)
 111, Habibullah Road
 T. Nagar, 09840619255, 044-28343252, 28251229,2483 48
 December 2026 Events Count
-1
+2
 Ranjani Hall
 15th St, Nanganallur Co-op Society Colony
 Nanganallur, 097102 59729
@@ -235,12 +240,12 @@ Rasika Ranjani Sabha Mini Hall
 No.30/1, Sundareswarar Street Near Lady Sivaswamy School
 Mylapore, 86103 57987, 044 2464 1767
 December 2026 Events Count
-29
+33
 RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall
 No 30/1, Sundareswarar Street, Mylapore, Near Sivaswamy School
 Mylapore, 9884190454, 044 - 24641767
 December 2026 Events Count
-34
+33
 Sasthri Hall (Srinivasa Sastri Hall - Auditorium)
 Luz Church Rd, Kapali Thottam, Near Mylapore Club Auditorium (044) 24460767, (044) 24997608 Luz Church Road,
 Mylapore, 044 24997608, 044 24460767 or 044 24997608
@@ -306,6 +311,11 @@ Sri Vedantha Desikar Devasthanam
 Mylapore, , 044 24953799/43863747
 December 2026 Events Count
 1
+Srikara Anjaneya Raghavendra Sannidhanam
+No:8 Salai Street, (Near R.R. Sabha)
+Girija Garden, Mylapore, 9841054106/9677216295
+December 2026 Events Count
+3
 Sringeri Bharathi Vidyashram
 Number 20, Venkatanarayana Road Parthasarathi Puram
 T. Nagar, 04424348964 , 04424348964
@@ -330,7 +340,7 @@ TAG Center (Alwarpet)
 TT Krishnamachari Rd, CIT Colony
 Alwarpet , 044 24672741 / 9444320292, 044 49856663
 December 2026 Events Count
-4
+6
 Tattvaloka Sri Abhinava Vidyatirtha Memorial Hall
 76, Eldams Rd
 Teynampet, 24328124/25/26
@@ -345,12 +355,12 @@ The Madras Sanskrit College Auditorium
 84 Royapettah High Road (R.H.Road)
 Mylapore, 044 2498 0421
 December 2026 Events Count
-7
+24
 Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium
-103, Gopathi Narayanaswami Chetty Rd, Parthasarathi Puram, T. Nagar
+103, Gopathi Narayanaswami Chetty Rd, Parthasarathi Puram
 T. Nagar, 044 2815 2166
 December 2026 Events Count
-40
+41
 Vani Mahal - Sri P. Obul Reddy Hall
 103, Gopathi Narayanaswami Chetty Rd, Parthasarathi Puram
 T. Nagar, 09840619255, 09840619255
