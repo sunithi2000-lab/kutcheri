@@ -575,6 +575,11 @@ lineup_halls("raw_yada_2026.txt", "YADA", "7th Margazhi Yuva Utsav", "yada", RF 
               "SRS": ("Sri Ram Samaj, Ayodhya Mandapam, West Mambalam", "West Mambalam")},
              "YADA (Youth Artists Development Association) – programme from RagaFlow's listing of YADA's schedule PDF (yadatv.org); entry not printed – check before going.", "2026-12-11")
 
+# 2026-12-16: VVS Foundation & SaMaa Arts' Ekaantha Sangeetha Seva (6 am daily, 16 Dec – 15 Jan), RagaFlow's listing of the foundation's Instagram programme
+lineup_halls("raw_vvs_foundation_2026.txt", "VVS Foundation & SaMaa Arts", "Ekaantha Sangeetha Seva 2026–27", "vvs", RF + "vvs-foundation", RFL,
+             {"": ("Sri Srikara Anjaneya Raghavendra Swami Sannidhanam, Mylapore", MYL)},
+             "Ekaantha Sangeetha Seva: 6 am concert (Mylapore Times gives 6–7.30 am), programme from RagaFlow's listing (read 16 Dec 2026; it credits VVS Foundation's Instagram programme). Entry not printed (enquiries on WhatsApp +91 88075 72576) – check before going.", "2026-12-16")
+
 # Artists' own websites / listings: concerts not in any organiser schedule
 # 2026-12-10: raw_artist_sites_more_2026.txt holds later one-off finds in the same format (so the large file need not be rewritten for a few lines)
 ARTIST_SITES = "\n".join((ROOT / f).read_text() for f in ("raw_artist_sites_2026.txt", "raw_artist_sites_more_2026.txt"))

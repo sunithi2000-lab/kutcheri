@@ -97,7 +97,33 @@
 2026-12-31|15:00|Not stated|Madhu Iyer|Vocal|
 2026-12-31|16:30|Not stated|Ananya Ashok|Vocal|
 # 2026-12-07: 4 January concerts added from RagaFlow (https://ragaflow.com/season/2026/organizer/madhuradhwani; source given there: The Hindu, 1 Dec 2026). Its 6.30 pm items (31 Dec, 2–5 Jan) are lecture-demonstrations with a singer – not included.
-2027-01-02|16:30|Free|Vidya Kalyanaraman|Vocal|From RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec) – not on Madhuradhwani's own page yet, check before going.
-2027-01-03|16:30|Free|T.S. Pattabhirama Pandit|Vocal|From RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec) – not on Madhuradhwani's own page yet, check before going.
-2027-01-04|16:30|Free|Jayashree Aravind|Vocal|From RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec) – not on Madhuradhwani's own page yet, check before going.
-2027-01-05|16:30|Free|Ashok Subramaniam|Vocal|From RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec) – not on Madhuradhwani's own page yet, check before going.
+2027-01-02|16:30|Free|Vidya Kalyanaraman|Vocal|From RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec); now also on Madhuradhwani's own concerts page (16 Dec 2026).
+2027-01-03|16:30|Free|T.S. Pattabhirama Pandit|Vocal|From RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec); now also on Madhuradhwani's own concerts page (16 Dec 2026, printed "Pattabhirama Pandit").
+2027-01-04|16:30|Free|Jayashree Aravind|Veena|From RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec); Madhuradhwani's own concerts page (16 Dec 2026) prints "Jayashree Arvind – Veena" – form changed from vocal to veena.
+2027-01-05|16:30|Free|Ashok Subramaniam|Vocal|From RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec); now also on Madhuradhwani's own concerts page (16 Dec 2026).
+# 2026-12-16: new on Madhuradhwani's own concerts page (watcher snapshot madhuradhwani-concerts, run 2026-12-15 13:26Z): 31 Dec 11.30 am, the 10 am – 3 pm concerts of 2–7 Jan
+#   and 12 Jan. Not included: 3 Jan 6.30 pm "Malarum Ninaivugal – Memories That Bloom" and 5 Jan 6.30 pm "Beyond Sound …" (thematic presentations, no performer/form).
+#   3 Jan 11.30 am Sreeranjane Kaushik and 12 Jan 4.30 pm Vishruthi Girish were already listed without an organiser – set to Madhuradhwani in raw_overrides_2026.txt.
+#   The page no longer shows 6.30 pm concerts on 2 and 4 Jan (Padmashree Srinivasan, Ashwath Narayanan, from RagaFlow) – kept for now.
+2026-12-31|11:30|Not stated|Vikram Nitin|Vocal|Added 16 Dec 2026.
+2027-01-02|10:00|Not stated|Madurai Shri Sisters|Vocal Duet|Added 16 Dec 2026.
+2027-01-02|11:30|Not stated|Arvind Balaji|Vocal|Added 16 Dec 2026.
+2027-01-02|13:30|Not stated|Mahanya Shree|Vocal|Added 16 Dec 2026.
+2027-01-02|15:00|Not stated|Anugraha Lakshmanan|Vocal|Added 16 Dec 2026.
+2027-01-03|10:00|Not stated|Taarun Ganesh|Vocal|Added 16 Dec 2026.
+2027-01-03|13:30|Not stated|Vaishnavi Muddam|Veena|Added 16 Dec 2026.
+2027-01-03|15:00|Not stated|Kamala Deepthi|Vocal|Added 16 Dec 2026.
+2027-01-04|10:00|Not stated|Rishabh Rajesh|Vocal|Added 16 Dec 2026.
+2027-01-04|11:30|Not stated|Arya Nagarajan|Vocal|Added 16 Dec 2026.
+2027-01-04|13:30|Not stated|Srikrupa S.|Vocal|Added 16 Dec 2026. Printed "Srikrupa S".
+2027-01-04|15:00|Not stated|Nachikethan Vivek Srinivasan|Vocal|Added 16 Dec 2026.
+2027-01-05|10:00|Not stated|Mahati Sudhagar|Vocal|Added 16 Dec 2026.
+2027-01-05|11:30|Not stated|Preethi Mahathi|Vocal Duet|Added 16 Dec 2026. Printed "Preethi Mahathi – Vocal Duet".
+2027-01-05|13:30|Not stated|Sriranjani Haran|Vocal|Added 16 Dec 2026.
+2027-01-05|15:00|Not stated|Pathangi Brothers|Vocal Duet|Added 16 Dec 2026.
+2027-01-06|10:00|Not stated|Gyandev Pappu & Saketh Pantulu|Violin Duet|Added 16 Dec 2026.
+2027-01-06|11:30|Not stated|V. Lavanya|Vocal|Added 16 Dec 2026. Printed "V Lavanya".
+2027-01-06|13:30|Not stated|S.R. Eshwar|Vocal|Added 16 Dec 2026. Printed "S R Eshwar".
+2027-01-07|15:00|Not stated|Ashwat Subbaraman|Vocal|Added 16 Dec 2026.
+2027-01-07|16:30|Not stated|Krithika Natarajan|Vocal|Added 16 Dec 2026.
+2027-01-12|18:30|Not stated|Kamalakiran Vinjamuri|Violin|Added 16 Dec 2026.

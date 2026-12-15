@@ -1,0 +1,35 @@
+# VVS Foundation & SaMaa Arts – Ekaantha Sangeetha Seva 2026–27: one early-morning concert a day, 6 am, 16 Dec 2026 – 15 Jan 2027, at the
+#   Sri Srikara Anjaneya Raghavendra Swami Sannidhanam, Mylapore (near R.R. Sabha).
+# Source: RagaFlow's listing https://ragaflow.com/season/2026/organizer/vvs-foundation (read 16 Dec 2026; 31 programmes; it credits "VVS Foundation's Instagram:
+#   the programme"). No end time or entry printed (enquiries on WhatsApp +91 88075 72576). Mylapore Times (9 Dec 2026) gives the series as 6–7.30 am.
+# People printed without an instrument are named in the note; a main artist printed without a form is given as a vocalist where that is the artist's usual form (noted).
+# Not included: 21 Dec Dr. Sanjay Subramanian with Durai Srinivasan and Ravindra Bharathy (no forms printed – format unclear); 31 Dec Shenkottai Hariharasubramanian,
+#   Sahana Sreeram and Gopi Lakshminarayanan ("bhajan"). Already listed from the artists' own pages (not repeated here): 29 Dec J.B. Keerthana, 2 Jan Sandeep Narayan,
+#   10 Jan Charumathi Raghuraman.
+# date|start|end|entry|hall|mains|accompanists|note
+2026-12-16|06:00||Not stated||Carnatica Brothers (Vocal)|Vittal Ramamurthy (Violin), Mannargudi Easwaran (Mridangam), Alathur T. Rajaganesh (Kanjira)|
+2026-12-17|06:00||Not stated||Anirudh Venkatesh (Vocal)|Sahana Vasudevan (Violin), Trivandrum D. Rajagopal (Kanjira)|Also printed: S. Kalainath (instrument not printed).
+2026-12-18|06:00||Not stated||Nisha Rajagopal (Vocal)|V.S.P. Gayatri Sivani (Violin), Kumbakonam K. Swaminathan (Mridangam), H. Prasanna (Ghatam)|
+2026-12-19|06:00||Not stated||Malavika Sundar (Vocal)|M. Vijay (Violin), Payyanur T. Govindaprasad (Morsing)|Form not printed (given as vocal). Also printed: Raghavan Sai (instrument not printed).
+2026-12-20|06:00||Not stated||S. Karthick – Heartbeat Ensemble (Ghatam)||Printed "S. Karthick ghatam Heartbeat Ensemble" (percussion ensemble).
+2026-12-22|06:00||Not stated||A.S. Murali (Vocal)|Ravi Balasubramanian (Ghatam)|Also printed: Raman Iyer and Arvind Ranganathan (instruments not printed).
+2026-12-23|06:00||Not stated||Revathi Subramanian (Vocal)|Bhargav Tumkur (Violin)|Form not printed (given as vocal). Also printed: Madurai M.S. Venkatasubramanian (instrument not printed).
+2026-12-24|06:00||Not stated||Ashwath Narayanan (Vocal)|Sayee Rakshit (Violin), Delhi Sairam (Mridangam)|
+2026-12-25|06:00||Not stated||V.V.S. Murari (Violin)|Srimushnam Raja Rao (Mridangam)|
+2026-12-26|06:00||Not stated||B. Balasubrahmaniyan (Vocal), Tiruvarur S. Girish (Vocal)|Delhi R. Sridhar (Violin), Nerkunam Sankar (Kanjira)|Also printed: KMS Mani (instrument not printed).
+2026-12-27|06:00||Not stated||Kruthi Bhat (Vocal)|Kamalakiran Vinjamuri (Violin), Patri Satish Kumar (Mridangam)|Also printed: Sriram Ramesh (instrument not printed).
+2026-12-28|06:00||Not stated||D. Raghavachari (Vocal)|Sanjay Suresh (Violin), Udupi S. Sreedhar (Ghatam)|Also printed: Arvind Raman (instrument not printed).
+2026-12-30|06:00||Not stated||V. Shankaranarayanan (Vocal)|V.V. Ravi (Violin), Thanjavur Murugaboopathi (Mridangam), Udupi S. Srikanth (Kanjira)|Form not printed (given as vocal).
+2027-01-01|06:00||Not stated||Vanitha Suresh (Vocal)||Also printed: R. Satish Kumar, Burra Sriram and Sathya Ganesan (instruments not printed).
+2027-01-03|06:00||Not stated||J.B. Sruthi Sagar (Flute)|Sruti Sarathy (Violin), Sai Giridhar (Mridangam), Vazhappally R. Krishnakumar (Ghatam)|
+2027-01-04|06:00||Not stated||Bhargavi Balasubramaniam (Vocal)|Bombay R. Madhavan (Violin), Guru Raghavendra (Mridangam), S. Sunil Kumar (Kanjira)|
+2027-01-05|06:00||Not stated||Jayashree Vaidyanathan (Vocal)|Pappu Gyandev (Violin)|Form not printed (given as vocal). Also printed: A.V. Manikandan (instrument not printed).
+2027-01-06|06:00||Not stated||Anahita (Vocal), Apoorva (Vocal)|L. Ramakrishnan (Violin), Akshay Anantapadmanabhan (Mridangam), B.S. Purushothaman (Kanjira)|Printed "Anahita Apoorva".
+2027-01-07|06:00||Not stated||V.K. Manimaran (Vocal)|B.V. Raghavendra Rao (Violin), B. Sivaraman (Mridangam), N. Guruprasad (Ghatam)|Form not printed (given as vocal).
+2027-01-08|06:00||Not stated||Kiranavali Vidyasankar (Vocal)|Haritha Narayanan (Violin), N. Rajaraman (Ghatam)|Form not printed (given as vocal). Also printed: Mavelikara Balachandran (instrument not printed).
+2027-01-09|06:00||Not stated||Abilash Giriprasad (Vocal)|B. Ananthakrishnan (Violin), Thiruvarur Vaidhyanathan (Mridangam), K.V. Gopalakrishnan (Kanjira)|
+2027-01-11|06:00||Not stated||Ranjani Sivakumar (Vocal)|C.S. Chinmayi (Violin), Aduthurai G. Guruprasadh (Mridangam), S. Venkataramanan (Kanjira)|Form not printed (given as vocal).
+2027-01-12|06:00||Not stated||Yaso Ponnudurai (Vocal)|J.P. Suriya Nambisan (Mridangam), S. Shri Sainath (Ghatam)|Form not printed (given as vocal). Also printed: Srihari Vittal (instrument not printed).
+2027-01-13|06:00||Not stated||Sikkil Gurucharan (Vocal)|Kishore Ramesh (Mridangam)|Also printed: Devanarayanan (instrument not printed).
+2027-01-14|06:00||Not stated||Sid Sriram (Vocal)|S. Varadarajan (Violin), Neyveli B. Venkatesh (Mridangam), V. Anirudh Athreya (Kanjira)|
+2027-01-15|06:00||Not stated||Rajhesh Vaidhya (Veena)||Printed "Rajesh Vaidhya veena".
