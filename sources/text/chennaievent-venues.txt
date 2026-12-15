@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-15T13:26Z
+# fetched 2026-12-15T19:31Z
 Today's Visitors
-11200
+83011
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -17,7 +17,7 @@ Arkay Convention Center
 No 146/3 OMS Lakshana, Royapettah High Road, Corner Landmark:Near Luz,
 Mylapore, 9381007317 , 044-2466 1130, 044-6642 1453
 December 2026 Events Count
-71
+77
 Arulmighu Ashtalakshmi Temple
 1, Mahalakshmi Kovil Street, Kalakshetra Colony
 Besant Nagar
@@ -195,7 +195,7 @@ Narada Gana Sabha - Swami Haridhos Giri - Mini Hall
 314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-31
+32
 NDFC - Tagore Film Centre
 Music College Road, State Bank of India Colony,,
 Raja Annamalai Puram,, 24622939
@@ -230,7 +230,7 @@ RamaRau Kala Mantap (Near Vidhyodaya School)
 111, Habibullah Road
 T. Nagar, 09840619255, 044-28343252, 28251229,2483 48
 December 2026 Events Count
-2
+3
 Ranjani Hall
 15th St, Nanganallur Co-op Society Colony
 Nanganallur, 097102 59729
@@ -251,6 +251,11 @@ Luz Church Rd, Kapali Thottam, Near Mylapore Club Auditorium (044) 24460767, (04
 Mylapore, 044 24997608, 044 24460767 or 044 24997608
 December 2026 Events Count
 19
+Sastra University - Chennai Campus
+Vadapalani (Behind AVM Theatre)
+Vadapalani, 04362 350001 ext 9
+December 2026 Events Count
+2
 Sath Sangam Hall
 Sath Sangam Street, Venkatapuram
 Near: Karur Vysya Bank, Ambattur, 9444087452
@@ -340,7 +345,7 @@ TAG Center (Alwarpet)
 TT Krishnamachari Rd, CIT Colony
 Alwarpet , 044 24672741 / 9444320292, 044 49856663
 December 2026 Events Count
-6
+7
 Tattvaloka Sri Abhinava Vidyatirtha Memorial Hall
 76, Eldams Rd
 Teynampet, 24328124/25/26

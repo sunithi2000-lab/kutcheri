@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-15T13:26Z
+# fetched 2026-12-15T19:31Z
 Select Language
 English
 Tamil
@@ -334,6 +334,9 @@ Free | Offline
 Kalyanapuram S Aravind - Vocal | Soulfest 2026
 Sun, 20th Dec 2026 | 2:30 PM
 Ticketed | Offline
+Carnatic Vocal concert by Bhargavi Balasubramaniyam
+Sun, 20th Dec 2026 | 3:00 PM
+Free | Offline
 Ghatam Ensemble | Narada Gana Sabha
 Sun, 20th Dec 2026 | 3:30 PM
 Ticketed | Offline
@@ -364,6 +367,9 @@ Free | Offline
 4.30pm V Venkatanagarajan - Vocal | 7.00pm Sivasri Tejasvi Surya - Namasankeerthanam | The Indian Fine Arts Society
 Sun, 20th Dec 2026 | 4:30 PM
 Ticketed | Offline
+Carnatic Vocal concert by Chandana Bala Kalyan
+Sun, 20th Dec 2026 | 4:30 PM
+Free | Offline
 Carnatic Vocal | Sandeep Narayan | Kalakshetra Foundation
 Sun, 20th Dec 2026 | 6:00 PM
 Ticketed | Offline
@@ -377,6 +383,9 @@ Shashank Subramanyam - Carnatic Flute | Nada Sudha
 Sun, 20th Dec 2026 | 6:15 PM
 Ticketed | Offline
 Carnatic Vocal Concert by OS Arun
+Sun, 20th Dec 2026 | 6:30 PM
+Free | Offline
+Carnatic Violin concert by Charumathi Raghuram
 Sun, 20th Dec 2026 | 6:30 PM
 Free | Offline
 Carnatic Vocal by Palghat R Ramprasad | Sri Thyaga Brahma Gana Sabha

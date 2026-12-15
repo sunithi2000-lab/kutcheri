@@ -1,13 +1,9 @@
 # https://www.jayanthikumaresh.com/schedule/
-# fetched 2026-12-15T13:26Z
+# fetched 2026-12-15T19:31Z
 JAYANTHI KUMARESH
 JK
 SCHEDULE
 UPCOMING SCHEDULE
-Date / Time : Dec 15, 2026 / 4:00 pm
-Venue :
-Music Academy, Chennai
-Music Conference Inauguration-Music Academy
 Date / Time : Dec 20, 2026 / 6:30 pm
 Venue :
 Veena Concert - Mylapore Fine Arts, Chennai
@@ -37,6 +33,10 @@ Venue :
 Collaboration with Pianist Anil Srinivasan, Kalakshetra, Chennai
 Margazhi music festival, 2026
 PAST SCHEDULE
+Date / Time : Dec 15, 2026 / 4:00 pm
+Venue :
+Music Academy, Chennai
+Music Conference Inauguration-Music Academy
 Date / Time : Dec 12, 2026 / 6:00 pm
 Venue :
 Veena Concert - Yadugiri Matt, Malleswaram, Bengaluru
@@ -73,10 +73,6 @@ Date / Time : Oct 25, 2026 / 11:00 am
 Venue :
 Indian Music Experience Museum, Bangalore
 Tuning Into the Veena
-Date / Time : Oct 24, 2026 / 6:00 pm
-Venue :
-Indian Music Experience Museum, Bangalore
-Musicians in the Museum
 PHOTO CREDIT: VINAY DUTTA, USHA KRIS & BALU MASTI
 © 2024 JAYANTHI KUMARESH | ALL RIGHTS ARE RESERVED
 SUBSCRIBE TO OUR

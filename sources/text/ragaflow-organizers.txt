@@ -1,5 +1,5 @@
 # https://ragaflow.com/season/2026/organizers
-# fetched 2026-12-15T13:26Z
+# fetched 2026-12-15T19:31Z
 Skip to main content
 ragaflow
 Search for any Carnatic music raga or song
@@ -72,16 +72,16 @@ Kalakshetra
 20 Dec to 27 Dec
 2
 Kartik Fine Arts
-Mylapore · Alwarpet · 1 Dec to 3 Jan · 5 today
+Mylapore · Alwarpet · 1 Dec to 3 Jan · 4 today
 132
 Kauvery Hospital
 Vadapalani · 5 Dec to 13 Dec
 16
 Sri Krishna Gana Sabha
-T. Nagar · 13 Dec to 3 Jan · 5 today
+T. Nagar · 13 Dec to 3 Jan · 6 today
 97
 Lasya
-Thoraipakkam · 16 Dec to 30 Dec
+Thoraipakkam · 16 Dec to 30 Dec · 2 today
 24
 Live4You
 Egmore · 29 Dec to 3 Jan
@@ -105,7 +105,7 @@ Mudhra
 T. Nagar · 1 Dec to 27 Dec · 1 today
 27
 The Music Academy
-Royapettah · 15 Dec to 1 Jan · 2 today
+Royapettah · 15 Dec to 1 Jan · 8 today
 116
 The Mylapore Fine Arts Club
 Mylapore · 18 Dec to 1 Jan
@@ -126,13 +126,13 @@ OMR Margazhi Festival
 Sholinganallur · 17 Dec to 20 Dec
 7
 Sri Parthasarathy Swami Sabha
-Mylapore · Alwarpet · 2 Dec to 5 Jan
+Mylapore · Alwarpet · 2 Dec to 5 Jan · 2 today
 156
 RASA (Ramana Sunritya Aalaya)
 Thiruvanmiyur · 28 Dec to 4 Jan
 9
 Rasoham
-Alwarpet · 12 Dec to 21 Dec
+Alwarpet · 12 Dec to 21 Dec · 1 today
 6
 Rotary Club of Madras Coromandel
 Royapettah · 3 Dec
@@ -141,7 +141,7 @@ Sanjay Sabha Live
 Raja Annamalaipuram · Taramani · 24 Dec to 28 Dec
 3
 Sastra Satsangh
-Vadapalani · 16 Dec to 14 Jan
+Vadapalani · 16 Dec to 14 Jan · 2 today
 68
 SciArtsRUs
 Mylapore · Nanganallur · 23 Dec to 29 Dec
@@ -162,13 +162,13 @@ Tamil Isai Sangam
 George Town · 21 Dec to 1 Jan
 29
 Sri Thyaga Brahma Gana Sabha
-T. Nagar · 10 Dec to 14 Jan · 6 today
+T. Nagar · 10 Dec to 14 Jan · 5 today
 134
 TTVV Trust
 Teynampet · Mylapore · 23 Dec to 1 Jan
 12
 VVS Foundation
-Mylapore · 16 Dec to 15 Jan
+Mylapore · 16 Dec to 15 Jan · 1 today
 31
 YADA
 West Mambalam · Mylapore · 20 Dec to 25 Dec

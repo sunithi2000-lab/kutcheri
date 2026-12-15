@@ -1,27 +1,27 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-15T13:26Z
+# fetched 2026-12-15T19:31Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(342)
-, 342 concerts
+(336)
+, 336 concerts
 Today
-(6)
-, 6 concerts
+(11)
+, 11 concerts
 This weekend
 (41)
 , 41 concerts
 This week
-(99)
-, 99 concerts
+(93)
+, 93 concerts
 All cities
 Chennai
-(342)
-, 342 concerts
+(336)
+, 336 concerts
 Bengaluru
-(40)
-, 40 concerts
+(39)
+, 39 concerts
 Mylapore
 (3)
 , 3 concerts
@@ -29,38 +29,6 @@ Free only
 (off)
 List
 WhatsApp text
-Tue, 15 Dec(6)
-, 6 events
-3:30 pm IST
-3.30 PM Carnatic Vocal by Ravi Kiran G | 6.30 PM Carnatic Vocal by Saketharaman S | Narada Gana Sabha
-Narada Gana Sabha
-G Ravi Kiran (vocal)
-Ticketed
-4:00 pm IST
-Carnatic Vocal Concert by N Vijay Siva
-Krishna Gana Sabha
-N Vijay Siva (vocal), R. Hemalatha (violin), J Vaidyanathan (mridangam), Anirudh Athreya (kanjira)
-Ticketed
-4:00 pm IST
-Nagaswaram: Iluppapattu B Vinodh & Thiruthuraipoondi S Poornachandran (Nagaswaram)
-The Music Academy
-Iluppapattu B Vinodh (nagaswaram), Thiruthuraipoondi S Poornachandran (nagaswaram)
-Ticketed
-4:00 pm IST
-4.00 PM | Mambalam S Santhanam | 6.30 PM | Malladi Suribabu - Charsur Arts Foundation
-My Bungalow
-Mambalam S Santhanam, Malladi Suribabu
-Ticketed
-6:30 pm IST
-Shobana | Bharatanatyam | Bharat Kalachar
-Bharat Kalachar
-Shobana (bharatanatyam)
-Ticketed
-7:00 pm IST
-Nritya Choodamani - Bharatanatyam by Dr Srinidhi Chidambaram
-Krishna Gana Sabha
-Srinidhi Chidambaram (bharatanatyam)
-Ticketed
 Wed, 16 Dec(11)
 , 11 events
 9:00 am IST
@@ -1849,8 +1817,7 @@ Mon, Dec
 no concerts
 15
 Tue, Dec
-6
-concerts
+no concerts
 16
 Wed, Dec
 11
