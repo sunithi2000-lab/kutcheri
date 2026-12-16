@@ -1,5 +1,5 @@
 # https://ragarasa.in/
-# fetched 2026-12-15T19:31Z
+# fetched 2026-12-16T08:08Z
 RāgaRasa
 INDIAN CLASSICAL ARTS
 Stop Missing Classical Music Performances
@@ -51,10 +51,10 @@ View Details
 10 Days
 Carnatic Vocal
 Carnatic Instrumental
-Folk Percussion
-Classical Dance
 Folk Dance
+Classical Dance
 Folk Music
+Folk Percussion
 Fusion
 Hindustani Classical Music
 Kutty Kutchery Festival 2026 – Rasoham, Alwarpet
@@ -74,8 +74,8 @@ Narada Gana Sabha, Chennai, Tamil Nadu
 View Details
 17 Days
 Carnatic Vocal
-Carnatic Devotional Music
 Carnatic Instrumental
+Carnatic Devotional Music
 Charsur December Season Music Festival 2026 – Dvayam (Sounds of Duality)
 Vittal Rangan
 15 Dec – 31 Dec 2026

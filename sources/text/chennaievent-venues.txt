@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-15T19:31Z
+# fetched 2026-12-16T08:08Z
 Today's Visitors
-83011
+83308
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -61,7 +61,7 @@ Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Hall (2nd Floor)
 East Mada St
 Mylapore
 December 2026 Events Count
-13
+18
 Brahmashri Subramania Deekshitar Swamy Home
 4/11, Venkateshwara street, Radhanagaram,
 Chromepet,, 9444060535, 44 22653535
@@ -95,7 +95,7 @@ Ganamritha Hall
 No:27/15, Sambandham Street,
 Devanathan Road, Mandavelli, 9840971562
 December 2026 Events Count
-2
+3
 Gari Care - Mogappair
 3/1, Kamadhenu 2nd Street (Behind Narayana Olympiad School)
 Golden Geroge Nagar, Mogappair - East, 099444 59444, 099444 59444
@@ -130,7 +130,7 @@ Kamakoti Hall - (Krishna Gana Sabha Mini Hall)
 Sri Krishna Gana Sabha, 20, Maharajapuram Santhanam Salai
 T. Nagar, 09840619255, 044 2814 0806
 December 2026 Events Count
-3
+4
 Kamarajar Arangam Hall
 No 492, Near E 3 Police Station, Anna Salai
 Teynampet, 9790770149, 044-24349040
@@ -160,7 +160,7 @@ MDnD Performance Centre
 149/1: First Floor
 Luz Church Road
 December 2026 Events Count
-26
+27
 Museum Theatre
 No 406, Pantheon Road
 Egmore, 044 2819 3238, 044 2819 3238
@@ -170,7 +170,7 @@ Music Academy Main Hall (T.T.K. Auditorium)
 Old No. 306, New No. 168, T.T. Krishnamachari Road
 Royapettah, Mylapore, 044 2811 2231 ext 21
 December 2026 Events Count
-80
+81
 Music Academy Mini Hall (Kasthuri Srinivasan Hall)
 Old No. 306, New No. 168, T.T. Krishnamachari Road
 Royapettah, Mylapore, 044 2811 2231, 044 2811 2231
@@ -190,22 +190,22 @@ Narada Gana Sabha - Main Hall
 #314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-61
+62
 Narada Gana Sabha - Swami Haridhos Giri - Mini Hall
 314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-32
+34
 NDFC - Tagore Film Centre
 Music College Road, State Bank of India Colony,,
 Raja Annamalai Puram,, 24622939
 December 2026 Events Count
-2
+5
 P.S. Dakshinamurthy Hall
 No 215 P S Higher Secondary School Complex, R K Mutt Road, Opposite Ramakrishna Mutt
 Mylapore , 044-2461 4696
 December 2026 Events Count
-1
+2
 PSBB School, KK Nagar
 29, Alagiri Sami Salai
 K K nagar
@@ -220,7 +220,7 @@ Ragasudha Hall
 85/ Near Nageshwararao Park, 3/2, Luz Ave, Bhaskarapuram
 Mylapore, 044 2499 2672 , 044 2499 2672
 December 2026 Events Count
-42
+45
 Rajah Annamalai Mandram
 No 5, Rajah Annamalai Mandram, Esplanade Road, Opp to Tiruvalluvar Bus Terminus
 BROADWAY, 044 2534 1958
@@ -330,7 +330,7 @@ Sringeri Jagadguru Pravachana Mandiram
 New no:23 (old no:9) Jeth Nagar, (opp to Mandavelli MRTS), Sringeri Mutt Road
 Raja Annamalai Puram, **, 044-24957074
 December 2026 Events Count
-8
+9
 Sunaadalahari
 52, CP Ramaswamy Iyer Rd, Sriram Colony
 Abhiramapuram, 98402 59058

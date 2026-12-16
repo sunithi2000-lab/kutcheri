@@ -1,5 +1,5 @@
 # https://chennai2go.in/events/music
-# fetched 2026-12-15T19:31Z
+# fetched 2026-12-16T08:08Z
 Skip to content
 City2Go app
 Free on Google Play
@@ -12,7 +12,7 @@ Categories
 Music
 MUSIC
 Live Music, Concerts & Kutcheris in Chennai
-42 events coming up across Chennai: mostly music (42). 1 is free.
+47 events coming up across Chennai: mostly music (47). 2 are free.
 Follow
 All upcoming
 Today
@@ -44,11 +44,17 @@ Cigarettes After Sex – The Midnight Circle
 8:30 PM · Origami - The Asian Bar
 Runs until Sat 19 Dec
 ₹759+
+Tribute to Leon Ireland Featuring The OG Moksha
+9:00 PM · Bay 146, Cathedral Road & Gopalapuram
+₹250
 Tribute to The OG Moksha
 9:00 PM · Bay 146, Mylapore
 ₹250
 Saturday
 19 December
+M
+Yuvan Shankar Raja Live in Concert
+6:00 PM · Chennai
 Unnikrishnan & Uthara Classical Concert
 6:30 PM · Bharat Kalachar, T. Nagar
 Unnikrishnan & Uthara Present Classical Concert
@@ -85,6 +91,9 @@ Issai Sangamam Live Music Concert
 6:30 AM · Avadi
 Chennai Drum Fest 2026
 6:00 PM · Sir Mutha Venkatasubba Rao Concert Hall, Chetpet & Kilpauk
+Jamming Night - Chennai
+8:00 PM · Kreate by Kraft, Nandanam
+₹299+
 Sunday
 27 December
 Malladi Brothers Classical Concert
@@ -172,8 +181,11 @@ Candlelight: Tribute to Arijit Singh
 Candlelight: Tribute to A.R. Rahman
 8:00 PM · Museum Theatre, Egmore
 ₹545+
+Candlelight: Tribute to A.R. Rahman at Museum Theatre
+8:00 PM · Museum Theatre, Egmore
+₹545+
 Still running
-Started earlier and on for a while yet · 6
+Started earlier and on for a while yet · 7
 M
 Chennai December Music Season 2026–2027 (Margazhi)
 Various sabhas across Chennai
@@ -182,6 +194,11 @@ M
 Sunaadalahari Music Season 2026
 Sunaadalahari, Alwarpet
 Runs until Thu 31 Dec
+M
+Madhuradhwani December Music Season Concerts
+Arkay Convention Centre, Mylapore
+Runs until Fri 25 Dec
+Free
 M
 Chennai December Season 2026
 Various venues
@@ -245,8 +262,8 @@ All categories
 WHERE
 Nandanam
 Adyar
-Nandambakkam
 Guindy
+Nandambakkam
 T. Nagar
 Vadapalani & Kodambakkam
 East Coast Road (ECR)

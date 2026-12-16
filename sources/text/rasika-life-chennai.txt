@@ -1,24 +1,24 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-15T19:31Z
+# fetched 2026-12-16T08:08Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(336)
-, 336 concerts
+(338)
+, 338 concerts
 Today
 (11)
 , 11 concerts
 This weekend
-(41)
-, 41 concerts
+(42)
+, 42 concerts
 This week
-(93)
-, 93 concerts
+(94)
+, 94 concerts
 All cities
 Chennai
-(336)
-, 336 concerts
+(338)
+, 338 concerts
 Bengaluru
 (39)
 , 39 concerts
@@ -384,8 +384,8 @@ Ticketed
 Ethiraja Kalyana Nilayam
 Trichur Brothers (vocal)
 Ticketed
-Sun, 20 Dec(23)
-, 23 events
+Sun, 20 Dec(24)
+, 24 events
 9:00 am IST
 Carnatic Vocal by Manasa Subramaniam
 The Mylapore Fine Arts Club
@@ -477,6 +477,11 @@ Kalakshetra
 Sandeep Narayan
 Ticketed
 6:00 pm IST
+A Performative Conversation with G. Ramanathan: Kuzhaivu & Keys Saxophone
+Rasoham
+G. Ramanathan (saxophone)
+Free
+6:00 pm IST
 Carnatic Vocal by Abhishek Raghuram | Narada Gana Sabha
 Narada Gana Sabha
 Abhishek Raghuram (vocal)
@@ -501,8 +506,8 @@ Vishaka Hari | Sriranga Mahathmayam Musical Discourse | Bharat Kalachar
 Bharat Kalachar
 Vishakha Hari (musical discourse)
 Ticketed
-Mon, 21 Dec(14)
-, 14 events
+Mon, 21 Dec(15)
+, 15 events
 9:00 am IST
 Vocal: Sankari Krishnan (Vocal)
 The Music Academy
@@ -553,6 +558,11 @@ Bharatanatyam Dance by Meenakshi Sreenivasan | Kalakshetra Foundation
 Bharata Kalakshetra Foundation
 Meenakshi Srinivasan (bharatanatyam)
 Ticketed
+6:00 pm IST
+A Performative Conversation with Sarvesh Karthick - Just Beat it!
+Rasoham
+Sarvesh Karthick (mridangam)
+Free
 6:30 pm IST
 Carnatic Vocal by Kunnakudi Balamuralikrishna | Narada Gana Sabha
 Narada Gana Sabha
@@ -1836,11 +1846,11 @@ Sat, Dec
 concerts
 20
 Sun, Dec
-23
+24
 concerts
 21
 Mon, Dec
-14
+15
 concerts
 22
 Tue, Dec
