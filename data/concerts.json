@@ -11623,6 +11623,32 @@
   "fetched": "2026-12-16"
  },
  {
+  "id": "as-2026-12-16-0900-drpremaran",
+  "date": "2026-12-16",
+  "start": "09:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Dr. Prema Rangarajan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. Prema Rangarajan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Carnatic Concert – Vocal\", Wed 16 Dec, 9 am, Bhavan Mini Hall (PAC Ramasamy Hall, 2nd floor) (watcher snapshot of 16 Dec 2026, read 17 Dec 2026). Accompanists and entry not printed (the first part of the festival was free).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "ma-2026-12-16-0900",
   "date": "2026-12-16",
   "start": "09:00",
@@ -11832,6 +11858,32 @@
   "note": "Entry updated 13 Dec 2026: MDnD lists this concert as free.",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "as-2026-12-16-1130-shakthimur",
+  "date": "2026-12-16",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Shakthi Muralidaran",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shakthi Muralidaran",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Carnatic Concert – Vocal\", Wed 16 Dec, 11.30 am, Bhavan Mini Hall (PAC Ramasamy Hall, 2nd floor) (watcher snapshot of 16 Dec 2026, read 17 Dec 2026). Accompanists and entry not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "md-2026-12-16-1130",
@@ -12751,6 +12803,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-16-1630-supriyaraj",
+  "date": "2026-12-16",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Supriya Raja",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Supriya Raja",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Carnatic Concert – Vocal\", Wed 16 Dec, 4.30 pm, Bhavan Mini Hall (PAC Ramasamy Hall, 2nd floor) (watcher snapshot of 16 Dec 2026, read 17 Dec 2026). Accompanists and entry not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "cg-2026-12-16-1630",
   "date": "2026-12-16",
   "start": "16:30",
@@ -12853,6 +12931,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "'Isai Peroli' title. Listed with V.V.S. Murari, S.J. Arjun Ganesh, G. Chandrasekara Sharma (ghatam) (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Main Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "as-2026-12-16-1800-gravikiran",
+  "date": "2026-12-16",
+  "start": "18:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "G. Ravikiran",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "G. Ravikiran",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Carnatic Concert – Vocal\", Wed 16 Dec, 6 pm, Bhavan Mini Hall (PAC Ramasamy Hall, 2nd floor) (watcher snapshot of 16 Dec 2026, read 17 Dec 2026). Accompanists and entry not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "skgk-2026-12-16-1800",
@@ -13139,17 +13243,17 @@
   "fetched": "2026-12-09"
  },
  {
-  "id": "as-2026-12-16-1830-kunnakudim",
+  "id": "as-2026-12-16-1830-vigneshish",
   "date": "2026-12-16",
   "start": "18:30",
   "end": "",
   "slot": "Evening",
-  "main_artist": "Kunnakudi M. Balamuralikrishna",
+  "main_artist": "Vignesh Ishwar",
   "main_instrument": "Vocal",
   "concert_type": "Vocal",
   "performers": [
    {
-    "name": "Kunnakudi M. Balamuralikrishna",
+    "name": "Vignesh Ishwar",
     "instrument": "Vocal",
     "role": "main"
    }
@@ -13161,8 +13265,8 @@
   "area": "T. Nagar",
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
-  "note": "Listed on NatyaNetwork's Margazhi 2026 listing (read 22–23 Nov 2026) at \"Swaminathan Vani Mahal\", 6.30 pm, ticketed. Organiser as printed on MDnD (\"| Sri Thyaga Brahma Gana Sabha\"). Accompanists not listed.",
-  "fetched": "2026-11-27"
+  "note": "Changed 17 Dec 2026: the sabha's MDnD page (watcher run 16 Dec 2026 08:08Z) prints \"Carnatic Vocal by Vignesh Ishwar – Sri Thyaga Brahma Gana Sabha\", Wed 16 Dec, 6.30 pm, Vani Mahal, in the slot earlier listed as Kunnakudi M. Balamuralikrishna. Accompanists not listed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "cg-2026-12-16-1845",
@@ -13294,13 +13398,13 @@
    }
   ],
   "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Bharatiya Vidya Bhavan, Mylapore",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
   "area": "Mylapore",
-  "source_url": "https://akshayrammridangam.com/upcoming-events/",
-  "source_label": "Accompanist's website",
-  "note": "Printed \"Bharathi Vidya Bhavan, Mylapore\"; hall and organiser not named. From mridangist R. Akshay Ram's concert list (read 7 Dec 2026). Other accompanists and entry not printed.",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bharathi Vidya Bhavan, Mylapore\"; hall and organiser not named. From mridangist R. Akshay Ram's concert list (read 7 Dec 2026). Other accompanists and entry not printed. Organiser and hall found 17 Dec 2026: chennaievent.com's listing prints \"Bhavan's Margazhi Mahotsav – 2026 – Carnatic Concert – Vocal\", Madurai N Sivaganesh, 7.30 pm, Bhavan Mini Hall (PAC Ramasamy Hall, 2nd floor).",
   "fetched": "2026-10-12"
  },
  {
@@ -46902,6 +47006,37 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-28-1800-sreshwar",
+  "date": "2026-12-28",
+  "start": "18:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "S.R. Eshwar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S.R. Eshwar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Dr. Subhashree Sivaramakrishna",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Nandalala Temple, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://mychennaicity.in/chennai-local-events/subhashree-sivaramakrishna-nandalala-temple-28-december-2026",
+  "source_label": "mychennaicity.in listing (accompanist's schedule sheet)",
+  "note": "From violinist Dr. Subhashree Sivaramakrishna's season schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Mon 28 Dec, 6 pm, Nandalala Temple, Mylapore, \"With Vid. S.R. Eshwar\" (instrument not printed – vocal assumed). Organiser and entry not printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-28-1800-ksvishnude",
   "date": "2026-12-28",
   "start": "18:00",
@@ -53607,7 +53742,7 @@
   "area": "Madanandapuram",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "\"Nadha Laya Mahotsavam – 2026 – 2027\" (30 Dec – 3 Jan) at Sri Durga Lakshmi Saraswathi Temple, Madanandapuram, from chennaievent.com's season listing (watcher snapshot 26 Nov 2026; read 27 Nov 2026). Printed \"Vocal Event\". Listed with Subhashree Sivaramakrishnan, Salem S. Ranganathan, K.R. Sivaramakrishna (instruments not printed). No organiser or ticket line printed. Organiser and entry found 3 Dec 2026: chennaievent.com's event pages for the series print the organiser \"Jai Sathguru Fine Arts - Regd. Porur\" and \"Free\" (e.g. https://www.chennaievent.com/event-view.php?event_id=NTY5MTM=).",
+  "note": "\"Nadha Laya Mahotsavam – 2026 – 2027\" (30 Dec – 3 Jan) at Sri Durga Lakshmi Saraswathi Temple, Madanandapuram, from chennaievent.com's season listing (watcher snapshot 26 Nov 2026; read 27 Nov 2026). Printed \"Vocal Event\". Listed with Subhashree Sivaramakrishnan, Salem S. Ranganathan, K.R. Sivaramakrishna (instruments not printed). No organiser or ticket line printed. Organiser and entry found 3 Dec 2026: chennaievent.com's event pages for the series print the organiser \"Jai Sathguru Fine Arts - Regd. Porur\" and \"Free\" (e.g. https://www.chennaievent.com/event-view.php?event_id=NTY5MTM=). Note 17 Dec 2026: violinist Dr. Subhashree Sivaramakrishna's schedule sheet (mychennaicity.in) lists this concert at 5 pm – check the time.",
   "fetched": "2026-10-12"
  },
  {
@@ -56178,6 +56313,37 @@
   "fetched": "2026-11-21"
  },
  {
+  "id": "as-2026-12-31-1600-manasasubr",
+  "date": "2026-12-31",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Manasa Subramaniam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Manasa Subramaniam",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Dr. Subhashree Sivaramakrishna",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Shakthi Sangita Sabha",
+  "festival": "—",
+  "venue": "Shakthi Sangita Sabha, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://mychennaicity.in/chennai-local-events/subhashree-sivaramakrishna-sakthi-sangeetha-sabha-31-december-2026",
+  "source_label": "mychennaicity.in listing (accompanist's schedule sheet)",
+  "note": "From violinist Dr. Subhashree Sivaramakrishna's season schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Thu 31 Dec, 4 pm, \"Sakthi Sangeetha Sabha\", \"With Vid. Manasa Subramaniam\" (instrument not printed – vocal assumed). Hall address from the Sabhas list; entry not printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "skgs-2026-12-31-1600",
   "date": "2026-12-31",
   "start": "16:00",
@@ -58146,6 +58312,37 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2027-01-01-1830-nsubasrinj",
+  "date": "2027-01-01",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "N. Subasri & N. Jayasri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "N. Subasri & N. Jayasri",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "Dr. Subhashree Sivaramakrishna",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Pandurangan Temple, Adambakkam",
+  "area": "Adambakkam",
+  "source_url": "https://mychennaicity.in/chennai-local-events/subhashree-sivaramakrishna-pandurangan-temple-1-january-2027",
+  "source_label": "mychennaicity.in listing (accompanist's schedule sheet)",
+  "note": "From violinist Dr. Subhashree Sivaramakrishna's season schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Fri 1 Jan, 6.30 pm, Pandurangan Temple, Adambakkam, \"With Vid. N. Subasri & Vid. N. Jayasri\" (instrument not printed – vocal duet assumed). Organiser and entry not printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "spss-2027-01-01-1830",
   "date": "2027-01-01",
   "start": "18:30",
@@ -59678,6 +59875,37 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "as-2027-01-02-1830-vishruthig",
+  "date": "2027-01-02",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vishruthi Girish",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vishruthi Girish",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Dr. Subhashree Sivaramakrishna",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Kartik Fine Arts",
+  "festival": "—",
+  "venue": "GRT Grand, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://mychennaicity.in/chennai-local-events/subhashree-sivaramakrishna-karthik-fine-arts-grt-grand-2-january-2027",
+  "source_label": "mychennaicity.in listing (accompanist's schedule sheet)",
+  "note": "From violinist Dr. Subhashree Sivaramakrishna's season schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Sat 2 Jan, 6.30 pm, \"Karthik Fine Arts, GRT Grand\", \"With Vid. Vishruthi Girish\". Not in Kartik Fine Arts' own festival PDF; area from the hotel's address (G.N. Chetty Road) – check before going. Entry not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2027-01-02-1830-ranjanigay",
   "date": "2027-01-02",
   "start": "18:30",
@@ -59924,6 +60152,68 @@
   "source_label": "RagaFlow listing",
   "note": "Ekaantha Sangeetha Seva: 6 am concert (Mylapore Times gives 6–7.30 am), programme from RagaFlow's listing (read 16 Dec 2026; it credits VVS Foundation's Instagram programme). Entry not printed (enquiries on WhatsApp +91 88075 72576) – check before going.",
   "fetched": "2026-12-16"
+ },
+ {
+  "id": "as-2027-01-03-0715-drvkarun",
+  "date": "2027-01-03",
+  "start": "07:15",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Dr. V.K. Arun",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. V.K. Arun",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Dr. Subhashree Sivaramakrishna",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Maha Periyava Anusham Trust",
+  "festival": "Margazhi Sangeetha Upasana",
+  "venue": "Periyava Kovil (Mylai Maha-periyava Temple), Pichupillai Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://mychennaicity.in/chennai-local-events/subhashree-sivaramakrishna-margazhi-sangeetha-upasana-arun-3-january-2027",
+  "source_label": "mychennaicity.in listing (accompanist's schedule sheet)",
+  "note": "From violinist Dr. Subhashree Sivaramakrishna's season schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Sun 3 Jan, 7.15 am, \"Margazhi Sangeetha Upasana\", Periyava Kovil, Mylapore, \"With Dr. V.K. Arun\" (instrument not printed – vocal assumed). Organiser from the Sabhas list (the Maha Periyava Anusham Trust runs the Margazhi Sangeetha Upasana at this temple). Entry not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2027-01-03-0800-supriyaraj",
+  "date": "2027-01-03",
+  "start": "08:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Supriya Raja",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Supriya Raja",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Dr. Subhashree Sivaramakrishna",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Maha Periyava Anusham Trust",
+  "festival": "Margazhi Sangeetha Upasana",
+  "venue": "Periyava Kovil (Mylai Maha-periyava Temple), Pichupillai Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://mychennaicity.in/chennai-local-events/subhashree-sivaramakrishna-margazhi-sangeetha-upasana-supriya-raja-3-january-2027",
+  "source_label": "mychennaicity.in listing (accompanist's schedule sheet)",
+  "note": "From violinist Dr. Subhashree Sivaramakrishna's season schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Sun 3 Jan, 8 am, \"Margazhi Sangeetha Upasana\", Periyava Kovil, Mylapore, \"With Vid. Supriya Raja\". Organiser from the Sabhas list (the Maha Periyava Anusham Trust runs the Margazhi Sangeetha Upasana at this temple). Entry not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "nsb-2027-01-03-0830",
@@ -60730,6 +61020,32 @@
   "source_label": "Organiser's website",
   "note": "From RagaFlow's December Season 2026 listing (read 7 Dec 2026; it credits The Hindu, 1 Dec); now also on Madhuradhwani's own concerts page (16 Dec 2026, printed \"Pattabhirama Pandit\"). Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed.",
   "fetched": "2026-12-01"
+ },
+ {
+  "id": "as-2027-01-03-1630-saisisters",
+  "date": "2027-01-03",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sai Sisters - Kiran & Nivi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Sai Sisters - Kiran & Nivi",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "Chrompet Margazhi Festival",
+  "venue": "Not stated",
+  "area": "Chromepet",
+  "source_url": "https://mychennaicity.in/chennai-local-events/kiran-nivi-chrompet-margazhi-festival-january-2027",
+  "source_label": "mychennaicity.in listing (artists' schedule sheet)",
+  "note": "From the Sai Sisters' \"Margazhi Concert Schedule 2026-2027\" sheet as listed on mychennaicity.in (read 17 Dec 2026): Sun 3 Jan, 4.30 pm, \"Chrompet Margazhi Festival\". Hall, organiser, accompanists and entry not printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "pmf-2027-01-03-1700",
@@ -62025,6 +62341,32 @@
   "source_label": "chennaievent.com listing",
   "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.",
   "fetched": "2026-12-08"
+ },
+ {
+  "id": "as-2027-01-04-1730-spoorthira",
+  "date": "2027-01-04",
+  "start": "17:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Spoorthi Rao",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Spoorthi Rao",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "Kauvery Hospitals Margazhi",
+  "venue": "Not stated",
+  "area": "Not stated",
+  "source_url": "https://mychennaicity.in/chennai-local-events/spoorthi-rao-kaveri-hospitals-margazhi-january-2027",
+  "source_label": "mychennaicity.in listing (artist's schedule sheet)",
+  "note": "From Spoorthi Rao's \"Margazhi 2026\" schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Mon 4 Jan, 5.30 pm, \"Kaveri Hospitals Margazhi\". Hall not printed (Kauvery Hospital's own Margazhi Maha Utsavam at Vadapalani was 5–14 Dec), accompanists and entry not printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ni-2027-01-04-1815",
@@ -63628,6 +63970,32 @@
   "source_label": "chennaievent.com listing",
   "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.",
   "fetched": "2026-12-08"
+ },
+ {
+  "id": "as-2027-01-06-1800-spoorthira",
+  "date": "2027-01-06",
+  "start": "18:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Spoorthi Rao",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Spoorthi Rao",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Charsur Arts Foundation",
+  "festival": "—",
+  "venue": "My Bungalow, 40 Eldams Road, Teynampet",
+  "area": "Teynampet",
+  "source_url": "https://mychennaicity.in/chennai-local-events/spoorthi-rao-charsur-eldams-road-january-2027",
+  "source_label": "mychennaicity.in listing (artist's schedule sheet)",
+  "note": "From Spoorthi Rao's \"Margazhi 2026\" schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Wed 6 Jan, 6 pm, Charsur Arts Foundation, My Bungalow, Eldams Road (after Charsur's DVAYAM festival, 15–31 Dec). Accompanists and entry not printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2027-01-06-1800-drrsuryapr",
@@ -66090,16 +66458,21 @@
     "name": "Vishruthi Girish",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "Dr. Subhashree Sivaramakrishna",
+    "instrument": "Violin",
+    "role": "accompanist"
    }
   ],
   "entry": "Free",
   "organisation": "Organiser not stated",
   "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
+  "venue": "Periyava Kovil (Mylai Maha-periyava Temple), Pichupillai Street, Mylapore",
+  "area": "Mylapore",
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Vishruthi Girish\" (free, offline; watcher snapshot 26 Nov 2026, read 27 Nov 2026); organiser, venue and accompanists not printed in the listing – check before going.",
+  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Vishruthi Girish\" (free, offline; watcher snapshot 26 Nov 2026, read 27 Nov 2026); organiser, venue and accompanists not printed in the listing – check before going. Venue and violinist found 17 Dec 2026 on Dr. Subhashree Sivaramakrishna's schedule sheet (mychennaicity.in): Periyava Kovil, Mylapore, \"With Vid. Vishruthi Girish\" – it prints 7.30 am (MDnD: 8 am) – check the time. Organiser still not printed.",
   "fetched": "2026-10-12"
  },
  {
@@ -68034,6 +68407,32 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
   "source_label": "RagaFlow listing",
   "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2027-01-24-1615-spoorthira",
+  "date": "2027-01-24",
+  "start": "16:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Spoorthi Rao",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Spoorthi Rao",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Thumbai Centre for Arts",
+  "festival": "—",
+  "venue": "Srinivasa Sastri Hall, Luz Church Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://mychennaicity.in/chennai-local-events/spoorthi-rao-thumbai-srinivasa-sastri-hall-january-2027",
+  "source_label": "mychennaicity.in listing (artist's schedule sheet)",
+  "note": "From Spoorthi Rao's \"Margazhi 2026\" schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Sun 24 Jan, 4.15 pm, Thumbai Centre for Arts, Srinivasa Sastri Hall, Mylapore. Accompanists and entry not printed – check before going.",
   "fetched": "2026-10-12"
  }
 ]

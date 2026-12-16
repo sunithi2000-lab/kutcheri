@@ -54,3 +54,21 @@ _note("VVS Foundation & SaMaa Arts", "No programme published; the concerts liste
       "Ekaantha Sangeetha Seva programme published (RagaFlow's listing of the foundation's Instagram programme, read 16 Dec 2026): a 6 am concert every day, 16 Dec – 15 Jan, at the Sri Srikara Anjaneya Raghavendra Swami Sannidhanam, Mylapore (enquiries on WhatsApp +91 88075 72576) – all listed except a 31 Dec bhajan and a 21 Dec item of unclear format. The other four festivals' programmes are not published; their concerts listed here come from artists' own pages and posters.")
 _append("Madhuradhwani", "Added 16 Dec 2026 from its own concerts page: 31 Dec 11.30 am, four concerts a day (10 am, 11.30 am, 1.30 pm, 3 pm) on 2–6 Jan, 3 and 4.30 pm on 7 Jan, and 12 Jan (4.30 pm Vishruthi Girish, 6.30 pm Kamalakiran Vinjamuri, violin); two of them (3 Jan Sreeranjane Kaushik, 12 Jan Vishruthi Girish) were listed before without an organiser. The 6.30 pm thematic presentations on 3 and 5 Jan are not listed; the page no longer shows the 2 and 4 Jan 6.30 pm concerts taken from RagaFlow – kept, check before going.")
 _append("Chennaiyil Sangeeth Utsav", "RagaFlow's listing (16 Dec 2026; it credits the festival's flyers and MDnD page) now shows six programmes, 9–14 Jan, all 6.30 pm at AMRK Banquet Hall, ECR, Neelankarai (tickets on MDnD); a discourse (11 Jan) and a 14 Jan multi-singer programme printed without forms are not listed here.")
+
+# 2026-12-17: Thumbai Centre for Arts (new – Spoorthi Rao's schedule sheet), Shakthi Sangita Sabha and Maha Periyava Anusham Trust (concerts found on violinist
+#   Dr. Subhashree Sivaramakrishna's schedule sheet), Bharatiya Vidya Bhavan (second part appearing day by day), Anujan ("Arangam 360"), Kartik Fine Arts and Charsur (one-off dates).
+ORGS += [
+    ("Thumbai Centre for Arts", FEST, PUB, "Mylapore", "Srinivasa Sastri Hall, Luz Church Road",
+     "Concert · 24 Jan 2027",
+     "Spoorthi Rao's vocal concert, 24 Jan 2027, 4.15 pm, at Srinivasa Sastri Hall, from her season schedule sheet as listed on mychennaicity.in (17 Dec 2026). Full programme not seen.",
+     "https://mychennaicity.in/chennai-local-events/spoorthi-rao-thumbai-srinivasa-sastri-hall-january-2027"),
+]
+_set("Shakthi Sangita Sabha", status=PUB, fest="Concert · 31 Dec 2026 (found so far)",
+     note="Manasa Subramaniam's 31 Dec 4 pm concert with Dr. Subhashree Sivaramakrishna (violin), from the violinist's season schedule sheet as listed on mychennaicity.in (17 Dec 2026; printed \"Sakthi Sangeetha Sabha\"). Full programme not seen.",
+     url="https://mychennaicity.in/chennai-local-events/subhashree-sivaramakrishna-sakthi-sangeetha-sabha-31-december-2026")
+_set("Maha Periyava Anusham Trust", status=PUB, fest="Margazhi Sangeetha Upasana · 3 Jan 2027 (found so far)")
+_append("Maha Periyava Anusham Trust", "Two early-morning concerts on 3 Jan 2027 (7.15 am Dr. V.K. Arun, 8 am Supriya Raja, both with Dr. Subhashree Sivaramakrishna on violin), printed \"Margazhi Sangeetha Upasana\" at Periyava Kovil, Mylapore, on the violinist's season schedule sheet (mychennaicity.in, 17 Dec 2026). Her 10 Jan 7.30 am concert there with Vishruthi Girish names no organiser and is listed without one. Full programme not seen.")
+_append("Bharatiya Vidya Bhavan, Chennai Kendra", "Note 17 Dec 2026: the second part's concerts are appearing day by day on chennaievent.com – five on 16 Dec at the Bhavan Mini Hall (PAC Ramasamy Hall, 2nd floor), 9 am to 7.30 pm, now listed (entry not printed); later dates not yet published.")
+_append("Anujan Broadcast & Sreedaya Trust", "Note 17 Dec 2026: allevents.in lists the same series at Sri Ramanujar Millennium Hall (15–31 Dec, tickets on BookMyShow) as \"Margazhi Utsavam 2026\" at \"Arangam 360\" – the \"Aragngam 360\" entry in Mylapore Times' sabha-schedules list is this festival.")
+_append("Kartik Fine Arts", "Also 2 Jan 2027, 6.30 pm, Vishruthi Girish at GRT Grand, T. Nagar (\"Karthik Fine Arts, GRT Grand\" on violinist Dr. Subhashree Sivaramakrishna's schedule sheet, 17 Dec 2026 – not in the society's own PDF; check before going).")
+_append("Charsur Arts Foundation", "Also 6 Jan 2027, 6 pm, Spoorthi Rao at My Bungalow (her season schedule sheet on mychennaicity.in, 17 Dec 2026).")
