@@ -1,11 +1,47 @@
 # https://chennaievent.com/index_search.php?q=Kamarajar
-# fetched 2026-12-16T08:08Z
+# fetched 2026-12-16T19:31Z
 Programmes by Venue, Organization & Artiste can be done using the SEARCH . Click on RESET to start a new search.
 Venue
 Organization
 Artiste
 Date
 DATE TIME ARTIST / CATEGORY PHOTO PROGRAMME VENUE FREE
+16/12/2026
+09:30 AM
+Gokul Chandramouli
+Kamalakiran Vinjumuri
+Trivandrum V. Balaji
+Margazhi Season Concerts - Vocal
+Ragasudha Hall , Mylapore
+16/12/2026
+04:00 PM
+Padmashree Srinivasan
+Srikrishnan.
+B. S. Prashanth
+December Season Concerts - In Assocition with Anujan Broadcast - For Season/Daily Passes vist MDnD
+Sri Ramanujar Millenium Hall (above HDFC Bank) , Mylapore
+16/12/2026
+06:30 PM
+K. S. Vishnudev
+VSP Gayatri Sivani
+B. Guru Raghavendra
+Nerkunam Dr. S. Sankar
+December Season Concerts - In Assocition with Anujan Broadcast - For Season/Daily Passes vist MDnD
+Sri Ramanujar Millenium Hall (above HDFC Bank) , Mylapore
+16/12/2026
+09:00 AM
+Injikudi E. M. Subramaniam
+Mettupalayam MS. Ravikumar
+100th Annual Conference & Concert - Nadaswaram
+Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+16/12/2026
+06:45 PM
+Ramakrishnan Murthy
+L. Ramakrishnan
+Bharadwaj. N. C
+Delhi Sairam
+Global Heritage - Music & Arts Fest - 2026 - Vocal Event - Limited Free Seats - Visit MDnD for Donor Pass
+Sri Sankara Vidyashramam Mat. Hr. Sec.School Audit , Thiruvanmiyur
 16/12/2026
 11:00 AM
 Dr. Sriram Parasuram
@@ -170,6 +206,13 @@ P.S. Dakshinamurthy Hall , Mylapore
 V. Sriram
 Academic Sessions- Presided by Vidushi Dr. Jayanthi Kumaresh : Convenor Sri. Sriram. V 'An overview of Century in Academic Conferences'
 Music Academy Mini Hall (Kasthuri Srinivasan Hall) , Royapettah, Mylapore
+16/12/2026
+10:00 AM
+Dr. S. Jeyachandran
+Aparna Jayaram
+Shweta Prachande
+December Art Festival - 2026 - 2027 - Music in perpetuity - In Assn. with R.R. Sabha Foundation - Lect.Dem - Pada Varnams in Bhartnatyam @ Hall 3 -
+RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
 16/12/2026
 11:30 AM
 Shakthi Muralidaran
@@ -410,6 +453,13 @@ Nandan Kashyap
 Aanandha Mazhai Concert - Flute Recital
 MDnD Performance Centre , Luz Church Road
 16/12/2026
+10:00 AM
+Dr. S. Jeyachandran
+Aparna Jayaram
+Shweta Prachande
+December Art Festival - 2026 - 2027 - Music in perpetuity - In Assn. with R.R. Sabha Foundation - Lect.Dem - Pada Varnams in Bhartnatyam @ Hall 3 -
+RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
+16/12/2026
 06:30 PM
 Kunnakudi M. Balamuralikrishna
 Akkarai Subbalakshmi
@@ -486,6 +536,11 @@ Pappu Gyandev
 Ambur Padmanabhan
 Madhuradhwani's Season Concert Series - 2026 - Vocal
 Arkay Convention Center , Mylapore
+16/12/2026
+06:30 PM
+S. Saketharaman
+Margazhi Mela - 2026 -2027 - Season of Devotion - Vocal Event - First cum First Served
+Sastra University - Chennai Campus , Vadapalani
 16/12/2026
 06:15 PM
 Dr. Sudha Seshayyan
@@ -1060,6 +1115,13 @@ Mumbai Rohit Prasad
 Madhuradhwani's Season Concert Series - 2026
 Arkay Convention Center , Mylapore
 16/12/2026
+10:00 AM
+Dr. S. Jeyachandran
+Aparna Jayaram
+Shweta Prachande
+December Art Festival - 2026 - 2027 - Music in perpetuity - In Assn. with R.R. Sabha Foundation - Lect.Dem - Pada Varnams in Bhartnatyam @ Hall 3 -
+RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
+16/12/2026
 01:00 PM
 Keerthana Sreeram
 VSP Gayatri Sivani
@@ -1279,42 +1341,6 @@ V. V. Ramanamurthy
 Thiruvananthapuram R. Rajesh
 100th Annual Concerts - 2026 - Vocal Event
 Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-16/12/2026
-09:30 AM
-Gokul Chandramouli
-Kamalakiran Vinjumuri
-Trivandrum V. Balaji
-Margazhi Season Concerts - Vocal
-Ragasudha Hall , Mylapore
-16/12/2026
-04:00 PM
-Padmashree Srinivasan
-Srikrishnan.
-B. S. Prashanth
-December Season Concerts - In Assocition with Anujan Broadcast - For Season/Daily Passes vist MDnD
-Sri Ramanujar Millenium Hall (above HDFC Bank) , Mylapore
-16/12/2026
-06:30 PM
-K. S. Vishnudev
-VSP Gayatri Sivani
-B. Guru Raghavendra
-Nerkunam Dr. S. Sankar
-December Season Concerts - In Assocition with Anujan Broadcast - For Season/Daily Passes vist MDnD
-Sri Ramanujar Millenium Hall (above HDFC Bank) , Mylapore
-16/12/2026
-09:00 AM
-Injikudi E. M. Subramaniam
-Mettupalayam MS. Ravikumar
-100th Annual Conference & Concert - Nadaswaram
-Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-16/12/2026
-06:45 PM
-Ramakrishnan Murthy
-L. Ramakrishnan
-Bharadwaj. N. C
-Delhi Sairam
-Global Heritage - Music & Arts Fest - 2026 - Vocal Event - Limited Free Seats - Visit MDnD for Donor Pass
-Sri Sankara Vidyashramam Mat. Hr. Sec.School Audit , Thiruvanmiyur
 17/12/2026
 06:00 PM
 Nagai R. Muralidharan
@@ -1328,8 +1354,15 @@ Mylapore Fine Arts Club Hall - TAG , Mylapore
 17/12/2026
 06:30 PM
 Nisha P. Rajagopalan
+Sruti Sarathy
+N. Guruprasad
 Isai - Natya - Nataka Vizha - 2026 - Vocal Event - For Tickets/Passes Visit www.mdnd.in
 Narada Gana Sabha - Main Hall , Alwarpet
+17/12/2026
+06:30 PM
+Dr. Nithyashri Mahadevan
+Times Music Festiva - Carnatic Concert
+TN. Rajarathinam Muthamiz Peravai Hall , Raja Annamalai Puram
 17/12/2026
 06:30 PM
 Arun O. S
@@ -1349,6 +1382,14 @@ N. Rajaraman
 Bharatiya Vidya Bhavan (Main Auditorium) , Mylapore
 17/12/2026
 06:30 PM
+Dr. Pantula Rama
+Dr. M. S. N. Murthy
+Neyveli R. Narayanan
+S. Hariharasubramaniam
+126th Music Festival - Isai Vizha - For Online tickets MDnD.in - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
+06:30 PM
 Sikkil. C. Gurucharan
 OMR Margazi Festival - Evening of Music , Dance & Devotion - Carnatic Music - Vocal Event
 Shri Umadri Mahal , Sholinganallur
@@ -1362,13 +1403,23 @@ My Bungalow , Alwarpet
 17/12/2026
 03:30 PM
 Dr. Nirmala Rajasekar
-Isai - Natya - Nataka Vizha - 2026 - Veena Recital - For Tickets/Passes Visit www.mdnd.in
+Isai - Natya - Natka Vizha -2026 - Strings concert - Donor pass at Hall/ visit mdnd.in for on online (Tkts - next event included) - Strings
 Narada Gana Sabha - Main Hall , Alwarpet
 17/12/2026
 06:30 PM
-Gayathri Venkataraghavan
+Dr. Pantula Rama
+Dr. M. S. N. Murthy
+Neyveli R. Narayanan
+S. Hariharasubramaniam
 126th Music Festival - Isai Vizha - For Online tickets MDnD.in - Vocal Event
 Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
+04:30 PM
+K. S. Vishnudev
+V. V. S. Murari
+Kishore Ramesh
+Global Heritage - Music & Arts Fest - 2026 - Vocal Event - Limited Free Seats - Visit MDnD for Donor Pass
+Sri Sankara Vidyashramam Mat. Hr. Sec.School Audit , Thiruvanmiyur
 17/12/2026
 06:45 PM
 Amritha Murali
@@ -1377,6 +1428,22 @@ N. Manoj Siva
 K. V. Gopalakrishnan
 100th Annual Concerts - 2026 - Vocal Event
 Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+17/12/2026
+06:30 PM
+Dr. Pantula Rama
+Dr. M. S. N. Murthy
+Neyveli R. Narayanan
+S. Hariharasubramaniam
+126th Music Festival - Isai Vizha - For Online tickets MDnD.in - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
+04:00 PM
+Navaneetha Krishnan.
+M. Vijay
+Trivandrum V. Balaji
+Alathur T. Rajaganesh
+December Art Festival In Assn. with R. R. Sabha Foundation - 2026 - 2027 - Vocal
+RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
 17/12/2026
 04:00 PM
 Abhishek Raghuram
@@ -1404,6 +1471,14 @@ Vijay B. Natesan
 Dr. S. Karthick
 Madhurdhwani's Season Concert Series - 2026 - Strings concert
 Arkay Convention Center , Mylapore
+17/12/2026
+04:00 PM
+Aishwarya and Soundarya
+M. A. Krishnaswamy
+Kallidaikurichi S. Sivakumar
+Papanasam S. Sethuraman
+7th Isai Iyal Nataka Vizha - 2026 - 2027 - Vocal Duo
+Vani Mahal - Sri P. Obul Reddy Hall , T. Nagar
 17/12/2026
 04:00 PM
 Abhishek Raghuram
@@ -1445,12 +1520,42 @@ K. V. Gopalakrishnan
 100th Annual Concerts - 2026 - Vocal Event
 Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
 17/12/2026
+06:15 PM
+Thiruvarur Girish
+Dr. H. K. Venkatram
+Sherthalai Ananthakrishnan
+Dr. Suresh Vaidyanathan
+Margazhi Season Concerts - Vocal
+Ragasudha Hall , Mylapore
+17/12/2026
 11:30 AM
 Balu Raghuraman
 Kumbakonam K. Swaminathan
 N. Rajaraman
 Madhurdhwani's Season Concert Series - 2026 - Violin Event
 Arkay Convention Center , Mylapore
+17/12/2026
+04:00 PM
+Shertallay Dr. K. N. Renganatha Sharma
+Embar S. Kannan
+K. V. Prasad
+Payyanur T. Govindaprasad
+126th Music Festival - Isai Vizha - For Donor/Day Pass click MDnD.in - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
+06:30 PM
+Nisha P. Rajagopalan
+Sruti Sarathy
+N. Guruprasad
+Isai - Natya - Nataka Vizha - 2026 - Vocal Event - For Tickets/Passes Visit www.mdnd.in
+Narada Gana Sabha - Main Hall , Alwarpet
+17/12/2026
+06:15 PM
+Lalgudi GJR Krishnan & Vijayalakshmi
+Bharadwaj. N. C
+G. Guruprasanna
+December Art Festival - 2026 -2027 In Association with Rasika Ranajani Sabha - Visit mdnd.in for daily/season Passes - Violin Duo
+RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
 17/12/2026
 07:00 PM
 Dr. Gayathri Girish
@@ -1469,6 +1574,9 @@ Arkay Convention Center , Mylapore
 17/12/2026
 04:00 PM
 Shertallay Dr. K. N. Renganatha Sharma
+Embar S. Kannan
+K. V. Prasad
+Payyanur T. Govindaprasad
 126th Music Festival - Isai Vizha - For Donor/Day Pass click MDnD.in - Vocal Event
 Vidya Bharathi Kalyana Mandapam , Mylapore
 17/12/2026
@@ -1487,6 +1595,30 @@ B. Sivaraman
 December Season Music Festival - 2026 - Dvayam - For Season/Day Pass Click MDnD.in - Vocal
 My Bungalow , Alwarpet
 17/12/2026
+10:00 AM
+Sunil R. Gargyan
+Raghul Ravichandran
+B. Sivaraman
+S. Krishna
+126th Year Isai Vizha - 2026 - December Music Festival - Vocal
+Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
+06:15 PM
+Thiruvarur Girish
+Dr. H. K. Venkatram
+Sherthalai Ananthakrishnan
+Dr. Suresh Vaidyanathan
+Margazhi Season Concerts - Vocal
+Ragasudha Hall , Mylapore
+17/12/2026
+10:00 AM
+Carnatica Brothers
+Ganesh Prasad B. U
+K. Arun Prakash
+Anirudh Athreya. V.
+Margazhi Season Concerts - Vocal Duo
+Ragasudha Hall , Mylapore
+17/12/2026
 04:00 PM
 Vidya Kalyanaraman
 L. Ramakrishnan
@@ -1502,6 +1634,14 @@ K. Sai Giridhar
 Anirudh Athreya. V.
 December Season Concerts - In Assocition with Anujan Broadcast - For Season/Daily Passes vist MDnD
 Sri Ramanujar Millenium Hall (above HDFC Bank) , Mylapore
+17/12/2026
+10:00 AM
+Carnatica Brothers
+Ganesh Prasad B. U
+K. Arun Prakash
+Anirudh Athreya. V.
+Margazhi Season Concerts - Vocal Duo
+Ragasudha Hall , Mylapore
 17/12/2026
 04:00 PM
 Aishwarya Vidhya Raghunath
@@ -1527,6 +1667,14 @@ Anirudh Athreya. V.
 December Season Music Festival - 2026 - Dvayam - For Season/Day Pass Click MDnD.in - Vocal
 My Bungalow , Alwarpet
 17/12/2026
+10:00 AM
+Sunil R. Gargyan
+Raghul Ravichandran
+B. Sivaraman
+S. Krishna
+126th Year Isai Vizha - 2026 - December Music Festival - Vocal
+Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
 06:30 PM
 K. Bharat Sundar
 Sayee Rakshith
@@ -1544,6 +1692,14 @@ N. Sundar
 Madhurdhwani's Season Concert Series - 2026 - Vocal
 Arkay Convention Center , Mylapore
 17/12/2026
+10:00 AM
+Carnatica Brothers
+Ganesh Prasad B. U
+K. Arun Prakash
+Anirudh Athreya. V.
+Margazhi Season Concerts - Vocal Duo
+Ragasudha Hall , Mylapore
+17/12/2026
 06:30 PM
 Arun O. S
 Gopinath M. R
@@ -1560,6 +1716,14 @@ VSP Gayatri Sivani
 B. S. Prashanth
 52nd Year Art Festival - 2026 - Harikatha "Thirumuraiyil Thirumal"- Visit www.mdnd.in for daily tickets/Season tickets at NGS only
 Bharatiya Vidya Bhavan (Main Auditorium) , Mylapore
+17/12/2026
+04:00 PM
+Shertallay Dr. K. N. Renganatha Sharma
+Embar S. Kannan
+K. V. Prasad
+Payyanur T. Govindaprasad
+126th Music Festival - Isai Vizha - For Donor/Day Pass click MDnD.in - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
 17/12/2026
 04:00 PM
 Smt. Sreeranjane Kaushik
@@ -1601,6 +1765,14 @@ B. S. Prashanth
 52nd Year Art Festival - 2026 - Harikatha "Thirumuraiyil Thirumal"- Visit www.mdnd.in for daily tickets/Season tickets at NGS only
 Bharatiya Vidya Bhavan (Main Auditorium) , Mylapore
 17/12/2026
+06:15 PM
+Thiruvarur Girish
+Dr. H. K. Venkatram
+Sherthalai Ananthakrishnan
+Dr. Suresh Vaidyanathan
+Margazhi Season Concerts - Vocal
+Ragasudha Hall , Mylapore
+17/12/2026
 01:00 PM
 Smt. Archana Smt. Arathi
 C. S. Chinmayi
@@ -1630,6 +1802,14 @@ N. Sundar
 Madhurdhwani's Season Concert Series - 2026 - Vocal
 Arkay Convention Center , Mylapore
 17/12/2026
+04:00 PM
+Aishwarya and Soundarya
+M. A. Krishnaswamy
+Kallidaikurichi S. Sivakumar
+Papanasam S. Sethuraman
+7th Isai Iyal Nataka Vizha - 2026 - 2027 - Vocal Duo
+Vani Mahal - Sri P. Obul Reddy Hall , T. Nagar
+17/12/2026
 06:30 PM
 Rithvik Raja
 Rajeev Mukundan
@@ -1652,6 +1832,13 @@ Avinash Anand
 100th Annual Concerts - 2026 - Vocal Event - Duo
 Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
 17/12/2026
+06:15 PM
+Lalgudi GJR Krishnan & Vijayalakshmi
+Bharadwaj. N. C
+G. Guruprasanna
+December Art Festival - 2026 -2027 In Association with Rasika Ranajani Sabha - Visit mdnd.in for daily/season Passes - Violin Duo
+RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
+17/12/2026
 04:00 PM
 Abhishek Raghuram
 Soumik Datta
@@ -1670,16 +1857,52 @@ G. Chandrasekar Sharma
 Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendr , T. Nagar
 17/12/2026
 04:30 PM
+K. S. Vishnudev
+V. V. S. Murari
+Kishore Ramesh
+Global Heritage - Music & Arts Fest - 2026 - Vocal Event - Limited Free Seats - Visit MDnD for Donor Pass
+Sri Sankara Vidyashramam Mat. Hr. Sec.School Audit , Thiruvanmiyur
+17/12/2026
+04:30 PM
 Prasanna
 Vijay B. Natesan
 Dr. S. Karthick
 Madhurdhwani's Season Concert Series - 2026 - Strings concert
 Arkay Convention Center , Mylapore
 17/12/2026
+04:00 PM
+Navaneetha Krishnan.
+M. Vijay
+Trivandrum V. Balaji
+Alathur T. Rajaganesh
+December Art Festival In Assn. with R. R. Sabha Foundation - 2026 - 2027 - Vocal
+RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
+17/12/2026
+02:00 PM
+Vivek Moozhikulam
+Pappu Gyandev
+Burra Sriram
+D.V. Venkatasubramaniyam
+126th Year Isai Vizha - 2026 - December Music Festival - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
 04:30 PM
 Savita Sreeram
 "Samskriti utsav" 126th YearDeceber Music Festival - 2026 - Bhajan Sandhya with Students
 The Madras Sanskrit College Auditorium , Mylapore
+17/12/2026
+07:00 AM
+Savita Sreeram
+Margazhi Mela - 2026 -2027 - Abhangs/Namasankeerthnam
+Sastra University - Chennai Campus , Vadapalani
+17/12/2026
+10:00 AM
+Carnatica Brothers
+Ganesh Prasad B. U
+K. Arun Prakash
+Anirudh Athreya. V.
+Margazhi Season Concerts - Vocal Duo
+Ragasudha Hall , Mylapore
 17/12/2026
 06:00 PM
 Nagai R. Muralidharan
@@ -1690,6 +1913,14 @@ Meenakshi Chitharanjan
 V. G. Pranathi
 75th Year Art Festival - Inauguration - Titles - Felicitation Events followed by Bharatnatyam at 7:15 PM
 Mylapore Fine Arts Club Hall - TAG , Mylapore
+17/12/2026
+02:00 PM
+Vivek Moozhikulam
+Pappu Gyandev
+Burra Sriram
+D.V. Venkatasubramaniyam
+126th Year Isai Vizha - 2026 - December Music Festival - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
 17/12/2026
 04:00 PM
 Aishwarya Vidhya Raghunath
@@ -1715,6 +1946,21 @@ S. HariKishore
 70th Margazhi Mela - 2026 - Vocal Event - Duo
 Krishna Gana Sabha (Dr.Nalli GanaVihar) , T. Nagar
 17/12/2026
+06:30 PM
+Dr. Pantula Rama
+Dr. M. S. N. Murthy
+Neyveli R. Narayanan
+S. Hariharasubramaniam
+126th Music Festival - Isai Vizha - For Online tickets MDnD.in - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
+02:30 PM
+Thirumarugal S. Ganeshkumar
+Thirumarugal Dinesh Kumar
+P. Giridhara Prasad
+December Art Festival In Assn. with R. R. Sabha Foundation - 2026 - 2027 - Violin Duo
+Rasika Ranjani Sabha Mini Hall , Mylapore
+17/12/2026
 04:00 PM
 Aishwarya Vidhya Raghunath
 Dr. Hemalatha. R
@@ -1723,6 +1969,50 @@ Sai Subramaniam
 100th Annual Concerts - 2026 - Vocal Event (Tickets Valid to next concert also)
 Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
 17/12/2026
+04:00 PM
+Shreya Kolathaya
+N. M. Brahmadathan
+S. Kavichelvan
+Margazhi Season Concerts - Vocal
+Ragasudha Hall , Mylapore
+17/12/2026
+12:30 PM
+Padmashree Srinivasan
+Aparna Thyagarajan (Violin)
+Gopal Ravindhran
+126th Year Isai Vizha - 2026 - December Music Festival - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
+02:00 PM
+Vivek Moozhikulam
+Pappu Gyandev
+Burra Sriram
+D.V. Venkatasubramaniyam
+126th Year Isai Vizha - 2026 - December Music Festival - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
+02:30 PM
+Thirumarugal S. Ganeshkumar
+Thirumarugal Dinesh Kumar
+P. Giridhara Prasad
+December Art Festival In Assn. with R. R. Sabha Foundation - 2026 - 2027 - Violin Duo
+Rasika Ranjani Sabha Mini Hall , Mylapore
+17/12/2026
+02:30 PM
+Thirumarugal S. Ganeshkumar
+Thirumarugal Dinesh Kumar
+P. Giridhara Prasad
+December Art Festival In Assn. with R. R. Sabha Foundation - 2026 - 2027 - Violin Duo
+Rasika Ranjani Sabha Mini Hall , Mylapore
+17/12/2026
+04:00 PM
+Navaneetha Krishnan.
+M. Vijay
+Trivandrum V. Balaji
+Alathur T. Rajaganesh
+December Art Festival In Assn. with R. R. Sabha Foundation - 2026 - 2027 - Vocal
+RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
+17/12/2026
 01:30 PM
 Shruthi S. Bhat
 Sudha R. S. Iyer
@@ -1730,6 +2020,21 @@ Mumbai Rohit Prasad
 Sumana Chandrashekar
 100th Annual Concerts - 2026 - Vocal Event
 Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+17/12/2026
+02:20 PM
+Kalpalathika Ravishankar
+Parur M. K. Ananthalakshmi
+Anirudh Raj
+December Art Festival In Assn. with R. R. Sabha Foundation - 2026 - 2027 - Vocal
+Rasika Ranjani Sabha Mini Hall , Mylapore
+17/12/2026
+10:00 AM
+Sunil R. Gargyan
+Raghul Ravichandran
+B. Sivaraman
+S. Krishna
+126th Year Isai Vizha - 2026 - December Music Festival - Vocal
+Vidya Bharathi Kalyana Mandapam , Mylapore
 17/12/2026
 04:00 PM
 Vidya Kalyanaraman
@@ -1761,6 +2066,25 @@ Senkottai Harihara Subramanian
 OMR Margazi Festival - Evening of Music , Dance & Devotion - Time for Devotion
 Shri Umadri Mahal , Sholinganallur
 17/12/2026
+10:00 AM
+P. Hari kishan
+Srikrishnan Subramanian
+T. R. Arvind Kaushik - Punnur
+52nd Year Art Festival - Vocal
+Bharatiya Vidya Bhavan - Mini Hall , Mylapore
+17/12/2026
+07:15 AM
+U. Ve. Kidambi Narayanan Swami
+Isai - Natya - Nataka Vizha - 2026 - 2027 - Margazhi - Discourse "Thiruppavai"
+Narada Gana Sabha - Swami Haridhos Giri - Mini Hal , Alwarpet
+17/12/2026
+02:20 PM
+Kalpalathika Ravishankar
+Parur M. K. Ananthalakshmi
+Anirudh Raj
+December Art Festival In Assn. with R. R. Sabha Foundation - 2026 - 2027 - Vocal
+Rasika Ranjani Sabha Mini Hall , Mylapore
+17/12/2026
 04:00 PM
 Smt. Sreeranjane Kaushik
 Karaikal S. Venkatasubramanian
@@ -1778,6 +2102,13 @@ T. V. Varadarajan
 South Indian Music Conerence & Festival - 2026- 2027 - Inauguration & Awards Function followed by Drama "Sangeetha Mummorthigal' at 7:15 PM
 Ethiraj Kalyana Mandapam , Alwarpet
 17/12/2026
+02:15 PM
+Arya Nagarajan
+R. Srikriti
+Sriram Srinivasan
+7th Isai Iyal Nataka Vizha - 2026 - 2027 - Vocal
+Vani Mahal - Sri P. Obul Reddy Hall , T. Nagar
+17/12/2026
 09:00 AM
 Krithika Bharadwaj
 Aditi Krishnaprakash
@@ -1785,6 +2116,24 @@ Srivanchiyam Sriram
 K. R. Sivaramakrishna
 100th Annual Concerts - 2026 - Harikatha Event
 Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+17/12/2026
+10:00 AM
+Madhumita Doraiswamy
+Bhavan's Margazhi Mahotsav- 2026 - Vocal
+Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Ha , Mylapore
+17/12/2026
+04:30 PM
+Pooja & Supraja Suresh
+Bhavan's Margazhi Mahotsav- 2026 - Vocal Duo
+Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Ha , Mylapore
+17/12/2026
+04:00 PM
+Aishwarya and Soundarya
+M. A. Krishnaswamy
+Kallidaikurichi S. Sivakumar
+Papanasam S. Sethuraman
+7th Isai Iyal Nataka Vizha - 2026 - 2027 - Vocal Duo
+Vani Mahal - Sri P. Obul Reddy Hall , T. Nagar
 17/12/2026
 04:00 PM
 Dr. Sriram Parasuram
@@ -1795,11 +2144,40 @@ T. V. Varadarajan
 South Indian Music Conerence & Festival - 2026- 2027 - Inauguration & Awards Function followed by Drama "Sangeetha Mummorthigal' at 7:15 PM
 Ethiraj Kalyana Mandapam , Alwarpet
 17/12/2026
+10:00 AM
+Sunil R. Gargyan
+Raghul Ravichandran
+B. Sivaraman
+S. Krishna
+126th Year Isai Vizha - 2026 - December Music Festival - Vocal
+Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
+06:30 PM
+Nisha P. Rajagopalan
+Sruti Sarathy
+N. Guruprasad
+Isai - Natya - Nataka Vizha - 2026 - Vocal Event - For Tickets/Passes Visit www.mdnd.in
+Narada Gana Sabha - Main Hall , Alwarpet
+17/12/2026
+10:00 AM
+P. Hari kishan
+Srikrishnan Subramanian
+T. R. Arvind Kaushik - Punnur
+52nd Year Art Festival - Vocal
+Bharatiya Vidya Bhavan - Mini Hall , Mylapore
+17/12/2026
 06:30 PM
 U. Rajesh
 Anil Srinivasan
 38th Margazhi Mahotsav - 2026 - 2027 - "Mandolin Day" - Fusion - For Tickets click Bookmyshow.com
 YGP Auditorium , T. Nagar
+17/12/2026
+06:00 AM
+Anirudh Venkatesh
+Sahana Vasudevan
+Trivandrum D. Rajagopal
+Ekkanha Sangeetha Seva Concert in Oil Lamp
+Srikara Anjaneya Raghavendra Sannidhanam , Girija Garden, Mylapore
 17/12/2026
 01:30 PM
 Adithi Prahlad Banavadi
@@ -1807,6 +2185,13 @@ Sahana Vasudevan
 Pazhani Balaji
 Madhurdhwani's Season Concert Series - 2026 - Vocal
 Arkay Convention Center , Mylapore
+17/12/2026
+06:00 AM
+Anirudh Venkatesh
+Sahana Vasudevan
+Trivandrum D. Rajagopal
+Ekkanha Sangeetha Seva Concert in Oil Lamp
+Srikara Anjaneya Raghavendra Sannidhanam , Girija Garden, Mylapore
 17/12/2026
 03:00 PM
 Moozhikulam Harikrishnan
@@ -1856,6 +2241,8 @@ Bharatiya Vidya Bhavan (Main Auditorium) , Mylapore
 17/12/2026
 04:30 PM
 K. S. Vishnudev
+V. V. S. Murari
+Kishore Ramesh
 Global Heritage - Music & Arts Fest - 2026 - Vocal Event - Limited Free Seats - Visit MDnD for Donor Pass
 Sri Sankara Vidyashramam Mat. Hr. Sec.School Audit , Thiruvanmiyur
 17/12/2026
@@ -1866,6 +2253,14 @@ K. Sai Giridhar
 Anirudh Athreya. V.
 December Season Concerts - In Assocition with Anujan Broadcast - For Season/Daily Passes vist MDnD
 Sri Ramanujar Millenium Hall (above HDFC Bank) , Mylapore
+17/12/2026
+04:00 PM
+Shertallay Dr. K. N. Renganatha Sharma
+Embar S. Kannan
+K. V. Prasad
+Payyanur T. Govindaprasad
+126th Music Festival - Isai Vizha - For Donor/Day Pass click MDnD.in - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
 17/12/2026
 08:30 AM
 Dr. Sriram Parasuram
@@ -1914,6 +2309,14 @@ S. HariKishore
 70th Margazhi Mela - 2026 - Vocal Event - Duo
 Krishna Gana Sabha (Dr.Nalli GanaVihar) , T. Nagar
 17/12/2026
+06:15 PM
+Thiruvarur Girish
+Dr. H. K. Venkatram
+Sherthalai Ananthakrishnan
+Dr. Suresh Vaidyanathan
+Margazhi Season Concerts - Vocal
+Ragasudha Hall , Mylapore
+17/12/2026
 04:00 PM
 Dr. Sriram Parasuram
 Veena MurthyVijay
@@ -1932,6 +2335,11 @@ Meenakshi Chitharanjan
 V. G. Pranathi
 75th Year Art Festival - Inauguration - Titles - Felicitation Events followed by Bharatnatyam at 7:15 PM
 Mylapore Fine Arts Club Hall - TAG , Mylapore
+17/12/2026
+11:30 AM
+Swathi Srikrishna
+Bhavan's Margazhi Mahotsav- 2026 - Vocal
+Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Ha , Mylapore
 17/12/2026
 07:00 AM
 Brahmasri Vittaldas Jayakrishna Deekshithar Mahara
@@ -1963,10 +2371,56 @@ L. Sudarsan Srinivas
 70th Margazhi Mela - 2026 - Vocal Event
 Krishna Gana Sabha (Dr.Nalli GanaVihar) , T. Nagar
 17/12/2026
+02:00 PM
+Vivek Moozhikulam
+Pappu Gyandev
+Burra Sriram
+D.V. Venkatasubramaniyam
+126th Year Isai Vizha - 2026 - December Music Festival - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
+04:00 PM
+Shreya Kolathaya
+N. M. Brahmadathan
+S. Kavichelvan
+Margazhi Season Concerts - Vocal
+Ragasudha Hall , Mylapore
+17/12/2026
+06:00 AM
+Anirudh Venkatesh
+Sahana Vasudevan
+Trivandrum D. Rajagopal
+Ekkanha Sangeetha Seva Concert in Oil Lamp
+Srikara Anjaneya Raghavendra Sannidhanam , Girija Garden, Mylapore
+17/12/2026
+04:00 PM
+Shreya Kolathaya
+N. M. Brahmadathan
+S. Kavichelvan
+Margazhi Season Concerts - Vocal
+Ragasudha Hall , Mylapore
+17/12/2026
+07:30 PM
+Shimoga K. Kumaraswamy
+Master Pravin Pundit
+Bhavan's Margazhi Mahotsav- 2026 - Saxophone
+Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Ha , Mylapore
+17/12/2026
 06:30 PM
 Brahmasree Govindapuram Ravi Rama Sharma
 20th Srimadh Bhagavatha Sapthaham - Upanyasam
 Brahmashri Subramania Deekshitar Swamy Home , Chromepet,
+17/12/2026
+08:30 AM
+Dr. T. S. Satyavati
+126th Year Isai Vizha - 2026 - December Music Festival - Lect-Dem - 'Samskrit' - The Art of blending Shabda, Swara & Bava
+Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
+07:30 PM
+Shimoga K. Kumaraswamy
+Master Pravin Pundit
+Bhavan's Margazhi Mahotsav- 2026 - Saxophone
+Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Ha , Mylapore
 17/12/2026
 11:00 AM
 S. Srivathsan
@@ -2007,6 +2461,27 @@ L. Subramanian
 Madhurdhwani's Season Concert Series - 2026 - Vocal
 Arkay Convention Center , Mylapore
 17/12/2026
+02:00 PM
+Ranjani Radha
+ChittoorV. Bhargava Vignesh
+A. Rohith
+52nd Year Art Festival - Vocal Event
+Bharatiya Vidya Bhavan - Mini Hall , Mylapore
+17/12/2026
+01:00 PM
+Srividya Vadlamani
+Saketha Panthula
+G. N. Bhuvan
+December Art Festival In Assn. with R. R. Sabha Foundation - 2026 - 2027 - Vocal
+Rasika Ranjani Sabha Mini Hall , Mylapore
+17/12/2026
+02:15 PM
+Arya Nagarajan
+R. Srikriti
+Sriram Srinivasan
+7th Isai Iyal Nataka Vizha - 2026 - 2027 - Vocal
+Vani Mahal - Sri P. Obul Reddy Hall , T. Nagar
+17/12/2026
 05:00 PM
 U. Ve. Dushyanth Sridhar
 Anahita & Ms. Apoorva Ravindran
@@ -2020,6 +2495,13 @@ Medha Manjunath
 Vinod Shyam Anoor
 Madhurdhwani's Season Concert Series - 2026 - Vocal
 Arkay Convention Center , Mylapore
+17/12/2026
+01:00 PM
+Srividya Vadlamani
+Saketha Panthula
+G. N. Bhuvan
+December Art Festival In Assn. with R. R. Sabha Foundation - 2026 - 2027 - Vocal
+Rasika Ranjani Sabha Mini Hall , Mylapore
 17/12/2026
 04:00 PM
 Swarathmika Srikanth
@@ -2035,6 +2517,26 @@ Tirucherai Kaushik Rajagopal
 Nerkunram S. Manikandan
 52nd Year Art Festival - 2026 - Carnatic Vocal Event
 Bharatiya Vidya Bhavan - Mini Hall , Mylapore
+17/12/2026
+01:00 PM
+Sreya Sundararaman
+47th Isai Iyal Nataka Vizha - 2026 - 2027 - Vocal
+Vani Mahal - Sri P. Obul Reddy Hall , T. Nagar
+17/12/2026
+02:00 PM
+Ranjani Radha
+ChittoorV. Bhargava Vignesh
+A. Rohith
+52nd Year Art Festival - Vocal Event
+Bharatiya Vidya Bhavan - Mini Hall , Mylapore
+17/12/2026
+04:00 PM
+Navaneetha Krishnan.
+M. Vijay
+Trivandrum V. Balaji
+Alathur T. Rajaganesh
+December Art Festival In Assn. with R. R. Sabha Foundation - 2026 - 2027 - Vocal
+RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
 17/12/2026
 01:00 PM
 Smt. Archana Smt. Arathi
@@ -2054,6 +2556,12 @@ V. G. Pranathi
 75th Year Art Festival - Inauguration - Titles - Felicitation Events followed by Bharatnatyam at 7:15 PM
 Mylapore Fine Arts Club Hall - TAG , Mylapore
 17/12/2026
+12:15 PM
+Shreya Ravikumar
+Abhinav Kailasam
+52nd Year Art Festival - Vocal Event
+Bharatiya Vidya Bhavan - Mini Hall , Mylapore
+17/12/2026
 10:00 AM
 Medha Manjunath
 Vinod Shyam Anoor
@@ -2067,12 +2575,33 @@ Pazhani Balaji
 Madhurdhwani's Season Concert Series - 2026 - Vocal
 Arkay Convention Center , Mylapore
 17/12/2026
+02:00 PM
+Ranjani Radha
+ChittoorV. Bhargava Vignesh
+A. Rohith
+52nd Year Art Festival - Vocal Event
+Bharatiya Vidya Bhavan - Mini Hall , Mylapore
+17/12/2026
+02:15 PM
+Arya Nagarajan
+R. Srikriti
+Sriram Srinivasan
+7th Isai Iyal Nataka Vizha - 2026 - 2027 - Vocal
+Vani Mahal - Sri P. Obul Reddy Hall , T. Nagar
+17/12/2026
 01:30 PM
 Adithi Prahlad Banavadi
 Sahana Vasudevan
 Pazhani Balaji
 Madhurdhwani's Season Concert Series - 2026 - Vocal
 Arkay Convention Center , Mylapore
+17/12/2026
+12:30 PM
+Padmashree Srinivasan
+Aparna Thyagarajan (Violin)
+Gopal Ravindhran
+126th Year Isai Vizha - 2026 - December Music Festival - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
 17/12/2026
 06:00 PM
 Nagai R. Muralidharan
@@ -2084,6 +2613,13 @@ V. G. Pranathi
 75th Year Art Festival - Inauguration - Titles - Felicitation Events followed by Bharatnatyam at 7:15 PM
 Mylapore Fine Arts Club Hall - TAG , Mylapore
 17/12/2026
+12:30 PM
+Padmashree Srinivasan
+Aparna Thyagarajan (Violin)
+Gopal Ravindhran
+126th Year Isai Vizha - 2026 - December Music Festival - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
+17/12/2026
 11:45 AM
 V. Deepika and V. Nandika
 Nyantara Narasimhan
@@ -2093,8 +2629,32 @@ Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
 17/12/2026
 06:15 PM
 Lalgudi GJR Krishnan & Vijayalakshmi
+Bharadwaj. N. C
+G. Guruprasanna
 December Art Festival - 2026 -2027 In Association with Rasika Ranajani Sabha - Visit mdnd.in for daily/season Passes - Violin Duo
 RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
+17/12/2026
+04:00 PM
+Aishwarya and Soundarya
+M. A. Krishnaswamy
+Kallidaikurichi S. Sivakumar
+Papanasam S. Sethuraman
+7th Isai Iyal Nataka Vizha - 2026 - 2027 - Vocal Duo
+Vani Mahal - Sri P. Obul Reddy Hall , T. Nagar
+17/12/2026
+10:00 AM
+P. Hari kishan
+Srikrishnan Subramanian
+T. R. Arvind Kaushik - Punnur
+52nd Year Art Festival - Vocal
+Bharatiya Vidya Bhavan - Mini Hall , Mylapore
+17/12/2026
+02:20 PM
+Kalpalathika Ravishankar
+Parur M. K. Ananthalakshmi
+Anirudh Raj
+December Art Festival In Assn. with R. R. Sabha Foundation - 2026 - 2027 - Vocal
+Rasika Ranjani Sabha Mini Hall , Mylapore
 17/12/2026
 04:00 PM
 Swarathmika Srikanth
@@ -2102,6 +2662,12 @@ Pantula Vennela
 S. Hariharan.
 December Season Concerts - In Assocition with Anujan Broadcast - For Season/Daily Passes vist MDnD
 Sri Ramanujar Millenium Hall (above HDFC Bank) , Mylapore
+17/12/2026
+12:15 PM
+Shreya Ravikumar
+Abhinav Kailasam
+52nd Year Art Festival - Vocal Event
+Bharatiya Vidya Bhavan - Mini Hall , Mylapore
 17/12/2026
 10:00 AM
 Uma Kumar
@@ -2112,6 +2678,13 @@ Sri Ramanujar Millenium Hall (above HDFC Bank) , Mylapore
 Suhasini Shankar
 OMR Margazi Festival - Evening of Music , Dance & Devotion - Time for Bharatanatyam
 Shri Umadri Mahal , Sholinganallur
+17/12/2026
+01:00 PM
+Srividya Vadlamani
+Saketha Panthula
+G. N. Bhuvan
+December Art Festival In Assn. with R. R. Sabha Foundation - 2026 - 2027 - Vocal
+Rasika Ranjani Sabha Mini Hall , Mylapore
 17/12/2026
 04:00 PM
 Swarathmika Srikanth
@@ -2149,6 +2722,19 @@ Krishna Gana Sabha (Dr.Nalli GanaVihar) , T. Nagar
 D. Srinivas
 Academic Sessions- Presided by Vidushi Dr. Jayanthi Kumaresh Convenor Sri. Sriram. V - A Mathamatical approach to Swara Kalpana on the Veena
 Music Academy Mini Hall (Kasthuri Srinivasan Hall) , Royapettah, Mylapore
+17/12/2026
+06:30 PM
+Akshaya Harini
+Vocal Concert
+Avdesh Illam , Alappakkam
+18/12/2026
+04:00 PM
+Dr. B. Vijaya Gopal
+Rishabh Ranganathan
+Palladam R. Ravi
+S. SunilKumar
+75th Year Art Festival - 2026 - 2027 - Visit Hall from 7/12/26 & www. MDnD.in for Online tickets - Flute Recital
+Mylapore Fine Arts Club Hall - TAG , Mylapore
 18/12/2026
 06:30 PM
 Trichur Brothers
@@ -2206,6 +2792,13 @@ K. R. Sivaramakrishna
 70th Margazhi Mela - 2026 - Mandolin & Flute Combo Event
 Krishna Gana Sabha (Dr.Nalli GanaVihar) , T. Nagar
 18/12/2026
+04:15 PM
+Lavanya Sundararaman
+Shraddha Ravindran
+Sarvesh Karthick
+December Music Season - 2026 - Vocal Concert
+TAG Center (Alwarpet) , Alwarpet
+18/12/2026
 04:00 PM
 D.B. Ashvin
 R. Madhavan
@@ -2220,6 +2813,14 @@ Parupalli Subbaraya Phalgun
 G. Guruprasanna
 Madhurdhwani's Season Concert Series - 2026 - Vocal
 Arkay Convention Center , Mylapore
+18/12/2026
+06:30 PM
+Dr. R. Ramprasad - Palghat
+Thirucherai Karthik
+Trivandrum V. Balaji
+S. Krishna
+December Music Season - 2026 - Vocal Concert
+TAG Center (Alwarpet) , Alwarpet
 18/12/2026
 06:45 PM
 A. S. Murali
@@ -2449,6 +3050,11 @@ Aranala Sabharish Lakshmipathi
 94th South Indian Music Conference & Festival - 2026- 2027 - Veena
 Ethiraj Kalyana Mandapam , Alwarpet
 18/12/2026
+06:30 PM
+R.Bharathwaj
+Vocal Concert
+Avdesh Illam , Alappakkam
+18/12/2026
 04:00 PM
 Kunnakudi M. Balamuralikrishna
 Shashank. Subramanyam
@@ -2556,6 +3162,14 @@ Dr. Umayalpuram K. Sivaraman
 Anirudh Athreya. V.
 100th Annual Concerts - 2026 - Vocal Event
 Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+18/12/2026
+06:30 PM
+Dr. R. Ramprasad - Palghat
+Thirucherai Karthik
+Trivandrum V. Balaji
+S. Krishna
+December Music Season - 2026 - Vocal Concert
+TAG Center (Alwarpet) , Alwarpet
 18/12/2026
 06:45 PM
 Anil Srinivasan
@@ -2770,6 +3384,13 @@ Dr. Sumithra Vasudev
 Academic Sessions- Presided by Vidushi Dr. Jayanthi Kumaresh Convenor Sri. Sriram. V ' The Sankirtana Ratnavali of Thiruvottiyur Thagier'
 Music Academy Mini Hall (Kasthuri Srinivasan Hall) , Royapettah, Mylapore
 18/12/2026
+04:15 PM
+Lavanya Sundararaman
+Shraddha Ravindran
+Sarvesh Karthick
+December Music Season - 2026 - Vocal Concert
+TAG Center (Alwarpet) , Alwarpet
+18/12/2026
 06:15 PM
 Carnatica Brothers
 December Art Festival - 2026 -2027 In Association with Rasika Ranajani Sabha - Visit mdnd.in for daily/season Passes - Vocal Duo
@@ -2910,6 +3531,13 @@ Senkottai Harihara Subramanian
 December Season Music Festival - Dvayam - For Season/Day Pass Click MDnD.in - Namasankeerthanam
 My Bungalow , Alwarpet
 18/12/2026
+04:15 PM
+Lavanya Sundararaman
+Shraddha Ravindran
+Sarvesh Karthick
+December Music Season - 2026 - Vocal Concert
+TAG Center (Alwarpet) , Alwarpet
+18/12/2026
 01:00 PM
 Vishwas Hari
 Hariprasad Subramanian
@@ -2917,6 +3545,14 @@ Aswini Srinivasan
 K. R. Sivaramakrishna
 70th Margazhi Mela - 2026 - Mandolin & Flute Combo Event
 Krishna Gana Sabha (Dr.Nalli GanaVihar) , T. Nagar
+18/12/2026
+06:30 PM
+Dr. R. Ramprasad - Palghat
+Thirucherai Karthik
+Trivandrum V. Balaji
+S. Krishna
+December Music Season - 2026 - Vocal Concert
+TAG Center (Alwarpet) , Alwarpet
 18/12/2026
 01:30 PM
 Bhavya Hari
@@ -2933,6 +3569,14 @@ Palladam R. Ravi
 S. SunilKumar
 75th Year Art Festival - 2026 - 2027 - Visit Hall from 7/12/26 & www. MDnD.in for Online tickets - Flute Recital
 Mylapore Fine Arts Club Hall - TAG , Mylapore
+18/12/2026
+06:30 PM
+Dr. R. Ramprasad - Palghat
+Thirucherai Karthik
+Trivandrum V. Balaji
+S. Krishna
+December Music Season - 2026 - Vocal Concert
+TAG Center (Alwarpet) , Alwarpet
 18/12/2026
 10:00 AM
 Palghat Sisters (Sowmya & Shwetha)
@@ -2963,14 +3607,6 @@ M. S. Varadhan
 N. Rajaraman
 "Samskriti utsav" 126th YearDeceber Music Festival - 2026 - Vocal Event
 The Madras Sanskrit College Auditorium , Mylapore
-18/12/2026
-04:00 PM
-Dr. B. Vijaya Gopal
-Rishabh Ranganathan
-Palladam R. Ravi
-S. SunilKumar
-75th Year Art Festival - 2026 - 2027 - Visit Hall from 7/12/26 & www. MDnD.in for Online tickets - Flute Recital
-Mylapore Fine Arts Club Hall - TAG , Mylapore
 19/12/2026
 06:45 PM
 Kunnakudi M. Balamuralikrishna
@@ -3790,6 +4426,11 @@ Dr. S. Karthick
 Madhuradhwani's Season Concert Series - 2026 - Vocal
 Arkay Convention Center , Mylapore
 19/12/2026
+06:30 PM
+Anthanallur Brahmmasri Premika Varadha Krishnan
+Srimadh Bhagavatha Upanyasam
+Avdesh Illam , Alappakkam
+19/12/2026
 10:00 AM
 Smt. Sivasri Skandaprasad
 N. Chandrasekhar
@@ -3807,6 +4448,31 @@ Duddu V. Karthika Manasvini
 Vishnu Sreehari
 South Indian Music Conference & Festival - 2026- 2027 - Visit MDnD for Daily & Donor Passes - Vocal
 Ethiraj Kalyana Mandapam , Alwarpet
+20/12/2026
+11:45 AM
+Charulatha Chandrasekar
+Sunaadha Krishna Amai
+Murali Varadarajan
+100th Annual Concerts - 2026 - Veena Recital
+Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+20/12/2026
+06:45 PM
+Dr. Mrs. R. S. Jayalakshmi
+Charulatha Chandrasekar
+Nirmal Narayanan
+Sowmi J. Narayanan
+"Samkriti Utsav" 126th Year December Music Festival - Strings Concert
+The Madras Sanskrit College Auditorium , Mylapore
+20/12/2026
+06:00 PM
+Varsha Bhuvaneshwari
+Golden Jubilee Mandala Pooja Mahotsavam - Harikatha "Sri Ayyappan Charitram' - Live streaming www.youtube.com/@Dharmasastha
+Sriram Ganesh Mahal , Hasthinapuram
+20/12/2026
+06:30 PM
+Ramakrishnan Murthy
+126th Music Festival - Isai Vizha - For Online tickets MDnD.in - Vocal Event
+Vidya Bharathi Kalyana Mandapam , Mylapore
 20/12/2026
 07:00 PM
 Anitha Guha
@@ -4588,26 +5254,6 @@ K. Sai Giridhar
 K. V. Gopalakrishnan
 70th Margazhi Mela - 2026 - Vocal Event Duo - Ticketing Partner: tikkl
 Krishna Gana Sabha (Dr.Nalli GanaVihar) , T. Nagar
-20/12/2026
-11:45 AM
-Charulatha Chandrasekar
-Sunaadha Krishna Amai
-Murali Varadarajan
-100th Annual Concerts - 2026 - Veena Recital
-Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-20/12/2026
-06:45 PM
-Dr. Mrs. R. S. Jayalakshmi
-Charulatha Chandrasekar
-Nirmal Narayanan
-Sowmi J. Narayanan
-"Samkriti Utsav" 126th Year December Music Festival - Strings Concert
-The Madras Sanskrit College Auditorium , Mylapore
-20/12/2026
-06:30 PM
-Ramakrishnan Murthy
-126th Music Festival - Isai Vizha - For Online tickets MDnD.in - Vocal Event
-Vidya Bharathi Kalyana Mandapam , Mylapore
 21/12/2026
 06:30 PM
 Kunnakudi M. Balamuralikrishna
@@ -5450,6 +6096,27 @@ A. P. Mahizhan
 Season Concert Series - 2026 - Vocal Event
 Arkay Convention Center , Mylapore
 22/12/2026
+04:00 PM
+Shashank. Subramanyam
+Kamalakiran Vinjumuri
+K. Sai Giridhar
+G. Guruprasanna
+100th Annual Concerts - 2026 - Flute Recital (Tickets Valid to next concert also)
+Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+22/12/2026
+01:30 PM
+Keerthana Sreeram
+K. V. Krishna
+V. S. Raghavan
+Sunaad Anoor
+100th Annual Concerts - 2026 - Vocal Event
+Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+22/12/2026
+06:15 PM
+Ramakrishnan Murthy
+December Art Festival - 2026 -2027 In Association with Rasika Ranajani Sabha - Visit mdnd.in for daily/season Passes
+RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
+22/12/2026
 07:00 PM
 Prince Rama Varma
 Avaneeswaram S. R. Vinu
@@ -6166,27 +6833,6 @@ V. S. Raghavan
 Sunaad Anoor
 100th Annual Concerts - 2026 - Vocal Event
 Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-22/12/2026
-04:00 PM
-Shashank. Subramanyam
-Kamalakiran Vinjumuri
-K. Sai Giridhar
-G. Guruprasanna
-100th Annual Concerts - 2026 - Flute Recital (Tickets Valid to next concert also)
-Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-22/12/2026
-01:30 PM
-Keerthana Sreeram
-K. V. Krishna
-V. S. Raghavan
-Sunaad Anoor
-100th Annual Concerts - 2026 - Vocal Event
-Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-22/12/2026
-06:15 PM
-Ramakrishnan Murthy
-December Art Festival - 2026 -2027 In Association with Rasika Ranajani Sabha - Visit mdnd.in for daily/season Passes
-RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
 23/12/2026
 04:00 PM
 Nisha P. Rajagopalan
@@ -6834,6 +7480,35 @@ Prasan Rao
 Jaya Rajagopalan
 38th Margazhi Mahotsav-Tkts Bookmyshow.com 10AM, 7th Dec Contact 8248871089, 9941907993 'Mohammed Rafi 102 Night'
 YGP Auditorium , T. Nagar
+24/12/2026
+04:00 PM
+Sriranjani Tapasya Santhanagopalan
+Kamalakiran Vinjumuri
+Tanjore Praveen Kumar (Praveen Sparsh)
+Vazhappally R. Krishnakumar
+100th Annual Concerts - 2026 - Vocal Event (Tickets Valid to next concert also)
+Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+24/12/2026
+06:30 PM
+K. S. Vishnudev
+Parur M. S. Ananthakrishnan
+Thiruvarur Dr. Bakthavathsalam
+S. SunilKumar
+47th Isai, Iyal, Nataka Vizha - 2026 - 2027 - Carnatic Vocal - Visit Hall or mdnd.in forDaily/Season Passes
+Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendr , T. Nagar
+24/12/2026
+06:30 PM
+Ramakrishnan Murthy
+Isai - Natya - Nataka Vizha - 2026 - Vocal Event - For Tickets/Passes Visit www.mdnd.in
+Narada Gana Sabha - Main Hall , Alwarpet
+24/12/2026
+09:00 AM
+Malladi Suribabu
+Gopinath M. R
+Parupalli Subbaraya Phalgun
+Udupi Sreedhar
+100th Annual Concerts - 2026 - Vocal Event
+Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
 24/12/2026
 07:45 PM
 Anitha Guha
@@ -7616,35 +8291,24 @@ Vijay B. Natesan
 Udupi Balakrishna
 Gayatri Fine Arts Golobal Presents 8th Annual Music Festival - 2026 - Vocal
 Sri Krishna Saras Hall , Mylapore
-24/12/2026
-04:00 PM
-Sriranjani Tapasya Santhanagopalan
-Kamalakiran Vinjumuri
-Tanjore Praveen Kumar (Praveen Sparsh)
-Vazhappally R. Krishnakumar
-100th Annual Concerts - 2026 - Vocal Event (Tickets Valid to next concert also)
-Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-24/12/2026
-06:30 PM
-K. S. Vishnudev
-Parur M. S. Ananthakrishnan
-Thiruvarur Dr. Bakthavathsalam
-S. SunilKumar
-47th Isai, Iyal, Nataka Vizha - 2026 - 2027 - Carnatic Vocal - Visit Hall or mdnd.in forDaily/Season Passes
-Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendr , T. Nagar
-24/12/2026
-06:30 PM
-Ramakrishnan Murthy
-Isai - Natya - Nataka Vizha - 2026 - Vocal Event - For Tickets/Passes Visit www.mdnd.in
-Narada Gana Sabha - Main Hall , Alwarpet
-24/12/2026
-09:00 AM
-Malladi Suribabu
-Gopinath M. R
-Parupalli Subbaraya Phalgun
-Udupi Sreedhar
-100th Annual Concerts - 2026 - Vocal Event
-Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
 25/12/2026
 10:00 AM
 Dr. Sudha Raghunathan
@@ -7686,6 +8350,14 @@ Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendr , T. Nagar
 Gayathri Venkataraghavan
 December Art Festival - 2026 -2027 In Association with Rasika Ranajani Sabha - Visit mdnd.in for daily/season Passes
 RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
+25/12/2026
+10:00 AM
+Madurai T. N. Seshagopalan
+Madurai. T. N. S. Krishna
+Sanjay Suresh
+B. Guru Raghavendra
+Aradhana - Harikatha On Oottukkadu Venkata Kavi
+Sastra University - Chennai Campus , Vadapalani
 25/12/2026
 04:00 PM
 Smt. S. M. Vilasini
@@ -7734,6 +8406,14 @@ Kishore Ramesh
 K. V. Gopalakrishnan
 28th Annual Music Festival - 2026 - 2027 - For Season Donor pass Contact: . 9884949597 / 9176309996
 Sri Ganapathi Sachchidananda Ashram Hall (A/c) , Velachery
+25/12/2026
+10:00 AM
+Madurai T. N. Seshagopalan
+Madurai. T. N. S. Krishna
+Sanjay Suresh
+B. Guru Raghavendra
+Aradhana - Harikatha On Oottukkadu Venkata Kavi
+Sastra University - Chennai Campus , Vadapalani
 25/12/2026
 04:00 PM
 J. A. Jayant
@@ -8014,6 +8694,24 @@ Crazy Mohan
 December Art Festival - 2026 -2027 - In Assn. with Rasika Ranjani Sabha Foundation - Drama Crazy Team in 'Marriage Made in Saloon' - For Daily Passes: www.mdnd.com
 RR Sabha-Kamakoti Triveni Sri Chandrasekharendra , Mylapore
 25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+25/12/2026
 04:00 PM
 Sruthhi Ravali
 ChittoorV. Bhargava Vignesh
@@ -8111,6 +8809,24 @@ Lalitha Ram
 Academic Sessions - Presided by Vidushi Dr. Jayanthi Kumaresh Convenor Sri. Sriram. V - Conversatlion - 'Enadhu Isaip Payanam'
 Music Academy Mini Hall (Kasthuri Srinivasan Hall) , Royapettah, Mylapore
 25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+25/12/2026
 06:30 PM
 Amrutha Venkatesh
 Vittal Rangan. B
@@ -8131,6 +8847,24 @@ Ambur Padmanabhan
 S. HariKishore
 100th Annual Concerts - 2026 - Vocal Event
 Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
 25/12/2026
 04:00 PM
 Smt. S. M. Vilasini
@@ -8184,6 +8918,42 @@ Erode Rajamani Bhagavathar
 66th Year Mandala Pooja - Musical Evening - Namasankeerethanam
 The Kalyan Nagar Association Hall , Mandaveli
 25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+25/12/2026
 05:00 PM
 Shashank Ganeshan
 Shreelakshmi S. Bhat
@@ -8196,6 +8966,14 @@ Ramesh Srinivasan
 Alathur T. Rajaganesh
 "Samkriti Utsav" - 126th Year December Music Festival - Vocal
 The Madras Sanskrit College Auditorium , Mylapore
+25/12/2026
+10:00 AM
+Madurai T. N. Seshagopalan
+Madurai. T. N. S. Krishna
+Sanjay Suresh
+B. Guru Raghavendra
+Aradhana - Harikatha On Oottukkadu Venkata Kavi
+Sastra University - Chennai Campus , Vadapalani
 25/12/2026
 04:00 PM
 V. Subhashri
@@ -8221,6 +8999,24 @@ Palghat G. Kailasapathy
 Vignesh Srinivasan
 100th Annual Concerts - 2026 - Vocal Event
 Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
 25/12/2026
 06:30 PM
 Rajhesh Vaidhya
@@ -8265,6 +9061,24 @@ Malladi Sivananda Yasawi
 "Samkriti Utsav" - 126th Year December Music Festival - Vocal
 The Madras Sanskrit College Auditorium , Mylapore
 25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+25/12/2026
 02:30 PM
 Dhulipala Sai Deekshith
 Parur M. K. Ananthabalasubramanian
@@ -8284,6 +9098,24 @@ B.N. Kasinadh
 A. P. Mahizhan
 December Season Concerts - In Assocition with Anujan Broadcast - "Vocal Event" Duo - For Season/Daily Passes vist MDnD
 Sri Ramanujar Millenium Hall (above HDFC Bank) , Mylapore
+25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
 25/12/2026
 10:00 AM
 Seetha Narayanan
@@ -8305,6 +9137,50 @@ Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
 Smt. Sivasri Skandaprasad
 38th Margazhi Mahotsav- Tickets Bookmyshow.com 10AM, 7th Dec Contact: 8248871089, 9941907993 'Dovotionals'
 YGP Auditorium , T. Nagar
+25/12/2026
+10:00 AM
+Madurai T. N. Seshagopalan
+Madurai. T. N. S. Krishna
+Sanjay Suresh
+B. Guru Raghavendra
+Aradhana - Harikatha On Oottukkadu Venkata Kavi
+Sastra University - Chennai Campus , Vadapalani
+25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
 25/12/2026
 02:00 PM
 Malladi Sivananda Yasawi
@@ -8338,12 +9214,48 @@ Trichur KMS. Mani
 Carnatic Concert - Vocal Event
 Sri Thiagaraja Sangeetha Vidwath Samajam (Regd) , Mylapore
 25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+25/12/2026
 06:45 PM
 D. Ragavachary (Hyd. Bros.)
 Ramesh Srinivasan
 Alathur T. Rajaganesh
 "Samkriti Utsav" - 126th Year December Music Festival - Vocal
 The Madras Sanskrit College Auditorium , Mylapore
+25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
 25/12/2026
 06:30 PM
 Anahita & Ms. Apoorva Ravindran
@@ -8365,6 +9277,24 @@ Shashank Ganeshan
 Shreelakshmi S. Bhat
 Margazhi Mahotsav - 2026 - 2027 - Carnatic Vocal Event
 Youth Hostel Auditorium , Indira Nagar
+25/12/2026
+02:00 PM
+Dr. Nithyashri Mahadevan
+Bhargavi Balasubramaniam
+Sowmya Acharya
+Maithrayee Badri Narayanan
+Shruthi S. Bhat
+Prameela Mandayam
+Pathangi-Brothers-Dathre-Dhruv
+Dhanya Dinesh Rudrapatnam
+Sanjay Suresh
+VSP Gayatri Sivani
+Sumedha Mahesh
+R. Arjun Sambasivam & R. Narayanan
+S. Hariharan.
+Sarvajit Krishna Mohan
+On Oottukkadu Venkata Kavi Aradhana - Saptaratna Goshti Ganam - Featured Performers as follows on 15 Minutes Duration each.
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
 25/12/2026
 02:30 PM
 Dhulipala Sai Deekshith
@@ -8397,6 +9327,31 @@ December Season Concerts - In Assocition with Anujan Broadcast - "Vocal Event" D
 Sri Ramanujar Millenium Hall (above HDFC Bank) , Mylapore
 26/12/2026
 09:00 AM
+R. Parthasarathy
+Sherthalai Ananthakrishnan
+N. Rajaraman
+100th Annual Concerts - 2026 - Veena Recital
+Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+26/12/2026
+06:45 PM
+Ramakrishnan Murthy
+R. K. Shriramkumar
+Delhi Sairam
+Krishna Sriram
+100th Annual Concerts - 2026 - Vocal Event
+Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+26/12/2026
+10:00 AM
+N. Vijay Siva
+Dummies Sridhar Ramaswamy
+Mr. T. S. Krishnamurthy
+Shashank. Subramanyam
+Trivandrum N. Sampath
+Patri Satishkumar
+39th Winer Music Festival - "Guru Surajananda Award" & 'Gowri Manohari Award' - Flute Recital Concert
+Bharatiya Vidya Bhavan (Main Auditorium) , Mylapore
+26/12/2026
+09:00 AM
 U. N. Giridhar Udupa
 K. U. Jayachandra Rao
 Pramath Kiran
@@ -8412,6 +9367,14 @@ Delhi Sairam
 G. Guruprasanna
 47th Isai, Iyal, Nataka Vizha - 2026 - 2027 - Carnatic Vocal - Visit Hall or mdnd.in forDaily/Season Passes
 Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendr , T. Nagar
+26/12/2026
+03:30 PM
+Akkarai sisters
+T. R. Govindarajan
+B. Shree Sundarkumar
+N. Guruprasad
+Isai - Natya - Nataka Vizha - 2026 - Violin Duo - For Tickets/Passes Visit www.mdnd.in
+Narada Gana Sabha - Main Hall , Alwarpet
 26/12/2026
 07:00 PM
 Sid Sriram
@@ -8639,6 +9602,9 @@ Mylapore Fine Arts Club Hall - TAG , Mylapore
 26/12/2026
 03:30 PM
 Akkarai sisters
+T. R. Govindarajan
+B. Shree Sundarkumar
+N. Guruprasad
 Isai - Natya - Nataka Vizha - 2026 - Violin Duo - For Tickets/Passes Visit www.mdnd.in
 Narada Gana Sabha - Main Hall , Alwarpet
 26/12/2026
@@ -8801,6 +9767,14 @@ Embar S. Kannan
 Academic Sessions - Presided by Vidushi Dr. Jayanthi Kumaresh Convenor Sri. Sriram. V - Journey across two worlds - Carnatic & Cinima
 Music Academy Mini Hall (Kasthuri Srinivasan Hall) , Royapettah, Mylapore
 26/12/2026
+03:30 PM
+Akkarai sisters
+T. R. Govindarajan
+B. Shree Sundarkumar
+N. Guruprasad
+Isai - Natya - Nataka Vizha - 2026 - Violin Duo - For Tickets/Passes Visit www.mdnd.in
+Narada Gana Sabha - Main Hall , Alwarpet
+26/12/2026
 04:30 PM
 Dr. Brinda Manikavasakam
 Shreya Devnath
@@ -8952,6 +9926,14 @@ J. Vaidhyanathan
 75th Year Art Festival - 2026 - 2027 - Vocal - Visit Hall from 7/12/26 & www. MDnD.in for Online tickets
 Mylapore Fine Arts Club Hall - TAG , Mylapore
 26/12/2026
+03:30 PM
+Akkarai sisters
+T. R. Govindarajan
+B. Shree Sundarkumar
+N. Guruprasad
+Isai - Natya - Nataka Vizha - 2026 - Violin Duo - For Tickets/Passes Visit www.mdnd.in
+Narada Gana Sabha - Main Hall , Alwarpet
+26/12/2026
 11:45 AM
 R. Sai Vignesh
 Haritha Narayanan
@@ -9098,31 +10080,6 @@ Sherthalai Ananthakrishnan
 N. Rajaraman
 100th Annual Concerts - 2026 - Veena Recital
 Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-26/12/2026
-09:00 AM
-R. Parthasarathy
-Sherthalai Ananthakrishnan
-N. Rajaraman
-100th Annual Concerts - 2026 - Veena Recital
-Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-26/12/2026
-06:45 PM
-Ramakrishnan Murthy
-R. K. Shriramkumar
-Delhi Sairam
-Krishna Sriram
-100th Annual Concerts - 2026 - Vocal Event
-Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-26/12/2026
-10:00 AM
-N. Vijay Siva
-Dummies Sridhar Ramaswamy
-Mr. T. S. Krishnamurthy
-Shashank. Subramanyam
-Trivandrum N. Sampath
-Patri Satishkumar
-39th Winer Music Festival - "Guru Surajananda Award" & 'Gowri Manohari Award' - Flute Recital Concert
-Bharatiya Vidya Bhavan (Main Auditorium) , Mylapore
 27/12/2026
 04:30 PM
 Malladi Brothers
@@ -9817,6 +10774,14 @@ Kottayam Rohit Prasad
 Musicians Living in Abroad Concert - Violin & Mridangam (Artiste's from UK)
 Bharatiya Vidya Bhavan - Mini Hall , Mylapore
 28/12/2026
+06:30 PM
+Malladi Brothers
+Kamalakiran Vinjumuri
+Palladam R. Ravi
+Vazhappally R. Krishnakumar
+47th Isai, Iyal, Nataka Vizha - 2026 - 2027 - Carnatic Vocal Duo - Visit Hall or mdnd.in forDaily/Season Passes
+Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendr , T. Nagar
+28/12/2026
 09:10 AM
 Sugandha Kalamegam
 Academic Sessions - Presided by Vidushi Dr. Jayanthi Kumaresh Convenor Sri. Sriram. V - Some Compositions of the Trinity, a musical Tribute
@@ -10378,14 +11343,6 @@ Kruthi (Bhat) Vittal
 Vittal Rangan. B
 Carnatic IPL T-20 - "Tea Time" Music Fest - Powered by Nalli - Vocal & Violin - The Classic Music Couple
 MDnD Performance Centre , Luz Church Road
-28/12/2026
-06:30 PM
-Malladi Brothers
-Kamalakiran Vinjumuri
-Palladam R. Ravi
-Vazhappally R. Krishnakumar
-47th Isai, Iyal, Nataka Vizha - 2026 - 2027 - Carnatic Vocal Duo - Visit Hall or mdnd.in forDaily/Season Passes
-Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendr , T. Nagar
 29/12/2026
 06:15 PM
 Kunnakudi M. Balamuralikrishna
@@ -10969,6 +11926,66 @@ Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
 Akshara Ramachandran
 38th Margazhi Mahotsav - Thematic present - Ulai - Forged by Fire
 YGP Auditorium , T. Nagar
+30/12/2026
+04:00 PM
+Akkarai sisters
+Kamalakiran Vinjumuri
+Delhi Sairam
+N. Guruprasad
+December Season Music Festival - Dvayam - For Season/Day Pass Click MDnD.in - Vocal Duo
+My Bungalow , Alwarpet
+30/12/2026
+06:45 PM
+K. S. Vishnudev
+Trivandrum N. Sampath
+Akshay Anand
+Shri Sainath
+100th Annual Concerts - 2026 - Vocal Event
+Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+30/12/2026
+07:00 PM
+Dr. B. Vijaya Gopal
+V.V. Srinivasarao
+R. Ramesh
+H. Prasanna
+Nadha Laya Mahotsavam - 2026 - 2027 - Inaugural Concert Flute Recital
+Sri Durga Lakshmi Saraswathi Temple , Madanandapuram
+30/12/2026
+03:10 PM
+G. Ravikiran
+Charulatha Chandrasekar
+Carnatic IPL T-20 - "Tea Time" Music Fest - Powered by Nalli - Vocal & Veena
+MDnD Performance Centre , Luz Church Road
+30/12/2026
+04:00 PM
+Kanyakumari. A
+Vittal Rangan. B
+Patri Satishkumar
+Alathur T. Rajaganesh
+100th Annual Concerts - 2026 - Violin Recital Duo (Tickets Valid to next concert also)
+Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
+30/12/2026
+06:30 PM
+Ramakrishnan Murthy
+L. Ramakrishnan
+Trivandrum V. Balaji
+S. Krishna
+December Season Music Festival - Dvayam - For Season/Day Pass Click MDnD.in - Vocal Event
+My Bungalow , Alwarpet
+30/12/2026
+02:00 PM
+G. Chandrasekar Sharma
+Amrutha Venkatesh
+Carnatic IPL T-20 - "Tea Time" Music Fest - Powered by Nalli - Vocal & Veena
+MDnD Performance Centre , Luz Church Road
+30/12/2026
+06:45 PM
+K. S. Vishnudev
+Trivandrum N. Sampath
+Akshay Anand
+Shri Sainath
+100th Annual Concerts - 2026 - Vocal Event
+Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
 30/12/2026
 11:00 AM
 Anish Neervannan & Arjun Neervannan
@@ -11608,66 +12625,6 @@ K. Sai Giridhar
 Sukanya Ramgopal
 47th Isai, Iyal, Nataka Vizha - 2026 - 2027 - Sangeetha Upanyasam - "Eppadi Paadinaro" - Visit Hall or mdnd.in forDaily/Season Passes
 Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendr , T. Nagar
-30/12/2026
-04:00 PM
-Akkarai sisters
-Kamalakiran Vinjumuri
-Delhi Sairam
-N. Guruprasad
-December Season Music Festival - Dvayam - For Season/Day Pass Click MDnD.in - Vocal Duo
-My Bungalow , Alwarpet
-30/12/2026
-06:45 PM
-K. S. Vishnudev
-Trivandrum N. Sampath
-Akshay Anand
-Shri Sainath
-100th Annual Concerts - 2026 - Vocal Event
-Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-30/12/2026
-07:00 PM
-Dr. B. Vijaya Gopal
-V.V. Srinivasarao
-R. Ramesh
-H. Prasanna
-Nadha Laya Mahotsavam - 2026 - 2027 - Inaugural Concert Flute Recital
-Sri Durga Lakshmi Saraswathi Temple , Madanandapuram
-30/12/2026
-03:10 PM
-G. Ravikiran
-Charulatha Chandrasekar
-Carnatic IPL T-20 - "Tea Time" Music Fest - Powered by Nalli - Vocal & Veena
-MDnD Performance Centre , Luz Church Road
-30/12/2026
-04:00 PM
-Kanyakumari. A
-Vittal Rangan. B
-Patri Satishkumar
-Alathur T. Rajaganesh
-100th Annual Concerts - 2026 - Violin Recital Duo (Tickets Valid to next concert also)
-Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-30/12/2026
-06:30 PM
-Ramakrishnan Murthy
-L. Ramakrishnan
-Trivandrum V. Balaji
-S. Krishna
-December Season Music Festival - Dvayam - For Season/Day Pass Click MDnD.in - Vocal Event
-My Bungalow , Alwarpet
-30/12/2026
-02:00 PM
-G. Chandrasekar Sharma
-Amrutha Venkatesh
-Carnatic IPL T-20 - "Tea Time" Music Fest - Powered by Nalli - Vocal & Veena
-MDnD Performance Centre , Luz Church Road
-30/12/2026
-06:45 PM
-K. S. Vishnudev
-Trivandrum N. Sampath
-Akshay Anand
-Shri Sainath
-100th Annual Concerts - 2026 - Vocal Event
-Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
 31/12/2026
 04:30 PM
 Kunnakudi M. Balamuralikrishna
@@ -13754,6 +14711,14 @@ A. P. Mahizhan
 28th Annual Music Festival - Vocal Event
 Sri Ganapathi Sachchidananda Ashram Hall (A/c) , Velachery
 07/01/2027
+06:45 PM
+Trichur Brothers
+Vishvesh Chandrasekar
+Trichur. R. Mohan
+B. S. Purushotham
+37th Year Annual Music/Dance Festival - 2027 - Dly Tkts 100/- available from 15th Dec. at Hall - Vocal Duo
+Sri Sath Sangam (Ramanujar Hall) , Madipakkam
+07/01/2027
 06:30 PM
 Mylai M. Karthikeyan
 Vengal T. Guhan
@@ -13876,14 +14841,6 @@ Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
 Dr. Neena Prasad
 20th Annual Dance Festival - Online Season Tks till 10th Dec - Tkt valid to next Program also
 Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-07/01/2027
-06:45 PM
-Trichur Brothers
-Vishvesh Chandrasekar
-Trichur. R. Mohan
-B. S. Purushotham
-37th Year Annual Music/Dance Festival - 2027 - Dly Tkts 100/- available from 15th Dec. at Hall - Vocal Duo
-Sri Sath Sangam (Ramanujar Hall) , Madipakkam
 08/01/2027
 06:30 PM
 Kunnakudi M. Balamuralikrishna
@@ -14068,6 +15025,14 @@ S. Krishna
 28th Annual Music Festival - Vocal Event
 Sri Ganapathi Sachchidananda Ashram Hall (A/c) , Velachery
 09/01/2027
+04:00 PM
+Kruthi (Bhat) Vittal
+Kamalakiran Vinjumuri
+Vijay B. Natesan
+S. Krishna
+28th Annual Music Festival - Vocal Event
+Sri Ganapathi Sachchidananda Ashram Hall (A/c) , Velachery
+09/01/2027
 12:30 PM
 Harinie Jeevitha
 20th Annual Dance Festival - Bharatanatyam
@@ -14213,14 +15178,6 @@ Rajeev Mukundan
 K. U. Jayachandra Rao
 G. Guruprasanna
 28th Annual Music Festival - For Season Donor pass 9884949597 / 9176309996 - Vocal Event
-Sri Ganapathi Sachchidananda Ashram Hall (A/c) , Velachery
-09/01/2027
-04:00 PM
-Kruthi (Bhat) Vittal
-Kamalakiran Vinjumuri
-Vijay B. Natesan
-S. Krishna
-28th Annual Music Festival - Vocal Event
 Sri Ganapathi Sachchidananda Ashram Hall (A/c) , Velachery
 10/01/2027
 06:45 PM
@@ -14553,4 +15510,126 @@ B. Sivaraman
 S. SunilKumar
 28th Annual Music Festival - For Season Donor pass 9884949597 / 9176309996 - Vocal Event
 Sri Ganapathi Sachchidananda Ashram Hall (A/c) , Velachery
+23/01/2027
+06:30 PM
+Akkarai sisters
+Sruti Sarathy
+K. Sai Giridhar
+N. Guruprasad
+Music Season Concerts - 2026 - Vocal Duo
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+23/01/2027
+06:30 PM
+Akkarai sisters
+Sruti Sarathy
+K. Sai Giridhar
+N. Guruprasad
+Music Season Concerts - 2026 - Vocal Duo
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+23/01/2027
+06:30 PM
+Akkarai sisters
+Sruti Sarathy
+K. Sai Giridhar
+N. Guruprasad
+Music Season Concerts - 2026 - Vocal Duo
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+23/01/2027
+04:15 PM
+Keerthana Sreeram
+B. Ananthakrishnan
+J. Vaidhyanathan
+Dr. S. Karthick
+Music Season Concerts - 2026 - Vocal
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+23/01/2027
+04:15 PM
+Keerthana Sreeram
+B. Ananthakrishnan
+J. Vaidhyanathan
+Dr. S. Karthick
+Music Season Concerts - 2026 - Vocal
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+23/01/2027
+04:15 PM
+Keerthana Sreeram
+B. Ananthakrishnan
+J. Vaidhyanathan
+Dr. S. Karthick
+Music Season Concerts - 2026 - Vocal
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+23/01/2027
+04:15 PM
+Keerthana Sreeram
+B. Ananthakrishnan
+J. Vaidhyanathan
+Dr. S. Karthick
+Music Season Concerts - 2026 - Vocal
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+23/01/2027
+06:30 PM
+Akkarai sisters
+Sruti Sarathy
+K. Sai Giridhar
+N. Guruprasad
+Music Season Concerts - 2026 - Vocal Duo
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+23/01/2027
+10:30 AM
+Thiruvaiyaru Saint - Krithis
+Thygaraja Aradhani (Pancharathnam - Gosti Ganam)
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+24/01/2027
+04:15 PM
+Kum. Spoorthi Rao
+C. S. Chinmayi
+Kaushik Sridhar
+December Music Season - 2026 - Vocal Concert
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+24/01/2027
+06:30 PM
+Sid Sriram
+S. Varadarajan
+Neyveli B. Venkatesh
+Anirudh Athreya. V.
+December Music Season - 2026 - Vocal Concert
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+24/01/2027
+04:15 PM
+Kum. Spoorthi Rao
+C. S. Chinmayi
+Kaushik Sridhar
+December Music Season - 2026 - Vocal Concert
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+24/01/2027
+04:15 PM
+Kum. Spoorthi Rao
+C. S. Chinmayi
+Kaushik Sridhar
+December Music Season - 2026 - Vocal Concert
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+24/01/2027
+06:30 PM
+Sid Sriram
+S. Varadarajan
+Neyveli B. Venkatesh
+Anirudh Athreya. V.
+December Music Season - 2026 - Vocal Concert
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+24/01/2027
+06:30 PM
+Sid Sriram
+S. Varadarajan
+Neyveli B. Venkatesh
+Anirudh Athreya. V.
+December Music Season - 2026 - Vocal Concert
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
+24/01/2027
+06:30 PM
+Sid Sriram
+S. Varadarajan
+Neyveli B. Venkatesh
+Anirudh Athreya. V.
+December Music Season - 2026 - Vocal Concert
+Sasthri Hall (Srinivasa Sastri Hall - Auditorium) , Mylapore
 The event details are collected from various sources. While care has been taken to indicate the Artiste, Venue, start & end time of each program, you are advised to check with the Organization for the exact information. If you have any questions or concern regarding this program, please let us know by sending an email to info@chennaievent.com. We will get back to you soon.

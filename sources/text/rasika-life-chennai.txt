@@ -1,27 +1,27 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-16T08:08Z
+# fetched 2026-12-16T19:31Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(338)
-, 338 concerts
+(327)
+, 327 concerts
 Today
-(11)
-, 11 concerts
+(19)
+, 19 concerts
 This weekend
 (42)
 , 42 concerts
 This week
-(94)
-, 94 concerts
+(83)
+, 83 concerts
 All cities
 Chennai
-(338)
-, 338 concerts
+(327)
+, 327 concerts
 Bengaluru
-(39)
-, 39 concerts
+(38)
+, 38 concerts
 Mylapore
 (3)
 , 3 concerts
@@ -29,63 +29,6 @@ Free only
 (off)
 List
 WhatsApp text
-Wed, 16 Dec(11)
-, 11 events
-9:00 am IST
-Nagaswaram: Injikudi E M Subramaniam (Nagaswaram)
-The Music Academy
-Injikudi E M Subramaniam (nagaswaram)
-Ticketed
-11:45 am IST
-Vocal: K Radhika (Vocal)
-The Music Academy
-K Radhika (vocal)
-Ticketed
-1:30 pm IST
-Vocal: Maharajapuram S.Ganesh Viswanathan (Vocal)
-The Music Academy
-Maharajapuram S. Ganesh Viswanathan (vocal)
-Ticketed
-3:30 pm IST
-3.30 PM Carnatic Vocal by Gayatri K | 6.30 PM Carnatic Vocal by Unnikrishnan and Uthra | Narada Gana Sabha
-Narada Gana Sabha
-K. Gayatri (vocal)
-Ticketed
-4:00 pm IST
-Carnatic Violin Duet by 'Sangeetha Choodamani' Lalgudi GJR Krishnan & 'Sangeetha Choodamani' Lalgudi Vijayalakshmi
-Krishna Gana Sabha
-Lalgudi GJR Krishnan (violin), Lalgudi. Vijayalakshmi (violin), Trichy Sankaran (mridangam), K V Gopalakrishnan (kanjira) and 2 more
-Ticketed
-4:00 pm IST
-Vocal: Vasudha Ravi (Vocal)
-The Music Academy
-Vasudha Ravi (vocal)
-Ticketed
-4:00 pm IST
-4.00 PM | K P Nandini | 6.30 PM | Sikkil Gurucharan - Charsur Arts Foundation
-My Bungalow
-K P Nandini, Sikkil Gurucharan
-Ticketed
-6:45 pm IST
-Vocal: Vivek Sadasivam (Vocal)
-The Music Academy
-Vivek Sadashivam (vocal)
-Ticketed
-7:00 pm IST
-Violin: Vittal Ramamurthy (Violin)
-The Music Academy
-Vittal Ramamurthy (violin)
-Ticketed
-7:00 pm IST
-Bharatanatyam by Urmila Sathyanarayanan
-Krishna Gana Sabha
-Urmila Sathyanarayanan (bharatanatyam)
-Ticketed
-7:15 pm IST
-Bharatanatyam by Dr Vinisha Kathiravan
-YGP Auditorium
-Vinisha Kathiravan (bharatanatyam)
-Free
 Thu, 17 Dec(19)
 , 19 events
 9:00 am IST
@@ -1830,8 +1773,7 @@ Tue, Dec
 no concerts
 16
 Wed, Dec
-11
-concerts
+no concerts
 17
 Thu, Dec
 19

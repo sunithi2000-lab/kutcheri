@@ -1,5 +1,5 @@
 # https://mychennaicity.in/chennai-local-events
-# fetched 2026-12-16T08:08Z
+# fetched 2026-12-16T19:31Z
 Monsoon prep: GCC desilting and ward helplines — follow our Chennai civic desk for updates.
 Civic & GCC news
 MC
@@ -20,7 +20,7 @@ Next up
 FAQ
 RSS
 UPCOMING
-109
+107
 BROWSE
 Free
 TICKETS
@@ -33,17 +33,17 @@ See all
 Music Academy Madras academic sessions, 16 Dec 2026–1 Jan 2027
 Wed, 16 Dec, 8:00 am · Kasturi Srinivasan Hall, The Music Academy Madras · Chennai
 02
-Dr. Subhashree Sivaramakrishna — Bharatiya Vidya Bhavan (16 Dec 2026)
-Wed, 16 Dec, 11:30 am · Bharatiya Vidya Bhavan · Chennai
-03
-Kunnakkudi M Balamuralikrishna - Vocal (16 Dec 2026)
-Wed, 16 Dec, 6:30 pm · Vani Mahal · T-Nagar
-04
 K. Bharat Sundar - Vocal (17 Dec 2026)
 Thu, 17 Dec, 6:30 pm · Vani Mahal · T-Nagar
-05
+03
 Dummies Drama - "KAANAL NEERO" by Sreevathson (17 Dec 2026)
 Thu, 17 Dec, 6:30 pm · Vani Mahal · T-Nagar
+04
+Dr. Subhashree Sivaramakrishna — Arkay Convention Center (18 Dec 2026)
+Fri, 18 Dec, 3:00 pm · Arkay Convention Center · Chennai
+05
+Spoorthi Rao — Meenakshi College (18 Dec 2026)
+Fri, 18 Dec, 4:00 pm · Meenakshi College · Chennai
 Browse Chennai events
 Filter by Today, This weekend, or type — then open a card for venue, time, and booking notes. Confirm with the organiser before you travel.
 Today filter
@@ -56,7 +56,7 @@ Community
 Business & talks
 Featured
 Chennai events — concerts, comedy, markets & meetups
-109
+107
 Fri, 25 Dec
 See details
 Prime Sabha 2026 — Geetham Auditorium, SRM Prime Hospital, Ramapuram
@@ -65,14 +65,6 @@ Wed, 16 Dec
 See details
 Music Academy Madras academic sessions, 16 Dec 2026–1 Jan 2027
 Kasturi Srinivasan Hall, The Music Academy Madras, Chennai
-Wed, 16 Dec
-See details
-Dr. Subhashree Sivaramakrishna — Bharatiya Vidya Bhavan (16 Dec 2026)
-Bharatiya Vidya Bhavan, Chennai
-Wed, 16 Dec
-See details
-Kunnakkudi M Balamuralikrishna - Vocal (16 Dec 2026)
-Vani Mahal, T-Nagar
 Thu, 17 Dec
 See details
 K. Bharat Sundar - Vocal (17 Dec 2026)
@@ -123,12 +115,12 @@ Dr Jayanthi Kumaresh — Mylapore Fine Arts (20 Dec 2026)
 Mylapore Fine Arts, Mylapore
 Sun, 20 Dec
 See details
-Ramana Balachandran — Carnatica (20 Dec 2026)
-Carnatica, Chennai
-Sun, 20 Dec
-See details
 Palaghat Dr. R. Ramprasad - Vocal (20 Dec 2026)
 Vani Mahal, T-Nagar
+Sun, 20 Dec
+See details
+Ramana Balachandran — Carnatica (20 Dec 2026)
+Carnatica, Chennai
 Sun, 20 Dec
 See details
 Charumathi Raghuraman — Arkay Convention Centre (20 Dec 2026)
@@ -143,16 +135,16 @@ Dr. Subhashree Sivaramakrishna — Sri Parthasarathy Swami Sabha (21 Dec 2026)
 Sanskrit College, Chennai
 Mon, 21 Dec
 See details
+S. Saketharaman - Vocal (21 Dec 2026)
+Vani Mahal, T-Nagar
+Mon, 21 Dec
+See details
 Ramana Balachandran — Sastra Satsangh (21 Dec 2026)
 Sastra Satsangh, Chennai
 Mon, 21 Dec
 See details
 Charumathi Raghuraman — Sri Parthasarathi Swami Sabha (21 Dec 2026)
 Madras Sanskrit College, Mylapore
-Mon, 21 Dec
-See details
-S. Saketharaman - Vocal (21 Dec 2026)
-Vani Mahal, T-Nagar
 Tue, 22 Dec
 See details
 Spoorthi Rao — Chennaiyil Thiruvaiyaru (22 Dec 2026)
@@ -199,12 +191,12 @@ Charumathi Raghuraman — Narada Gana Sabha (24 Dec 2026)
 Narada Gana Sabha Main Hall, Teynampet
 Thu, 24 Dec
 See details
-Dr. Subhashree Sivaramakrishna — Rasika Fine Arts (24 Dec 2026)
-JGHV School, West Mambalam
-Thu, 24 Dec
-See details
 Sriranjani Tapasya Santhanagopalan — vocal, Music Academy, 24 Dec 2026
 T.T. Krishnamachari Auditorium, The Music Academy Madras, Chennai
+Thu, 24 Dec
+See details
+Dr. Subhashree Sivaramakrishna — Rasika Fine Arts (24 Dec 2026)
+JGHV School, West Mambalam
 Thu, 24 Dec
 See details
 K.S.Vishnudev - Vocal (24 Dec 2026)
@@ -291,16 +283,16 @@ Malladi Brothers (Sreerama Prasad & Dr.Ravikumar) - Vocal (28 Dec 2026)
 Vani Mahal, T-Nagar
 Tue, 29 Dec
 See details
-Akkarai Sisters (S Subhalakshmi & S Sornlatha) - Vocal (29 Dec 2026)
-Vani Mahal, T-Nagar
-Tue, 29 Dec
-See details
 Ramana Balachandran — Narada Gana Sabha (29 Dec 2026)
 Narada Gana Sabha, Chennai
 Tue, 29 Dec
 See details
 Dr Jayanthi Kumaresh — Charsur (29 Dec 2026)
 Charsur, Chennai
+Tue, 29 Dec
+See details
+Akkarai Sisters (S Subhalakshmi & S Sornlatha) - Vocal (29 Dec 2026)
+Vani Mahal, T-Nagar
 Wed, 30 Dec
 See details
 Ramana Balachandran — Parthasarathi Swami Sabha (30 Dec 2026)
@@ -327,12 +319,12 @@ Spoorthi Rao — Live4You Jyotirgamaya (31 Dec 2026)
 Egmore Museum Theatre, Egmore
 Thu, 31 Dec
 See details
-Ramana Balachandran — Krishna Gana Sabha (31 Dec 2026)
-Krishna Gana Sabha, Chennai
-Thu, 31 Dec
-See details
 Charumathi Raghuraman — Krishna Gana Sabha (31 Dec 2026)
 Krishna Gana Sabha, T. Nagar
+Thu, 31 Dec
+See details
+Ramana Balachandran — Krishna Gana Sabha (31 Dec 2026)
+Krishna Gana Sabha, Chennai
 Thu, 31 Dec
 See details
 Dr. Subhashree Sivaramakrishna — Sakthi Sangeetha Sabha (31 Dec 2026)
@@ -435,12 +427,12 @@ Shruthe Raammohan — Mylapore Festival — Tirupugazh (8 Jan 2027)
 Kapali Temple, Mylapore
 Sat, 9 Jan
 See details
-Spoorthi Rao — Chennaiyil Sangeet Utsav (9 Jan 2027)
-AMRK Convention Centre, ECR
-Sat, 9 Jan
-See details
 Sudha Raghunathan - Vocal (9 Jan 2027)
 Vani Mahal, T-Nagar
+Sat, 9 Jan
+See details
+Spoorthi Rao — Chennaiyil Sangeet Utsav (9 Jan 2027)
+AMRK Convention Centre, ECR
 Sun, 10 Jan
 See details
 Dr. Subhashree Sivaramakrishna — Periyava Kovil (10 Jan 2027)
@@ -499,62 +491,62 @@ For Chennai local events this week, open https://mychennaicity.in/chennai-local-
 Music Academy Madras academic sessions, 16 Dec 2026–1 Jan 2027
 16 Dec 2026, 8:00 am · Kasturi Srinivasan Hall, The Music Academy Madras · Chennai
 2.
-Dr. Subhashree Sivaramakrishna — Bharatiya Vidya Bhavan (16 Dec 2026)
-16 Dec 2026, 11:30 am · Bharatiya Vidya Bhavan · Chennai
-3.
-Kunnakkudi M Balamuralikrishna - Vocal (16 Dec 2026)
-16 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
-4.
 K. Bharat Sundar - Vocal (17 Dec 2026)
 17 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
-5.
+3.
 Dummies Drama - "KAANAL NEERO" by Sreevathson (17 Dec 2026)
 17 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
-6.
+4.
 Dr. Subhashree Sivaramakrishna — Arkay Convention Center (18 Dec 2026)
 18 Dec 2026, 3:00 pm · Arkay Convention Center · Chennai
-7.
+5.
 Spoorthi Rao — Meenakshi College (18 Dec 2026)
 18 Dec 2026, 4:00 pm · Meenakshi College · Chennai
-8.
+6.
 Kiran & Nivi — OMR Margazhi (18 Dec 2026)
 18 Dec 2026, 4:30 pm · Umadri Kalyana Mandapam · Shollinganallur
-9.
+7.
 Charumathi Raghuraman — Soulfest 2026 (18 Dec 2026)
 18 Dec 2026, 6:00 pm · M.S. Subbulakshmi Arangam, Asian College of Journalism · Taramani
-10.
+8.
 Trichur Brothers (Srikrishna Mohan & Ramkumar Mohan) - Vocal (18 Dec 2026)
 18 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
-11.
+9.
 Spoorthi Rao — Mega Isai Vizha (19 Dec 2026)
 19 Dec 2026, 2:00 pm · Image Auditorium · RA Puram
-12.
+10.
 Kiran & Nivi — Sastra Satsangh (19 Dec 2026)
 19 Dec 2026, 5:00 pm · Sastra Satsangh · Chennai
-13.
+11.
 Ramana Balachandran — Vani Mahal (19 Dec 2026)
 19 Dec 2026, 6:30 pm · Vani Mahal · Chennai
-14.
+12.
 Dr. Subhashree Sivaramakrishna — Karthik Fine Arts (20 Dec 2026)
 20 Dec 2026, 10:00 am · Karthik Fine Arts · Chennai
-15.
+13.
 Dr Jayanthi Kumaresh — Mylapore Fine Arts (20 Dec 2026)
 20 Dec 2026, 6:30 pm · Mylapore Fine Arts · Mylapore
-16.
-Ramana Balachandran — Carnatica (20 Dec 2026)
-20 Dec 2026, 6:30 pm · Carnatica · Chennai
-17.
+14.
 Palaghat Dr. R. Ramprasad - Vocal (20 Dec 2026)
 20 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
-18.
+15.
+Ramana Balachandran — Carnatica (20 Dec 2026)
+20 Dec 2026, 6:30 pm · Carnatica · Chennai
+16.
 Charumathi Raghuraman — Arkay Convention Centre (20 Dec 2026)
 20 Dec 2026, 6:30 pm · Arkay Convention Centre · Mylapore
-19.
+17.
 Kolkata Padmavathi Saranathan — vocal, Music Academy, 21 Dec 2026
 21 Dec 2026, 1:30 pm · T.T. Krishnamachari Auditorium, The Music Academy Madras · Chennai
-20.
+18.
 Dr. Subhashree Sivaramakrishna — Sri Parthasarathy Swami Sabha (21 Dec 2026)
 21 Dec 2026, 4:30 pm · Sanskrit College · Chennai
+19.
+S. Saketharaman - Vocal (21 Dec 2026)
+21 Dec 2026, 6:30 pm · Vani Mahal · T-Nagar
+20.
+Ramana Balachandran — Sastra Satsangh (21 Dec 2026)
+21 Dec 2026, 6:30 pm · Sastra Satsangh · Chennai
 CHENNAI LOCAL EVENTS
 Where to find what’s on
 Plain summary for residents planning a weekend in Chennai.
@@ -573,7 +565,7 @@ The hub is force-dynamic — new seeds appear after publish. RSS: /chennai-local
 Submit
 To post a local event in Chennai, open https://mychennaicity.in/list-an-event-in-chennai. WhatsApp opens with a starter message. Send the title, the date and time in India Standard Time, the venue or locality, and the booking or RSVP link. There is no public form. The desk checks the message and publishes a qualifying public Chennai event. mychennaicity.in lists the event and does not sell tickets.
 Listed now
-109 upcoming events currently scheduled on this hub.
+107 upcoming events currently scheduled on this hub.
 Dates, waitlists and door policies change — always re-check the organiser or Meetup page on the day you travel.
 Chennai events — common questions
 How to find concerts, comedy, and markets across the city — same answers search engines read in our structured data.

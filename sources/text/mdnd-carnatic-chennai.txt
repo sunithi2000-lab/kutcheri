@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-16T08:08Z
+# fetched 2026-12-16T19:31Z
 Select Language
 English
 Tamil
@@ -412,6 +412,9 @@ Ticketed | Offline
 Carnatic Vocal Concert by Shruthi Shankar Kumar
 Mon, 21st Dec 2026 | 4:00 PM
 Free | Offline
+Carnatic Vocal Concert by Vivek Sadasivam
+Mon, 21st Dec 2026 | 4:00 PM
+Free | Offline
 Carnatic Vocal concert by D B Ashvin
 Mon, 21st Dec 2026 | 4:30 PM
 Free | Offline
@@ -526,6 +529,9 @@ Free | Offline
 Carnatic Vocal Concert by OS Arun
 Tue, 22nd Dec 2026 | 6:30 PM
 Free | Offline
+Carnatic Vocal Concert by Sriram Parasuraman
+Tue, 22nd Dec 2026 | 6:30 PM
+Free | Offline
 Carnatic Vocal by Palghat Ramprasad | Narada Gana Sabha
 Tue, 22nd Dec 2026 | 6:30 PM
 Ticketed | Offline
@@ -547,12 +553,24 @@ Free | Online
 Carnatic Veena Concert by Charulatha Chandrasekar
 Wed, 23rd Dec 2026 | 10:00 AM
 Free | Offline
+Carnatic Vocal Concert by Lakshmi Teja Surya
+Wed, 23rd Dec 2026 | 10:00 AM
+Free | Offline
+Carnatic Vocal Concert by Shruthy Raj
+Wed, 23rd Dec 2026 | 11:30 AM
+Free | Offline
 Carnatic Vocal Concert by Shruthi Shankar Kumar
 Wed, 23rd Dec 2026 | 11:45 AM
+Free | Offline
+Carnatic Vocal Concert by Shivaani Komanduri
+Wed, 23rd Dec 2026 | 1:30 PM
 Free | Offline
 A Carnatic Shot - Echo Chamber by Sumesh Narayanan
 Wed, 23rd Dec 2026 | 2:30 PM
 Ticketed | Offline
+Carnatic Vocal Concert by Sruti Ravali Manda
+Wed, 23rd Dec 2026 | 3:00 PM
+Free | Offline
 Carnatic Vocal by Gayathri Venkatraghavan | Narada Gana Sabha
 Wed, 23rd Dec 2026 | 3:30 PM
 Ticketed | Offline
@@ -580,6 +598,9 @@ Ticketed | Offline
 Carnatic Vocal Concert by J B Keerthana
 Wed, 23rd Dec 2026 | 4:30 PM
 Free | Offline
+Carnatic Vocal Concert by J B Keerthana
+Wed, 23rd Dec 2026 | 4:30 PM
+Free | Offline
 Carnatic Vocal Concert by KS Vishnudev
 Wed, 23rd Dec 2026 | 5:15 PM
 Free | Offline
@@ -595,11 +616,17 @@ Ticketed | Offline
 Carnatic Vocal Concert by Kunnakudi M. Balamuralikrishna
 Wed, 23rd Dec 2026 | 6:30 PM
 Free | Offline
+Carnatic Vocal Concert by T N S Krishna
+Wed, 23rd Dec 2026 | 6:30 PM
+Free | Offline
 Carnatic Vocal by Sikkil C Gurucharan | Narada Gana Sabha
 Wed, 23rd Dec 2026 | 6:30 PM
 Ticketed | Offline
 Carnatic Flute by Mysuru Chandankumar | Anujan Broadcasts and Sri Dayaa Trust
 Wed, 23rd Dec 2026 | 6:30 PM
+Ticketed | Offline
+Carnatic Vocal Concert by Vivek Sadasivam
+Wed, 23rd Dec 2026 | 7:00 PM
 Ticketed | Offline
 Carnatic Vocal Concert by Sudha Ragunathan
 Wed, 23rd Dec 2026 | 7:15 PM
@@ -610,8 +637,17 @@ Free | Online
 Carnatic Vocal Concert by Madhavi & Vaishnavi Sitaraman (Delhi Sisters)
 Thu, 24th Dec 2026 | 10:00 AM
 Free | Offline
+Carnatic Vocal Concert by Sutikshna Veeravalli
+Thu, 24th Dec 2026 | 10:00 AM
+Free | Offline
+Carnatic Vocal Concert by Manickam Yogeshwaran
+Thu, 24th Dec 2026 | 11:30 AM
+Free | Offline
 Carnatic Vocal by N. Sivaganesh, Aathreyee Krishna, Uma Ramakrishnan, N.S. Kamakshi, Carnatic Mandolin by Vishwas Hari
 Thu, 24th Dec 2026 | 1:00 PM
+Free | Offline
+Carnatic Vocal Concert by Supriya Raja
+Thu, 24th Dec 2026 | 1:30 PM
 Free | Offline
 Carnatic Veena Concert by Veena Venkatramani
 Thu, 24th Dec 2026 | 2:20 PM
@@ -620,6 +656,9 @@ A Carnatic Shot - Unscripted by G Ravikiran
 Thu, 24th Dec 2026 | 2:30 PM
 Ticketed | Offline
 Kruti Kartik
+Thu, 24th Dec 2026 | 3:00 PM
+Free | Offline
+Carnatic Vocal Concert by Srividya Vadlamani
 Thu, 24th Dec 2026 | 3:00 PM
 Free | Offline
 Carnatic Violin by Charumathi Raghuraman | Narada Gana Sabha
@@ -643,6 +682,9 @@ Ticketed | Offline
 4.30pm Dr. A Sabari - Vocal | 7.00pm Trichur Brothers - Vocal | The Indian Fine Arts Society
 Thu, 24th Dec 2026 | 4:30 PM
 Ticketed | Offline
+Carnatic Vocal Concert by Vivek Sadasivam
+Thu, 24th Dec 2026 | 4:30 PM
+Free | Offline
 Carnatic Vocal Concert by Ashwath Narayanan
 Thu, 24th Dec 2026 | 6:00 AM
 Free | Offline
@@ -1076,6 +1118,9 @@ Carnatic Mandolin Concert by Saigovind Vijayaraghavan
 Wed, 30th Dec 2026 | 5:00 PM
 Free | Offline
 Carnatic Vocal Concert by OS Arun
+Wed, 30th Dec 2026 | 5:00 PM
+Free | Offline
+Carnatic Vocal Conert by Vivek Sadasivam
 Wed, 30th Dec 2026 | 5:00 PM
 Free | Offline
 Ranjani and Gayatri - Vocal | Brahma Gana Sabha
