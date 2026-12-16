@@ -1,17 +1,17 @@
 # https://karnatikbuzz.com/
-# fetched 2026-12-16T19:31Z
+# fetched 2026-12-16T23:30Z
 Chennai Music Season 2026-27
 Margazhi Utsavam - A Rasika's Ready Reckoner · 2025-26 archive
 Collated from multiple sources using AI
 80
 Days
-79
+80
 Sabhas
-65
+66
 Festivals
-2455
+2458
 Events
-1709
+1712
 Artists
 October 31, 2026
 to
@@ -58,9 +58,9 @@ Sat, Dec 12 (31)
 Sun, Dec 13 (31)
 Mon, Dec 14 (28)
 Tue, Dec 15 (37)
-Wed, Dec 16 (51)
-Thu, Dec 17 (58)
-Fri, Dec 18 (66)
+Wed, Dec 16 (52)
+Thu, Dec 17 (59)
+Fri, Dec 18 (67)
 Sat, Dec 19 (77)
 Sun, Dec 20 (75)
 Mon, Dec 21 (72)
@@ -152,6 +152,7 @@ Thu, 17 Dec
 6:30 PM · Sikkil Gurucharan · Vocal · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
 6:30 PM · Gayathri Venkataraghavan · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
 6:30 PM · K. Bharat Sundar · Vocal · Sri Thyaga Brahma Gana Sabha · Vani Mahal, T. Nagar
+6:30 PM · Akshaya Harini · Vocal · Sri Rama Maruthi Samaj · Avdhesh Illam, Plot 401, 2nd Main Road, Ashtalakshmi Nagar, Alapakkam, Alapakkam
 6:45 PM · Amritha Murali · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
 6:45 PM · Vignesh Ishwar · Vocal · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
 6:45 PM · Dr. Udayalur Kalyanaraman · Bhakti Sangeet · Sri Parthasarathy Swami Sabha · The Madras Sanskrit College, Mylapore
@@ -210,6 +211,7 @@ Thu, 17 Dec
 6:30 PM · Sikkil Gurucharan · Vocal · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
 6:30 PM · Gayathri Venkataraghavan · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
 6:30 PM · K. Bharat Sundar · Vocal · Sri Thyaga Brahma Gana Sabha · Vani Mahal, T. Nagar
+6:30 PM · Akshaya Harini · Vocal · Sri Rama Maruthi Samaj · Avdhesh Illam, Plot 401, 2nd Main Road, Ashtalakshmi Nagar, Alapakkam, Alapakkam
 6:45 PM · Amritha Murali · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
 6:45 PM · Vignesh Ishwar · Vocal · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
 6:45 PM · Dr. Udayalur Kalyanaraman · Bhakti Sangeet · Sri Parthasarathy Swami Sabha · The Madras Sanskrit College, Mylapore
@@ -227,10 +229,10 @@ This website is developed and supported by Suraja Technologies and Jignyashika C
 ✦ Sponsors are welcome to place their name here — WhatsApp +91 98409 23764 ✦
 🎵
 Quiz
-No quiz today. Look out for tomorrow's question!
+Q: Abhishek Raghuram performs a jugalbandi (a duet between two musicians) with Soumik Datta at Krishna Gana Sabha today at 4 PM. Which instrument does Soumik Datta play?
 The answer is on this site. Find it and reply in the KarnatikBuzz WhatsApp group.
 Previous quiz: Margazhi begins today. Who is giving the daily Thiruppavai discourse at Vani Mahal at 7 every morning? Answer: Dr. N. Venkatesh Swami (Sri Thyaga Brahma Gana Sabha, daily from 16 December to 14 January)
-No quiz today. Look out for tomorrow's question!
+Q: Abhishek Raghuram performs a jugalbandi (a duet between two musicians) with Soumik Datta at Krishna Gana Sabha today at 4 PM. Which instrument does Soumik Datta play?
 The answer is on this site. Find it and reply in the KarnatikBuzz WhatsApp group.
 Previous quiz: Margazhi begins today. Who is giving the daily Thiruppavai discourse at Vani Mahal at 7 every morning? Answer: Dr. N. Venkatesh Swami (Sri Thyaga Brahma Gana Sabha, daily from 16 December to 14 January)
 Filters & Search
@@ -369,6 +371,7 @@ Image Auditorium
 Rasoham
 Dr. Leelavathi Center
 Kamarajar Arangam
+Sri Rama Maruthi Samaj
 Trinity Arts Festival of India
 Sri Sundara Panduranga Mandir
 Arkay Convention Center
@@ -449,6 +452,7 @@ Jyothirgamaya 2026
 A Carnatic Shot
 Provoke Art Festival
 Kutty Kutchery Festival 2026
+4th Margazhi Isai Vizha
 Trinity Arts Festival of India 2026
 9th Akhanda Bhakti Gana Samarpanam
 16th Anniversary Music Festival
@@ -478,6 +482,7 @@ ACJ - M.S. Subbulakshmi Auditorium, Tharamani
 AMRK Banquet Hall (RK Convention Centre)
 Arkay Convention Center
 Aura Central Banquet Hall
+Avdhesh Illam, Plot 401, 2nd Main Road, Ashtalakshmi Nagar, Alapakkam
 Ayyappan Temple
 Bapalal Bhavan, 1st Seaward Road
 Beachville Coffee Roasters
@@ -550,6 +555,7 @@ Vidya Bharathi
 All Areas
 Adambakkam
 Adyar
+Alapakkam
 Alwarpet
 Ambattur
 Baby Nagar, Velachery
@@ -666,6 +672,7 @@ Akshara Samskriti & Sruthi Ramesh
 Akshay Ganesh
 Akshay Padmanabhan
 Akshay Sridhar
+Akshaya Harini
 Akshaya P.
 Akshayam Music Group
 Alekhya Temuluru
@@ -775,6 +782,7 @@ Barghav Hariharan & Krupaa Lakshmi
 Bhagavatha Seva Trust
 Bhagyashree Sivakumar
 Bhairavi Venkatesan
+Bharadwaj
 Bharadwaj Subramaniam
 Bharadwaj Subramanian
 Bharat Narayanan
@@ -1210,6 +1218,7 @@ Kunnakudi Balamuralikrishna
 Kunnakudi M. Balamuralikrishna
 Kunnakudi M. Balamuralikrishna & Shashank Subramanyam
 Kuḻu Naṭana Amaippil Palvagai Poruḷgaḷ: From the Context of an Ensemble; Perspectives, Aplenty
+Lakshmi Magalir Mandram
 Lakshmi Parthasarathy Athreya
 Lakshmi Priya
 Lakshmi Priya Raja
@@ -5317,6 +5326,11 @@ Vocal
 Kunnakudi M. Balamuralikrishna
 Sri Thyaga Brahma Gana Sabha • T. Nagar
 ☆
+06:30 PM - 08:00 PM
+Bhakti Sangeet
+Lakshmi Magalir Mandram
+Sri Rama Maruthi Samaj • Alapakkam
+☆
 06:45 PM - 09:15 PM
 Vocal
 Vivek Sadasivam
@@ -5627,6 +5641,11 @@ Sri Parthasarathy Swami Sabha • Mylapore
 Vocal
 K. Bharat Sundar
 Sri Thyaga Brahma Gana Sabha • T. Nagar
+☆
+06:30 PM - 08:00 PM
+Vocal
+Akshaya Harini
+Sri Rama Maruthi Samaj • Alapakkam
 ☆
 06:45 PM - 09:15 PM
 Vocal
@@ -5991,6 +6010,11 @@ Sri Parthasarathy Swami Sabha • Mylapore
 Vocal
 Trichur Brothers
 Sri Thyaga Brahma Gana Sabha • T. Nagar
+☆
+06:30 PM - 08:00 PM
+Vocal
+Bharadwaj
+Sri Rama Maruthi Samaj • Alapakkam
 ☆
 06:45 PM - 09:15 PM
 Vocal
