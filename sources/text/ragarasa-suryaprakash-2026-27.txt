@@ -1,5 +1,5 @@
 # https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27
-# fetched 2026-12-17T19:34Z
+# fetched 2026-12-17T21:27Z
 RāgaRasa
 Back to Events
 View full poster
@@ -165,14 +165,14 @@ Palghat Ramprasad
 Arkay Convention Centre (ACC), Chennai, Tamil Nadu
 View Details
 10 Days
-Folk Music
-Classical Dance
-Folk Percussion
-Carnatic Instrumental
 Folk Dance
-Hindustani Classical Music
+Classical Dance
+Folk Music
 Carnatic Vocal
 Fusion
+Hindustani Classical Music
+Carnatic Instrumental
+Folk Percussion
 Kutty Kutchery Festival 2026 – Rasoham, Alwarpet
 G. Ramanathan
 12 Dec – 21 Dec 2026
@@ -180,18 +180,18 @@ Rasoham, Chennai, Tamil Nadu
 View Details
 10 Days
 Carnatic Vocal
-Classical Dance
-Carnatic Folk Music
 Carnatic Instrumental
+Carnatic Folk Music
+Classical Dance
 Narada Gana Sabha – Isai Natya Nataka Vizha 2026
 Abhishek Raghuram
 13 Dec – 22 Dec 2026
 Narada Gana Sabha, Chennai, Tamil Nadu
 View Details
 17 Days
-Carnatic Vocal
 Carnatic Devotional Music
 Carnatic Instrumental
+Carnatic Vocal
 Charsur December Season Music Festival 2026 – Dvayam (Sounds of Duality)
 Vittal Rangan
 15 Dec – 31 Dec 2026
@@ -241,8 +241,8 @@ Sun, 20 Dec 2026 · 8:30 AM
 Prestige Centre for Performing Arts, Bengaluru, Karnataka
 View Details
 2 Days
-Carnatic Vocal
 Carnatic Instrumental
+Carnatic Vocal
 S.V.N. Rao Memorial Music Festival 2026 – Birth Centenary of "Flute Mali" T. R. Mahalingam
 Vidyabhushana
 20 Dec – 21 Dec 2026
