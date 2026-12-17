@@ -1,27 +1,27 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-16T23:30Z
+# fetched 2026-12-17T19:34Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(327)
-, 327 concerts
+(308)
+, 308 concerts
 Today
-(19)
-, 19 concerts
+(22)
+, 22 concerts
 This weekend
 (42)
 , 42 concerts
 This week
-(83)
-, 83 concerts
+(64)
+, 64 concerts
 All cities
 Chennai
-(327)
-, 327 concerts
+(308)
+, 308 concerts
 Bengaluru
-(38)
-, 38 concerts
+(37)
+, 37 concerts
 Mylapore
 (3)
 , 3 concerts
@@ -29,103 +29,6 @@ Free only
 (off)
 List
 WhatsApp text
-Thu, 17 Dec(19)
-, 19 events
-9:00 am IST
-Harikatha: Krithika Bharadhwaj (Harikatha)
-The Music Academy
-Krithika Bharadhwaj (harikatha)
-Ticketed
-11:45 am IST
-Vocal Duet: V.Deepika & V. Nandhika (Vocal Duet)
-The Music Academy
-V. Deepika (vocal duet), V. Nandhika (vocal duet)
-Ticketed
-1:00 pm IST
-Carnatic Vocal Concert by Sreya Sundararaman
-Vani Mahal
-Sreya Sundararaman (vocal), Naveen Vaidhyanathan (violin), Shyama Krishna M (mrudangam)
-Free
-1:30 pm IST
-Vocal: Shruthi S Bhat (Vocal)
-The Music Academy
-Shruthi S. Bhat (vocal)
-Ticketed
-2:15 pm IST
-Carnatic Vocal Concert by Arya Nagarajan
-Vani Mahal
-Arya Nagarajan (vocal), Srikriti R (violin), Sriram Srinivasan (mrudangam), Ganapathy M (ghatam)
-Free
-3:30 pm IST
-3.30 PM Carnatic Veena by Nirmala Rajasekar | 6.30 PM Carnatic Vocal by Nisha Rajagopal | Narada Gana Sabha
-Narada Gana Sabha
-Nirmala Rajasekar (veena)
-Ticketed
-4:00 pm IST
-Carnatic Vocal Concert by 'Sangeetha Choodamani' Abhishek Raghuram
-Krishna Gana Sabha
-Abhishek Raghuram (vocal), Soumik Datta (sarod), Sayee Rakshith (violin), Sumesh Narayanan (mridangam) and 1 more
-Ticketed
-4:00 pm IST
-Carnatic Vocal Concert by Aishwarya & Soundarya
-Vani Mahal
-Aishwarya & Soundarya (vocal), Vani Kala Sudhakara Parur M.A. Krishnaswamy (violin), Kalladaikurichi S. Sivakumar (mrudangam), Dr. Papanasam S. Sethuraman (kanjira)
-Free
-4:00 pm IST
-4.00 PM Dr. RENGANATHA SHARMA (Vocal) | 6.30 PM GAYATHRI VENKATARAGHAVAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam
-Renganatha Sharma (vocal), Gayathri Venkataraghavan, Chertala Renganatha Sharma
-Ticketed
-4:00 pm IST
-Vocal: Aishwarya Vidhya Raghunath (Vocal)
-The Music Academy
-Aishwarya Vidya Raghunath (vocal)
-Ticketed
-4:00 pm IST
-4.00 PM | Vidya Kalyanaraman | 6.30 PM | Rithvik Raja - Charsur Arts Foundation
-My Bungalow
-Vidya Kalyanaraman, Rithvik Raja
-Ticketed
-4:00 pm IST
-Inauguration & Awards Ceremony
-Ethiraja Kalyana Nilayam
-Honourable Justice G R Swaminathan AVL (chief guest), Dr. Sriram Parasuram (guest of honour), Dr. Veena Murthy Vijay (guest of honour), Padma Bhushan Awardee Dr. Nalli Kuppusami Chettiar (guest of honour) and 1 more
-Ticketed
-6:00 pm IST
-Inauguration and Title Conferment
-The Mylapore Fine Arts Club
-Prof. Sri. Kamakoti (chief guest), Sri. Nagai R. Muralidharan (awardee), Dr. Ambika Kameshwar (awardee), Neyveli Sri. R. Santhanagopalan (guest of honour) and 1 more
-Free
-6:30 pm IST
-Carnatic Vocal Concert by K. Bharat Sundar
-Vani Mahal
-Vani Kala Nipuna K. Bharat Sundar (vocal), Sayee Rakshit (violin), Delhi S. Sairam (mrudangam), G. Chandrasekara Sharma (ghatam)
-Free
-6:30 pm IST
-U Rajesh and Anil Srinivasan | Mandolin and Piano Fusion | Bharat Kalachar
-Bharat Kalachar
-U Rajesh (mandolin), Anil Srinivasan (piano)
-Ticketed
-6:45 pm IST
-Vocal: Amritha Murali (Vocal)
-The Music Academy
-Amritha Murali (vocal)
-Ticketed
-7:00 pm IST
-Bharatanatyam by G Narendra
-Krishna Gana Sabha
-G Narendra (bharatanatyam)
-Ticketed
-7:15 pm IST
-Bharathanatyam by Kum. V.G. Pranauthi
-The Mylapore Fine Arts Club
-Kum. V.G. Pranauthi (dancer)
-Free
-7:15 pm IST
-Mummoorthigal - Stage Play by Sri T V Varadarjan
-Ethiraja Kalyana Nilayam
-Sri T V Varadarjan (theatre artist)
-Ticketed
 Fri, 18 Dec(22)
 , 22 events
 9:00 am IST
@@ -1776,8 +1679,7 @@ Wed, Dec
 no concerts
 17
 Thu, Dec
-19
-concerts
+no concerts
 18
 Fri, Dec
 22

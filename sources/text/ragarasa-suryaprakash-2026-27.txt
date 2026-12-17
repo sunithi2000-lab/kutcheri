@@ -1,5 +1,5 @@
 # https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27
-# fetched 2026-12-16T23:30Z
+# fetched 2026-12-17T19:34Z
 RāgaRasa
 Back to Events
 View full poster
@@ -165,32 +165,32 @@ Palghat Ramprasad
 Arkay Convention Centre (ACC), Chennai, Tamil Nadu
 View Details
 10 Days
-Folk Dance
-Folk Percussion
 Folk Music
-Hindustani Classical Music
+Classical Dance
+Folk Percussion
 Carnatic Instrumental
+Folk Dance
+Hindustani Classical Music
 Carnatic Vocal
 Fusion
-Classical Dance
 Kutty Kutchery Festival 2026 – Rasoham, Alwarpet
 G. Ramanathan
 12 Dec – 21 Dec 2026
 Rasoham, Chennai, Tamil Nadu
 View Details
 10 Days
-Carnatic Instrumental
-Carnatic Folk Music
-Classical Dance
 Carnatic Vocal
+Classical Dance
+Carnatic Folk Music
+Carnatic Instrumental
 Narada Gana Sabha – Isai Natya Nataka Vizha 2026
 Abhishek Raghuram
 13 Dec – 22 Dec 2026
 Narada Gana Sabha, Chennai, Tamil Nadu
 View Details
 17 Days
-Carnatic Devotional Music
 Carnatic Vocal
+Carnatic Devotional Music
 Carnatic Instrumental
 Charsur December Season Music Festival 2026 – Dvayam (Sounds of Duality)
 Vittal Rangan
@@ -202,26 +202,6 @@ Carnatic Vocal
 The Music Academy – 100th Annual Conference: Academic Sessions 2026-27
 Malladi Brothers
 16 Dec – 01 Jan 2027
-The Music Academy, Chennai, Tamil Nadu
-View Details
-Carnatic Vocal
-Carnatic Instrumental
-Vidya Kalyanaraman - Carnatic Vocal
-Anirudh Athreya
-Thu, 17 Dec 2026 · 4:00 PM
-My Bungalow, Chennai, Tamil Nadu
-View Details
-Carnatic Vocal
-Gayathri Venkataraghavan - Carnatic Vocal
-Gayathri Venkat Raghavan
-Thu, 17 Dec 2026 · 6:30 PM
-Vidya Bharathi Auditorium, Chennai, Tamil Nadu
-View Details
-Carnatic Instrumental
-Carnatic Vocal
-Amrita Murali - Carnatic Vocal
-Amritha Murali
-Thu, 17 Dec 2026 · 6:45 PM
 The Music Academy, Chennai, Tamil Nadu
 View Details
 Carnatic Vocal
@@ -401,8 +381,8 @@ Kunnakkudi M.Balamurali Krishna
 Sat, 30 Jan 2027 · 4:00 PM
 Prestige Centre for Performing Arts, Bengaluru, Karnataka
 View Details
-Carnatic Vocal
 Carnatic Instrumental
+Carnatic Vocal
 Dushyanth Sridhar - Nada Katha Tattvam
 Shreelakshmi S.Bhat
 Sun, 31 Jan 2027 · 7:00 PM

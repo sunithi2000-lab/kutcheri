@@ -1,24 +1,24 @@
 # https://karnatikbuzz.com/
-# fetched 2026-12-16T23:30Z
+# fetched 2026-12-17T19:34Z
 Chennai Music Season 2026-27
 Margazhi Utsavam - A Rasika's Ready Reckoner · 2025-26 archive
 Collated from multiple sources using AI
-80
+82
 Days
-80
+84
 Sabhas
-66
+72
 Festivals
-2458
+2824
 Events
-1712
+1926
 Artists
 October 31, 2026
 to
-January 25, 2027
+January 27, 2027
 ★ My Schedule
 0
-All Dates (80)
+All Dates (82)
 Sat, Oct 31 (4)
 Sun, Nov 1 (11)
 Mon, Nov 2 (3)
@@ -53,171 +53,219 @@ Mon, Dec 7 (17)
 Tue, Dec 8 (17)
 Wed, Dec 9 (21)
 Thu, Dec 10 (16)
-Fri, Dec 11 (24)
-Sat, Dec 12 (31)
-Sun, Dec 13 (31)
-Mon, Dec 14 (28)
-Tue, Dec 15 (37)
-Wed, Dec 16 (52)
-Thu, Dec 17 (59)
-Fri, Dec 18 (67)
-Sat, Dec 19 (77)
-Sun, Dec 20 (75)
-Mon, Dec 21 (72)
-Tue, Dec 22 (75)
-Wed, Dec 23 (82)
-Thu, Dec 24 (95)
-Fri, Dec 25 (113)
-Sat, Dec 26 (117)
-Sun, Dec 27 (109)
-Mon, Dec 28 (109)
-Tue, Dec 29 (108)
-Wed, Dec 30 (82)
-Thu, Dec 31 (83)
-Fri, Jan 1 (61)
-Sat, Jan 2 (43)
-Sun, Jan 3 (41)
-Mon, Jan 4 (38)
-Tue, Jan 5 (31)
-Wed, Jan 6 (32)
-Thu, Jan 7 (30)
-Fri, Jan 8 (29)
-Sat, Jan 9 (35)
-Sun, Jan 10 (28)
+Fri, Dec 11 (27)
+Sat, Dec 12 (34)
+Sun, Dec 13 (41)
+Mon, Dec 14 (36)
+Tue, Dec 15 (45)
+Wed, Dec 16 (60)
+Thu, Dec 17 (84)
+Fri, Dec 18 (82)
+Sat, Dec 19 (89)
+Sun, Dec 20 (86)
+Mon, Dec 21 (85)
+Tue, Dec 22 (90)
+Wed, Dec 23 (93)
+Thu, Dec 24 (112)
+Fri, Dec 25 (131)
+Sat, Dec 26 (134)
+Sun, Dec 27 (131)
+Mon, Dec 28 (124)
+Tue, Dec 29 (124)
+Wed, Dec 30 (101)
+Thu, Dec 31 (95)
+Fri, Jan 1 (73)
+Sat, Jan 2 (55)
+Sun, Jan 3 (54)
+Mon, Jan 4 (42)
+Tue, Jan 5 (36)
+Wed, Jan 6 (34)
+Thu, Jan 7 (35)
+Fri, Jan 8 (34)
+Sat, Jan 9 (40)
+Sun, Jan 10 (32)
 Mon, Jan 11 (19)
 Tue, Jan 12 (19)
 Wed, Jan 13 (19)
 Thu, Jan 14 (20)
 Fri, Jan 15 (14)
 Sat, Jan 16 (17)
-Sun, Jan 17 (17)
-Mon, Jan 18 (9)
-Tue, Jan 19 (9)
-Wed, Jan 20 (9)
-Thu, Jan 21 (8)
+Sun, Jan 17 (20)
+Mon, Jan 18 (11)
+Tue, Jan 19 (11)
+Wed, Jan 20 (11)
+Thu, Jan 21 (10)
 Fri, Jan 22 (9)
-Sat, Jan 23 (9)
-Sun, Jan 24 (9)
-Mon, Jan 25 (3)
-Thu, 17 Dec
+Sat, Jan 23 (11)
+Sun, Jan 24 (11)
+Mon, Jan 25 (5)
+Tue, Jan 26 (2)
+Wed, Jan 27 (2)
+Fri, 18 Dec
 7:00 AM · Namasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj · Bhakti Sangeet · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
 7:00 AM · Dr. N. Venkatesh Swami · Lec-Dem · Sri Thyaga Brahma Gana Sabha · Vani Mahal, T. Nagar
-8:00 AM · Students of Advanced School of Carnatic Music · Special · Music Academy · Music Academy - Kasturi Srinivasan Hall, Alwarpet
-8:30 AM · Dr. Sriram Parasuram · Lec-Dem · Music Academy · Music Academy - Kasturi Srinivasan Hall, Alwarpet
-8:30 AM · Dr. T. S. Satyavathi · Lec-Dem · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
-9:00 AM · Krithika Bharadhwaj (Harikatha) · Harikatha · Music Academy · Music Academy - TTK Auditorium, Alwarpet
-9:30 AM · D Srinivas · Lec-Dem · Music Academy · Music Academy - Kasturi Srinivasan Hall, Alwarpet
-9:30 AM · Barghav Hariharan & Krupaa Lakshmi · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
-10:00 AM · Prof. S. Jayachandran · Lec-Dem · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
-10:00 AM · Nachikethan Vivek Srinivasan · Vocal · Indian Stage · MDnD Performance Centre, Mylapore
-10:00 AM · Uma Kumar · Vocal · Sri Parthasarathy Swami Sabha · Sri Ramanujar Millennium Hall, Mylapore
-10:00 AM · Sunil R. Gargyan · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
-11:00 AM · S. Srivathsan · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
-11:45 AM · V. Deepika & V. Nandhika · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
-12:00 PM · Aathreyee Krishna · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
-12:30 PM · Padmashree Srinivasan · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
-1:00 PM · Archana & Aarathi · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
-1:00 PM · Sudarshini · Dance/Dance Drama · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
-1:30 PM · Shruthi S. Bhat · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
-2:00 PM · Adithya Narayanan · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
-2:00 PM · Vivek Moozhikulam · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
-3:00 PM · Cotah Sisters Purva Dhanashree Cotah & Paavani Cotah · Vocal · Krishna Gana Sabha · Kamakoti Hall, T. Nagar
-3:30 PM · Nirmala Rajasekar · Veena · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
-4:00 PM · Aishwarya Vidhya Raghunath · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
-4:00 PM · Swarathmika Srikanth · Vocal · Anujan Broadcasts and Sri Dayaa Trust · Sri Ramanujar Millennium Hall, Mylapore
-4:00 PM · Navaneetha Krishnan · Vocal · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
-4:00 PM · Vidya Kalyanaraman · Vocal · Charsur Arts · My Bungalow, 40 Eldams Road, Alwarpet
-4:00 PM · Inauguration · Special · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
-4:00 PM · Abhishek Raghuram & Soumik Datta · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
-4:00 PM · Suhasini Shankar · Dance/Dance Drama · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
-4:00 PM · Shertalai Dr. Renganatha Sharma · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
-4:30 PM · K. S. Vishnudev · Vocal · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
-4:30 PM · R. Prasanna · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
-4:30 PM · B. Suchithra · Harikatha · Meenakshi Sundararajan Group of Institutions · Meenakshi Sundararajan Group of Institutions, 363 Arcot Road, Kodambakkam
-4:30 PM · Shenkottai Hari · Bhakti Sangeet · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
-4:30 PM · Savitha Sreeram · Bhakti Sangeet · Sri Parthasarathy Swami Sabha · The Madras Sanskrit College, Mylapore
-4:45 PM · Janaki Raghuraman · Dance/Dance Drama · Lasya the Culture Hub · Janaki Ammal Auditorium, APL Global School, Thoraipakkam
-6:00 PM · Shankar Ramani · Vocal · Krishna Gana Sabha · Kamakoti Hall, T. Nagar
-6:00 PM · Vishakha Hari · Lec-Dem · Lasya the Culture Hub · Janaki Ammal Auditorium, APL Global School, Thoraipakkam
-6:00 PM · Inauguration · Special · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
-6:00 PM · Maruthorvattom Kannan · Dance/Dance Drama · Rasoham · Rasoham, 28 Murrays Gate Road, Alwarpet
-6:15 PM · Lalgudi G. J. R. Krishnan & Lalgudi Vijayalakshmi · Violin · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
-6:15 PM · R. Athul Kumar & C. H. Eshwar Rao · Flute · Mudhra · PaalamTV & Mudhra Bhaskar YouTube Channel, Online @ PaalamTV
-6:30 PM · Amrutha Venkatesh · Vocal · Anujan Broadcasts and Sri Dayaa Trust · Sri Ramanujar Millennium Hall, Mylapore
-6:30 PM · U Rajesh and Party · Mandolin · Bharat Kalachar · Sri YGP Auditorium, T. Nagar
-6:30 PM · Rithvik Raja · Vocal · Charsur Arts · My Bungalow, 40 Eldams Road, Alwarpet
-6:30 PM · O. S. Arun · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
-6:30 PM · Rajhesh Vaidhya · Veena · Meenakshi Sundararajan Group of Institutions · Meenakshi Sundararajan Group of Institutions, 363 Arcot Road, Kodambakkam
-6:30 PM · Nisha Rajagopalan · Vocal · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
-6:30 PM · Sikkil Gurucharan · Vocal · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
-6:30 PM · Gayathri Venkataraghavan · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
-6:30 PM · K. Bharat Sundar · Vocal · Sri Thyaga Brahma Gana Sabha · Vani Mahal, T. Nagar
-6:30 PM · Akshaya Harini · Vocal · Sri Rama Maruthi Samaj · Avdhesh Illam, Plot 401, 2nd Main Road, Ashtalakshmi Nagar, Alapakkam, Alapakkam
-6:45 PM · Amritha Murali · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
-6:45 PM · Vignesh Ishwar · Vocal · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
-6:45 PM · Dr. Udayalur Kalyanaraman · Bhakti Sangeet · Sri Parthasarathy Swami Sabha · The Madras Sanskrit College, Mylapore
-7:00 PM · G. Narendra · Dance/Dance Drama · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
-7:15 PM · T. V. Varadarajan · Drama · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
-7:15 PM · V. G. Pranauthi · Dance/Dance Drama · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
+8:10 AM · Dr. Sumithra Vasudev · Lec-Dem · Music Academy · Music Academy - Kasturi Srinivasan Hall, Alwarpet
+8:30 AM · Chitravina N. Ravikiran & Dr. N. J. Nandini · Lec-Dem · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+9:00 AM · U. P. Raju & Nagamani · Mandolin · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+9:00 AM · Abhirami Sath Sangam · Bhakti Sangeet · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+9:00 AM · Nachikethan Srinivasan · Vocal · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
+9:30 AM · Heramb & Hemanth · Flute · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
+10:00 AM · Prof. Arvind Hebbar · Lec-Dem · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
+10:00 AM · Senkottai Harihara Subramania Bhagavatar · Bhakti Sangeet · Charsur Arts · My Bungalow, 40 Eldams Road, Alwarpet
+10:00 AM · Aravindalochana Swamy · Lec-Dem · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+10:00 AM · Carnatic guitar concert · Special · Indian Stage · MDnD Performance Centre, Mylapore
+10:00 AM · K. S. Vishnudev · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+10:00 AM · Vaishnavi Venkat · Vocal · Bharatiya Vidya Bhavan · Bharatiya Vidya Bhavan PAC Hall (2nd Floor), East Mada Street, Mylapore
+10:00 AM · Preeti Sethuraman · Vocal · Kartik Fine Arts · Bharatiya Vidya Bhavan Mini Hall, Mylapore
+10:00 AM · Vivek Sadasivam · Vocal · Naada Inbam · Ragasudha Hall, Mylapore
+10:15 AM · Sowmya Acharya · Vocal · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
+11:00 AM · Dhanya Dinesh Rudrapatnam · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+11:30 AM · Karthik Raju · Vocal · Bharatiya Vidya Bhavan · Bharatiya Vidya Bhavan PAC Hall (2nd Floor), East Mada Street, Mylapore
+11:45 AM · S. Swaminathan · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+12:00 PM · Jyothiraditya · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
+12:15 PM · Thillaisthanam Sisters (S. Vardhini & S. Varshini) · Vocal · Kartik Fine Arts · Bharatiya Vidya Bhavan Mini Hall, Mylapore
+12:30 PM · R. Lakshmipriya · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+1:00 PM · Vishwas Hari & Hariprasadh Subramanian · Mandolin · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+1:00 PM · Sowjanya · Dance/Dance Drama · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
+1:30 PM · Bhavya Hari · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+2:00 PM · Padmalatha · Vocal · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+2:00 PM · J. B. Keerthana · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
+2:00 PM · Abilash Giriprasad · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+2:00 PM · Sanjana Harikumar · Vocal · Kartik Fine Arts · Bharatiya Vidya Bhavan Mini Hall, Mylapore
+2:30 PM · Soulfest 2026 concert · Vocal · M.S. Subbulakshmi Arangam · ACJ - M.S. Subbulakshmi Auditorium, Tharamani, Tharamani
+3:00 PM · Madhuvanthi Badri · Vocal · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+3:00 PM · Aditya Sridhar · Vocal · Krishna Gana Sabha · Kamakoti Hall, T. Nagar
+3:00 PM · Instrumental Competition · Special · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
+3:30 PM · S. Mahathi · Vocal · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
+4:00 PM · Dr. Pantula Rama · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+4:00 PM · Veena Venkataramani · Veena · Anujan Broadcasts and Sri Dayaa Trust · Sri Ramanujar Millennium Hall, Mylapore
+4:00 PM · Sankaranarayanan S. · Vocal · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
+4:00 PM · D. B. Ashvin · Vocal · Charsur Arts · My Bungalow, 40 Eldams Road, Alwarpet
+4:00 PM · Kunnakudi M. Balamuralikrishna & Shashank Subramanyam · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+4:00 PM · Dr. B. Vijayagopal · Flute · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
+4:00 PM · Prince Rama Varma · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+4:00 PM · Abhishek Ravishankar · Vocal · Kartik Fine Arts · Bharatiya Vidya Bhavan Mini Hall, Mylapore
+4:00 PM · Dhanush Anantharaman · Vocal · Naada Inbam · Ragasudha Hall, Mylapore
+4:30 PM · S. Saketharaman · Vocal · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
+4:30 PM · Jayashree Vaidyanathan · Vocal · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+4:30 PM · Adithya Madhavan · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
+4:30 PM · Spoorthi Rao · Vocal · Meenakshi Sundararajan Group of Institutions · Meenakshi Sundararajan Group of Institutions, 363 Arcot Road, Kodambakkam
+4:30 PM · Kiran & Nivi · Vocal · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
+4:30 PM · Dr. Nanditha Ravi · Vocal · Sri Parthasarathy Swami Sabha · The Madras Sanskrit College, Mylapore
+4:30 PM · Maharajapuram S. Ganesh Viswanathan · Vocal · Bharatiya Vidya Bhavan · Bharatiya Vidya Bhavan PAC Hall (2nd Floor), East Mada Street, Mylapore
+4:45 PM · Meenakshi · Vocal · Lasya the Culture Hub · Janaki Ammal Auditorium, APL Global School, Thoraipakkam
+6:00 PM · Kalakshetra Foundation · Dance/Dance Drama · Kalakshetra · Kalakshetra Auditorium, Thiruvanmiyur
+6:00 PM · Jayashri Jayaramakrishnan · Vocal · Krishna Gana Sabha · Kamakoti Hall, T. Nagar
+6:00 PM · Komal Theatre · Drama · Lasya the Culture Hub · Janaki Ammal Auditorium, APL Global School, Thoraipakkam
+6:00 PM · Soulfest 2026 concert · Special · M.S. Subbulakshmi Arangam · ACJ - M.S. Subbulakshmi Auditorium, Tharamani, Tharamani
+6:00 PM · Karthik Hebbar · Special · Rasoham · Rasoham, 28 Murrays Gate Road, Alwarpet
+6:00 PM · Dr. Aruna Prabha Ranganathan · Vocal · Bharatiya Vidya Bhavan · Bharatiya Vidya Bhavan PAC Hall (2nd Floor), East Mada Street, Mylapore
+6:00 PM · Meenakshi Srinivasan · Dance/Dance Drama · Kartik Fine Arts · Bharatiya Vidya Bhavan Main Hall, Mylapore
+6:15 PM · Sid Sriram · Vocal · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
+6:15 PM · Thiruvaur Girish · Vocal · Mudhra · PaalamTV & Mudhra Bhaskar YouTube Channel, Online @ PaalamTV
+6:15 PM · Balu Masti · Veena · Kartik Fine Arts · Bharatiya Vidya Bhavan Mini Hall, Mylapore
+6:15 PM · Ramnath Iyer & Gopinath Iyer · Veena · Naada Inbam · Ragasudha Hall, Mylapore
+6:30 PM · Aravind Soundararajan · Vocal · Anujan Broadcasts and Sri Dayaa Trust · Sri Ramanujar Millennium Hall, Mylapore
+6:30 PM · Dushyanth Sridhar · Harikatha · Bharat Kalachar · Sri YGP Auditorium, T. Nagar
+6:30 PM · R. K. Shriramkumar · Violin · Charsur Arts · My Bungalow, 40 Eldams Road, Alwarpet
+6:30 PM · Uma Kumar · Vocal · Gandharva Gana Sabha · Sath Sangam Hall, Ambattur
+6:30 PM · Dr. Suma Sudhindra & Ustad Shafiq Khan · Special · Madhuradhwani · Arkay Convention Center, Mylapore
+6:30 PM · Gayathri Venkataraghavan · Vocal · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
+6:30 PM · Dr. Gayathri Girish · Vocal · Meenakshi Sundararajan Group of Institutions · Meenakshi Sundararajan Group of Institutions, 363 Arcot Road, Kodambakkam
+6:30 PM · Dr. S. Sowmya · Vocal · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
+6:30 PM · Rajhesh Vaidhya · Veena · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
+6:30 PM · N. Vijay Siva · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+6:30 PM · Trichur Brothers · Vocal · Sri Thyaga Brahma Gana Sabha · Vani Mahal, T. Nagar
+6:30 PM · Bharadwaj · Vocal · Sri Rama Maruthi Samaj · Avdhesh Illam, Plot 401, 2nd Main Road, Ashtalakshmi Nagar, Alapakkam, Alapakkam
+6:45 PM · R. Ashwath Narayanan · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+6:45 PM · Anil Srinivasan & Sikkil C. Gurucharan · Special · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
+6:45 PM · A. S. Murali · Vocal · Sri Parthasarathy Swami Sabha · The Madras Sanskrit College, Mylapore
+7:00 PM · Sandeep Narayan · Vocal · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+7:00 PM · Mavin Khoo · Dance/Dance Drama · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+7:30 PM · N. S. Kamatchi · Vocal · Bharatiya Vidya Bhavan · Bharatiya Vidya Bhavan PAC Hall (2nd Floor), East Mada Street, Mylapore
+7:30 PM · Natya Dance Theatre · Dance/Dance Drama · Kartik Fine Arts · Bharatiya Vidya Bhavan Main Hall, Mylapore
 7:00 AM · Namasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj · Bhakti Sangeet · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
 7:00 AM · Dr. N. Venkatesh Swami · Lec-Dem · Sri Thyaga Brahma Gana Sabha · Vani Mahal, T. Nagar
-8:00 AM · Students of Advanced School of Carnatic Music · Special · Music Academy · Music Academy - Kasturi Srinivasan Hall, Alwarpet
-8:30 AM · Dr. Sriram Parasuram · Lec-Dem · Music Academy · Music Academy - Kasturi Srinivasan Hall, Alwarpet
-8:30 AM · Dr. T. S. Satyavathi · Lec-Dem · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
-9:00 AM · Krithika Bharadhwaj (Harikatha) · Harikatha · Music Academy · Music Academy - TTK Auditorium, Alwarpet
-9:30 AM · D Srinivas · Lec-Dem · Music Academy · Music Academy - Kasturi Srinivasan Hall, Alwarpet
-9:30 AM · Barghav Hariharan & Krupaa Lakshmi · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
-10:00 AM · Prof. S. Jayachandran · Lec-Dem · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
-10:00 AM · Nachikethan Vivek Srinivasan · Vocal · Indian Stage · MDnD Performance Centre, Mylapore
-10:00 AM · Uma Kumar · Vocal · Sri Parthasarathy Swami Sabha · Sri Ramanujar Millennium Hall, Mylapore
-10:00 AM · Sunil R. Gargyan · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
-11:00 AM · S. Srivathsan · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
-11:45 AM · V. Deepika & V. Nandhika · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
-12:00 PM · Aathreyee Krishna · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
-12:30 PM · Padmashree Srinivasan · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
-1:00 PM · Archana & Aarathi · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
-1:00 PM · Sudarshini · Dance/Dance Drama · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
-1:30 PM · Shruthi S. Bhat · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
-2:00 PM · Adithya Narayanan · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
-2:00 PM · Vivek Moozhikulam · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
-3:00 PM · Cotah Sisters Purva Dhanashree Cotah & Paavani Cotah · Vocal · Krishna Gana Sabha · Kamakoti Hall, T. Nagar
-3:30 PM · Nirmala Rajasekar · Veena · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
-4:00 PM · Aishwarya Vidhya Raghunath · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
-4:00 PM · Swarathmika Srikanth · Vocal · Anujan Broadcasts and Sri Dayaa Trust · Sri Ramanujar Millennium Hall, Mylapore
-4:00 PM · Navaneetha Krishnan · Vocal · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
-4:00 PM · Vidya Kalyanaraman · Vocal · Charsur Arts · My Bungalow, 40 Eldams Road, Alwarpet
-4:00 PM · Inauguration · Special · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
-4:00 PM · Abhishek Raghuram & Soumik Datta · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
-4:00 PM · Suhasini Shankar · Dance/Dance Drama · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
-4:00 PM · Shertalai Dr. Renganatha Sharma · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
-4:30 PM · K. S. Vishnudev · Vocal · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
-4:30 PM · R. Prasanna · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
-4:30 PM · B. Suchithra · Harikatha · Meenakshi Sundararajan Group of Institutions · Meenakshi Sundararajan Group of Institutions, 363 Arcot Road, Kodambakkam
-4:30 PM · Shenkottai Hari · Bhakti Sangeet · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
-4:30 PM · Savitha Sreeram · Bhakti Sangeet · Sri Parthasarathy Swami Sabha · The Madras Sanskrit College, Mylapore
-4:45 PM · Janaki Raghuraman · Dance/Dance Drama · Lasya the Culture Hub · Janaki Ammal Auditorium, APL Global School, Thoraipakkam
-6:00 PM · Shankar Ramani · Vocal · Krishna Gana Sabha · Kamakoti Hall, T. Nagar
-6:00 PM · Vishakha Hari · Lec-Dem · Lasya the Culture Hub · Janaki Ammal Auditorium, APL Global School, Thoraipakkam
-6:00 PM · Inauguration · Special · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
-6:00 PM · Maruthorvattom Kannan · Dance/Dance Drama · Rasoham · Rasoham, 28 Murrays Gate Road, Alwarpet
-6:15 PM · Lalgudi G. J. R. Krishnan & Lalgudi Vijayalakshmi · Violin · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
-6:15 PM · R. Athul Kumar & C. H. Eshwar Rao · Flute · Mudhra · PaalamTV & Mudhra Bhaskar YouTube Channel, Online @ PaalamTV
-6:30 PM · Amrutha Venkatesh · Vocal · Anujan Broadcasts and Sri Dayaa Trust · Sri Ramanujar Millennium Hall, Mylapore
-6:30 PM · U Rajesh and Party · Mandolin · Bharat Kalachar · Sri YGP Auditorium, T. Nagar
-6:30 PM · Rithvik Raja · Vocal · Charsur Arts · My Bungalow, 40 Eldams Road, Alwarpet
-6:30 PM · O. S. Arun · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
-6:30 PM · Rajhesh Vaidhya · Veena · Meenakshi Sundararajan Group of Institutions · Meenakshi Sundararajan Group of Institutions, 363 Arcot Road, Kodambakkam
-6:30 PM · Nisha Rajagopalan · Vocal · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
-6:30 PM · Sikkil Gurucharan · Vocal · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
-6:30 PM · Gayathri Venkataraghavan · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
-6:30 PM · K. Bharat Sundar · Vocal · Sri Thyaga Brahma Gana Sabha · Vani Mahal, T. Nagar
-6:30 PM · Akshaya Harini · Vocal · Sri Rama Maruthi Samaj · Avdhesh Illam, Plot 401, 2nd Main Road, Ashtalakshmi Nagar, Alapakkam, Alapakkam
-6:45 PM · Amritha Murali · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
-6:45 PM · Vignesh Ishwar · Vocal · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
-6:45 PM · Dr. Udayalur Kalyanaraman · Bhakti Sangeet · Sri Parthasarathy Swami Sabha · The Madras Sanskrit College, Mylapore
-7:00 PM · G. Narendra · Dance/Dance Drama · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
-7:15 PM · T. V. Varadarajan · Drama · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
-7:15 PM · V. G. Pranauthi · Dance/Dance Drama · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
+8:10 AM · Dr. Sumithra Vasudev · Lec-Dem · Music Academy · Music Academy - Kasturi Srinivasan Hall, Alwarpet
+8:30 AM · Chitravina N. Ravikiran & Dr. N. J. Nandini · Lec-Dem · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+9:00 AM · U. P. Raju & Nagamani · Mandolin · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+9:00 AM · Abhirami Sath Sangam · Bhakti Sangeet · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+9:00 AM · Nachikethan Srinivasan · Vocal · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
+9:30 AM · Heramb & Hemanth · Flute · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
+10:00 AM · Prof. Arvind Hebbar · Lec-Dem · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
+10:00 AM · Senkottai Harihara Subramania Bhagavatar · Bhakti Sangeet · Charsur Arts · My Bungalow, 40 Eldams Road, Alwarpet
+10:00 AM · Aravindalochana Swamy · Lec-Dem · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+10:00 AM · Carnatic guitar concert · Special · Indian Stage · MDnD Performance Centre, Mylapore
+10:00 AM · K. S. Vishnudev · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+10:00 AM · Vaishnavi Venkat · Vocal · Bharatiya Vidya Bhavan · Bharatiya Vidya Bhavan PAC Hall (2nd Floor), East Mada Street, Mylapore
+10:00 AM · Preeti Sethuraman · Vocal · Kartik Fine Arts · Bharatiya Vidya Bhavan Mini Hall, Mylapore
+10:00 AM · Vivek Sadasivam · Vocal · Naada Inbam · Ragasudha Hall, Mylapore
+10:15 AM · Sowmya Acharya · Vocal · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
+11:00 AM · Dhanya Dinesh Rudrapatnam · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+11:30 AM · Karthik Raju · Vocal · Bharatiya Vidya Bhavan · Bharatiya Vidya Bhavan PAC Hall (2nd Floor), East Mada Street, Mylapore
+11:45 AM · S. Swaminathan · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+12:00 PM · Jyothiraditya · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
+12:15 PM · Thillaisthanam Sisters (S. Vardhini & S. Varshini) · Vocal · Kartik Fine Arts · Bharatiya Vidya Bhavan Mini Hall, Mylapore
+12:30 PM · R. Lakshmipriya · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+1:00 PM · Vishwas Hari & Hariprasadh Subramanian · Mandolin · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+1:00 PM · Sowjanya · Dance/Dance Drama · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
+1:30 PM · Bhavya Hari · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+2:00 PM · Padmalatha · Vocal · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+2:00 PM · J. B. Keerthana · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
+2:00 PM · Abilash Giriprasad · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+2:00 PM · Sanjana Harikumar · Vocal · Kartik Fine Arts · Bharatiya Vidya Bhavan Mini Hall, Mylapore
+2:30 PM · Soulfest 2026 concert · Vocal · M.S. Subbulakshmi Arangam · ACJ - M.S. Subbulakshmi Auditorium, Tharamani, Tharamani
+3:00 PM · Madhuvanthi Badri · Vocal · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+3:00 PM · Aditya Sridhar · Vocal · Krishna Gana Sabha · Kamakoti Hall, T. Nagar
+3:00 PM · Instrumental Competition · Special · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
+3:30 PM · S. Mahathi · Vocal · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
+4:00 PM · Dr. Pantula Rama · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+4:00 PM · Veena Venkataramani · Veena · Anujan Broadcasts and Sri Dayaa Trust · Sri Ramanujar Millennium Hall, Mylapore
+4:00 PM · Sankaranarayanan S. · Vocal · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
+4:00 PM · D. B. Ashvin · Vocal · Charsur Arts · My Bungalow, 40 Eldams Road, Alwarpet
+4:00 PM · Kunnakudi M. Balamuralikrishna & Shashank Subramanyam · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+4:00 PM · Dr. B. Vijayagopal · Flute · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
+4:00 PM · Prince Rama Varma · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+4:00 PM · Abhishek Ravishankar · Vocal · Kartik Fine Arts · Bharatiya Vidya Bhavan Mini Hall, Mylapore
+4:00 PM · Dhanush Anantharaman · Vocal · Naada Inbam · Ragasudha Hall, Mylapore
+4:30 PM · S. Saketharaman · Vocal · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
+4:30 PM · Jayashree Vaidyanathan · Vocal · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+4:30 PM · Adithya Madhavan · Vocal · Madhuradhwani · Arkay Convention Center, Mylapore
+4:30 PM · Spoorthi Rao · Vocal · Meenakshi Sundararajan Group of Institutions · Meenakshi Sundararajan Group of Institutions, 363 Arcot Road, Kodambakkam
+4:30 PM · Kiran & Nivi · Vocal · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
+4:30 PM · Dr. Nanditha Ravi · Vocal · Sri Parthasarathy Swami Sabha · The Madras Sanskrit College, Mylapore
+4:30 PM · Maharajapuram S. Ganesh Viswanathan · Vocal · Bharatiya Vidya Bhavan · Bharatiya Vidya Bhavan PAC Hall (2nd Floor), East Mada Street, Mylapore
+4:45 PM · Meenakshi · Vocal · Lasya the Culture Hub · Janaki Ammal Auditorium, APL Global School, Thoraipakkam
+6:00 PM · Kalakshetra Foundation · Dance/Dance Drama · Kalakshetra · Kalakshetra Auditorium, Thiruvanmiyur
+6:00 PM · Jayashri Jayaramakrishnan · Vocal · Krishna Gana Sabha · Kamakoti Hall, T. Nagar
+6:00 PM · Komal Theatre · Drama · Lasya the Culture Hub · Janaki Ammal Auditorium, APL Global School, Thoraipakkam
+6:00 PM · Soulfest 2026 concert · Special · M.S. Subbulakshmi Arangam · ACJ - M.S. Subbulakshmi Auditorium, Tharamani, Tharamani
+6:00 PM · Karthik Hebbar · Special · Rasoham · Rasoham, 28 Murrays Gate Road, Alwarpet
+6:00 PM · Dr. Aruna Prabha Ranganathan · Vocal · Bharatiya Vidya Bhavan · Bharatiya Vidya Bhavan PAC Hall (2nd Floor), East Mada Street, Mylapore
+6:00 PM · Meenakshi Srinivasan · Dance/Dance Drama · Kartik Fine Arts · Bharatiya Vidya Bhavan Main Hall, Mylapore
+6:15 PM · Sid Sriram · Vocal · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
+6:15 PM · Thiruvaur Girish · Vocal · Mudhra · PaalamTV & Mudhra Bhaskar YouTube Channel, Online @ PaalamTV
+6:15 PM · Balu Masti · Veena · Kartik Fine Arts · Bharatiya Vidya Bhavan Mini Hall, Mylapore
+6:15 PM · Ramnath Iyer & Gopinath Iyer · Veena · Naada Inbam · Ragasudha Hall, Mylapore
+6:30 PM · Aravind Soundararajan · Vocal · Anujan Broadcasts and Sri Dayaa Trust · Sri Ramanujar Millennium Hall, Mylapore
+6:30 PM · Dushyanth Sridhar · Harikatha · Bharat Kalachar · Sri YGP Auditorium, T. Nagar
+6:30 PM · R. K. Shriramkumar · Violin · Charsur Arts · My Bungalow, 40 Eldams Road, Alwarpet
+6:30 PM · Uma Kumar · Vocal · Gandharva Gana Sabha · Sath Sangam Hall, Ambattur
+6:30 PM · Dr. Suma Sudhindra & Ustad Shafiq Khan · Special · Madhuradhwani · Arkay Convention Center, Mylapore
+6:30 PM · Gayathri Venkataraghavan · Vocal · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
+6:30 PM · Dr. Gayathri Girish · Vocal · Meenakshi Sundararajan Group of Institutions · Meenakshi Sundararajan Group of Institutions, 363 Arcot Road, Kodambakkam
+6:30 PM · Dr. S. Sowmya · Vocal · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
+6:30 PM · Rajhesh Vaidhya · Veena · SPR Solara Residences · Shri Umadri Mahal, Sholinganallur
+6:30 PM · N. Vijay Siva · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+6:30 PM · Trichur Brothers · Vocal · Sri Thyaga Brahma Gana Sabha · Vani Mahal, T. Nagar
+6:30 PM · Bharadwaj · Vocal · Sri Rama Maruthi Samaj · Avdhesh Illam, Plot 401, 2nd Main Road, Ashtalakshmi Nagar, Alapakkam, Alapakkam
+6:45 PM · R. Ashwath Narayanan · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+6:45 PM · Anil Srinivasan & Sikkil C. Gurucharan · Special · Carnatica - Sri Parthasarathy Swami Sabha · Sri Sankara Vidyashramam Mat. Hr. Sec. School, Thiruvanmiyur
+6:45 PM · A. S. Murali · Vocal · Sri Parthasarathy Swami Sabha · The Madras Sanskrit College, Mylapore
+7:00 PM · Sandeep Narayan · Vocal · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+7:00 PM · Mavin Khoo · Dance/Dance Drama · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+7:30 PM · N. S. Kamatchi · Vocal · Bharatiya Vidya Bhavan · Bharatiya Vidya Bhavan PAC Hall (2nd Floor), East Mada Street, Mylapore
+7:30 PM · Natya Dance Theatre · Dance/Dance Drama · Kartik Fine Arts · Bharatiya Vidya Bhavan Main Hall, Mylapore
 Supported by
 This website is developed and supported by Suraja Technologies and Jignyashika Consulting
 ✦ Sponsors are welcome to place their name here — WhatsApp +91 98409 23764 ✦
@@ -229,12 +277,12 @@ This website is developed and supported by Suraja Technologies and Jignyashika C
 ✦ Sponsors are welcome to place their name here — WhatsApp +91 98409 23764 ✦
 🎵
 Quiz
-Q: Abhishek Raghuram performs a jugalbandi (a duet between two musicians) with Soumik Datta at Krishna Gana Sabha today at 4 PM. Which instrument does Soumik Datta play?
+No quiz today. Look out for tomorrow's question!
 The answer is on this site. Find it and reply in the KarnatikBuzz WhatsApp group.
-Previous quiz: Margazhi begins today. Who is giving the daily Thiruppavai discourse at Vani Mahal at 7 every morning? Answer: Dr. N. Venkatesh Swami (Sri Thyaga Brahma Gana Sabha, daily from 16 December to 14 January)
-Q: Abhishek Raghuram performs a jugalbandi (a duet between two musicians) with Soumik Datta at Krishna Gana Sabha today at 4 PM. Which instrument does Soumik Datta play?
+Previous quiz: Abhishek Raghuram performs a jugalbandi (a duet between two musicians) with Soumik Datta at Krishna Gana Sabha today at 4 PM. Which instrument does Soumik Datta play? Answer: Sarod (Krishna Gana Sabha, 70th Margazhi Mela)
+No quiz today. Look out for tomorrow's question!
 The answer is on this site. Find it and reply in the KarnatikBuzz WhatsApp group.
-Previous quiz: Margazhi begins today. Who is giving the daily Thiruppavai discourse at Vani Mahal at 7 every morning? Answer: Dr. N. Venkatesh Swami (Sri Thyaga Brahma Gana Sabha, daily from 16 December to 14 January)
+Previous quiz: Abhishek Raghuram performs a jugalbandi (a duet between two musicians) with Soumik Datta at Krishna Gana Sabha today at 4 PM. Which instrument does Soumik Datta play? Answer: Sarod (Krishna Gana Sabha, 70th Margazhi Mela)
 Filters & Search
 All Times
 12:00 AM
@@ -352,6 +400,7 @@ Carnatica - Sri Parthasarathy Swami Sabha
 Charsur Arts
 Star Vijay & GK
 Nada Sudha
+Chennai Fine Arts
 Madhuradhwani
 TTVV Trust
 SciArtsRUs
@@ -370,8 +419,12 @@ Sri Sadguru Sangeetha Vidyalayam
 Image Auditorium
 Rasoham
 Dr. Leelavathi Center
-Kamarajar Arangam
 Sri Rama Maruthi Samaj
+TTCECS - Margazhi Vaibhavam
+Layapriya
+R.A. Puram Baktha Jana Sabha
+Sri Andal - Sri Rengamannar Thirukalyana Mahotsavam
+Anusham Arts Academy
 Trinity Arts Festival of India
 Sri Sundara Panduranga Mandir
 Arkay Convention Center
@@ -409,7 +462,6 @@ Meenakshi Sundararajan Group of Institutions
 Nalina Nadha Sabha
 Bombay Gnanam Arts Academy & Mahalakshmi Ladies Drama Group
 Thumbai Centre for Arts
-anusham
 All Festivals
 Partha Parampara Music Series 2026
 126th Year Isai Vizha
@@ -432,6 +484,8 @@ Pre Music Festival
 Isai Natya Nataka Vizha 2026
 Brahma Gana Sabha & Carnatica Global Music Festival
 Annual Dance Festival 2026
+52nd Year Art Festival
+Naada Inbam December Music Festival 2026
 38th Marghazhi Mahotsav
 Margazhi Maha Utsavam
 32nd Fine Arts Festival
@@ -442,6 +496,7 @@ Dvayam - December Season Music Festival 2026
 Chennaiyil Sangeeth Utsav
 Music Beyond India Festival
 28th Annual Music Festival
+24th Annual Music Festival
 Monthly Concerts
 December Music Festival
 Margazhi Matram 2026
@@ -453,6 +508,8 @@ A Carnatic Shot
 Provoke Art Festival
 Kutty Kutchery Festival 2026
 4th Margazhi Isai Vizha
+Margazhi Vaibhavam
+Sri Andal - Sri Rengamannar Thirukalyana Mahotsavam
 Trinity Arts Festival of India 2026
 9th Akhanda Bhakti Gana Samarpanam
 16th Anniversary Music Festival
@@ -461,6 +518,7 @@ Gems of Margazhi
 Anandha Margazhi
 PPYil Margazhi - Unplugged
 Soulfest 2026
+Arangam 360
 31st Year Celebrations
 Transcending Line and Layam
 Carnatic IPL T-20
@@ -489,6 +547,7 @@ Beachville Coffee Roasters
 Beachville Coffee Roasters, Second Seaward Road
 Bharatiya Vidya Bhavan Main Hall
 Bharatiya Vidya Bhavan Mini Hall
+Bharatiya Vidya Bhavan PAC Hall (2nd Floor), East Mada Street
 Bhavan's Pottipati Gnanamba Obul Reddy Auditorium
 Chamber Music Sadas
 Chrompet Cultural Academy, Indira Gandhi Cross Street, Radha Nagar
@@ -507,6 +566,7 @@ Kamakoti Hall
 Kamarajar Arangam, Anna Salai
 Karnataka Sangha School Auditorium
 Kavikko Mandram
+Layapriya Ganamrutha Hall, 27 Sambandam Street, Mandaveli
 MDnD Performance Centre
 Medai The Stage
 Meenakshi Sundararajan Group of Institutions, 363 Arcot Road
@@ -531,6 +591,7 @@ Sankara Care Home
 Saran Satsangh, Sastry Nagar
 Sath Sangam Hall
 Shri Umadri Mahal
+Sri Gajalakshmi Kalyana Mandapam, No. 31, P. H. Road, Velappanchavadi (near Maduravoyal)
 Sri Ganapathi Sachchidananda Ashram Hall
 Sri Ramanujar Millennium Hall
 Sri Sadguru Sangeetha Vidyalayam
@@ -540,6 +601,7 @@ Sri Sath Sangam, 16 Anna Salai
 Sri Sundara Panduranga Mandir, 85/54 Dr. Ranga Road
 Sri YGP Auditorium
 Srikara Anjaneya Raghavendra Swami Sannidhanam
+Sringeri Pravachana Mandiram, R. A. Puram
 Srinivasa Sastri Hall
 Suvee Shankara Hall, Lakeview Street
 TAG Auditorium
@@ -549,6 +611,7 @@ Tagore NDFC Auditorium (inside Adyar Music College campus)
 Tattvaloka Hall
 The Folly at Amethyst
 The Madras Sanskrit College
+TTCECS, 1st Floor, 18th Main Road, Anna Nagar West
 Vani Mahal
 Vani Mahal - Mini Hall
 Vidya Bharathi
@@ -558,6 +621,7 @@ Adyar
 Alapakkam
 Alwarpet
 Ambattur
+Anna Nagar West
 Baby Nagar, Velachery
 Broadway
 Chrompet
@@ -573,6 +637,7 @@ Neelankarai
 Online @ PaalamTV
 Pammal
 Porur
+R. A. Puram
 Raja Annamalai Puram
 Raja Annamalaipuram
 Royapettah
@@ -583,6 +648,7 @@ Teynampet
 Tharamani
 Thiruvanmiyur
 Thoraipakkam
+Velappanchavadi
 West Mambalam
 All Genres
 Bhakti
@@ -603,8 +669,9 @@ Veena
 Violin
 Vocal
 All Artists
+29th Tamil Isai Vizha: Inauguration and awards
 A Carnatic Quartet
-A. Aishwarya & S. Soundarya
+A. Aishwarya & M. S. Soundarya
 A. Kanyakumari
 A. Kanyakumari, Embar Kannan & L. Ramakrishnan
 A. S. Beulin
@@ -614,26 +681,31 @@ Aadhya Sridhar
 Aadhya Sridharan
 Aadithyadev
 Aarthi Narain
+Aarthi Sundar
 Aarya Suri
 Aathmika Raghav
 Aathreye Krishnaa K
 Aathreyee Krishna
 Aayana Dance Company
-Abhang
 Abhilash Giriprasad
 Abhinaya Raj
 Abhiram Bode
 Abhirama Bode
 Abhirami Sath Sangam
+Abhishek Balakrishnan
 Abhishek Bharathi Kannan
 Abhishek Raghuram
 Abhishek Raghuram & J B Sruthi Sagar
 Abhishek Raghuram & S. Shashank
 Abhishek Raghuram & Soumik Datta
 Abhishek Ravishankar
+Abhyasa Ensemble & Lavanya Sankar
 Abilash Giriprasad
 Abilash Giriprasad & Swaminathan Selvaganesh
+Abinaya Natyalaya (Guru Krishnakumari Narendran)
 Abinaya Natyalaya students
+Abirami Rammohan
+Abishek Iyer
 Adithi Arunkumar
 Adithya Madhavan
 Adithya Narayanan
@@ -641,6 +713,7 @@ Adithya Narayanan S.
 Aditi Anand
 Aditi Prahlad
 Aditi Prahlad & Dhanya Dinesh Rudrapatnam
+Aditi Sathish
 Aditi Shreedhar, Aparna Prakash, Sandhya S. Vasishta & Bhavna S. R.
 Aditya Madhavan
 Aditya Madhavan & Sujith Naik
@@ -653,6 +726,7 @@ Advay Venkateswaran, Hemmige S. Prashanth
 Aghalya Mani Mohan
 Ahal Vasudevan
 Aishwarya & S. Saundarya
+Aishwarya Ananth Karthik
 Aishwarya Balasubramanian
 Aishwarya Rajkumar
 Aishwarya Ramachandran
@@ -661,6 +735,7 @@ Aishwarya Valli Kakulapati and Harini N S
 Aishwarya Vidhya Raghunath
 Aishwarya Vidhya Raghunath & V Anirudh Athreya
 Aiswarya Vidya Raghunath
+Akhila Balasubramaniam
 Akhila Rajesh
 Akkarai Sisters
 Akkarai Sisters - S. Subhalakshmi & S. Sornalatha
@@ -699,12 +774,16 @@ Anahita & Apoorva
 Anahita & Apoorva Ravindran
 Anahita Ravindran & Apoorva Ravindran
 Anahitha & Apoorva
+Ananga Manjari
 Ananya Ashok
 Ananya Bharadwaj
 Ananya Bharathwaj
+Ananya Karunakaran
 Anga Asaivugalum Abinayamum: Articulation of Expression in Pure Dance
 Anil Srinivasan & Sikkil C. Gurucharan
+Aniruddha Knight & party
 Anirudh E. R.
+Anirudh Kalyanaraman
 Anirudh Raja
 Anirudh Sethuraman
 Anirudh Subramanian
@@ -718,21 +797,26 @@ Anjali Venkatesh
 Anjana P. Rao
 Anjana Thirumalai
 Anna University Cultural Group
+Annika & Nandini
 Anugrah Lakshmanan
+Anuja
 Anushaa Girish
 Anushiya Hariharan
 Anushkaa Ramanatan
 Anushree Iyer
 Anuthama Murali
+Anuvratha Narasimhan
 Aparajitha (Nandhini Suresh)
 Aparna Krishnamurthy
 Aparna Thyagarajan
+Aparna Vinod Menon
 Aprameya Seshadri
 Aravind Soundararajan
 Aravindalochana Swamy
 Archana & Aarathi
 Archana & Samani
 Archana & Samanvi
+Archana Mahesh
 Archana Murali
 Archana Rao
 Archana Shree Prabhu
@@ -741,15 +825,19 @@ Archana and Samanvi
 Archit Kumar
 Arjun & Anish Neervannan
 Arjun Chandran and Daddy Jake uP and Party
+Arjun Suresh
 Arrthami Siva Kuruvinth
 Aruna Prabha Ranganathan
 Aruna Sairam in conversation with Rakesh Raghunathan
 Arushi Mudgal
+Arya Giri
 Arya Nagarajan
+Ashmita Babu
 Ashok Ramani
 Ashvin D. B.
 Ashwath Narayanan
 Ashwin Kumar Bhagavathar
+Ashwini Sam Paul Vishwanathan
 Asmitha Babu
 Aswathi Dhinesh, P. K. Abhijith & Lekha Prasad
 Athmika & Saisamyukta
@@ -758,11 +846,14 @@ Avaneesh Polaconda
 Award function
 Aṟinta Aṟiyāta Ilakkiya Vakaimaigaḷ: Literature, Explored & Unexplored
 B J Madhuri Kaushik
+B. Balasubramanian
 B. Chandrasekaran
+B. Gopalakrishnan
 B. K. Shafeekudeen & Shabana
 B. Kannan
 B. Latha & B. Vimala Devi
 B. Raghavendra Rao & B. Sivaramakrishnana
+B. Sai Harinni
 B. Samyuktha
 B. Sargurunatha Odhuvar
 B. Suchithra
@@ -771,6 +862,7 @@ B. Suchitra Balasubramaniam
 B. U. Ganesh Prasad
 B. V. Balasai
 B. V. Balasai & U. P. Raju
+Bala Devi Chandrashekar
 Bala Kala Bharathy Awardees
 Baladevi Chandrasekaran
 Balamuralikrishna
@@ -809,10 +901,13 @@ Bhavna W. Ravi
 Bhavya Hari
 Bhavya Kumaran
 Bhavyaa M. V.
+Bhuma Kasturi
 Bombay Gnanam
 Bragha Bessell
 Brahma Fine Arts
 Brindha Manickavasakan
+C. Anagha & Thenuga
+C. Charulatha
 C. R. Vaidhyanathan
 C. R. Vaidyanathan
 C. Ramakrishna
@@ -829,6 +924,7 @@ Carnatic veena and mandolin concert
 Carnatic violin and viola concert
 Carnatica Brothers
 Carnatica Brothers (K. N. Sashikiran & P. Ganesh)
+Carnatica Brothers (K. N. Shashikiran & Chitravina Ganesh)
 Carnatica Brothers (K. N. Shashikiran & P. Ganesh)
 Chadra Maharajan
 Chaitanya Bhajan Mandali
@@ -845,9 +941,11 @@ Charumathi Raghuram
 Charumathi Raghuraman
 Charvi Potluri & Srinika Krishnan
 Chennai Aswin Kumar Bhagavathar
+Chidambaram Dance Company
 Chinmaya Sisters (Uma & Radhika)
 Chinmayee Devarayan
 Chinmayi Palya
+Chitra Nair
 Chitra Ramaswamy
 Chitra Visweswaran & disciples
 Chitravina N Ravikiran & Aditya Mohan
@@ -857,6 +955,7 @@ Chitravina Ravikiran
 Christina Prakanthan
 Christopher Gurusamy
 Cotah Sisters
+Cotah Sisters (Purva Dhanashree & Paavani Cotah)
 Cotah Sisters (Purva Dhanashree & Paavani)
 Cotah Sisters Purva Dhanashree Cotah & Paavani Cotah
 Crazy Creations
@@ -864,15 +963,19 @@ Crazy Creations - Maadhu Balaji & his Crazy Team
 Cuddalore Jananiy
 Cuddalore S J Jananiy's Band
 Cuddalore S. J. Jananiy
+Cuddalore V. Uthirapathy & Cuddalore T. R. Vasudevan
 D Srinivas
 D. Amudha Ganesan Odhuvar & Palani V. Vignesh Arumugam Odhuvar
 D. B. Ashvin
 D. B. Ashwin
 D. Ragavachari (Hyderabad Brothers)
 D. Ragavachary (Hyderabad Brothers)
+D. Raghava Chari (Hyderabad Brothers)
 D. Raghavachari
+DAV Girls Sr. Sec. School, Gopalapuram
 Daksha
 Dance Competition
+Daya Shivani S.
 Deepa Anand's Natya Gurukul
 Deepa Raghavan
 Deepika Nandika
@@ -881,7 +984,9 @@ Deepthi Ravichandran
 Deepthi Suresh
 Delhi Muthukumar
 Delhi P. Sundar Rajan
+Delhi P. Sunder Rajan
 Delhi P. Sunderrajan
+Delhi Sunderarajan
 Delhi Sunderrajan
 Delhi V. Muthukumar
 Desa Mangayarkarasi
@@ -890,6 +995,7 @@ Dhanya
 Dhanya Dinesh Rudrapatna
 Dhanya Dinesh Rudrapatnam
 Dhanya Rudrapatnam
+Dhanyasree Arunkumar
 Dharani Veeraraghaven
 Dharini Kalyanaraman
 Dharini Komal
@@ -903,7 +1009,6 @@ Dhwani Shivakumar
 Disciples of Dr. Ananda Shankar Jayant
 Disciples of Meenakshi Chitharanjan
 Disciples of Ranjana Vinodkumar
-Divya Prabandham
 Divya Ravi
 Divya Yanmantra
 Divyanjali Dance School
@@ -920,14 +1025,20 @@ Dr. Aishwarya Shankar
 Dr. Ambika Kameshwar
 Dr. Ananda Shankar Jayanth
 Dr. Archana Narayanamurthy
+Dr. Aruna Prabha Ranganathan
 Dr. Arvind Ranganathan
+Dr. B. Sairam
 Dr. B. Umashankar
 Dr. B. Vijayagopal
 Dr. Baby Sreeram
+Dr. Bhairavi Vaitheeswaran
 Dr. Brinda Manickavasagan
 Dr. Brindha Manickavasakan
 Dr. Charulatha Mani
+Dr. Cherthala K. N. Renganatha Sharma
+Dr. Deepika Janakiraman
 Dr. Diyasena
+Dr. G. Prashanthi
 Dr. Ganesh
 Dr. Gayathri Girish
 Dr. Ghatam Karthick's Heartbeat Ensemble
@@ -935,20 +1046,26 @@ Dr. Harish Narayanan
 Dr. Ilampirai B.
 Dr. Janaki Rangarajan
 Dr. Jayanthi Kumaresh
+Dr. Jayaprada Ramamurthy
+Dr. Jyotsna Krishnamurthy
 Dr. K. Gayatri
 Dr. Keerthana Pradeep
 Dr. Krishnakumar & Binni Krishnakumar
 Dr. Lakshmi Ramaswamy
+Dr. Lakshmi Surya Teja
 Dr. M. Chandrashekaran
 Dr. M. Narmadha
 Dr. M. Premeela Gurumurthy
+Dr. Meghna Venkat
 Dr. Mysore Manjunath, Sumanth Manjunath & Malavi Manjunath
+Dr. N. Bhairavi Vaitheeswaran
 Dr. N. J. Nandini
 Dr. N. Jayakrishnan Unni
 Dr. N. Venkatesh Swami
 Dr. Nanditha Ravi
 Dr. Narthaki Nataraj
 Dr. Nirmala Rajasekar
+Dr. Nirmala Sundararajan & Dr. Subhashini Parthasarathy
 Dr. Nithya and Dr. Vidya
 Dr. Nithyashree Mahadevan
 Dr. Nithyasree Mahadevan
@@ -959,18 +1076,23 @@ Dr. Padma Subrahmanyam
 Dr. Padmaja Suresh
 Dr. Pantula Rama
 Dr. Parvathi Ravi Ghantasala
+Dr. Praveena Thodge
 Dr. Preetha Sampath
 Dr. Prema Rangarajan
 Dr. Pushpavanam Kuppusamy
 Dr. R. Ganesh
 Dr. R. Hemalatha
+Dr. R. Kashyap Mahesh
 Dr. R. Lakshmi Priya
+Dr. R. Lakshmipriya
 Dr. R. S. Jayalakshmi
 Dr. R. Suryaprakash
 Dr. Raama Kowsalya
 Dr. Radha Bhaskar
 Dr. Radhika Vairavelan & Troupe
 Dr. Rajeswari Sainath & Dr. Vyshnavi Sainath Prabhu and disciples
+Dr. S. Divyasena
+Dr. S. Nithyasree
 Dr. S. Sowmya
 Dr. S. Sundar
 Dr. S. Sunder
@@ -980,14 +1102,17 @@ Dr. Sangeetha Kabilan
 Dr. Sanjay Subramanian
 Dr. Shahana Kasi
 Dr. Shanmuga Thiruvaranga Yayathi
+Dr. Sharanya Sriram
 Dr. Sheela Unnikrishnan
 Dr. Shubha Ganesan
 Dr. Shubhada K.
+Dr. Sirkazhi G. Sivachidambaram
 Dr. Smitha Madhav
 Dr. Sreedev Rajagopal
 Dr. Sriram Parasuram
 Dr. Srivaralaxmi Maya Abhishek
 Dr. Subha Ganeshan
+Dr. Sudha R. S. Iyer
 Dr. Sudha Raghunathan
 Dr. Sudha Raja
 Dr. Sudha Raja's Sargam Choir
@@ -998,26 +1123,31 @@ Dr. Suma Sudhindra & Ustad Shafiq Khan
 Dr. Sumithra Vasudev
 Dr. Sundar
 Dr. Swathi Subramanian
+Dr. Sweta Ravisankar
 Dr. T. K. S. Kalaivanan
 Dr. T. S. Satyavathi
 Dr. T. V. Gopalakrishnan
 Dr. Thushara Srinivasan
 Dr. Udayalur Kalyanaraman
 Dr. Umayalpuram K. Sivaraman
+Dr. Ushalakshmi
 Dr. V. Balaji
 Dr. V. Balaji, B. Anantha Krishnan, B. Anantaraman
 Dr. V. Subashri
 Dr. Vaishnavi Poorna
+Dr. Vyshnavie Sainath
 Drithi Balaji
 Duddu V. Karthika Manaswini
 Dummies Drama
 Durga Iyer
 Dushyant Sridhar with Adhithya Madhavan
 Dushyanth Sridhar
+Dushyanth Sridhar & team
 Dushyanth Sridhar with Anahita Ravindran and Apoorva Ravindran
 Dwaraka Colony Bhajan Mandali
 Dyuvan Prasanth
 E. R. Anirudh
+Eesha Pinglay
 Embar Kannan
 Esha Pinglay
 G. Narendra
@@ -1042,8 +1172,10 @@ Ghatam Kartick & Troupe
 Giridhar Udupa
 Giridharan
 Girijashankar Sundaresan
+Gokul Chandramouli
 Gokul Namagiripettai
 Gopika Varma
+Gowtham & Kiran Param
 Grand inauguration and award function
 Group Singing Devotional Music Competition
 Guru Priya Vinayakram
@@ -1052,13 +1184,17 @@ H. K. Venkatram & B. U. Ganesh Prasad
 H. N. Nandhini Suresh & disciples
 H. Sooryanarayanan
 Hamzini Vytheeshwaran
+Hananya Hari
 Hansini Ramachandran
+Hareny Puvaneswara
 Hari & Chethana Group
 Hari Kishan
 Hari Ravi
 Haricharan & Saindhavi
 Harihara Subramaniam
 Harikatha concert
+Harikesanallur Venkatraman
+Harikishan P.
 Harinamasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj
 Harini Shankar
 Harini Sreenivasan
@@ -1069,6 +1205,7 @@ Harshini R.
 Harshith Kumar
 Harshitha Rajaram
 Hasini
+Heartfulness International School, Omega branch
 Hemalatha Mani
 Hemalatha Mani & Party
 Hemavathy Kalaiarasan
@@ -1077,23 +1214,27 @@ Himaja Samraj
 Hiranmayi Anand
 Hrudayesh R. Krishnan
 Hrudhay Thapasvi and team
+IIT Madras Faculty
 Ikkāla Jathi: A Contemporary Jaṭhi
 Iluppapattu B Vinodh & Thiruthuraipoondi S Poornachandran (Nagaswaram)
 Inaugural programme
 Inauguration
 Inauguration and Music Forum Annual Awards 2026
 Inauguration and award function
+Inauguration of 24th Annual Music Festival
 Inauguration of 70th Margazhi Mela
 Inauguration of Bhavan's Margazhi Mahotsav 2026
 Inauguration of the 44th Natya Kala Conference
 Inauguration of the 84th Tamil Isai Vizha
-Indian Traditional Art & Culture Association
 Indira Kadambi
 Injikudi E M Subramaniam & Pollachi M Chandrasekhar (Nagaswaram)
+Injikudi E. M. Subramaniam
 Injikudi Subramanian in conversation with Ramchandran Mahadevan (Lalitha Ram)
 Instrumental Competition
 Invocation
+Isabel Joshy P. N.
 Isai Perarasar Sirkazhi Dr. G. Sivachidambaram
+Isaiyum Layam
 Iyer Brothers
 Iyer Brothers (Ramnath & Gopinath)
 Iyer Brothers (Ramnath Iyer & Gopinath Iyer)
@@ -1107,6 +1248,8 @@ J. J. Brothers (Jathin & Jaswin Gudipudi)
 J. T. Jeyaraaj Krishnan & Jaysri Jeyaraaj Krishnan
 Jahnavi
 Jaiwanthi Rajan
+Jakathalaya's Margazhi Nrityotsav
+Janaki Ganesh
 Janaki Raghuraman
 Janani Narayanan
 Janani Sethunarayanan
@@ -1115,11 +1258,13 @@ Jananie Mogan
 Jaya Jaya Devi
 Jayakrishnan Unni
 Jayalakshmi Sekar
+Jayalakshmi Sekhar
 Jayanth
 Jayanthi Ravi & Krupa Ravi
 Jayanthi Subramaniam
 Jayanthi Subramaniam & disciples
 Jayaprakash Narayanan Odhuvar & Marudhamalai V. Ananda Sivam Odhuvar
+Jayashree Aravind
 Jayashree Jayaramakrishnan
 Jayashree Vaidyanathan
 Jayashri Jayaramakrishnan
@@ -1139,9 +1284,11 @@ K. C. Vidyuth
 K. Gayatri
 K. Gayatri & Amritha Murali
 K. Giridharan
+K. H. Mangala
 K. Jagathrakshaki
 K. Jahnavi & M. Sughi Praarthana
 K. M. Vedha Mrithika
+K. N. Amaresan & Gnayiru R. Govindaraj
 K. Nirmalkumar Odhuvar & Sivanmalai S. Balamurugan Odhuvar
 K. P. Rakesh
 K. R. Manasvini
@@ -1156,12 +1303,15 @@ Kai Koorum Mozhi: Language of Hastas
 Kalakkadu Brothers K. R. Thiyagarajan & K. R. Srinivasan
 Kalakshetra Bani: The Jathis in the Bani of Kalakshetra
 Kalakshetra Foundation
-Kaleesha Begum
+Kalashiksha of S. Saketharaman
+Kaleeshabi Mahaboob
 Kalpalathika Ravishankar
 Kalyanapuram Aravind
 Kalyanapuram Aravind Soundararajan
 Kalyanapuram S Arvind
 Kalyanapuram S. Aravind
+Kamakshi Srinivas
+Kamalakiran Vinjamuri
 Kamalakiran Vinjamuri & Bhargav Tumkur
 Kamba Elaval Veera Balajee
 Kanchan Rajesh
@@ -1177,11 +1327,14 @@ Karthick Iyer
 Karthik
 Karthik Gnaneshwar Bhagavathar
 Karthik Hebbar
+Karthik Raju
 Karthik Raju (USA)
 Karuna Sagari
 Karuvum Uruvum: Seed to Creation
 Kasi Ayşola
 Kasthuri Sivakumar
+Kavishna Maya
+Kavita Thirumalai
 Kavitha Charles and Group
 Kavitha Ramu
 Kavya C. S., Manasvini B.
@@ -1195,6 +1348,7 @@ Keerthana Subramanian
 Kiran & Nivi
 Kiranavali
 Kiranavali Vidyasankar
+Kirtana Parthasarathy
 Kirtana S.
 Kolkata Aishwarya
 Kolkata Padmavathi Saranathan
@@ -1206,9 +1360,12 @@ Kripa's Fine Arts Centre
 Krishna Palya
 Krishna Ramarathinam
 Krishna Vasudevan
+Krishnabhadra
+Krishnanjali Academy (V. Balagurunathan)
 Krithi Gopinath
 Krithika Bharadhwaj (Harikatha)
 Krithika Natarajan
+Krupa Ravi
 Krupaa Lakshmi & Barghav Hariharan
 Kruthi (Bhat) Vittal
 Kruthi Bhat
@@ -1218,8 +1375,11 @@ Kunnakudi Balamuralikrishna
 Kunnakudi M. Balamuralikrishna
 Kunnakudi M. Balamuralikrishna & Shashank Subramanyam
 Kuḻu Naṭana Amaippil Palvagai Poruḷgaḷ: From the Context of an Ensemble; Perspectives, Aplenty
+L. Shankar
+Lakshana Harihara Subramanian
 Lakshmi Magalir Mandram
 Lakshmi Parthasarathy Athreya
+Lakshmi Parthasarathy Athreya & Pravaaha Centre for Movement
 Lakshmi Priya
 Lakshmi Priya Raja
 Lakshmi Ramaswamy
@@ -1242,7 +1402,6 @@ Lavanya Sankar
 Lavanya Sundararaman
 Lavanya Vaidhyanathan
 Laya Chathura
-Lecture
 Leela Samson's Spanda Dance Company
 Lekha
 Lekha Prasad
@@ -1250,6 +1409,7 @@ Lucrezia Maniscotti
 M Oviya
 M V N Murthy and Disciples of Siva Foundation
 M. Akshayaa
+M. Divyalaxmi
 M. Idihasini
 M. K. Sankaran Namboothiry
 M. S. Martin and his Disciples
@@ -1260,12 +1420,16 @@ MLA (Musicians Living Abroad) Concerts
 Maadhu Balaji
 Madhavi
 Madhavi & Vaishnavi Sitaraman (Delhi Sisters)
+Madhavi Prakash
 Madhil Mel Maadhu
+Madhumitha Doraisamy
 Madhumitha Doraiswamy
 Madhura Shriram
 Madhura Sriram
+Madhuri Kaushik
 Madhusudhanan Kalaichelvan
 Madhuvanthi Badri
+Madhuvanthi Muliya & Vanishree Ravi Shankar
 Madras Players
 Madurai M. Vijayganesh, Shri Sisters Madhuvanthi and Sumedha
 Madurai N. Sivaganesh
@@ -1303,10 +1467,13 @@ Malladi Brothers - Sri Ramaprasad and Ravikumar
 Malladi Sindhu Raageshwari
 Malladi Sindu Rageswari & Malladi Sivanand Yasasvi
 Malladi Sivanand
+Malladi Sivanand Yasasvi
+Malladi Sreeramprasad & Malladi Ravikumar
 Malladi Suribabu
 Malladi Trio
 Malladi Yasashvi Anand
 Mambalam S Santhanam
+Mambalam Sisters (R. Vijayalakshmi & R. Chitra)
 Mambalam Sisters (Vijayalakshmi & Chitra)
 Mana Valam: Health of the Mind
 Manasa Subramaniam
@@ -1314,6 +1481,7 @@ Manasa Subramanian
 Manasa Subramanyan
 Manasa Suresh
 Manasa Vijaychander
+Manasi Ganesh
 Manasvini Ramachandran
 Mandolin Siblings
 Mandolin Sisters
@@ -1321,6 +1489,8 @@ Mangala Isai - Thirumayilai P. Varamurthy & Kundrathur T. Venkatesan
 Martin & Troupe
 Maruthorvattom Kannan
 Mavin Khoo
+Maya Neelakandan
+Maya Senthil
 Maya Swaminathan & Sarvashri V. Madhan
 Medha Anantulu
 Medha Anantuni
@@ -1336,21 +1506,27 @@ Meenakshi Srinivasan
 Meenakshi Srinivasan & Disciples
 Meera Balasubramanian
 Meera Rajaraman
+Meera Rammohan
 Meera S. & Anannya K.
 Meera Suresh
 Megha Suresh
 Meghana Krishnan
+Megna & Lalitha
 Meippāttuthiran: An Internalisation
 Melatur Baagavathamela
+Mishkala Ranjeev
 Mithra Pradeesh
 Mohan Santhanam
 Mother Creations
+Mridula Krishna
 Mudhraalaya
 Mudikondan S. N. Ramesh & R. Sowmya
 Mudikondan S. N. Ramesh & Sowmiya Ramesh
 Mukund Narayan
+Mumbai Shilpa
 Mylai Karthikeyan
 Mylai Karthikeyan, Vishwas Hari & Charulatha Chandrasekar
+Mylai M. Karthikeyan & Vengal T. Guhan
 Mysore Bani: The Jathis in the Bani of Mysore
 Mysore Brothers
 Mysore M. Nagaraj & Dr. Mysore Manjunath
@@ -1364,17 +1540,20 @@ N. Haripriya & Srinidhi Pucha
 N. J. Nandini
 N. J. Nandini & Thiruvambadi Vineesh Marar
 N. Jayakrishnan Unni
+N. Malavi Hari
 N. Manoj
+N. Manoj Siva & disciples
 N. Priyadarshini
+N. Rakshanasaisree
 N. Ramamurthy
 N. Ravikiran
 N. Rithika
 N. S. Kamakshi
+N. S. Kamatchi
 N. Vijay Siva
 Nachikethan Srinivasan
 Nachikethan Vivek Srinivasan
 Nada Gurukulam
-Nadaswaram concert
 Nagai Muralidharan
 Nagai Muralidharan & Dr. Badrinarayanan
 Nagai R. Muralidharan
@@ -1382,6 +1561,7 @@ Nagai R. Muralidharan, Delhi P. Sunder Rajan & Neyveli R. Santhanagopalan
 Nahar Gurudatta
 Nakshatra Ensemble of Natya Samarpanam, Chennai
 Namasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj
+Nandalala Seva Samithi
 Nandha Govindam Bhajans
 Nandhini Karthik
 Nandhini Subbulakshmi
@@ -1391,8 +1571,12 @@ Nanditha Kannan
 Narayana Teertha Krishna Leela Tarangam
 Narmadha Janarthan
 Narthaki Nataraj
+Natya Dance Theatre
+Natya Darshan Dance Seminar
+Natya Darshan Dance Seminar: Inauguration and awards
 Natya Ranjani
 Navaneetha Krishnan
+Navaneethakrishnan
 Navin Padmanabhan
 Navya Nair
 Navyashree K. N.
@@ -1416,25 +1600,28 @@ Niranjana Ramanath
 Niranjana Srinivasan
 Nirmala Rajasekar
 Nirmala Rajashekar
-Nirupama
+Nirupama Chandrasekaran
 Nirupama Rajendra
 Nirupamaa Chandrasekaran
+Nisha Nithyashree
 Nisha Rajagopalan
 Nithya Srinivasan
 Nithya Sripathy
 Nithya Subramaniam
 Nithyasree Mahadevan
 Nityanjali, Sivakasi
+Nivedha
 Nivedha Harish
 Nivrithi Mahesh
 Non-stop devotional music, Saturday
 Non-stop devotional music, Sunday
-Nrithya Madhuram
+Nrithodaya, the Academy of Performing Arts, Mumbai
 Nrithyakshethra Dance Academy
 Nritya Kalanidhi Dr. Neena Prasad
 Nritya Kalanidhi Priyadarshini Govind
 Nritya Kalanidhi Rama Vaidyanathan
 Nritya Kalanidhi Urmila Sathyanarayanan
+Nritya Madhavam
 Nrityagram
 Nrityopachara, Hyderabad
 Nāṭṭiyattiṉ Poruḷātāram: Economic Viability of Natyam
@@ -1445,6 +1632,7 @@ Ondro Palavo?: One Line, A Thousand Emotions
 Open House
 Orikkai P. Isai Inban
 Oviya Meiyyapan
+P. Akshaya Hari
 P. Giridharan
 P. S. Aravamudhan
 P. S. V. Natyasangham
@@ -1454,6 +1642,8 @@ P. Unnikrishnan & Utra Unnikrishnan
 P. V. Adithya
 P. Vikram
 PPYil Margazhi - Unplugged
+PSBB Group faculty singers
+PSBB School, T. Nagar
 Padma Bhushan Alarmel Valli
 Padma Seshadri Bala Bhavan School, Nungambakkam
 Padmalakshmi S Suresh
@@ -1490,6 +1680,7 @@ Paviena Pubalan
 Pavitra Bhatt
 Pesamal Pesuvom: Dumb Charades
 Pon Muthukumaran Odhuvar & Madurai S. Vishnu Odhuvar
+Pooja & Supraja
 Poornashri Srivathsan
 Porut Kurippu: Abstraction in Tradition
 Prabhavathi Suresh
@@ -1499,19 +1690,24 @@ Prajna Adiga
 Prajna D. S.
 Prakrithi Jayanth
 Prameela Mandayam
+Pranathi Ganapuram
 Pranav Kikkeri
+Prapancham Dr. S. Balachandran
 Prarthana Sai Narasimhan
 Prasan Rao and Jaya Rajagopal Party
 Prasanna
 Prasanna Jeer
 Prasanna Venkataraman
+Prasanna Venkatraman
 Pratiksha Kiran Wadmare
 Pravarthika Balaji
 Praveen D Rao
 Praveen Kumar & Ensemble
 Preethi Sethuraman
+Preeti Sethuraman
 Preeti Sethuraman & Sri Sri Sisters (Sriya Srinivas & Sreeja Srinivas)
 Premalatha Ramamoorthy; Malini Kumar
+Premlatha Premkumar & party
 Prerna Shrivathsan
 Prince Rama Varma
 Prince Rama Varma & Amrutha Venkatesh
@@ -1533,6 +1729,7 @@ Prof. Somasundaram Venkateswaran
 Pt. Venkatesh Kumar
 Pudumai - Mātram - Valarchi: Of Innovation, Change & Seamless Growth
 Puneet Panda
+Purva Dhanashree Cotah & Pavani Cotah
 R Parthasarathy
 R. Arjun Sambasivan & R. Narayanan
 R. Ashwath Narayanan
@@ -1545,8 +1742,10 @@ R. P. Shravan & Band
 R. P. Shravan & Durai Srinivasan
 R. Prasanna
 R. Ratipriya
+R. S. Adhvath & R. S. Srishti
 R. S. Jayalakshmi & Charulatha Chandrasekhar
 R. Sai Vignesh
+R. Shruthi
 R. Suryaprakash
 RASA Arpita & RASA Kalaikkuzhu
 Radhapuram M. Suresh & Kizhkuppam Vellur R. Arulpandian
@@ -1565,6 +1764,9 @@ Raksha Mahalingam
 Raksha Mahalinkam
 Rakshana Saisree
 Rakshita Ramesh
+Ram Srivatsan
+Rama Ravi & Dr. Nanditha Ravi
+Rama Ravi & Nanditha Ravi
 Rama Ravi, Dr. B. Balasubramanian, Dr. Nanditha Ravi & R. K. Shriramkumar
 Rama Vaidyanathan
 Ramakrishna Achar
@@ -1573,6 +1775,8 @@ Ramana Balachandhran
 Ramana Balachandhran & Kamalakiran Vinjamuri
 Ramana Balachandran
 Ramana Maharshi Centre for Learning, Bengaluru
+Ramnath Bhagavath
+Ramnath Iyer & Gopinath Iyer
 Ramnath Venkat Bagavath
 Ramya Priya R. D.
 Ramya Rajagopalan
@@ -1588,6 +1792,7 @@ Ranjani Radha V.
 Ranjani Ravindrabharathy
 Ranjani Sivakumar
 Rashika Ojha Abrol
+Rashmikha K.
 Rasika Murali
 Rasika Ranjani
 Rasika Shivakumar
@@ -1596,17 +1801,20 @@ Rasika Sivakumar (USA)
 Rathna Kumar
 Ratikant Mohapatra
 Reelmalika
+Reimagining the Sabha: A Samvada in Natya
 Renjith Babu & Vijna Vasudevan
 Reshma Rajesh
 Revathi Krishna
 Revathi Ramachandran
 Revathi Subramaniam
 Revathi Subramanian
+Revathy Srinivasraghavan
 Riha Giri
 Rishabh Kaushik
 Rishabh Ranganathan and Viswas Hari
 Rishabh, Vassanth & Sarvesh
 Rishika Kameswara Rao
+Rith Murari
 Rithuu Rajendran
 Rithvik Raja
 Ritika Iyer
@@ -1634,7 +1842,9 @@ S. Haricharan & S. Saindhavi
 S. M. Vilasini
 S. Madhusmitha
 S. Mahadevan
+S. Mahadevan (Trivandrum)
 S. Mahanya Shree
+S. Mahanyashree
 S. Mahanyasree
 S. Mahathi
 S. Manickavasagan Odhuvar & R. Tamilvelu Odhuvar
@@ -1648,6 +1858,7 @@ S. Saketharaman
 S. Srimathi
 S. Srivathsan
 S. Swaminathan
+S. Swarathmika
 S. Swetha
 S. Ve. Shekher
 SPB Charan
@@ -1655,10 +1866,13 @@ Saakshi Mohan
 Saarang Arun
 Sadas
 Sadgurunathan Odhuvar
+Sadhwi Vijayakumar
 Sahaana Sukumar
+Sahana Aravind
 Sahana Bharadwaj
 Sahana Ranganathan
 Sahana Shivakumar
+Sahana Sivakumar
 Sahana Sridhar
 Sahana Venkatraman
 Sahithya Sriram
@@ -1690,7 +1904,11 @@ Samanvitha Sasidharan
 Samaya Aishwarya
 Samhitha Shivram and Shreyas Shivram
 Samyukta Lakshmee; Narasimhan S. Samhita Lakshmee S. Narasimhan
+Samyuktha & Samhitha
 Sandeep Narayan
+Sandhya Udupa
+Sandya Venkateswaran
+Sangam Festival: Inauguration
 Sangeeta Swaminathan
 Sangeetha Bhakthi Samarpanam
 Sangeetha Mummoorthigal
@@ -1707,9 +1925,11 @@ Sanika Pande
 Sanjana Chandrasekaran
 Sanjana Harikumar
 Sanjana Narayan
+Sanjana Raman
 Sanjay Subrahmanyan
 Sanjay Suresh
 Sanjay Suresh & Akhilandeswari
+Sanjena Ramesh
 Sanjey Varan Singh
 Sanji Piranthapan
 Sankara Vidyalaya School, Urappakkam
@@ -1726,9 +1946,11 @@ Saravanapriyan & Prahlad Saravanapriyan
 Sarvesh Karthick
 Sasanka
 Sasthadasan
+Sathur A. G. Krishna Ramarathinam
 Sathvikaa Shankar
 Sathya Ganesan & Surya Ganesan
 Sathya Saibaba Birthday Celebration
+Sathyanarayana Raju
 Savita Sreeram
 Savita Sriram
 Savitha Sreeram
@@ -1737,7 +1959,6 @@ Sayee Rakshith and Chandrasekara Sharma
 Seerkazhi Dr. G. Siva Chidambaram
 Seetha Narayanan
 Sembanar Koil S. R. G. S. Mohandass & Thirumayilai K. Selvam
-Senkottai Hari
 Senkottai Harihara Subramania Bhagavatar
 Senthilkumaran Vengatesan
 Seshampatti T. Sivalingam
@@ -1750,10 +1971,12 @@ Shakthi Muralidharan & Nandita Kannan
 Shalini Muthukumar
 Shama Krishna & Students of Dr. Veena Murthy Vijay
 Shankar Ramani
+Shankarananda Kalakshetra
 Shanmugasundaram & Troupe
 Shantala Subramanyam
 Shanthala Subramaniam
 Sharadha Krishnan & Prahalad Saravanapriyan
+Sharadha Thiyagarajan
 Shardul Krishnakumar
 Sharmada Vishwanath
 Sharmatha Viswanath
@@ -1774,9 +1997,11 @@ Shertallay Dr. K. N. Renganatha Sharma
 Shertallei Dr. K. N. Renganatha Sharma
 Shijit Nambiar and Parvathi Menon
 Shijith Nambiar & Parvathy Menon
+Shimoga Sri Kumaraswamy & Pravin Pundit
 Shirisha Shashank
 Shishir Kumar
 Shivakumar Bhat
+Shivali & Lalanthika
 Shivamohanam - Mosalikanti's School of Kuchipudi
 Shivani Krishnamurthy
 Shivani Lakshman
@@ -1786,10 +2011,12 @@ Shobana Swaminathan with Vina Craftsperson Thiru S Selvam
 Shobhana
 Shreeja Kishore
 Shreema Upadhyaya
+Shreeya & Shrutika
 Shreeya Ananth
 Shreeya Ananthakrishnan
 Shreya Devnath
 Shreya Devnath & Vishaal R. Sapuram
+Shreya Kolathaya
 Shreya Kollathaya
 Shreya Murthy
 Shreya Ramkumar & G. K. Baanu Priya
@@ -1799,6 +2026,7 @@ Shri Brothers (Shreekrishna & Shrikanth Bhat)
 Shri Brothers (Shri Krishna & Shrikanth Bhat)
 Shrinidhi Jeyaram
 Shrishti Raja
+Shriya Srinivas
 Shriya Venkatraman
 Shruthe Raammohan
 Shruthe Raamohan
@@ -1817,16 +2045,19 @@ Shweta Sridhar
 Sia Nagasri Jayakumar
 Sid Sriram
 Siddharth Kaushik
+Sidharth Kaushik
 Sidharth Prakash
 Sikkil C. Gurucharan
 Sikkil C. Gurucharan & Anil Srinivasan
 Sikkil Gurucharan
 Sikkil Gurucharan and Party
 Sikkil Mala Chandra Sekar
+Sikkil Mala Chandrasekhar
 Sindhu Rageswari
 Sindhu Shyam
 Sindu Rageswari
 Singing Competition
+Sir Sivasami Kalalaya Sr. Sec. School faculty
 Sita Vakkalanka
 Sivasree Skandaprasad
 Sivasree Tejasvisurya
@@ -1835,12 +2066,14 @@ Sivasri Tejasvi Surya
 Smera Subramanian
 Smitha Madhav
 Smitha Sisters
+Smitha Sisters (Sushmitha & Madhumitha)
 Smrithi Sridhar
 Sneha Jayakumar
 Sneha Mahesh
 Snigdha & Sneha Venkataramani
 Snigdha Desiraju
 Snigdha Venkataramani
+Sooraj Nambiar, Kapila Venu & Sankar Venkateshwaran
 Sooraj Subramaniam
 Soorya Ganesh
 Sooryagayathri
@@ -1866,8 +2099,13 @@ Sreesandhya
 Sreevidya Janakiramam
 Srekala Bharat and Thejus
 Srekala Bharath
+Srekala Bharath & Thejas
 Srekala Bharath and Thejas
 Sreya Sundararaman
+Sri Mudhraalaya (Dr. Lakshmi Ramaswamy)
+Sri Sai Nrithyalaya
+Sri Sri Sisters (Sriya & Sreeja Srinivas)
+Sri Sri Sisters (Sriya & Sreeja)
 Sri Sri Sisters (Sriya Srinivas & Sreeja Srinivas)
 Sri Sri Sisters - Sriya Srinivasan & Sreeja Srinivasan
 Sridevi Nrithyalaya
@@ -1894,6 +2132,7 @@ Srithika Srinivasan
 Srivanchiyam Murali Bhagavathar
 Srivathsan
 Srivathsan Santhanam
+Srividya Sailesh
 Srividya Sripathi
 Sriya Prabhu Srinivas
 Sruthhi Ravali
@@ -1908,6 +2147,7 @@ Students of Abirami Vilvaraj
 Students of Advanced School of Carnatic Music
 Students of Archana Mahesh
 Students of Dharini Ramakrishnan
+Students of Dr. D. Bhavani
 Students of Dr. Padma
 Students of Guru Sarayu Sai
 Students of H. N. Nandhini Suresh
@@ -1916,6 +2156,7 @@ Students of Kaladiksha
 Students of Kanaka Krishna Prasanth
 Students of Kavitha Charles
 Students of Lakshmi Vijay
+Students of Lavanya Iyer
 Students of Natya Gurukul
 Students of Nithya Vivek
 Students of Parvathy Ravichandran
@@ -1940,6 +2181,7 @@ Subhasree Thanikachalam with Vidya, Vinaya & Saindhavi
 Suchithra Balasubramaniam
 Suchitra Balasubramaniam
 Suchitra Balasubramanyam
+Sudarkodi
 Sudarshini
 Sudha Krishnan
 Sudha Raghunathan
@@ -1972,15 +2214,20 @@ Swapna Ramachandran
 Swara Raga Cinema
 Swarathmika Srikanth
 Swarathmika Srikanth & C. S. Chinmayi
+Swarathmika Srikanth, Shreelakshmi Bhat & Suriya Nambisan
 Swaratmika
 Swathi Srikrishna
 Sweta Balaji
+Swetha Sankaran
 Swetha Swaminathan
 T. D. Varsha
+T. K. Ramachandran
 T. K. V. Ramanujacharlu
 T. M. Sridevi & Students of Tvarita Silambam
 T. N. S. Krishna
 T. N. Seshagopalan
+T. S. Pattabhirama Pandit
+T. V. Ramprasadh
 T. V. S. Mahadevan
 T. V. Varadarajan
 Taarun Ganesh
@@ -1988,16 +2235,21 @@ Tamarakkad Govindan Namhoodri
 Tamilarasan Theatre
 Tamilselvan Bharathi and Priya Parthasarathy
 Taniya Panda
-Tapasya
+Tanvi Garimella
 Tejas Murali
 Tejasvi Subramanian
 Tejasvi Subramanya
 Tejaswini Narayanan & Neha Varshini V.
 Telugu Taranni Group
 Temple Strings Group
+Thamal Sri Ramakrishnan Swamigal
+Thamarakkad Krishnan Namboothiri
+Thamarakkadu Govindan Namboothiri
+Thapasya School of Dance
 Tharani Shanmuga Raja
 The Hindu Senior Secondary School, Adyar
 The Indian Choral Ensemble
+Thillaisthanam Sisters (S. Vardhini & S. Varshini)
 Thillaisthanam Varshini
 Thirugnana Kadhirvel Subramanian Odhuvar & Thirumakaral Adalarasu Odhuvar
 Thirukadaiyur Dr. T. S. Muralidharan & Thirukadaiyur T. S. M. Umashankar
@@ -2007,6 +2259,8 @@ Thirupoonthuruthi Mani Shankar
 Thiruvaimur T. N. S. Balachandhar
 Thiruvaimur T. R. B. Arulmozhi Karthikeyan & T. N. S. Balachandar (Nagaswaram)
 Thiruvarur Dr. Bakthavathsalam & Troupe
+Thiruvarur Girish
+Thiruvarur S. Girish
 Thiruvaur Girish
 Thiruveezhimizhalai Dr. Kanaka Krishna Prashanth and disciples
 Thiruvisanallur Ramakrishna Bhagavathar
@@ -2014,6 +2268,7 @@ Thomas Vo Van Tao
 Thurgasini
 Tirumarugal Brothers - Ganeshkumar & Dinesh Kumar
 Tiruvarur Girish
+Tiruvarur Girish & party
 Tiruvarur Vaidyanathan
 Tom Mediaas
 Trichur Brothers
@@ -2027,6 +2282,7 @@ Tulasidasa Charithram
 Tulsi S.
 U Rajesh (Mandolin) and Anil Srinivasan
 U Rajesh and Party
+U. Jaya Vigneshwar
 U. K. Murali & Band
 U. P. Raju & Nagamani
 U. P. Raju, U. Nagamani, U. Jaya Vigneshwar
@@ -2053,6 +2309,7 @@ V Deepika and V Nandhika
 V Krupaa Lakshmi
 V Sriram
 V. Abhinaya
+V. Bharath Kumar
 V. Deepika & V. Nandhika
 V. Deepika & V. Nandika
 V. G. Pranauthi
@@ -2067,6 +2324,7 @@ V. Shankar Narayanan
 V. Shankaranarayanan
 V. Sree Baala & P. Manjhari
 V. Sreevathson
+V. Subashri
 V. U. M. Ayshwarya
 V. V. Prassanna
 V. V. S. Murari
@@ -2085,7 +2343,9 @@ Vaijayanthi Pappu
 Vaishnavi Muddham
 Vaishnavi Ramdas
 Vaishnavi Ramdos
+Vaishnavi Ravinutala
 Vaishnavi Srinivasan
+Vaishnavi Venkat
 Vaishnavi Vitthal Dhore
 Vaishnevi
 Valedictory
@@ -2098,6 +2358,7 @@ Vannai E. Perumal & Thakkolam M. Murugan
 Varadu Kutty - Paritchaikku Neramachu 2
 Varadu Kutty Partichaikku Neramachu 2
 Varalakshmi Anandkumar
+Varsha Akhouri
 Varsha Bhuvaneshwari
 Varsha Jayaraman
 Varsha Rajkumar
@@ -2163,6 +2424,7 @@ Vittal Prasad
 Vittal Ramamurthy
 Vittal Ramamurthy & Padma Shankar
 Vittal Ramamurthy & Srihari Vittal
+Vittal Ramamurthy & V. V. S. Murari
 Vittal Ramamurthy & VVS Murari
 Vittal Rangan
 Vittaldas Jayakrishna Deekshithar
@@ -2174,6 +2436,7 @@ Vizag R. I. L. Krishnapriya
 Viṭaittēṭum Viṉākkaḷ: Q & A Artists & Audiences Interact
 Viṭaittēṭum Viṉākkaḷ: Q & A Artists and Audiences Interact
 Vrindha Parthasarathy
+Wesleyan Balu
 Weslyan B. Balasubramanian & Tiruvarur Girish
 Winners in Devotional Music Competition
 Y. G. Srilatha
@@ -4264,6 +4527,12 @@ Lec-Dem
 Srikrishnan, Bangalore
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 ☆
+10:15 AM
+Vocal
+Dr. N. Bhairavi Vaitheeswaran
+Pudukkottai Ambika Prasad, Kallidaikurichi Sivakumar
+Naada Inbam • Mylapore
+☆
 10:30 AM
 Violin
 Akshay Ganesh
@@ -4288,6 +4557,12 @@ Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 Violin
 Mysore Brothers
 Kartik Fine Arts • Mylapore
+☆
+04:00 PM
+Vocal
+Anuvratha Narasimhan
+Karthik Iyer, Ajeet Sridhar
+Naada Inbam • Mylapore
 ☆
 04:30 PM
 Harikatha
@@ -4341,6 +4616,12 @@ Vocal
 Malavika Sundar
 Karaikal Venkatasubramanian, Gururaghavendra, Hariharasubramanian
 Mudhra • Online @ PaalamTV
+☆
+06:15 PM
+Vocal
+Ashwath Narayanan
+Nishanth Chandran, Neyveli Narayanan, Chandrasekara Sharma
+Naada Inbam • Mylapore
 ☆
 06:30 PM
 Violin
@@ -4411,6 +4692,12 @@ Vocal
 Ranjani Radha V.
 Indian Stage • Mylapore
 ☆
+10:00 AM
+Nagaswaram
+Cuddalore V. Uthirapathy & Cuddalore T. R. Vasudevan
+Sivapuri T. R. P. Ramamoorthy & Valavanur V. N. R. Kumaravel (Thavil)
+Naada Inbam • Mylapore
+☆
 10:30 AM
 Special
 Prasanna
@@ -4430,6 +4717,12 @@ M.S. Subbulakshmi Arangam • Tharamani
 Vocal
 Anahitha & Apoorva
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
+☆
+04:00 PM
+Veena
+B. Sai Harinni
+Anirudh Raj
+Naada Inbam • Mylapore
 ☆
 04:30 PM
 Veena
@@ -4494,6 +4787,12 @@ Vocal
 C. R. Vaidyanathan
 Mridula Venkatachalam, Sai Keshav Sabesan, Nerkunam Dr. Shankar
 Mudhra • Online @ PaalamTV
+☆
+06:15 PM
+Vocal
+T. K. Ramachandran
+M. Vijay, N. Manoj Siva, S. Venkatramanan
+Naada Inbam • Mylapore
 ☆
 06:30 PM
 Bhakti Sangeet
@@ -4573,6 +4872,18 @@ Mandolin
 Carnatic mandolin concert
 Indian Stage • Mylapore
 ☆
+10:00 AM
+Vocal
+Madhuri Kaushik
+Shreelakshmi S. Bhat, Kaushik Sridhar
+Kartik Fine Arts • Mylapore
+☆
+10:00 AM
+Vocal
+Dr. Shubha Ganesan
+M. Vijay, Guru Raghavendra
+Naada Inbam • Mylapore
+☆
 10:30 AM
 Vocal
 Soulfest 2026 concert
@@ -4584,11 +4895,23 @@ E. R. Anirudh
 Bargava Vignesh (Violin), Aravind Srikanth (Mridangam)
 Krishna Gana Sabha • T. Nagar
 ☆
+12:15 PM
+Vocal
+Snigdha Desiraju
+R. Naveen, Pazhani V. Balaji
+Kartik Fine Arts • Mylapore
+☆
 01:00 PM
 Vocal
 Anahita & Apoorva
 Sruti Sarathy (Violin), B. Sivaraman (Mridangam), S. Sunil Kumar (Kanjira)
 Krishna Gana Sabha • T. Nagar
+☆
+02:00 PM
+Vocal
+Purva Dhanashree Cotah & Pavani Cotah
+Sanjay Sharma, Anirudh Raj N.
+Kartik Fine Arts • Mylapore
 ☆
 02:30 PM
 Vocal
@@ -4610,6 +4933,18 @@ Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 Harikatha
 Vishakha Hari & party
 Krishna Gana Sabha • T. Nagar
+☆
+04:00 PM
+Vocal
+Kruthi Vittal
+Sayee Rakshith, Akshay Ananthapadmanabhan, S. Venkataramanan (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
+04:00 PM
+Vocal
+N. Malavi Hari
+C. Charulatha (Veena support), G. N. Bhuvan
+Naada Inbam • Mylapore
 ☆
 04:15 PM
 Dance/Dance Drama
@@ -4643,6 +4978,12 @@ Special
 Award function
 Guruvayur Dorai Trust • Mylapore
 ☆
+05:00 PM
+Vocal
+Sriranjani Tapasya Santhanagopalan
+V. S. P. Gayatri Shivani, Praveen Sparsh, Dr. S. Karthick (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
 06:00 PM
 Vocal
 Mala Ramadorai & Party
@@ -4673,6 +5014,18 @@ Vocal
 T. V. S. Mahadevan
 Raghul, Mudhra Bhaskar, Dr. S. Karthick
 Mudhra • Online @ PaalamTV
+☆
+06:15 PM
+Veena
+Jayashree Aravind
+B. Sivaraman (Mridangam), Madipakkam A. Murali (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:15 PM
+Vocal
+Vignesh Ishwar
+M. Rajeev, A. Rohith, Chandrasekara Sharma
+Naada Inbam • Mylapore
 ☆
 06:30 PM
 Special
@@ -4711,6 +5064,12 @@ Dance/Dance Drama
 Leela Samson's Spanda Dance Company
 Krishna Gana Sabha • T. Nagar
 ☆
+07:00 PM
+Vocal
+Madurai T. N. S. Krishna
+B. U. Ganesh Prasad, Sherthalai R. Ananthakrishnan, Prasanna Hariharan (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
 December 14, 2026
 Monday
 07:00 AM
@@ -4733,6 +5092,12 @@ Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 Harikatha
 Harikatha concert
 Indian Stage • Mylapore
+☆
+10:00 AM
+Nagaswaram
+K. N. Amaresan & Gnayiru R. Govindaraj
+Ammapettai V. Gopiswaran & Alangadu P. Vijayakumar (Thavil)
+Naada Inbam • Mylapore
 ☆
 11:00 AM
 Vocal
@@ -4763,6 +5128,12 @@ Lakshmi Priya
 Subhasree Sivaramakrishna (Violin), Palani Balaji (Mridangam)
 Narada Gana Sabha • Alwarpet
 ☆
+02:00 PM
+Vocal
+Aathreyee Krishna
+R. Srikriti, Sarvesh Karthick
+Kartik Fine Arts • Mylapore
+☆
 03:00 PM
 Vocal
 Harshith Kumar
@@ -4791,6 +5162,18 @@ K. Gayatri & Amritha Murali
 Kamalakiran Vinjamuri (Violin), Delhi Sairam & Sumesh Narayanan (Mridangam duet)
 Krishna Gana Sabha • T. Nagar
 ☆
+04:00 PM
+Vocal
+V. Deepika & V. Nandika
+Alankode V. S. Gokul, Guru Raghavendra, K. R. Sivaramakrishna (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
+04:00 PM
+Vocal
+Cotah Sisters (Purva Dhanashree & Paavani Cotah)
+Madan Mohan, S. Kavichelvan
+Naada Inbam • Mylapore
+☆
 04:30 PM
 Vocal
 Srirangam Venkata Nagarajan
@@ -4801,6 +5184,12 @@ Mandolin
 U. Rajesh & Anil Srinivasan
 Swaminathan Selvaganesh (Kanjira)
 Meenakshi Sundararajan Group of Institutions • Kodambakkam
+☆
+05:00 PM
+Vocal
+Vasudha Ravi
+Bombay R. Madhavan, J. Vaidyanathan, Bhagyalakshmi M. Krishna (Morsing)
+Kartik Fine Arts • Mylapore
 ☆
 06:00 PM
 Vocal
@@ -4824,6 +5213,18 @@ Vocal
 Vasudha Ravi
 V. V. Srinivasa Rao, B. Sivaraman, Alathur T. Rajaganesh
 Mudhra • Online @ PaalamTV
+☆
+06:15 PM
+Vocal
+Savita Sreeram
+Karaikal S. Venkatasubramanian, M. S. Venkatasubramanian, D. V. Venkatasubramanian (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:15 PM
+Vocal
+Dr. Nirmala Sundararajan & Dr. Subhashini Parthasarathy
+R. K. Shriramkumar, K. Arun Prakash
+Naada Inbam • Mylapore
 ☆
 06:30 PM
 Vocal
@@ -4868,6 +5269,12 @@ Dance/Dance Drama
 Praveen Kumar & Ensemble
 Krishna Gana Sabha • T. Nagar
 ☆
+07:00 PM
+Flute
+J. A. Jayant
+Kamalakiran Vinjamuri, Parupalli Palgun, G. Chandrasekara Sharma (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
 December 15, 2026
 Tuesday
 07:00 AM
@@ -4895,6 +5302,12 @@ Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 Vocal
 E. R. Anirudh
 Indian Stage • Mylapore
+☆
+10:00 AM
+Vocal
+Varalakshmi Anandkumar
+Melakaveri Thyagarajan, Neyveli Ramkumar
+Naada Inbam • Mylapore
 ☆
 10:30 AM
 Lec-Dem
@@ -4935,6 +5348,12 @@ Sakthi Muralidharan
 Shraddha Ravindran (Violin), Aduthurai Guruprasad (Mridangam)
 Narada Gana Sabha • Alwarpet
 ☆
+02:00 PM
+Vocal
+Niranjan Dindodi
+R. D. Shyam Raghav, Pazhani V. Balaji
+Kartik Fine Arts • Mylapore
+☆
 03:00 PM
 Vocal
 Bharath Narayanan
@@ -4953,9 +5372,10 @@ Iluppapattu B Vinodh & Thiruthuraipoondi S Poornachandran (Nagaswaram)
 Ennayiram S Kamaraj (Thavil), Mayiladuthurai SRDM B Muthukumar (Thavil)
 Music Academy • Alwarpet
 ☆
-04:00 PM
+04:00 PM - 06:00 PM
 Vocal
 Anugrah Lakshmanan
+Sreelakshmi Bhat (Violin), A. P. Mahizhan (Mridangam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -4974,6 +5394,18 @@ Vocal
 N. Vijay Siva
 Dr R. Hemalatha (Violin), J. Vaidyanathan (Mridangam), V. Anirudh Athreya (Kanjira)
 Krishna Gana Sabha • T. Nagar
+☆
+04:00 PM
+Veena
+Jayalakshmi Sekhar
+Neyveli S. Skandasubramanian (Mridangam), Trichy Dr. K. Murali (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+04:00 PM
+Vocal
+Ram Srivatsan
+Srikrishnan Subramanian, Trissur Sudev
+Naada Inbam • Mylapore
 ☆
 04:30 PM
 Violin
@@ -4995,6 +5427,12 @@ Meenakshi Sundararajan Group of Institutions • Kodambakkam
 Special
 Inauguration
 Music Academy • Alwarpet
+☆
+05:00 PM
+Vocal
+Spoorthi Rao
+Keshav Mohankumar, K. Sai Giridhar, S. Krishna (Ghatam)
+Kartik Fine Arts • Mylapore
 ☆
 06:00 PM
 Special
@@ -5018,9 +5456,22 @@ Sembanar Koil S. R. G. S. Mohandass & Thirumayilai K. Selvam
 Thirurameswaram Dr. T. B. Radhakrishnan (Tavil), Ammapet V. Gobeeswaran (Tavil)
 Mudhra • Online @ PaalamTV
 ☆
-06:30 PM
+06:15 PM
+Vocal
+T. V. Ramprasadh
+T. K. V. Ramanujacharyulu, T. R. Sundaresan, Trichy Dr. K. Murali (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:15 PM
+Vocal
+Aishwarya Vidhya Raghunath
+M. Rajeev, K. Arun Prakash, Chandrasekara Sharma
+Naada Inbam • Mylapore
+☆
+06:30 PM - 08:45 PM
 Vocal
 K. Bharat Sundar
+Kamalakiran Vinjamuri (Violin), Adharsh Devarajan (Mridangam), Sai Subramaniam (Morsing)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -5072,6 +5523,12 @@ Dance/Dance Drama
 Dr Srinidhi Chidambaram
 Krishna Gana Sabha • T. Nagar
 ☆
+07:00 PM
+Vocal
+Papanasam Ashok Ramani
+B. Ananthakrishnan, Neyveli R. Narayanan, K. V. Gopalakrishnan (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
 December 16, 2026
 Wednesday
 07:00 AM
@@ -5115,6 +5572,12 @@ Narada Gana Sabha • Alwarpet
 Lec-Dem
 Dr. S. Sunder
 Sruti & The Music Forum • Raja Annamalaipuram
+☆
+09:30 AM
+Vocal
+Gokul Chandramouli
+Kamalakiran Vinjamuri, Trivandrum Balaji
+Naada Inbam • Mylapore
 ☆
 10:00 AM
 Lec-Dem
@@ -5178,6 +5641,12 @@ Prithvi Harish
 Adithya Anil (Violin), Aduthurai Guruprasad (Mridangam), Shamith Gowda (Ghatam)
 Narada Gana Sabha • Alwarpet
 ☆
+02:00 PM
+Vocal
+Arya Nagarajan
+R. Swadisri, Sannath Parameswaran
+Kartik Fine Arts • Mylapore
+☆
 03:00 PM
 Flute
 Sreejith G. Kammath
@@ -5196,9 +5665,10 @@ Vasudha Ravi
 Shradda Ravindran (Violin), Tirucherai R.Kaushik Rajagopal (Mridangam), Bhagyalakshmi M.Krishna (Moharsing)
 Music Academy • Alwarpet
 ☆
-04:00 PM
+04:00 PM - 06:00 PM
 Vocal
 Padmashree Srinivasan
+Srikrishnan (Violin), Hariprasath (Mridangam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -5223,6 +5693,18 @@ Nagaswaram
 Mangala Isai - Thirumayilai P. Varamurthy & Kundrathur T. Venkatesan
 Adyar D. Senthilkumar (Thavil), Mandaveli S. Mohanraj (Thavil)
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+04:00 PM
+Vocal
+Jayashree Vaidyanathan
+Durai Srinivasan, Thillaisthanam R. Suriyanarayanan, Giridhara Prasad (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
+04:00 PM
+Vocal
+E. R. Anirudh
+Haritha Narayanan, Pazhani Balaji
+Naada Inbam • Mylapore
 ☆
 04:15 PM - 05:15 PM
 Vocal
@@ -5255,6 +5737,12 @@ Meenakshi Sundararajan Group of Institutions • Kodambakkam
 Special
 Inauguration and award function
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+05:00 PM
+Vocal
+Nisha Rajagopalan
+V. V. S. Murari, S. J. Arjun Ganesh, G. Chandrasekara Sharma (Ghatam)
+Kartik Fine Arts • Mylapore
 ☆
 05:30 PM
 Dance/Dance Drama
@@ -5293,9 +5781,22 @@ D. Ragavachary (Hyderabad Brothers)
 V. L. Kumar, Mannargudi A. Easwaran, Dr. S. Karthick
 Mudhra • Online @ PaalamTV
 ☆
-06:30 PM
+06:15 PM
+Vocal
+Thiruvarur S. Girish
+Delhi R. Sridhar, Chidambaram Dr. S. Balashankar, Chittor S. Venkataramanan (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
+06:15 PM
+Violin
+H. K. Venkatram & B. U. Ganesh Prasad
+Thiruvarur Bhakthavatsalam, Anirudh Athreya
+Naada Inbam • Mylapore
+☆
+06:30 PM - 08:45 PM
 Vocal
 K. S. Vishnudev
+V. S. P. Gayatri Sivani (Violin), Guru Raghavendra (Mridangam), Nerkunam Shankar (Kanjira)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -5352,6 +5853,11 @@ Sri Parthasarathy Swami Sabha • Mylapore
 Dance/Dance Drama
 Urmila Sathyanarayanan
 Krishna Gana Sabha • T. Nagar
+☆
+07:00 PM
+Dance/Dance Drama
+Nrithodaya, the Academy of Performing Arts, Mumbai
+Kartik Fine Arts • Mylapore
 ☆
 07:15 PM
 Dance/Dance Drama
@@ -5410,6 +5916,7 @@ Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 10:00 AM
 Vocal
 Nachikethan Vivek Srinivasan
+Prahlad Saravanapriyan (Violin), A. P. Mahizhan (Mridangam)
 Indian Stage • Mylapore
 ☆
 10:00 AM - 11:15 AM
@@ -5423,11 +5930,33 @@ Vocal
 Sunil R. Gargyan
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+10:00 AM
+Vocal
+Madhumitha Doraisamy
+Bharatiya Vidya Bhavan • Mylapore
+☆
+10:00 AM
+Vocal
+Carnatica Brothers (K. N. Shashikiran & P. Ganesh)
+B. U. Ganesh Prasad, Arun Prakash, Anirudh Athreya
+Naada Inbam • Mylapore
+☆
+10:00 AM
+Vocal
+Harikishan P.
+Srikrishnan Subramanian, Punnur Arvind Kaushik
+Kartik Fine Arts • Mylapore
+☆
 11:00 AM
 Vocal
 S. Srivathsan
 Alankode V. S. Gokul (Violin), Sudarsan Srinivas (Mridangam)
 Krishna Gana Sabha • T. Nagar
+☆
+11:30 AM
+Vocal
+Swathi Srikrishna
+Bharatiya Vidya Bhavan • Mylapore
 ☆
 11:45 AM - 01:15 PM
 Vocal
@@ -5440,6 +5969,12 @@ Vocal
 Aathreyee Krishna
 Indhalur Shyam Raghav (Violin), Sarvajith (Mridangam)
 Narada Gana Sabha • Alwarpet
+☆
+12:15 PM
+Vocal
+Shreya Ravikumar
+B. Navaneethakrishnan, Abhinav Kailasam
+Kartik Fine Arts • Mylapore
 ☆
 12:30 PM
 Vocal
@@ -5474,6 +6009,12 @@ Vocal
 Vivek Moozhikulam
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+02:00 PM
+Vocal
+Ranjani Radha
+V. Bargava Vignesh, A. Rohith
+Kartik Fine Arts • Mylapore
+☆
 03:00 PM
 Vocal
 Cotah Sisters Purva Dhanashree Cotah & Paavani Cotah
@@ -5492,9 +6033,10 @@ Aishwarya Vidhya Raghunath
 Dr.R.Hemalatha (Violin), B.C.Manjunath (Mridangam), V.Sai Subramaniam (Moharsing)
 Music Academy • Alwarpet
 ☆
-04:00 PM
+04:00 PM - 06:00 PM
 Vocal
 Swarathmika Srikanth
+Pantula Vennela (Violin), S. Hariharan (Mridangam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -5529,6 +6071,18 @@ Vocal
 Shertalai Dr. Renganatha Sharma
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+04:00 PM
+Vocal
+Shreya Kolathaya
+N. M. Brahmadathan, S. Kavichelvan
+Naada Inbam • Mylapore
+☆
+04:00 PM
+Vocal
+Sreeranjane Kaushik
+Karaikal S. Venkatasubramanian, Thirucherai B. Kaushik, Nerkunam S. Manikandan (Morsing)
+Kartik Fine Arts • Mylapore
+☆
 04:30 PM
 Vocal
 K. S. Vishnudev
@@ -5556,10 +6110,48 @@ Savitha Sreeram
 Gomathi Shankar (Harmonium), M. S. Venkatsubramanian (Mridangam), Arun Sudarshan (Dholki)
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+04:30 PM
+Vocal
+Pooja & Supraja
+Bharatiya Vidya Bhavan • Mylapore
+☆
+04:30 PM
+Vocal
+Smitha Sisters (Sushmitha & Madhumitha)
+Arunachala Karthik (Violin), Koushik Rajagopal (Mridangam)
+Layapriya • Mandaveli
+☆
+04:30 PM - 06:00 PM
+Vocal
+Anirudh Kalyanaraman
+Navaneetha Krishnan, Padmanaaban Ayyasamy
+R.A. Puram Baktha Jana Sabha • R. A. Puram
+☆
+04:30 PM
+Vocal
+Premlatha Premkumar & party
+Anusham Arts Academy • T. Nagar
+☆
 04:45 PM - 05:45 PM
 Dance/Dance Drama
 Janaki Raghuraman
 Lasya the Culture Hub • Thoraipakkam
+☆
+05:00 PM
+Harikatha
+U. Ve. Dushyanth Sridhar
+Anahita & Apoorva (Vocal support), V. S. P. Gayatri Sivani (Violin), B. S. Prashanth (Mridangam)
+Kartik Fine Arts • Mylapore
+☆
+05:30 PM
+Dance/Dance Drama
+Students of Dr. D. Bhavani
+Pushpanjali Cultural Trust • Mylapore
+☆
+05:45 PM
+Dance/Dance Drama
+Sandya Venkateswaran
+Anusham Arts Academy • T. Nagar
 ☆
 06:00 PM
 Vocal
@@ -5582,6 +6174,17 @@ Dance/Dance Drama
 Maruthorvattom Kannan
 Rasoham • Alwarpet
 ☆
+06:00 PM
+Vocal
+Bhuma Kasturi
+Bharatiya Vidya Bhavan • Mylapore
+☆
+06:00 PM
+Vocal
+S. Mahadevan (Trivandrum)
+V. V. Srinivasa Rao (Violin), Papanasam R. Kumar (Mridangam)
+Layapriya • Mandaveli
+☆
 06:15 PM
 Violin
 Lalgudi G. J. R. Krishnan & Lalgudi Vijayalakshmi
@@ -5593,9 +6196,28 @@ R. Athul Kumar & C. H. Eshwar Rao
 Akshay Ananthapadmanabhan, Ganesh Rao
 Mudhra • Online @ PaalamTV
 ☆
-06:30 PM
+06:15 PM
+Vocal
+Thiruvarur Girish
+H. K. Venkatram, Sherthalai Ananthakrishnan, Dr. Suresh Vaidhyanathan
+Naada Inbam • Mylapore
+☆
+06:15 PM - 08:00 PM
+Violin
+Abhishek Balakrishnan
+V. N. Shivakumar, Mukund Sai
+R.A. Puram Baktha Jana Sabha • R. A. Puram
+☆
+06:15 PM
+Vocal
+K. H. Mangala
+M. Vijay, M. S. Varadhan, Shamith Gowda (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:30 PM - 08:45 PM
 Vocal
 Amrutha Venkatesh
+Bombay Madhavan (Violin), K. Sai Giridhar (Mridangam), Anirudh Athreya (Kanjira)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -5647,6 +6269,11 @@ Vocal
 Akshaya Harini
 Sri Rama Maruthi Samaj • Alapakkam
 ☆
+06:30 PM
+Vocal
+Salem Dr. Gayathri Venkatesan
+TTCECS - Margazhi Vaibhavam • Anna Nagar West
+☆
 06:45 PM - 09:15 PM
 Vocal
 Amritha Murali
@@ -5668,6 +6295,17 @@ Dance/Dance Drama
 G. Narendra
 Krishna Gana Sabha • T. Nagar
 ☆
+07:00 PM
+Dance/Dance Drama
+Anuja
+Pushpanjali Cultural Trust • Mylapore
+☆
+07:00 PM
+Vocal
+Dr. Gayathri Girish
+B. Ananthakrishnan, Poongulam Subramaniam, N. Rajaraman (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
 07:15 PM
 Drama
 T. V. Varadarajan
@@ -5677,6 +6315,16 @@ Indian Fine Arts Society • Alwarpet
 Dance/Dance Drama
 V. G. Pranauthi
 Mylapore Fine Arts Club • Mylapore
+☆
+07:15 PM
+Dance/Dance Drama
+Dhanyasree Arunkumar
+Anusham Arts Academy • T. Nagar
+☆
+07:30 PM
+Special
+Shimoga Sri Kumaraswamy & Pravin Pundit
+Bharatiya Vidya Bhavan • Mylapore
 ☆
 December 18, 2026
 Friday
@@ -5749,6 +6397,23 @@ Vocal
 K. S. Vishnudev
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+10:00 AM
+Vocal
+Vaishnavi Venkat
+Bharatiya Vidya Bhavan • Mylapore
+☆
+10:00 AM
+Vocal
+Preeti Sethuraman
+Shreelakshmi S. Bhat, Suriya Nambisan
+Kartik Fine Arts • Mylapore
+☆
+10:00 AM
+Vocal
+Vivek Sadasivam
+B. Ananthakrishnan, N. C. Bharadwaj, Chandrasekara Sharma
+Naada Inbam • Mylapore
+☆
 10:15 AM
 Vocal
 Sowmya Acharya
@@ -5761,6 +6426,11 @@ Dhanya Dinesh Rudrapatnam
 Rishabh Ranganathan (Violin), Aduthurai Guruprasad (Mridangam)
 Krishna Gana Sabha • T. Nagar
 ☆
+11:30 AM
+Vocal
+Karthik Raju
+Bharatiya Vidya Bhavan • Mylapore
+☆
 11:45 AM - 01:15 PM
 Vocal
 S. Swaminathan
@@ -5772,6 +6442,12 @@ Vocal
 Jyothiraditya
 Bhargava Vignesh (Violin), Ajeeth Sridhar (Mridangam)
 Narada Gana Sabha • Alwarpet
+☆
+12:15 PM
+Vocal
+Thillaisthanam Sisters (S. Vardhini & S. Varshini)
+Madurai T. Kishore, S. Viknesh
+Kartik Fine Arts • Mylapore
 ☆
 12:30 PM
 Vocal
@@ -5811,6 +6487,12 @@ Vocal
 Abilash Giriprasad
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+02:00 PM
+Vocal
+Sanjana Harikumar
+Gayathri Vibhavari, Rohit Prasad
+Kartik Fine Arts • Mylapore
+☆
 02:30 PM
 Vocal
 Soulfest 2026 concert
@@ -5844,9 +6526,10 @@ Dr. Pantula Rama
 M.S.N.Murthy (Violin), J. Vaidhyanathan (Mridangam), Dr.S.Karthick (Ghatam)
 Music Academy • Alwarpet
 ☆
-04:00 PM
+04:00 PM - 06:00 PM
 Veena
 Veena Venkataramani
+T. Karthik (Mridangam), D. V. Venkatakrishnan (Kanjira)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -5876,6 +6559,18 @@ Mylapore Fine Arts Club • Mylapore
 Vocal
 Prince Rama Varma
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+04:00 PM
+Vocal
+Abhishek Ravishankar
+Sivateja Mallajosyula, Chidambaram B. Saishankar, Kumbakonam S. Balaji Sairam (Morsing)
+Kartik Fine Arts • Mylapore
+☆
+04:00 PM
+Vocal
+Dhanush Anantharaman
+Urmika Balaji, Kaushik Sridhar
+Naada Inbam • Mylapore
 ☆
 04:30 PM
 Vocal
@@ -5909,6 +6604,11 @@ Dr. Nanditha Ravi
 M. A. Krishnaswamy (Violin), Kallidakuruchi Sivakumar (Mridangam)
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+04:30 PM
+Vocal
+Maharajapuram S. Ganesh Viswanathan
+Bharatiya Vidya Bhavan • Mylapore
+☆
 04:45 PM - 05:45 PM
 Vocal
 Meenakshi
@@ -5940,6 +6640,16 @@ Special
 Karthik Hebbar
 Rasoham • Alwarpet
 ☆
+06:00 PM
+Vocal
+Dr. Aruna Prabha Ranganathan
+Bharatiya Vidya Bhavan • Mylapore
+☆
+06:00 PM - 07:15 PM
+Dance/Dance Drama
+Meenakshi Srinivasan
+Kartik Fine Arts • Mylapore
+☆
 06:15 PM
 Vocal
 Sid Sriram
@@ -5951,9 +6661,22 @@ Thiruvaur Girish
 S. Varadarajan, Tumkur B. Ravishankar, Prasanna Hariharan
 Mudhra • Online @ PaalamTV
 ☆
-06:30 PM
+06:15 PM
+Veena
+Balu Masti
+Tumkur B. Ravishankar (Mridangam), Trichy Dr. K. Murali (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:15 PM
+Veena
+Ramnath Iyer & Gopinath Iyer
+Trichur Narendran, Vaikom Gopalakrishnan
+Naada Inbam • Mylapore
+☆
+06:30 PM - 08:45 PM
 Vocal
 Aravind Soundararajan
+L. Ramakrishnan (Violin), Sridhar Chari (Mridangam), Nerkunam Shankar (Kanjira)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -6043,6 +6766,16 @@ Dance/Dance Drama
 Mavin Khoo
 Krishna Gana Sabha • T. Nagar
 ☆
+07:30 PM
+Vocal
+N. S. Kamatchi
+Bharatiya Vidya Bhavan • Mylapore
+☆
+07:30 PM - 08:45 PM
+Dance/Dance Drama
+Natya Dance Theatre
+Kartik Fine Arts • Mylapore
+☆
 December 19, 2026
 Saturday
 07:00 AM
@@ -6129,6 +6862,18 @@ Vocal
 Dr. R. Suryaprakash
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+10:00 AM
+Violin
+Kamalakiran Vinjamuri
+Kishore Ramesh (Mridangam), K. V. Gopalakrishnan (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
+10:00 AM
+Vocal
+V. Bharath Kumar
+R. Raghul, Guru Raghavendra
+Naada Inbam • Mylapore
+☆
 10:15 AM
 Vocal
 Prithi Narasimhan
@@ -6167,6 +6912,12 @@ Narada Gana Sabha • Alwarpet
 Vocal
 Aadhya Sridhar
 Nada Sudha • Baby Nagar, Velachery
+☆
+12:15 PM
+Vocal
+Ritvik Y. V.
+R. Naveen, Sarvajit Krishna Mohan
+Kartik Fine Arts • Mylapore
 ☆
 12:30 PM
 Vocal
@@ -6210,6 +6961,12 @@ Sri Parthasarathy Swami Sabha • Mylapore
 Vocal
 Spoorthi Rao
 Tamil Cultural Academy • Raja Annamalai Puram
+☆
+02:00 PM
+Vocal
+Malladi Sivanand Yasasvi
+Sindhu Rageswari, Anirudh Raj N.
+Kartik Fine Arts • Mylapore
 ☆
 02:30 PM
 Vocal
@@ -6255,9 +7012,10 @@ Trivandrum Dr. N. J. Nandini
 Apoorva Krishna (Violin), K.V.Prasad (Mridangam), Vellattanjoor Sreejith (Ghatam)
 Music Academy • Alwarpet
 ☆
-04:00 PM
+04:00 PM - 06:00 PM
 Vocal
 Aditya Madhavan
+M. Shrikanth (Violin), Sai Raghavan (Mridangam), K. Ranganathan (Ghatam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -6287,6 +7045,18 @@ Mylapore Fine Arts Club • Mylapore
 Vocal
 Dr. Sriram Parasuram
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+04:00 PM
+Violin
+Shreya Devnath
+Vijay B. Natesan (Mridangam), Trichy S. Krishnaswamy (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+04:00 PM
+Vocal
+Ranjani Radha
+Karthik Iyer, Ettumanoor Balaji
+Naada Inbam • Mylapore
 ☆
 04:30 PM
 Harikatha
@@ -6324,6 +7094,11 @@ Vasudha Ravi
 Rishab Ranganathan (Violin), Arjun Ganesh (Mridangam), V. Sai Subramaniam (Morsing)
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+04:30 PM - 05:30 PM
+Dance/Dance Drama
+Sandhya Udupa
+Kartik Fine Arts • Mylapore
+☆
 04:45 PM - 05:45 PM
 Violin
 Amatra Jagannathan
@@ -6355,6 +7130,11 @@ Dance/Dance Drama
 Gopika Varma
 Rasoham • Alwarpet
 ☆
+06:00 PM - 07:15 PM
+Dance/Dance Drama
+Sreelakshmy Govardhanan
+Kartik Fine Arts • Mylapore
+☆
 06:15 PM
 Vocal
 Carnatica Brothers (K. N. Shashikiran & P. Ganesh)
@@ -6371,9 +7151,22 @@ Vocal
 Dr. Gayathri Girish
 Nada Sudha • Baby Nagar, Velachery
 ☆
-06:30 PM
+06:15 PM
 Vocal
+Aruna Prabha Ranganathan
+Tanjavur Ramaakrishnan, B. Ganapathiraman, H. Sivaramakrishnan (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:15 PM
+Flute
+Sikkil Mala Chandrasekhar
+Bombay Madhavan, Kallidaikurichi Sivakumar, D. V. Venkatasubramanian
+Naada Inbam • Mylapore
+☆
+06:30 PM - 08:45 PM
+Violin
 Akkarai Sisters
+Kishore Ramesh (Mridangam), N. Guruprasad (Ghatam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -6424,6 +7217,11 @@ Veena
 Ramana Balachandran
 Sri Thyaga Brahma Gana Sabha • T. Nagar
 ☆
+06:30 PM
+Vocal
+Dr. Ganesh
+TTCECS - Margazhi Vaibhavam • Anna Nagar West
+☆
 06:45 PM - 09:15 PM
 Vocal
 Madurai T. N. S. Krishna
@@ -6455,6 +7253,11 @@ Krishna Gana Sabha • T. Nagar
 Special
 Nithyasree Mahadevan
 Tamil Cultural Academy • Raja Annamalai Puram
+☆
+07:30 PM
+Dance/Dance Drama
+Chidambaram Dance Company
+Kartik Fine Arts • Mylapore
 ☆
 December 20, 2026
 Sunday
@@ -6546,6 +7349,18 @@ Vocal
 Anahita & Apoorva Ravindran
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+10:00 AM
+Vocal
+Supriya Raja
+Subhashree Sivaramakrishna, S. Kavichelvan
+Kartik Fine Arts • Mylapore
+☆
+10:00 AM
+Vocal
+Delhi Sunderarajan
+Delhi R. Sridhar, K. V. Prasad, Trichy Dr. K. Murali
+Naada Inbam • Mylapore
+☆
 10:15 AM
 Violin
 Vignesh Thyagarajan & Aparna Thyagarajan
@@ -6586,6 +7401,12 @@ Violin
 Dyuvan Prasanth
 Nada Sudha • Baby Nagar, Velachery
 ☆
+12:15 PM
+Veena
+Vijayanti Pappu
+Siddhanth Girish (Mridangam), R. Sai Bharath (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
 12:30 PM
 Vocal
 Dhanush Anantharaman
@@ -6617,6 +7438,12 @@ Narada Gana Sabha • Alwarpet
 Bhakti Sangeet
 Sooryagayathri
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+02:00 PM
+Vocal
+S. Mahanyashree
+Parur M. K. Ananthabalasubramaniam, Mumbai Rohit Prasad
+Kartik Fine Arts • Mylapore
 ☆
 02:30 PM
 Vocal
@@ -6651,9 +7478,10 @@ Sangita Kalanidhi Dr. S. Sowmya
 Embar S.Kannan (Violin), Neyveli R.Narayanan (Mridangam), V.Anirudh Athreya (Kanjira)
 Music Academy • Alwarpet
 ☆
-04:00 PM
+04:00 PM - 06:00 PM
 Bhakti Sangeet
-Divya Prabandham
+Bhavya Hari
+Krithik Koushik (Violin), Gomathishankar (Mridangam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -6695,6 +7523,18 @@ Vocal
 Carnatica Brothers (K. N. Shashikiran & P. Ganesh)
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+04:00 PM
+Vocal
+Sunil R. Gargyan
+Dr. Jyotsna Srikanth, Melakaveri K. Balaji, Nerkunam Dr. S. Sankar (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
+04:00 PM
+Vocal
+Dr. Praveena Thodge
+Dr. Sudha R. S. Iyer, Puttur Nikshith
+Naada Inbam • Mylapore
+☆
 04:30 PM
 Vocal
 V. Venkatanagarajan
@@ -6725,6 +7565,11 @@ Vocal
 Gayathri Sathya
 B. V. Raghavendra Rao (Violin), B. Ganapathyraman (Mridangam), Trivandrum Rajagopalan (Kanjira)
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+04:30 PM - 05:30 PM
+Dance/Dance Drama
+Eesha Pinglay
+Kartik Fine Arts • Mylapore
 ☆
 04:45 PM - 05:45 PM
 Vocal
@@ -6768,6 +7613,11 @@ Special
 G. Ramanathan
 Rasoham • Alwarpet
 ☆
+06:00 PM - 07:15 PM
+Dance/Dance Drama
+Bhavajan Kumar
+Kartik Fine Arts • Mylapore
+☆
 06:15 PM
 Vocal
 Nisha Rajagopalan
@@ -6784,9 +7634,21 @@ Flute
 Shashank Subramanyam
 Nada Sudha • Baby Nagar, Velachery
 ☆
-06:30 PM
+06:15 PM
+Flute
+Dr. Jayaprada Ramamurthy
+Pappu Gyandev, Anirudha S. Bhat
+Kartik Fine Arts • Mylapore
+☆
+06:15 PM
+Vocal
+Rama Ravi & Dr. Nanditha Ravi
+R. K. Shriramkumar, K. Arun Prakash
+Naada Inbam • Mylapore
+☆
+06:30 PM - 08:45 PM
 Bhakti Sangeet
-Abhang
+Savita Sreeram
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -6859,6 +7721,11 @@ Dance/Dance Drama
 Anitha Guha's Bharathanjali
 Krishna Gana Sabha • T. Nagar
 ☆
+07:30 PM - 08:45 PM
+Dance/Dance Drama
+Sooraj Nambiar, Kapila Venu & Sankar Venkateshwaran
+Kartik Fine Arts • Mylapore
+☆
 December 21, 2026
 Monday
 07:00 AM
@@ -6929,9 +7796,15 @@ Vocal
 V. K. Manimaran
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+10:00 AM
+Vocal
+Bharathi Ramasubban
+Madan Mohan, Balachandar, Alathur Rajaganesh
+Naada Inbam • Mylapore
+☆
 10:10 AM
 Nagaswaram
-Kaleesha Begum
+Kaleeshabi Mahaboob
 Lakshman Sruthi • Teynampet
 ☆
 10:15 AM
@@ -6939,6 +7812,11 @@ Vocal
 Vaibhav Prakash
 Sudarshan Prasanna, Srivatsan Srinivasan
 Mylapore Fine Arts Club • Mylapore
+☆
+10:30 AM
+Special
+Inauguration of 24th Annual Music Festival
+Chennai Fine Arts • Mylapore
 ☆
 10:45 AM - 12:15 PM
 Vocal
@@ -7011,10 +7889,22 @@ Vocal
 S. Adityanarayanan
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+02:00 PM
+Vocal
+Navaneethakrishnan
+V. Bargava Vignesh, Pazhani V. Balaji
+Kartik Fine Arts • Mylapore
+☆
 02:30 PM
 Vocal
 Ashwath Narayanan
 Beachville Coffee Roasters • Alwarpet
+☆
+02:30 PM - 04:00 PM
+Vocal
+Padmashree Srinivasan
+Shreelakshmi Bhat (Violin), Myan Sudharsanan (Mridangam)
+Chennai Fine Arts • Mylapore
 ☆
 03:00 PM
 Vocal
@@ -7050,9 +7940,10 @@ Vidya Kalyanaraman
 R.Raghul (Violin), B.Ganapathyraman (Mridangam), Trichy Dr.K.Murali (Ghatam)
 Music Academy • Alwarpet
 ☆
-04:00 PM
+04:00 PM - 06:00 PM
 Vocal
 Vishruthi Girish
+Shyam Ragav (Violin), T. R. Arvind Kaushik (Mridangam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -7082,6 +7973,29 @@ Mylapore Fine Arts Club • Mylapore
 Vocal
 Ashok Ramani
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+04:00 PM
+Vocal
+Hamzini Vytheeshwaran
+M. Shrikanth, Chidambaram B. Saishankar, K. R. Sivaramakrishna (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
+04:00 PM
+Veena
+C. Charulatha
+K. Arun Prakash, Nerkunam Sankar
+Naada Inbam • Mylapore
+☆
+04:00 PM - 05:15 PM
+Dance/Dance Drama
+Janaki Ganesh
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM - 06:15 PM
+Nagaswaram
+Mylai M. Karthikeyan & Vengal T. Guhan
+Adyar D. Senthil Kumar & Gummidipoondi R. Jeeva (Tavil), S. Jayaganesh (Talam)
+Chennai Fine Arts • Mylapore
 ☆
 04:30 PM
 Vocal
@@ -7125,6 +8039,11 @@ instrumental
 Vignesh Shankar
 Lasya the Culture Hub • Thoraipakkam
 ☆
+05:30 PM - 06:45 PM
+Dance/Dance Drama
+Shobana Bhalchandra
+Kartik Fine Arts • Mylapore
+☆
 06:00 PM
 Dance/Dance Drama
 Meenakshi Srinivasan
@@ -7167,9 +8086,22 @@ Vocal
 Madurai T. N. S. Krishna
 Nada Sudha • Baby Nagar, Velachery
 ☆
-06:30 PM
+06:15 PM
+Vocal
+Shankar Ramani
+Dr. Usha Rajagopalan, Kumbakonam K. Ramakrishnan, N. Rajaraman (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:15 PM
+Vocal
+Dr. Pantula Rama
+M. S. N. Murthy, N. Manoj Siva, Alathur Rajaganesh
+Naada Inbam • Mylapore
+☆
+06:30 PM - 08:45 PM
 Flute
 J B Sruthi Sagar
+B. Ananthakrishnan (Violin), Poongulam Subramaniam (Mridangam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -7210,6 +8142,12 @@ Vocal
 S. Saketharaman
 Sri Thyaga Brahma Gana Sabha • T. Nagar
 ☆
+06:30 PM - 09:00 PM
+Vocal
+T. V. S. Mahadevan
+Charulatha Ramanujam (Violin), Neyveli Skandasubramanian (Mridangam), A. S. Krishnan (Morsing)
+Chennai Fine Arts • Mylapore
+☆
 06:45 PM - 09:15 PM
 Vocal
 Sikkil C. Gurucharan
@@ -7237,6 +8175,11 @@ Dance/Dance Drama
 Srikanth & Aswathy Srikanth
 Krishna Gana Sabha • T. Nagar
 ☆
+07:00 PM
+Dance/Dance Drama
+Srekala Bharath & Thejas
+Kartik Fine Arts • Mylapore
+☆
 07:15 PM
 Vocal
 Abhishek Raghuram
@@ -7257,7 +8200,7 @@ Krishna Gana Sabha • T. Nagar
 ☆
 07:00 AM
 Bhakti Sangeet
-Senkottai Hari
+Shenkottai Hari
 Lakshman Sruthi • Teynampet
 ☆
 07:00 AM
@@ -7319,6 +8262,11 @@ Kalyanapuram S. Aravind
 B. Ananthakrishnan (Violin), N. C. Bharadwaj (Mridangam), K. V. Gopalakrishnan (Kanjira)
 Narada Gana Sabha • Mylapore
 ☆
+09:45 AM
+Vocal
+B. Gopalakrishnan
+Lakshman Sruthi • Teynampet
+☆
 10:00 AM
 Lec-Dem
 Aravindalochana Swamy
@@ -7333,6 +8281,18 @@ Indian Stage • Mylapore
 Vocal
 G. Ravikiran
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+10:00 AM
+Vocal
+Thamarakkad Krishnan Namboothiri
+R. Raghul, Arjun Ganesh, Trivandrum Rajagopal
+Naada Inbam • Mylapore
+☆
+10:00 AM - 12:30 PM
+Violin
+Viji Krishnan
+Umayalpuram Mali (Mridangam), Vaikom Gopalakrishnan (Ghatam)
+Chennai Fine Arts • Mylapore
 ☆
 10:15 AM
 Vocal
@@ -7387,13 +8347,19 @@ Krishna Gana Sabha • T. Nagar
 ☆
 01:00 PM
 Dance/Dance Drama
-Indian Traditional Art & Culture Association
+Hananya Hari
 Lakshman Sruthi • Teynampet
 ☆
 01:00 PM
 Dance/Dance Drama
 Pallavi Anand
 Narada Gana Sabha • Mylapore
+☆
+01:15 PM - 02:15 PM
+Veena
+Lakshana Harihara Subramanian
+B. Subramani (Mridangam), S. Hariharasubramanian (Ghatam)
+Chennai Fine Arts • Mylapore
 ☆
 01:30 PM - 03:30 PM
 Vocal
@@ -7423,10 +8389,22 @@ Jayaprakash Narayanan Odhuvar & Marudhamalai V. Ananda Sivam Odhuvar
 Sikkal V. Balasubramanian (Violin), Thiruvannamalai T. M. Sivakumar (Mridangam)
 Tamil Isai • Broadway
 ☆
+02:00 PM
+Vocal
+Sanjana Raman
+Medha H., Sooraj Radhakrishnan
+Kartik Fine Arts • Mylapore
+☆
 02:30 PM
 Vocal
 Sayee Rakshith and Chandrasekara Sharma
 Beachville Coffee Roasters • Alwarpet
+☆
+02:30 PM - 04:00 PM
+Vocal
+Sathur A. G. Krishna Ramarathinam
+Palghat G. Kailasapathy (Violin), Aswin Sridhaaran (Mridangam), Shreeharsha Udupa (Ghatam)
+Chennai Fine Arts • Mylapore
 ☆
 02:45 PM
 Vocal
@@ -7467,9 +8445,10 @@ Shashank Subramanyam
 Kamalakiran Vinjumuri (Violin), K.Sai Giridhar (Mridangam), G.Guruprasanna (Kanjira)
 Music Academy • Alwarpet
 ☆
-04:00 PM
-Special
+04:00 PM - 06:00 PM
+Veena
 Rakshita Ramesh
+Sarvajit Krishna (Mridangam), Sankarram V. (Kanjira)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -7499,6 +8478,29 @@ Mylapore Fine Arts Club • Mylapore
 Vocal
 Amritha Murali
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+04:00 PM
+Vocal
+Dr. Deepika Janakiraman
+Madurai M. Vijayaganesh, S. Govindarajan, N. Phanindra (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+04:00 PM
+Vocal
+V. Subashri
+Bargava Vignesh, A. Rohith
+Naada Inbam • Mylapore
+☆
+04:00 PM - 05:15 PM
+Dance/Dance Drama
+Bhavya Kumaran
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM - 06:15 PM
+Vocal
+Shruti S. Bhat
+C. V. Shruti (Violin), B. Ganapathyraman (Mridangam), S. Sunilkumar (Kanjira)
+Chennai Fine Arts • Mylapore
 ☆
 04:30 PM
 Vocal
@@ -7542,6 +8544,11 @@ S. Mahanya Shree
 Ananthalakshmi (Violin), Abinav Kailasam (Mridangam), J. Ramdas (Kanjira)
 Tamil Isai • Broadway
 ☆
+05:30 PM - 06:45 PM
+Dance/Dance Drama
+Dr. Sweta Ravisankar
+Kartik Fine Arts • Mylapore
+☆
 06:00 PM
 Dance/Dance Drama
 Kalakshetra Foundation
@@ -7574,9 +8581,22 @@ Vocal
 Maharajapuram S. Ganesh
 Nada Sudha • Baby Nagar, Velachery
 ☆
-06:30 PM
+06:15 PM
+Vocal
+Mumbai Shilpa
+Villivakkam S. Raghuraman, Jayamangala Krishnamani, N. Phanindra (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:15 PM
+Vocal
+B. Balasubramanian
+Dr. R. Hemalatha, K. Arun Prakash
+Naada Inbam • Mylapore
+☆
+06:30 PM - 08:45 PM
 Vocal
 Bangalore Brothers
+M. Vijay (Violin), B. Ganapathyraman (Mridangam), Sai Subramaniam (Morsing)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -7623,6 +8643,12 @@ Nithyasree Mahadevan
 Parur M. A. Krishnaswamy (Violin), Neyveli Skantha Subramaniam (Mridangam), Trichy Murali (Ghatam)
 Tamil Isai • Broadway
 ☆
+06:30 PM - 09:00 PM
+Vocal
+Dr. Cherthala K. N. Renganatha Sharma
+Embar Kannan (Violin), Dr. Yella Venkateshwara Rao (Mridangam), Dr. Suresh Vaidyanathan (Ghatam)
+Chennai Fine Arts • Mylapore
+☆
 06:45 PM - 09:15 PM
 Vocal
 Malladi Brothers - Sreeramaprasad & Dr. Ravikumar
@@ -7650,10 +8676,15 @@ Dance/Dance Drama
 Sreelakshmy Govardhanan
 Krishna Gana Sabha • T. Nagar
 ☆
+07:00 PM
+Dance/Dance Drama
+Archana Mahesh
+Kartik Fine Arts • Mylapore
+☆
 07:15 PM
 Vocal
 Sid Sriram
-Kamarajar Arangam • Teynampet
+Lakshman Sruthi • Teynampet
 ☆
 December 23, 2026
 Wednesday
@@ -7728,7 +8759,7 @@ Narada Gana Sabha • Mylapore
 ☆
 09:45 AM
 Dance/Dance Drama
-Nrithya Madhuram
+Nritya Madhavam
 Lakshman Sruthi • Teynampet
 ☆
 10:00 AM
@@ -7745,6 +8776,12 @@ Indian Stage • Mylapore
 Veena
 Nirmala Rajasekar
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+10:00 AM - 12:30 PM
+Vocal
+D. Raghava Chari (Hyderabad Brothers)
+V. V. Ravi (Violin), S. J. Arjunganesh (Mridangam), Dr. S. Karthick (Ghatam)
+Chennai Fine Arts • Mylapore
 ☆
 10:15 AM
 Vocal
@@ -7792,6 +8829,11 @@ Sri Parthasarathy Swami Sabha • Mylapore
 ☆
 01:00 PM
 Vocal
+N. Rakshanasaisree
+Lakshman Sruthi • Teynampet
+☆
+01:00 PM
+Vocal
 Nachikethan Srinivasan
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
 ☆
@@ -7805,6 +8847,12 @@ Krishna Gana Sabha • T. Nagar
 Dance/Dance Drama
 Shruthe Raamohan
 Narada Gana Sabha • Mylapore
+☆
+01:15 PM - 02:15 PM
+Vocal
+Shardul Krishnakumar
+Parur M. K. Ananthabalasubramanian (Violin), G. N. Bhuvan (Mridangam)
+Chennai Fine Arts • Mylapore
 ☆
 01:30 PM - 03:30 PM
 Vocal
@@ -7839,10 +8887,22 @@ Kalakkadu Brothers K. R. Thiyagarajan & K. R. Srinivasan
 Neyveli Radhakrishnan (Violin), Neyveli Ramkumar (Mridangam)
 Tamil Isai • Broadway
 ☆
+02:00 PM
+Vocal
+Madhavi Prakash
+R. D. Shyam Raghav, A. Rohith
+Kartik Fine Arts • Mylapore
+☆
 02:30 PM
 Vocal
 Sumesh Narayanan
 Beachville Coffee Roasters • Alwarpet
+☆
+02:30 PM - 04:00 PM
+Vocal
+Meera Rammohan
+Madurai T. Kishore (Violin), Puttur Nikshith (Mridangam)
+Chennai Fine Arts • Mylapore
 ☆
 02:45 PM
 Vocal
@@ -7911,6 +8971,29 @@ Vocal
 Nisha Rajagopalan
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+04:00 PM - 06:00 PM
+Vocal
+Dr. R. Lakshmi Priya
+Tirucherai Karthik (Violin), Pazhani V. Balaji (Mridangam)
+Anujan Broadcasts and Sri Dayaa Trust • Mylapore
+☆
+04:00 PM
+Vocal
+Akshay Sridhar
+Parur M. K. Ananthalakshmi, Uzhavur P. K. Babu, H. Sivaramakrishnan (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+04:00 PM - 05:15 PM
+Dance/Dance Drama
+Aditi Sathish
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM - 06:15 PM
+Veena
+Dr. S. Nithyasree
+B. Sivaraman (Mridangam), Udupi S. Srikanth (Kanjira)
+Chennai Fine Arts • Mylapore
+☆
 04:30 PM
 Special
 Inauguration
@@ -7924,7 +9007,7 @@ Indian Fine Arts Society • Alwarpet
 04:30 PM
 Harikatha
 Vishakha Hari
-Kamarajar Arangam • Teynampet
+Lakshman Sruthi • Teynampet
 ☆
 04:30 PM
 Vocal
@@ -7968,15 +9051,15 @@ Vocal
 Vanitha Suresh
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+05:30 PM - 06:45 PM
+Special
+Natya Darshan Dance Seminar: Inauguration and awards
+Kartik Fine Arts • Mylapore
+☆
 05:45 PM
 Special
 Inauguration
 SciArtsRUs • Mylapore
-☆
-06:00 PM
-Vocal
-Dr. R. Lakshmi Priya
-Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:00 PM
 Dance/Dance Drama
@@ -8005,9 +9088,16 @@ Dr. Jayanthi Kumaresh
 K. U. Jayachandra Rao, Trichy Krishnaswamy
 Mudhra • Online @ PaalamTV
 ☆
-06:30 PM
+06:15 PM
+Vocal
+Jayashri Jayaramakrishnan
+Neela Jayakumar, V. R. Jayakumar, Papanasam Dr. S. Sethuraman (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
+06:30 PM - 08:45 PM
 Flute
 Mysuru Chandankumar
+Mettur R. Srinidhi (Violin), B. S. Prashanth (Mridangam), Samrath Karanth (Kanjira)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -8059,6 +9149,12 @@ Veena
 Rajhesh Vaidhya
 Tamil Isai • Broadway
 ☆
+06:30 PM - 09:00 PM
+Vocal
+Kunnakudi M. Balamuralikrishna
+Alankode V. S. Gokul (Violin), Mannargudi M. R. Vasudevan (Special Tavil), B. Shree Sundarkumar (Mridangam)
+Chennai Fine Arts • Mylapore
+☆
 06:45 PM - 09:15 PM
 Violin
 Sangita Kalanidhi Lalgudi G. J. R. Krishnan & Sangita Kalanidhi Lalgudi Vijayalakshmi
@@ -8089,7 +9185,7 @@ Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
 07:15 PM
 Vocal
 Dr. Sudha Raghunathan
-Kamarajar Arangam • Teynampet
+Lakshman Sruthi • Teynampet
 ☆
 07:15 PM
 Special
@@ -8117,6 +9213,11 @@ Sri Thyaga Brahma Gana Sabha • T. Nagar
 Lec-Dem
 Dr. Jayanthi Kumaresh
 Music Academy • Alwarpet
+☆
+08:30 AM
+Special
+R. S. Adhvath & R. S. Srishti
+Lakshman Sruthi • Teynampet
 ☆
 08:30 AM
 Lec-Dem
@@ -8156,6 +9257,11 @@ Vocal
 Pavetrasri Sakhivel
 SciArtsRUs • Nanganallur
 ☆
+09:00 AM - 02:10 PM
+Lec-Dem
+Natya Darshan Dance Seminar
+Kartik Fine Arts • Mylapore
+☆
 09:15 AM - 10:45 AM
 Vocal
 Sahana Shivakumar
@@ -8169,7 +9275,7 @@ Narada Gana Sabha • Mylapore
 ☆
 09:45 AM
 Dance/Dance Drama
-Nirupama
+Nirupama Chandrasekaran
 Lakshman Sruthi • Teynampet
 ☆
 10:00 AM
@@ -8196,6 +9302,24 @@ SciArtsRUs • Nanganallur
 Harikatha
 Dushyanth Sridhar
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+10:00 AM
+Vocal
+Pooja & Supraja
+Thirumarugal Dinesh Kumar, T. Karthik
+Kartik Fine Arts • Mylapore
+☆
+10:00 AM
+Vocal
+Thamarakkadu Govindan Namboothiri
+L. Ramakrishnan, K. Arun Prakash
+Naada Inbam • Mylapore
+☆
+10:00 AM - 12:30 PM
+Veena
+Mudikondan S. N. Ramesh & R. Sowmya
+Trichur C. Narendran (Mridangam), Trichy Dr. K. Murali (Ghatam)
+Chennai Fine Arts • Mylapore
 ☆
 10:15 AM
 Violin
@@ -8251,10 +9375,21 @@ Vocal
 Drithi Balaji
 Nada Sudha • Baby Nagar, Velachery
 ☆
+12:15 PM
+Vocal
+Raksha Mahalingam
+Srihari Vittal, Suriya Nambisan
+Kartik Fine Arts • Mylapore
+☆
 12:30 PM
 Vocal
 Archana & Samanvi
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+01:00 PM
+Lec-Dem
+Harikesanallur Venkatraman
+Lakshman Sruthi • Teynampet
 ☆
 01:00 PM
 Vocal
@@ -8281,6 +9416,12 @@ SciArtsRUs • Mylapore
 Vocal
 Vishwesh Kasi
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
+☆
+01:15 PM - 02:15 PM
+Vocal
+Madhumitha Doraiswamy
+Medha Hariharan (Violin), Rishabh Kalyanasundaram (Mridangam)
+Chennai Fine Arts • Mylapore
 ☆
 01:30 PM - 03:30 PM
 Vocal
@@ -8310,6 +9451,12 @@ Thirugnana Kadhirvel Subramanian Odhuvar & Thirumakaral Adalarasu Odhuvar
 Chitoor K. Vijayaragavan (Violin), Venkataramanan (Mridangam)
 Tamil Isai • Broadway
 ☆
+02:00 PM
+Vocal
+Shakthi Muralidaran
+R. Srikriti, Anirudh Raj N.
+Kartik Fine Arts • Mylapore
+☆
 02:15 PM
 Vocal
 Uma Ranganathan
@@ -8329,6 +9476,12 @@ SciArtsRUs • Mylapore
 Vocal
 G. Ravikiran
 Beachville Coffee Roasters • Thiruvanmiyur
+☆
+02:30 PM - 04:00 PM
+Vocal
+Bharadwaj Subramaniam
+Melakaveri K. Thiagarajan (Violin), Arvind Shankar (Mridangam)
+Chennai Fine Arts • Mylapore
 ☆
 02:45 PM
 Veena
@@ -8380,9 +9533,10 @@ Sriranjani Tapasya Santhanagopalan
 Kamalakiran Vinjumuri (Violin), Praveen Sparsh (Mridangam), Vazhappally R.Krishnakumar (Ghatam)
 Music Academy • Alwarpet
 ☆
-04:00 PM
+04:00 PM - 06:00 PM
 Vocal
 V. Venkatanagarajan
+V. Mridula (Violin), Kumbakonam Swaminathan (Mridangam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -8412,6 +9566,23 @@ Mylapore Fine Arts Club • Mylapore
 Vocal
 Ashwath Narayanan
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+04:00 PM
+Vocal
+Dr. Sharanya Sriram
+Sanjith Narayanan, Ranjani Venkatesh, J. Ramadas (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+04:00 PM - 05:15 PM
+Dance/Dance Drama
+Sri Sai Nrithyalaya
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM - 06:15 PM
+Vocal
+S. Aishwarya & S. Soundarya
+Karaikkal Venkatasubramaniam (Violin), M. S. Venkatasubramaniam (Mridangam), S. Venkataramanan (Kanjira)
+Chennai Fine Arts • Mylapore
 ☆
 04:30 PM
 Vocal
@@ -8465,6 +9636,11 @@ Dance/Dance Drama
 Sakshi Ashok
 Bharat Kalachar • T. Nagar
 ☆
+05:30 PM - 06:45 PM
+Dance/Dance Drama
+Dr. Vyshnavie Sainath
+Kartik Fine Arts • Mylapore
+☆
 05:55 PM - 07:10 PM
 Vocal
 Uma Kumar
@@ -8498,9 +9674,16 @@ G. Ravikiran
 Madan Mohan, Thiruvarur Bakthavathsalam, B. S. Purushotham
 Mudhra • Online @ PaalamTV
 ☆
-06:30 PM
+06:15 PM
+Vocal
+Carnatica Brothers (K. N. Shashikiran & P. Ganesh)
+Delhi R. Sridhar, Nirmal Narayanan, Balaji Chandran (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:30 PM - 08:45 PM
 Nagaswaram
-Nadaswaram concert
+Mylai Karthikeyan
+Kalari G. Vinoth Kumar (Nagaswaram), Panappakkam G. Tamizhselvan & Mandaveli S. Mohanraj (Thavil), S. Saravanan (Talam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -8557,6 +9740,12 @@ Dance/Dance Drama
 Ambika Buch & students
 Tamil Isai • Broadway
 ☆
+06:30 PM - 09:00 PM
+Vocal
+Dr. R. Kashyap Mahesh
+Mysore V. Srikanth (Violin), Dr. Umayalpuram K. Sivaraman (Mridangam), B. S. Purushotham (Kanjira)
+Chennai Fine Arts • Mylapore
+☆
 06:45 PM - 09:15 PM
 Veena
 Ramana Balachandhran
@@ -8590,6 +9779,11 @@ Vocal
 N. S. Kamakshi
 SciArtsRUs • Mylapore
 ☆
+07:00 PM
+Dance/Dance Drama
+Abhyasa Ensemble & Lavanya Sankar
+Kartik Fine Arts • Mylapore
+☆
 07:15 PM
 Dance/Dance Drama
 Baladevi Chandrasekaran
@@ -8613,7 +9807,7 @@ Namasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj
 Krishna Gana Sabha • T. Nagar
 ☆
 07:00 AM
-Vocal
+Bhakti Sangeet
 Dr. Ganesh
 Lakshman Sruthi • Teynampet
 ☆
@@ -8631,6 +9825,11 @@ Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
 Lec-Dem
 Injikudi Subramanian in conversation with Ramchandran Mahadevan (Lalitha Ram)
 Music Academy • Alwarpet
+☆
+08:30 AM
+Vocal
+Shivali & Lalanthika
+Lakshman Sruthi • Teynampet
 ☆
 08:30 AM
 Lec-Dem
@@ -8696,6 +9895,11 @@ Shertalai Dr. Renganatha Sharma
 Trivandrum Dr. N. Sampath (Violin), Yella Venkateswara Rao (Mridangam), Dr. Suresh Vaidyanathan (Ghatam)
 Narada Gana Sabha • Mylapore
 ☆
+09:30 AM
+Drama
+Nandalala Seva Samithi
+Kartik Fine Arts • Mylapore
+☆
 09:45 AM
 Harikatha
 Revathi Subramaniam
@@ -8742,6 +9946,24 @@ SciArtsRUs • Nanganallur
 Harikatha
 Vishakha Hari
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+10:00 AM
+Vocal
+Anuvratha Narasimhan
+Sivateja Mallajosyula, Ajeet Sridhar
+Kartik Fine Arts • Mylapore
+☆
+10:00 AM
+Vocal
+Dr. Sundar
+Mysore Shrikanth, J. Vaidhyanathan
+Naada Inbam • Mylapore
+☆
+10:00 AM - 12:30 PM
+Vocal
+Dr. Nanditha Ravi
+Parur M. A. Krishnaswamy (Violin), K. Arunprakash (Mridangam), Sai Subramanian (Morsing)
+Chennai Fine Arts • Mylapore
 ☆
 10:15 AM
 Vocal
@@ -8812,6 +10034,12 @@ Vocal
 Vaijayanthi Pappu
 Nada Sudha • Baby Nagar, Velachery
 ☆
+12:15 PM
+Vocal
+Vikram Nitin
+Madurai T. Kishore, Gopal Ravindran
+Kartik Fine Arts • Mylapore
+☆
 12:30 PM
 Vocal
 Swarathmika Srikanth
@@ -8841,6 +10069,12 @@ SciArtsRUs • Mylapore
 Vocal
 Aditi Anand
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
+☆
+01:15 PM - 02:15 PM
+Vocal
+P. Akshaya Hari
+Sameth Sitaram (Violin), Akshanan Mayuran (Mridangam)
+Chennai Fine Arts • Mylapore
 ☆
 01:30 PM - 03:30 PM
 Vocal
@@ -8876,6 +10110,12 @@ S. Manickavasagan Odhuvar & R. Tamilvelu Odhuvar
 Seshapuram V. Shankar (Violin), Triplicane C. K. Vasudevan (Mridangam)
 Tamil Isai • Broadway
 ☆
+02:00 PM
+Vocal
+Vaishnavi Ravinutala
+Srinidhi Pennathur, Malladi Sreearavind
+Kartik Fine Arts • Mylapore
+☆
 02:15 PM
 Flute
 Srikar Satish
@@ -8907,9 +10147,15 @@ Dhulipala Sai Deekshith
 Parur M. K. Ananthabalasubramanian, Malladi Sree Aravind
 Nada Sudha • Baby Nagar, Velachery
 ☆
+02:30 PM - 04:00 PM
+Vocal
+Sreeranjane Kaushik
+Udupi S. Srijith (Violin), R. Rajesh (Mridangam)
+Chennai Fine Arts • Mylapore
+☆
 02:45 PM
 Vocal
-A. Aishwarya & S. Soundarya
+A. Aishwarya & M. S. Soundarya
 Lakshman Sruthi • Teynampet
 ☆
 03:00 PM
@@ -8950,9 +10196,10 @@ Dr. K. Gayatri
 Charulatha Ramanujam (Violin), Vijay B.Natesan (Mridangam), C.P.Vyasavittala (Kanjira)
 Music Academy • Alwarpet
 ☆
-04:00 PM
+04:00 PM - 06:00 PM
 Vocal
 Dr. V. Subashri
+G. Kalisepathy (Violin), Aduthurai Guruprasad (Mridangam), K. R. Sivaramakrishna (Kanjira)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -8993,6 +10240,29 @@ Nada Sudha • Baby Nagar, Velachery
 Vocal
 S. Mahathi
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+04:00 PM
+Vocal
+Dr. Bhairavi Vaitheeswaran
+Karaikal S. Venkatasubramanian, Kallidaikurichi S. Sivakumar, Sai Subramaniam V. (Morsing)
+Kartik Fine Arts • Mylapore
+☆
+04:00 PM
+Vocal
+Niranjan Dindodi
+Chidambaram Badrinath, Kaushik Sridhar
+Naada Inbam • Mylapore
+☆
+04:00 PM - 05:15 PM
+Dance/Dance Drama
+Arya Giri
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM - 06:15 PM
+Vocal
+S. Srivathsan
+M. Vijay (Violin), Akshay Ram R. (Mridangam)
+Chennai Fine Arts • Mylapore
 ☆
 04:30 PM
 Bhakti Sangeet
@@ -9056,6 +10326,11 @@ Vocal
 Rishabh Kaushik
 SciArtsRUs • Mylapore
 ☆
+05:30 PM - 06:45 PM
+Dance/Dance Drama
+Ashwini Sam Paul Vishwanathan
+Kartik Fine Arts • Mylapore
+☆
 06:00 PM
 Dance/Dance Drama
 Kalakshetra Foundation
@@ -9100,9 +10375,22 @@ Ramana Balachandran
 Kishore Ramesh, K. V. Gopalakrishnan
 Nada Sudha • Baby Nagar, Velachery
 ☆
-06:30 PM
+06:15 PM
+Vocal
+Dr. R. Ganesh
+V. V. Srinivasa Rao, Chidambaram Dr. S. Balashankar, Nanganallur S. Swaminathan (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:15 PM
+Vocal
+Dr. Sumithra Vasudev
+Dr. R. Hemalatha, B. Ganapathiraman
+Naada Inbam • Mylapore
+☆
+06:30 PM - 08:45 PM
 Vocal
 Anahita & Apoorva
+Sujith Narayanan (Violin), M. N. Kaanish (Mridangam), A. P. Mahizhan (Morsing)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -9142,6 +10430,12 @@ Violin
 Embar Kannan
 K. Satyanarayanan (Keyboard), Poongulam Subramaniam (Mridangam), Ganapathy (Thabala & Rhythm pad)
 Tamil Isai • Broadway
+☆
+06:30 PM - 09:00 PM
+Violin
+Vittal Ramamurthy & V. V. S. Murari
+Bangalore Arjun Kumar (Mridangam), Tripunithura Radhakrishnan (Ghatam)
+Chennai Fine Arts • Mylapore
 ☆
 06:45 PM - 09:15 PM
 Vocal
@@ -9184,6 +10478,11 @@ Krishna Gana Sabha • T. Nagar
 Vocal
 Delhi Sunderrajan
 SciArtsRUs • Mylapore
+☆
+07:00 PM
+Dance/Dance Drama
+Shankarananda Kalakshetra
+Kartik Fine Arts • Mylapore
 ☆
 07:15 PM
 Dance/Dance Drama
@@ -9236,6 +10535,11 @@ Music Academy • Alwarpet
 Special
 Inauguration of the 44th Natya Kala Conference
 Krishna Gana Sabha • T. Nagar
+☆
+08:30 AM
+Vocal
+Gowtham & Kiran Param
+Lakshman Sruthi • Teynampet
 ☆
 08:30 AM
 Lec-Dem
@@ -9298,7 +10602,7 @@ Narada Gana Sabha • Mylapore
 ☆
 09:45 AM
 Dance/Dance Drama
-Tapasya
+Thapasya School of Dance
 Lakshman Sruthi • Teynampet
 ☆
 10:00 AM
@@ -9350,6 +10654,24 @@ Sri Parthasarathy Swami Sabha • Mylapore
 Special
 Award function
 Guru Karaikudi Mani's Sruthi Laya Kendra • Mylapore
+☆
+10:00 AM
+Vocal
+Nanditha Kannan
+Subhashree Sivaramakrishna, Jayendra Kumar
+Kartik Fine Arts • Mylapore
+☆
+10:00 AM
+Vocal
+Aishwarya Shankar
+L. Ramakrishnan, N. Manoj Siva, Chandrasekara Sharma
+Naada Inbam • Mylapore
+☆
+10:00 AM - 12:30 PM
+Nagaswaram
+Injikudi E. M. Subramaniam
+V. L. Kumar (Violin), Trivandrum V. Balaji (Mridangam), Chandrasekara Sharma (Ghatam)
+Chennai Fine Arts • Mylapore
 ☆
 10:15 AM
 Veena
@@ -9414,6 +10736,11 @@ Vocal
 Mahanyas Rudravaram
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+12:15 PM
+Bhakti Sangeet
+Heartfulness International School, Omega branch
+Kartik Fine Arts • Mylapore
+☆
 12:30 PM
 Lec-Dem
 Viṭaittēṭum Viṉākkaḷ: Q & A Artists and Audiences Interact
@@ -9449,6 +10776,11 @@ Vocal
 Sia Nagasri Jayakumar
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+01:15 PM - 02:15 PM
+Special
+Isaiyum Layam
+Chennai Fine Arts • Mylapore
+☆
 01:30 PM - 03:30 PM
 Vocal
 Anahita & Apoorva
@@ -9475,6 +10807,12 @@ Narada Gana Sabha • Alwarpet
 Vocal
 Shruthi Shankar Kumar
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+02:00 PM
+Vocal
+Madhumitha Doraiswamy
+Chetana Shekar, Anirudh S. (Mumbai)
+Kartik Fine Arts • Mylapore
 ☆
 02:15 PM
 Vocal
@@ -9505,6 +10843,12 @@ Krishna Gana Sabha • T. Nagar
 Vocal
 Akshara Samskriti
 Nada Sudha • Baby Nagar, Velachery
+☆
+02:30 PM - 04:00 PM
+Chitravina
+Arjun Suresh
+Sanjai Suresh (Violin), Punnur Arvind Kaushik (Mridangam)
+Chennai Fine Arts • Mylapore
 ☆
 02:35 PM - 02:55 PM
 Vocal
@@ -9569,9 +10913,10 @@ Dr. Jayanthi Kumaresh
 K.U.Jayachandra Rao (Mridangam), Trichy S.Krishnaswamy (Ghatam)
 Music Academy • Alwarpet
 ☆
-04:00 PM
+04:00 PM - 06:00 PM
 Vocal
 Archana & Samani
+Prithvi Bhaskar (Violin), Prahalad V. (Mridangam), V. Sankarram (Kanjira)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -9606,6 +10951,24 @@ Nada Sudha • Baby Nagar, Velachery
 Vocal
 Vignesh Ishwar
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+04:00 PM
+Veena
+Dr. S. Nithyasree
+B. Sivaraman (Mridangam), S. Venkataramanan (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
+04:00 PM
+Vocal
+Shakthi Muralidharan
+Madan Mohan, Levin K. Vijayan
+Naada Inbam • Mylapore
+☆
+04:15 PM - 06:15 PM
+Vocal
+Kolkata Padmavathi Saranathan
+Keshav Mohankumar (Violin), Melakaveri Balaji (Mridangam), Sukanya Ramgopal (Ghatam)
+Chennai Fine Arts • Mylapore
 ☆
 04:20 PM - 04:40 PM
 Vocal
@@ -9670,10 +11033,20 @@ Tirumarugal Brothers - Ganeshkumar & Dinesh Kumar
 K. Venkatasubramaniam (Mridangam)
 Nalina Nadha Sabha • Kilpauk
 ☆
+05:00 PM - 06:00 PM
+Dance/Dance Drama
+Dr. G. Prashanthi
+Sri Andal - Sri Rengamannar Thirukalyana Mahotsavam • Velappanchavadi
+☆
 05:15 PM
 Vocal
 Sutikshna Veeravalli
 SciArtsRUs • Mylapore
+☆
+05:30 PM
+Special
+29th Tamil Isai Vizha: Inauguration and awards
+Kartik Fine Arts • Mylapore
 ☆
 06:00 PM
 Dance/Dance Drama
@@ -9706,9 +11079,22 @@ Shertalai Dr. Renganatha Sharma
 Embar Kannan, Mannargudi A. Easwaran, Sunil Kumar
 Mudhra • Online @ PaalamTV
 ☆
-06:30 PM
+06:15 PM
+Veena
+Iyer Brothers (Ramnath & Gopinath)
+Dr. S. Balashankar (Mridangam), Adambakkam K. Shankar (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:15 PM
+Vocal
+Thamarakkadu Govindan Namboothiri
+Charulatha Ramanujam, K. Arun Prakash
+Naada Inbam • Mylapore
+☆
+06:30 PM - 08:45 PM
 Vocal
 S. Saketharaman
+V. S. P. Gayatri Sivani (Violin), Kishore Ramesh (Mridangam), Bhagyalakshmi (Morsing)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -9756,6 +11142,12 @@ Dr. Pushpavanam Kuppusamy
 Usha Rajagopalan (Violin), Ayyampettai Manikandan (Mridangam), Thenkasi Paramasivam (Kanjira), Thiruvaiyaru Balamurugan (Morsing)
 Tamil Isai • Broadway
 ☆
+06:30 PM - 09:00 PM
+Vocal
+Ashwath Narayanan
+Sayee Rakshith (Violin), Dr. Thiruvarur Bakthavatsalam (Mridangam), Giridhar Udupa U. N. (Ghatam)
+Chennai Fine Arts • Mylapore
+☆
 06:45 PM - 09:15 PM
 Vocal
 Ramakrishnan Murthy
@@ -9798,6 +11190,12 @@ Vocal
 K. S. Vishnudev
 SciArtsRUs • Mylapore
 ☆
+07:00 PM
+Vocal
+Cuddalore S. J. Jananiy
+V. Suresh Babu, Melakaveri K. Balaji, Alathur T. Rajaganesh (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
 07:15 PM
 Dance/Dance Drama
 Padmini Krishnamurthy
@@ -9839,6 +11237,11 @@ Sri Thyaga Brahma Gana Sabha • T. Nagar
 Flute
 Chinmayi Palya
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
+☆
+08:00 AM - 12:00 PM
+Lec-Dem
+Thamal Sri Ramakrishnan Swamigal
+Sri Andal - Sri Rengamannar Thirukalyana Mahotsavam • Velappanchavadi
 ☆
 08:10 AM - 09:40 AM
 Lec-Dem
@@ -9903,6 +11306,11 @@ Special
 Venkataraman Memorial & SciArt Services Award Ceremony
 Nada Sudha • Baby Nagar, Velachery
 ☆
+09:15 AM - 01:00 PM
+Lec-Dem
+Reimagining the Sabha: A Samvada in Natya
+Kartik Fine Arts • Mylapore
+☆
 09:35 AM
 Lec-Dem
 Mysore Bani: The Jathis in the Bani of Mysore
@@ -9954,6 +11362,24 @@ Flute
 J. A. Jayant
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+10:00 AM
+Vocal
+S. Swarathmika
+C. S. Chinmayi, B. N. Kasinadh
+Kartik Fine Arts • Mylapore
+☆
+10:00 AM
+Vocal
+G. Ravikiran
+Sruti Sarathy, K. Arun Prakash, N. Guruprasad
+Naada Inbam • Mylapore
+☆
+10:00 AM - 12:30 PM
+Vocal
+T. K. Ramachandran
+M. R. Gopinath (Violin), T. R. Sundaresan (Mridangam), Madipakkam Murali (Ghatam)
+Chennai Fine Arts • Mylapore
+☆
 10:15 AM
 Lec-Dem
 KND Bani: The Jathis in the Bani of KN Dandayudapani Pillai
@@ -10001,6 +11427,11 @@ Vocal
 Vasudha Ravi & Savita Sreeram
 Lakshman Sruthi • Teynampet
 ☆
+11:00 AM
+Drama
+Maadhu Balaji
+Anujan Broadcasts and Sri Dayaa Trust • Mylapore
+☆
 11:15 AM
 Lec-Dem
 Bharata Nrtyam: The Jathis in the Bani of Dr Padma Subrahmanyam
@@ -10043,10 +11474,21 @@ Lec-Dem
 Pudumai - Mātram - Valarchi: Of Innovation, Change & Seamless Growth
 Krishna Gana Sabha • T. Nagar
 ☆
+12:15 PM
+Vocal
+Shreeya & Shrutika
+R. Swadisri, Aditya Rajkumar
+Kartik Fine Arts • Mylapore
+☆
 12:30 PM
 Vocal
 Anirudh Subramanian
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+01:00 PM
+Vocal
+C. Anagha & Thenuga
+Lakshman Sruthi • Teynampet
 ☆
 01:00 PM
 Vocal
@@ -10067,6 +11509,12 @@ Narada Gana Sabha • Mylapore
 Vocal
 Vignesh Sankaranarayanan
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
+☆
+01:15 PM - 02:15 PM
+Vocal
+Samyuktha & Samhitha
+Abhinav Kandala (Violin), K. K. Varun (Mridangam)
+Chennai Fine Arts • Mylapore
 ☆
 01:30 PM - 03:30 PM
 Vocal
@@ -10102,6 +11550,12 @@ Vocal
 S. Aishwarya & S. Soundarya
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+02:00 PM
+Vocal
+V. U. M. Ayshwarya
+Srinidhi Pennathur, Anghiras Mahadevan
+Kartik Fine Arts • Mylapore
+☆
 02:15 PM
 Vocal
 Vaibhav Ramu
@@ -10122,11 +11576,22 @@ Vocal
 Prakrithi Jayanth
 Nada Sudha • Baby Nagar, Velachery
 ☆
+02:30 PM - 04:00 PM
+Vocal
+Dr. Lakshmi Surya Teja
+Arunachala Karthik (Violin), Thirucherai Kaushik (Mridangam)
+Chennai Fine Arts • Mylapore
+☆
 02:35 PM - 02:55 PM
 Vocal
 Aditi Prahlad & Dhanya Dinesh Rudrapatnam
 Nandan Kashyap (Mridangam)
 Carnatica Global & MDnD • Mylapore
+☆
+02:45 PM
+Vocal
+Megna & Lalitha
+Lakshman Sruthi • Teynampet
 ☆
 03:00 PM - 08:00 PM
 Special
@@ -10209,6 +11674,35 @@ Vocal
 Dr. N. J. Nandini
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+04:00 PM - 06:00 PM
+Vocal
+Sai Vignesh
+Chidambaram Badrinath (Violin), Nandan Kashyap (Mridangam)
+Anujan Broadcasts and Sri Dayaa Trust • Mylapore
+☆
+04:00 PM
+Vocal
+Nanditha Kannan
+C. Charulatha (Veena support), Nochur Nagaraj
+Naada Inbam • Mylapore
+☆
+04:00 PM - 05:15 PM
+Dance/Dance Drama
+Krupa Ravi
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM
+Vocal
+Bhargavi Balasubramanian
+Thirucherai Karthik, Kallidaikurichi S. Sivakumar, Samyuktha Sreeram (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM - 06:15 PM
+Vocal
+T. S. Pattabhirama Pandit
+Delhi R. Sridhar (Violin), Poongulam Subramaniam (Mridangam), K. R. Sivaramakrishna (Kanjira)
+Chennai Fine Arts • Mylapore
+☆
 04:20 PM - 04:40 PM
 Vocal
 Aditya Madhavan & Sujith Naik
@@ -10265,6 +11759,11 @@ Vocal
 Vikram Iyer
 Nalina Nadha Sabha • Kilpauk
 ☆
+05:30 PM - 06:45 PM
+Dance/Dance Drama
+Bala Devi Chandrashekar
+Kartik Fine Arts • Mylapore
+☆
 06:00 PM
 Vocal
 Ranjani & Gayatri
@@ -10302,9 +11801,10 @@ Vocal
 Subhashree Thanikachalam
 Nada Sudha • Baby Nagar, Velachery
 ☆
-06:30 PM
+06:30 PM - 08:45 PM
 Vocal
 Vivek Sadasivam
+Nishanth Chandran (Violin), K. U. Jayachandra Rao (Mridangam), Vazhappoor Sreejith (Ghatam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -10339,6 +11839,24 @@ Dance/Dance Drama
 Abinaya Natyalaya students
 Tamil Isai • Broadway
 ☆
+06:30 PM
+Vocal
+Aishwarya Shankar
+Sruti Sarathy, Kallidaikurichi S. Sivakumar, Samyuktha Sreeram (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:30 PM
+Violin
+R. K. Shriramkumar
+Trichy Sankaran, K. V. Gopalakrishnan
+Naada Inbam • Mylapore
+☆
+06:30 PM - 09:00 PM
+Violin
+L. Shankar
+Haridwaramangalam Dr. A. K. Palanivel (Special Tavil), Karakurichi Mohanaraman (Mridangam)
+Chennai Fine Arts • Mylapore
+☆
 06:45 PM - 09:15 PM
 Vocal
 Sangita Kalanidhi Sanjay Subrahmanyan
@@ -10369,6 +11887,11 @@ Indian Fine Arts Society • Alwarpet
 Dance/Dance Drama
 Malavika Sarukkai
 Krishna Gana Sabha • T. Nagar
+☆
+07:00 PM
+Dance/Dance Drama
+Varsha Akhouri
+Kartik Fine Arts • Mylapore
 ☆
 07:15 PM
 Dance/Dance Drama
@@ -10500,6 +12023,23 @@ Vocal
 Kruthi Bhat
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+10:00 AM
+Vocal
+Anugrah Lakshmanan
+Srikrishnan Subramanian, Punnur Arvind Kaushik
+Kartik Fine Arts • Mylapore
+☆
+10:00 AM
+Lec-Dem
+Swarathmika Srikanth, Shreelakshmi Bhat & Suriya Nambisan
+Naada Inbam • Mylapore
+☆
+10:00 AM - 12:30 PM
+Flute
+Prapancham Dr. S. Balachandran
+B. U. Ganeshprasad (Violin), R. Sankaranarayanan (Mridangam), Trichy Krishnaswamy (Ghatam)
+Chennai Fine Arts • Mylapore
+☆
 10:15 AM
 Lec-Dem
 Ondro Palavo?: One Line, A Thousand Emotions
@@ -10588,6 +12128,12 @@ Vocal
 Prameela Mandayam
 Nada Sudha • Baby Nagar, Velachery
 ☆
+12:15 PM
+Vocal
+Mridula Krishna
+V. Bargava Vignesh, G. N. Bhuvan
+Kartik Fine Arts • Mylapore
+☆
 12:30 PM
 Veena
 Charulatha Chandrasekhar & Viswas Hari
@@ -10613,6 +12159,12 @@ Narada Gana Sabha • Mylapore
 Vocal
 Mahathi Sudhakar
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
+☆
+01:15 PM - 02:15 PM
+Vocal
+Prithvi Harish
+Balambal R. (Violin), Abinav Kailasam (Mridangam)
+Chennai Fine Arts • Mylapore
 ☆
 01:30 PM - 03:30 PM
 Vocal
@@ -10652,6 +12204,12 @@ Vocal
 Aditya Madhavan
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+02:00 PM
+Vocal
+Prajna Adiga
+Arya Nagarajan, Puttur T. Nikshith
+Kartik Fine Arts • Mylapore
+☆
 02:15 PM
 Vocal
 Sri Sri Sisters (Sriya Srinivas & Sreeja Srinivas)
@@ -10677,6 +12235,12 @@ Vocal
 Charanyamani Aditya
 Pappu Gyandev, Ajeet Sridhar
 Nada Sudha • Baby Nagar, Velachery
+☆
+02:30 PM - 04:00 PM
+Veena
+Veena Venkatramani
+A. Rohith (Mridangam), P. Giridharaprasad (Kanjira)
+Chennai Fine Arts • Mylapore
 ☆
 02:35 PM - 02:55 PM
 Vocal
@@ -10731,9 +12295,10 @@ Sangita Kalanidhi Sudha Ragunathan
 Embar S.Kannan (Violin), Sumesh S. Narayanan (Mridangam), Krishna Sriram (Ghatam)
 Music Academy • Alwarpet
 ☆
-04:00 PM
+04:00 PM - 06:00 PM
 Vocal
 Prarthana Sai Narasimhan
+Madurai M. Vijayaganesh (Violin), Salem Ranganathan (Mridangam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -10773,6 +12338,29 @@ Madras South Lions Charitable Trust & Ramana Sunritya Aalaya • Thiruvanmiyur
 Vocal
 Sriranjani Tapasya Santhanagopalan
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+04:00 PM
+Vocal
+Seetha Narayanan
+Mullaivasal Chandramouli, Nanjil Arul, Nerkunam Shankar
+Naada Inbam • Mylapore
+☆
+04:00 PM - 05:15 PM
+Dance/Dance Drama
+Kavita Thirumalai
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM
+Vocal
+Abilash Giriprasad
+V. V. S. Murari, Sherthalai R. Ananthakrishnan, S. Harihara Subramaniam (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM - 06:15 PM
+Vocal
+Vivek Moozhikulam
+Dr. D. Badrinarayana (Violin), H. S. Sudhindra (Mridangam), Trivandrum Rajagopal (Kanjira)
+Chennai Fine Arts • Mylapore
 ☆
 04:20 PM - 04:40 PM
 Vocal
@@ -10836,6 +12424,11 @@ Vocal
 Karaikkal Jaishankar
 SciArtsRUs • Mylapore
 ☆
+05:30 PM - 06:45 PM
+Dance/Dance Drama
+Priya Murle
+Kartik Fine Arts • Mylapore
+☆
 06:00 PM - 08:00 PM
 Veena
 Rajhesh Vaidhya
@@ -10862,9 +12455,9 @@ Shankar Ramani
 Shraddha Ravindran, Mumbai Rohit Prasad, Sarvesh Shankar
 Nada Sudha • Baby Nagar, Velachery
 ☆
-06:30 PM
+06:30 PM - 08:45 PM
 Harikatha
-Upanyasam
+Dushyanth Sridhar & team
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -10906,6 +12499,17 @@ Dr. T. K. S. Kalaivanan
 V. S. K. Chakrapani (Violin), Tanjore R. Ramachandran (Mridangam), J. Ramdas (Ghatam), Chennai R. V. P. Balachandran (Morsing)
 Tamil Isai • Broadway
 ☆
+06:30 PM
+Vocal
+Dr. Sirkazhi G. Sivachidambaram
+Kartik Fine Arts • Mylapore
+☆
+06:30 PM - 09:00 PM
+Vocal
+A. S. Murali
+Parur M. A. Sundareswaran (Violin), Srimushnam V. Raja Rao (Mridangam), S. V. Ramani (Ghatam)
+Chennai Fine Arts • Mylapore
+☆
 06:45 PM - 09:15 PM
 Vocal
 Kunnakudi M. Balamuralikrishna
@@ -10941,6 +12545,11 @@ Krishna Gana Sabha • T. Nagar
 Veena
 Nirmala Rajashekar
 SciArtsRUs • Mylapore
+☆
+07:00 PM
+Dance/Dance Drama
+Dr. S. Divyasena
+Kartik Fine Arts • Mylapore
 ☆
 07:15 PM
 Dance/Dance Drama
@@ -11062,6 +12671,24 @@ Vocal
 Rithvik Raja
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+10:00 AM
+Vocal
+Prithvi Harish
+Rishabh Ranganathan, Sarvesh Karthick
+Kartik Fine Arts • Mylapore
+☆
+10:00 AM
+Vocal
+Vidya Kalyanaraman
+B. Ananthakrishnan, Kaushik Sridhar, K. V. Gopalakrishnan
+Naada Inbam • Mylapore
+☆
+10:00 AM - 12:30 PM
+Vocal
+Mohan Santhanam
+Cherthala R. Sivakumar (Violin), K. R. Ganesh (Mridangam), D. V. Venkatasubramaniam (Ghatam)
+Chennai Fine Arts • Mylapore
+☆
 10:15 AM
 Vocal
 Thillaisthanam Varshini
@@ -11132,6 +12759,12 @@ Vocal
 Vishwesh Kasi
 Nada Sudha • Baby Nagar, Velachery
 ☆
+12:15 PM
+Vocal
+Aditya Sridhar
+R. D. Shyam Raghav, Aashrith Aravind
+Kartik Fine Arts • Mylapore
+☆
 12:30 PM
 Dance/Dance Drama
 Snigdha Venkataramani
@@ -11162,6 +12795,12 @@ Narada Gana Sabha • Mylapore
 Vocal
 Vidyut Prasad
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
+☆
+01:15 PM - 02:15 PM
+Special
+Vignesh Shankar
+A. P. Mahizhan (Mridangam), Sarvesh Shankar (Ghatam)
+Chennai Fine Arts • Mylapore
 ☆
 01:30 PM - 03:30 PM
 Vocal
@@ -11197,6 +12836,12 @@ Vocal
 Sai Vignesh
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+02:00 PM
+Vocal
+E. R. Anirudh
+Chetana Shekar, Prahalaad Varahaswami
+Kartik Fine Arts • Mylapore
+☆
 02:15 PM
 Dance/Dance Drama
 Jyotsna Vaidee
@@ -11222,6 +12867,12 @@ Vocal
 Nachikethan Vivek Srinivasan
 Sahana Sreeram, Aashrith Aravind
 Nada Sudha • Baby Nagar, Velachery
+☆
+02:30 PM - 04:00 PM
+Vocal
+Vaibav Ramu
+Srikrishnan Subramanian (Violin), Madurai T. Karthik (Mridangam)
+Chennai Fine Arts • Mylapore
 ☆
 02:35 PM - 02:55 PM
 Vocal
@@ -11281,9 +12932,9 @@ J. A. Jayant
 L.Ramakrishnan (Violin), Sangita Kalanidhi Umayalpuram K.Sivaraman (Mridangam), B.S. Purushotham (Kanjira)
 Music Academy • Alwarpet
 ☆
-04:00 PM
-Lec-Dem
-Lecture
+04:00 PM - 06:00 PM
+Special
+Madhusudhanan Kalaichelvan
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -11320,10 +12971,33 @@ Vocal
 Amrutha Venkatesh
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+04:00 PM
+Vocal
+Abhirama Bode
+Madan Mohan, Kasinadh
+Naada Inbam • Mylapore
+☆
+04:00 PM - 05:15 PM
+Dance/Dance Drama
+Akhila Balasubramaniam
+Kartik Fine Arts • Mylapore
+☆
 04:15 PM
 Dance/Dance Drama
 Sooraj Subramaniam
 Aalaap • Alwarpet
+☆
+04:15 PM
+Vocal
+Akshay Padmanabhan
+R. Raghul, Sai Nivethan & Sai Sarangan (Double Mridangam)
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM - 06:15 PM
+Vocal
+Abilash Giriprasad
+Bombay R. Madhavan (Violin), Calcutta Arvind Ranganathan (Mridangam), Phanindra N. Udupa (Ghatam)
+Chennai Fine Arts • Mylapore
 ☆
 04:20 PM - 04:40 PM
 Vocal
@@ -11390,6 +13064,11 @@ Vocal
 Kanmoni Sasi
 SciArtsRUs • Mylapore
 ☆
+05:30 PM - 06:45 PM
+Dance/Dance Drama
+Kavitha Ramu
+Kartik Fine Arts • Mylapore
+☆
 06:00 PM - 08:00 PM
 Vocal
 Gayathri Venkataraghavan
@@ -11416,9 +13095,16 @@ D. Ragavachary (Hyderabad Brothers)
 V. L. Kumar, Mudhra Bhaskar, Prasanna Hariharan
 Nada Sudha • Baby Nagar, Velachery
 ☆
-06:30 PM
+06:15 PM
+Vocal
+Dr. Nanditha Ravi
+B. U. Ganesh Prasad, J. Vaidhyanathan
+Naada Inbam • Mylapore
+☆
+06:30 PM - 08:45 PM
 Vocal
 Prasanna Venkataraman
+H. M. Smitha (Violin), R. Sankaranarayanan (Mridangam), S. Venkataramanan (Kanjira)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -11463,6 +13149,18 @@ Sri Thyaga Brahma Gana Sabha • T. Nagar
 Drama
 Tamilarasan Theatre
 Tamil Isai • Broadway
+☆
+06:30 PM
+Vocal
+Mambalam Sisters (R. Vijayalakshmi & R. Chitra)
+Dr. R. Hemalatha, Nellai A. Balaji, N. Rajaraman (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:30 PM - 09:00 PM
+Vocal
+Palghat Dr. R. Ramprasad
+Trivandrum Dr. N. Sampath (Violin), Neyveli R. Narayanan (Mridangam), Anirudh Athreya (Kanjira)
+Chennai Fine Arts • Mylapore
 ☆
 06:45 PM - 09:15 PM
 Vocal
@@ -11510,6 +13208,11 @@ Madras South Lions Charitable Trust & Ramana Sunritya Aalaya • Thiruvanmiyur
 Special
 Dr. Srivaralaxmi Maya Abhishek
 SciArtsRUs • Mylapore
+☆
+07:00 PM
+Dance/Dance Drama
+Dr. Preetha Sampath
+Kartik Fine Arts • Mylapore
 ☆
 07:15 PM
 Dance/Dance Drama
@@ -11606,6 +13309,29 @@ Vocal
 Jayashri Vaidyanathan
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+10:00 AM
+Special
+Sangam Festival: Inauguration
+Kartik Fine Arts • Mylapore
+☆
+10:00 AM
+Vocal
+Subhadra Sridharan
+M. Shrikanth, Ajeet Sridhar
+Kartik Fine Arts • Mylapore
+☆
+10:00 AM
+Vocal
+Srirangam Venkata Nagarajan
+M. Vijay, Arjun Ganesh, Trichy Dr. K. Murali
+Naada Inbam • Mylapore
+☆
+10:00 AM - 12:30 PM
+Vocal
+V. K. Manimaran
+V. V. Srinivasa Rao (Violin), Tanjavur K. Murugabhoopathy (Mridangam), K. V. Gopalakrishnan (Kanjira)
+Chennai Fine Arts • Mylapore
+☆
 10:15 AM
 Vocal
 Prajna Adiga
@@ -11628,6 +13354,11 @@ Vocal
 Snigdha Venkataramani
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+10:30 AM
+Dance/Dance Drama
+Sri Sai Nrithyalaya
+Kartik Fine Arts • Mylapore
+☆
 10:45 AM
 Vocal
 Mythreyi Govidarajan
@@ -11643,6 +13374,11 @@ Violin
 Arjun & Anish Neervannan
 Sai Nivaeithan Ravichandra & Sai Sarangan Ravichandra (Mridangam duet)
 Krishna Gana Sabha • T. Nagar
+☆
+11:30 AM
+Dance/Dance Drama
+Sathyanarayana Raju
+Kartik Fine Arts • Mylapore
 ☆
 11:45 AM - 01:15 PM
 Vocal
@@ -11666,10 +13402,21 @@ Vocal
 Mahanyas Rudravaram
 Nada Sudha • Baby Nagar, Velachery
 ☆
+12:15 PM
+Vocal
+Karthik Raju
+Nikhita Kaushik, D. V. Sivaraman
+Kartik Fine Arts • Mylapore
+☆
 12:30 PM
 Vocal
 Rishabh Kaushik
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+12:30 PM
+Dance/Dance Drama
+Sri Mudhraalaya (Dr. Lakshmi Ramaswamy)
+Kartik Fine Arts • Mylapore
 ☆
 01:00 PM
 Vocal
@@ -11691,6 +13438,12 @@ Narada Gana Sabha • Mylapore
 Veena
 Sravya Bharathi & Lakshya Meiyappan
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
+☆
+01:15 PM - 02:15 PM
+Mandolin
+U. Jaya Vigneshwar
+B. Sathyawageeswaran (Mridangam), G. Ganapathy (Ghatam)
+Chennai Fine Arts • Mylapore
 ☆
 01:30 PM - 03:30 PM
 Vocal
@@ -11725,6 +13478,12 @@ Vocal
 S. Srivathsan
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+02:00 PM
+Vocal
+Pathangi Brothers (Dathre S. Pathangi & Dhruv S. Pathangi)
+Srihari Vittal, Ashwath Karunakaram
+Kartik Fine Arts • Mylapore
+☆
 02:15 PM
 Vocal
 Medha Anantuni
@@ -11739,6 +13498,12 @@ Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
 Vocal
 Sanika Pande
 Nada Sudha • Baby Nagar, Velachery
+☆
+02:30 PM - 04:00 PM
+Vocal
+Sri Sri Sisters (Sriya & Sreeja)
+P. Akshaya Hari (Violin), Navneeth Gopinath (Mridangam)
+Chennai Fine Arts • Mylapore
 ☆
 02:35 PM - 02:55 PM
 Vocal
@@ -11777,9 +13542,10 @@ Sangita Kalanidhi A. Kanyakumari & B. Vittal Rangan
 Patri Satishkumar (Mridangam), Alathur T.Rajaganesh (Kanjira)
 Music Academy • Alwarpet
 ☆
-04:00 PM
+04:00 PM - 06:00 PM
 Vocal
 Weslyan B. Balasubramanian & Tiruvarur Girish
+Sri Nagai Muralidharan (Violin), Trivandrum Balaji (Mridangam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -11821,6 +13587,23 @@ Vocal
 Dr. K. Gayatri
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+04:00 PM - 05:15 PM
+Dance/Dance Drama
+Revathy Srinivasraghavan
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM
+Vocal
+Krithika Natarajan
+Madan Mohan, R. Akshay Ram, Sumukh Karanth (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM - 06:15 PM
+Vocal
+Sangeetha Swaminathan
+Dr. Rangappriya S. (Violin), Mysore A. Radhesh (Mridangam), Shamit S. Gowda (Ghatam)
+Chennai Fine Arts • Mylapore
+☆
 04:20 PM - 04:40 PM
 Vocal
 Spoorthi Rao & Raghav Dhruv
@@ -11861,6 +13644,11 @@ Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
 Vocal
 Gayatri Girish & Party
 Madras South Lions Charitable Trust & Ramana Sunritya Aalaya • Thiruvanmiyur
+☆
+05:30 PM - 06:45 PM
+Dance/Dance Drama
+Dr. Narthaki Nataraj
+Kartik Fine Arts • Mylapore
 ☆
 06:00 PM
 Dance/Dance Drama
@@ -11927,6 +13715,23 @@ Sanjay Subrahmanyan
 S. Varadharajan (Violin), Neyveli B. Venkatesh (Mridangam)
 Tamil Isai • Broadway
 ☆
+06:30 PM - 08:45 PM
+Vocal
+Malladi Sreeramprasad & Malladi Ravikumar
+Anujan Broadcasts and Sri Dayaa Trust • Mylapore
+☆
+06:30 PM
+Vocal
+Dr. R. Suryaprakash
+Sahana Sreeram, Melakaveri K. Balaji, Sowmiya Narayanan (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
+06:30 PM - 09:00 PM
+Vocal
+Carnatica Brothers (K. N. Shashikiran & Chitravina Ganesh)
+B. V. Raghavendra Rao (Violin), Thiruvarur Vaidyanathan (Mridangam), N. Guruprasad (Ghatam)
+Chennai Fine Arts • Mylapore
+☆
 06:45 PM - 09:15 PM
 Vocal
 K. S. Vishnudev
@@ -11947,6 +13752,11 @@ Krishna Gana Sabha • T. Nagar
 Drama
 Brahma Fine Arts
 Madras South Lions Charitable Trust & Ramana Sunritya Aalaya • Thiruvanmiyur
+☆
+07:00 PM
+Dance/Dance Drama
+Lakshmi Parthasarathy Athreya & Pravaaha Centre for Movement
+Kartik Fine Arts • Mylapore
 ☆
 07:15 PM
 Dance/Dance Drama
@@ -12052,6 +13862,18 @@ Vocal
 V. Shankaranarayanan
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+10:00 AM
+Flute
+J. A. Jayant
+L. Ramakrishnan, N. C. Bharadwaj, Sunil Kumar, Samyuktha Sreeram (Ghatam)
+Naada Inbam • Mylapore
+☆
+10:00 AM - 11:30 AM
+Vocal
+DAV Girls Sr. Sec. School, Gopalapuram
+Keerthana Viswanathan (Violin), Ajeeth Sridhar (Mridangam)
+Kartik Fine Arts • Mylapore
+☆
 10:10 AM
 Dance/Dance Drama
 Swetha Swaminathan
@@ -12093,6 +13915,11 @@ Krishna Gana Sabha • T. Nagar
 Dance/Dance Drama
 Akhila Rajesh
 Indian Fine Arts Society • Alwarpet
+☆
+11:30 AM - 01:00 PM
+Bhakti Sangeet
+PSBB School, T. Nagar
+Kartik Fine Arts • Mylapore
 ☆
 11:45 AM - 01:15 PM
 Vocal
@@ -12141,6 +13968,12 @@ Krishna Gana Sabha • T. Nagar
 Dance/Dance Drama
 Esha Pinglay
 Narada Gana Sabha • Mylapore
+☆
+01:00 PM - 02:30 PM
+Vocal
+Samyuktha & Samhitha
+B. Naveen (Violin), K. K. Varun (Mridangam)
+Kartik Fine Arts • Mylapore
 ☆
 01:15 PM
 Veena
@@ -12196,6 +14029,11 @@ Sanjay Suresh
 Arjun Suresh
 Nada Sudha • Baby Nagar, Velachery
 ☆
+02:30 PM - 04:00 PM
+Vocal
+Kalashiksha of S. Saketharaman
+Kartik Fine Arts • Mylapore
+☆
 03:10 PM
 Dance/Dance Drama
 Hiranmayi Anand
@@ -12228,9 +14066,10 @@ Akkarai Sisters - S. Subhalakshmi & S. Sornalatha
 Delhi S.Sairam (Mridangam), N.Guruprasad (Ghatam)
 Music Academy • Alwarpet
 ☆
-04:00 PM
+04:00 PM - 06:00 PM
 Vocal
 Abhiram Bode
+Saket Panuila (Violin), Abhinav Kailasam (Mridangam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 04:00 PM
@@ -12266,6 +14105,23 @@ Vocal
 Neyveli R. Santhanagopalan
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+04:00 PM
+Vocal
+Dr. R. Lakshmipriya
+Sivateja Mallajoysula, Aashrith Aravind, G. Ganapathy
+Naada Inbam • Mylapore
+☆
+04:00 PM - 05:15 PM
+Dance/Dance Drama
+Srividya Sailesh
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM
+Vocal
+Archana & Aarathi
+Madan Mohan, Aduthurai Guruprasad, S. Hari Kishore (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
 04:30 PM
 Vocal
 Kunnakudi M. Balamuralikrishna
@@ -12297,6 +14153,11 @@ Vocal
 Geetha Raja & Party
 Madras South Lions Charitable Trust & Ramana Sunritya Aalaya • Thiruvanmiyur
 ☆
+05:30 PM - 06:45 PM
+Dance/Dance Drama
+Krishnanjali Academy (V. Balagurunathan)
+Kartik Fine Arts • Mylapore
+☆
 06:00 PM
 Dance/Dance Drama
 Dr. Narthaki Nataraj
@@ -12318,9 +14179,16 @@ Rajhesh Vaidhya
 J. A. Jayant, N. C. Bharadwaj, Praveen Narayanan (tabla)
 Nada Sudha • Baby Nagar, Velachery
 ☆
-06:30 PM
+06:15 PM
+Vocal
+Madurai T. N. S. Krishna
+V. V. Ravi, R. Shankarnarayanan, Payyanur Govindaprasad (Morsing)
+Naada Inbam • Mylapore
+☆
+06:30 PM - 08:45 PM
 Vocal
 Gayathri Venkataraghavan
+H. M. Smitha (Violin), Neyveli Skandasubramanian (Mridangam), S. Hariharasubramanian (Ghatam)
 Anujan Broadcasts and Sri Dayaa Trust • Mylapore
 ☆
 06:30 PM
@@ -12361,6 +14229,12 @@ Drama
 Y. Gee. Mahendra
 Tamil Isai • Broadway
 ☆
+06:30 PM
+Vocal
+Sankari Krishnan
+Madurai M. Vijayaganesh, Kumbakonam Swaminathan, D. V. Venkatasubramaniam (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
 06:45 PM - 09:15 PM
 Vocal
 Kalyanapuram S. Aravind
@@ -12381,6 +14255,11 @@ Krishna Gana Sabha • T. Nagar
 Dance/Dance Drama
 Ramana Maharshi Centre for Learning, Bengaluru
 Madras South Lions Charitable Trust & Ramana Sunritya Aalaya • Thiruvanmiyur
+☆
+07:00 PM
+Dance/Dance Drama
+Padmini Krishnamurthy
+Kartik Fine Arts • Mylapore
 ☆
 07:15 PM
 Dance/Dance Drama
@@ -12483,6 +14362,18 @@ Thirukadaiyur Dr. T. S. Muralidharan & Thirukadaiyur T. S. M. Umashankar
 Semponarkovil B. Muthukumar & Vedaranyam L. Harish (Thavil)
 Tamil Isai • Broadway
 ☆
+10:00 AM
+Violin
+Dr. Sudha R. S. Iyer
+Guru Raghavendra (Mridangam)
+Naada Inbam • Mylapore
+☆
+10:00 AM - 11:30 AM
+Vocal
+IIT Madras Faculty
+R. Ravikrishna (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
 10:10 AM
 Dance/Dance Drama
 Akshara Balaji
@@ -12498,6 +14389,12 @@ Bharat Kalachar • T. Nagar
 Dance/Dance Drama
 S. Ananya
 Indian Fine Arts Society • Alwarpet
+☆
+11:30 AM - 01:00 PM
+Vocal
+Dr. B. Sairam
+R. Ambika Prasath (Violin), R. J. Boovarahan (Mridangam), K. Raghuraman (Morsing)
+Kartik Fine Arts • Mylapore
 ☆
 12:00 PM
 Vocal
@@ -12531,6 +14428,12 @@ Dance/Dance Drama
 K. P. Rakesh
 Narada Gana Sabha • Mylapore
 ☆
+01:00 PM - 02:30 PM
+Vocal
+PSBB Group faculty singers
+D. Ravishankar (Keyboard), R. Venkataramanan (Mridangam)
+Kartik Fine Arts • Mylapore
+☆
 02:00 PM
 Vocal
 Aditya Sridhar
@@ -12558,6 +14461,12 @@ Vocal
 C. Ramakrishna
 Chetana Shekar, Prahalad Varahaswamy
 Nada Sudha • Baby Nagar, Velachery
+☆
+02:30 PM - 04:00 PM
+Vocal
+Sir Sivasami Kalalaya Sr. Sec. School faculty
+N. V. Babu (Harmonium), Raja Thyagarajan (Tabla)
+Kartik Fine Arts • Mylapore
 ☆
 03:10 PM
 Dance/Dance Drama
@@ -12605,6 +14514,23 @@ Vocal
 Dr. Gayathri Girish
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+04:00 PM
+Vocal
+Kamakshi Srinivas
+R. Raghul, B. Ganapathyraman
+Naada Inbam • Mylapore
+☆
+04:00 PM - 05:15 PM
+Dance/Dance Drama
+Sathvikaa Shankar
+Kartik Fine Arts • Mylapore
+☆
+04:15 PM
+Vocal
+Ramnath Bhagavath
+Dr. Srividya R. S. Iyer, Thirucherai B. Kaushik
+Kartik Fine Arts • Mylapore
+☆
 04:30 PM
 Dance/Dance Drama
 Lekha
@@ -12646,10 +14572,15 @@ Giridharan
 Viswesh Swaminathan (Violin), Arvind Srikanth (Mridangam)
 Bharat Kalachar • T. Nagar
 ☆
+05:30 PM - 06:45 PM
+Dance/Dance Drama
+Aishwarya Ananth Karthik
+Kartik Fine Arts • Mylapore
+☆
 05:50 PM
 Dance/Dance Drama
 Sneha Jayakumar
-anusham • T. Nagar
+Anusham Arts Academy • T. Nagar
 ☆
 06:00 PM
 Dance/Dance Drama
@@ -12671,6 +14602,12 @@ Vocal
 Sikkil C. Gurucharan
 Rishabh Ranganathan, Sherthalai Ananthakrishnan, Akshay Anantapadmanabhan
 Nada Sudha • Baby Nagar, Velachery
+☆
+06:15 PM
+Vocal
+Prasanna Venkatraman
+R. Raghul, Manoj Siva, Prasanna Hariharan
+Naada Inbam • Mylapore
 ☆
 06:30 PM
 Vocal
@@ -12699,6 +14636,12 @@ Seshampatti T. Sivalingam & Mylai K. Selvam
 Pikampatti B. Venkatesh, Mylai Gajendran & Kozhipakkam M. Subramaniyan (Thavil)
 Tamil Isai • Broadway
 ☆
+06:30 PM
+Vocal
+Delhi P. Sunder Rajan
+Vignesh Thyagarajan, S. V. Ramani, B. S. Purushotham (Kanjira)
+Kartik Fine Arts • Mylapore
+☆
 07:00 PM
 Dance/Dance Drama
 Sridevi Nrithyalaya
@@ -12713,6 +14656,11 @@ Krishna Gana Sabha • T. Nagar
 Drama
 Anna University Cultural Group
 Madras South Lions Charitable Trust & Ramana Sunritya Aalaya • Thiruvanmiyur
+☆
+07:00 PM
+Dance/Dance Drama
+Abinaya Natyalaya (Guru Krishnakumari Narendran)
+Kartik Fine Arts • Mylapore
 ☆
 07:15 PM
 Dance/Dance Drama
@@ -12761,6 +14709,12 @@ Vocal
 Delhi P. Sundar Rajan
 Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+10:00 AM
+Vocal
+Rasika Sivakumar
+Akshara Balaji, Bhargav Kidambi
+Kartik Fine Arts • Mylapore
+☆
 10:30 AM
 Vocal
 Rishabh Ranganathan and Viswas Hari
@@ -12776,6 +14730,22 @@ Vocal
 Sri Sri Sisters - Sriya Srinivasan & Sreeja Srinivasan
 Nada Sudha • Baby Nagar, Velachery
 ☆
+10:45 AM
+Vocal
+Rama Ravi & Nanditha Ravi
+Naada Inbam • Mylapore
+☆
+11:30 AM
+Vocal
+Taarun Ganesh
+Lavanya Karthikeyan, Srivatsan Srinivasan
+Kartik Fine Arts • Mylapore
+☆
+11:45 AM
+Vocal
+Wesleyan Balu
+Naada Inbam • Mylapore
+☆
 12:15 PM
 Vocal
 Mythreyi Govindarajan
@@ -12790,6 +14760,12 @@ Nada Sudha • Baby Nagar, Velachery
 Vocal
 Prithvi Harish
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+01:00 PM
+Vocal
+Abishek Iyer
+Ashwin Iyer, Saketh Prabha
+Kartik Fine Arts • Mylapore
 ☆
 01:15 PM
 Vocal
@@ -12818,6 +14794,12 @@ Charulatha Chandrasekar
 A. P. Mahizhan, Kottayam Rohit Prasad
 Nada Sudha • Baby Nagar, Velachery
 ☆
+02:30 PM
+Vocal
+Uma Ranganathan
+Nethra Srinivasan, Sriman Nadamuni
+Kartik Fine Arts • Mylapore
+☆
 03:30 PM
 Vocal
 Vaibhav Ramu
@@ -12844,6 +14826,18 @@ Nada Sudha • Baby Nagar, Velachery
 Special
 U Rajesh (Mandolin) and Anil Srinivasan
 Sri Parthasarathy Swami Sabha • Mylapore
+☆
+04:00 PM
+Vocal
+Ragasudha Balasubramaniam
+Adithya Anil, Nochur Nagaraj
+Naada Inbam • Mylapore
+☆
+04:15 PM
+Vocal
+Priya Krishnamurthy
+Shraddha Ravindran, Subramanian Krishnamurthy
+Kartik Fine Arts • Mylapore
 ☆
 04:30 PM
 Vocal
@@ -12881,6 +14875,11 @@ Dance/Dance Drama
 Disciples of Dr. Ananda Shankar Jayant
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 ☆
+06:00 PM
+Dance/Dance Drama
+Dr. Meghna Venkat
+Kartik Fine Arts • Alwarpet
+☆
 06:15 PM
 Dance/Dance Drama
 Dr. Keerthana Pradeep
@@ -12896,6 +14895,12 @@ Vocal
 K. Bharat Sundar
 Kamalakiran Vinjumuri, Tiruvarur Vaidyanathan, G. Chandrasekar Sharma
 Nada Sudha • Baby Nagar, Velachery
+☆
+06:15 PM
+Vocal
+Dr. Jyotsna Krishnamurthy
+R. Raghul, Dr. Mannarkoil J. Balaji
+Naada Inbam • Mylapore
 ☆
 06:30 PM
 Vocal
@@ -12916,6 +14921,12 @@ Sri Parthasarathy Swami Sabha • Mylapore
 Special
 Strings Attached
 Sri Thyaga Brahma Gana Sabha • T. Nagar
+☆
+06:30 PM
+Vocal
+Sangeetha Swaminathan
+M. Vijay, S. J. Arjun Ganesh, Nanganallur S. Swaminathan (Ghatam)
+Kartik Fine Arts • Mylapore
 ☆
 07:00 PM
 Violin
@@ -12958,6 +14969,11 @@ Dance/Dance Drama
 Aarthi Narain
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 ☆
+07:30 PM
+Dance/Dance Drama
+Isabel Joshy P. N.
+Kartik Fine Arts • Alwarpet
+☆
 January 3, 2027
 Sunday
 07:00 AM
@@ -12980,6 +14996,12 @@ Violin
 Vaidyanathan S. & Gayatri S.
 Nada Sudha • Baby Nagar, Velachery
 ☆
+10:00 AM
+Vocal
+Sahana Aravind
+Sudarsan Prasanna, Abhinav Arvind
+Kartik Fine Arts • Mylapore
+☆
 10:30 AM
 Special
 Shishir Kumar
@@ -12991,10 +15013,26 @@ Special
 Tiruvarur Vaidyanathan
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
 ☆
+10:30 AM
+Lec-Dem
+Dr. Sriram Parasuram
+Naada Inbam • Mylapore
+☆
 10:45 AM
 Vocal
 Savitha Sreeram & Vasudha Ravi
 Nada Sudha • Baby Nagar, Velachery
+☆
+11:30 AM
+Vocal
+Tejasvi Subramanya
+Chetana Shekar, Siddhanth Girish
+Kartik Fine Arts • Mylapore
+☆
+11:45 AM
+Vocal
+Tiruvarur Girish & party
+Naada Inbam • Mylapore
 ☆
 12:15 PM
 Vocal
@@ -13005,6 +15043,17 @@ Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
 Vocal
 Janani Sriram
 Nada Sudha • Baby Nagar, Velachery
+☆
+12:45 PM
+Dance/Dance Drama
+Aniruddha Knight & party
+Naada Inbam • Mylapore
+☆
+01:00 PM
+Vocal
+Sidharth Kaushik
+Prahlad Saravanapriyan, Varun Rao
+Kartik Fine Arts • Mylapore
 ☆
 01:15 PM
 Vocal
@@ -13028,6 +15077,12 @@ Smitha Sisters
 S. Arunachala Karthik
 Nada Sudha • Baby Nagar, Velachery
 ☆
+02:30 PM
+Vocal
+Sahana Sivakumar
+Laya Raghav, Madhav Sanjeev
+Kartik Fine Arts • Mylapore
+☆
 03:30 PM
 Vocal
 Rishabh Kaushik
@@ -13044,21 +15099,32 @@ N. J. Nandini
 R. Raghul (Violin), B. Sivaraman (Mridangam), Trivandrum Rajagopal (Kanjira)
 Krishna Gana Sabha • T. Nagar
 ☆
-04:15 PM - 06:15 PM
+04:00 PM
 Vocal
-Uma Kumar
-Vignesh Nydruva (Violin), Hari Ramachandran (Mridangam), Swaminathan Jayaraman (Ghatam)
-Kartik Fine Arts • Mylapore
+Shruthi Shankar Kumar
+Chidambaram Badrinath, Akshay Ram R., Sai Subramaniam
+Naada Inbam • Mylapore
 ☆
 04:15 PM
 Dance/Dance Drama
 Medhini Shyam
 Mylapore Fine Arts Club • Mylapore
 ☆
+04:15 PM
+Vocal
+Uma Kumar
+Vignesh Nydhruva, Hari Ramachandran, Swaminath Jayaraman (Ghatam)
+Kartik Fine Arts • Mylapore
+☆
 04:30 PM
 Vocal
 Sikkil Gurucharan and Party
 Bharat Kalachar • T. Nagar
+☆
+04:30 PM
+Dance/Dance Drama
+Tanvi Garimella
+Kartik Fine Arts • Alwarpet
 ☆
 05:00 PM
 Dance/Dance Drama
@@ -13095,6 +15161,11 @@ Dance/Dance Drama
 Nritya Kalanidhi Urmila Sathyanarayanan
 Music Academy • Alwarpet
 ☆
+06:00 PM
+Dance/Dance Drama
+Manasi Ganesh
+Kartik Fine Arts • Alwarpet
+☆
 06:15 PM
 Dance/Dance Drama
 Lavanya A. & Sadhana V.
@@ -13111,6 +15182,12 @@ Ranjani & Gayatri
 Alankode S. Gokul, Delhi Sairam, G. Chandrasekar Sharma
 Nada Sudha • Baby Nagar, Velachery
 ☆
+06:15 PM
+Vocal
+K. Bharat Sundar
+Sayee Rakshith, Anirudh Raj, N. Guruprasad
+Naada Inbam • Mylapore
+☆
 06:30 PM
 Vocal
 Sandeep Narayan
@@ -13126,6 +15203,12 @@ Sri Parthasarathy Swami Sabha • Mylapore
 Vocal
 Sid Sriram
 Sri Thyaga Brahma Gana Sabha • T. Nagar
+☆
+06:30 PM
+Vocal
+Dharini Kalyanaraman
+R. Satish Kumar, Guru Raghavendra, A. S. Krishnan (Morsing)
+Kartik Fine Arts • Mylapore
 ☆
 07:00 PM
 Veena
@@ -13167,6 +15250,11 @@ Brahma Gana Sabha - Brahma Gana Sabha Trust • Mylapore
 Dance/Dance Drama
 Ramya S. Kapadia
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
+☆
+07:30 PM
+Dance/Dance Drama
+Ramyapriya Devarajan
+Kartik Fine Arts • Alwarpet
 ☆
 07:45 PM - 09:15 PM
 Dance/Dance Drama
@@ -13257,6 +15345,17 @@ Shruthi S. Bhat
 Shreelakshmi S. Bhat, Nikshith T (Nikshith Puttur), Kottayam Rohit Prasad
 Nada Sudha • Baby Nagar, Velachery
 ☆
+04:00 PM
+Vocal
+Shardul Krishnakumar
+R. Srikritii, A. P. Mahizhan
+Naada Inbam • Mylapore
+☆
+04:30 PM
+Dance/Dance Drama
+Ananya Karunakaran
+Kartik Fine Arts • Alwarpet
+☆
 05:00 PM
 Dance/Dance Drama
 Srividya Sripathi
@@ -13296,6 +15395,11 @@ Mylapore Fine Arts Club • Mylapore
 Dance/Dance Drama
 G. Narendra
 Music Academy • Alwarpet
+☆
+06:00 PM
+Dance/Dance Drama
+Maya Senthil
+Kartik Fine Arts • Alwarpet
 ☆
 06:15 PM
 Dance/Dance Drama
@@ -13362,6 +15466,11 @@ Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 Dance/Dance Drama
 Disciples of Meenakshi Chitharanjan
 Madras South Lions Charitable Trust & Ramana Sunritya Aalaya • Thiruvanmiyur
+☆
+07:30 PM
+Dance/Dance Drama
+Hareny Puvaneswara
+Kartik Fine Arts • Alwarpet
 ☆
 07:45 PM - 09:15 PM
 Dance/Dance Drama
@@ -13431,6 +15540,17 @@ Dr. R. Lakshmi Priya
 Mantha Sriramya, Sriram Srinivasan, G. Ganapathy
 Nada Sudha • Baby Nagar, Velachery
 ☆
+04:00 PM
+Vocal
+Padmashree Srinivasan
+Saketha Pantula, Sannath Parameshwaran
+Naada Inbam • Mylapore
+☆
+04:30 PM
+Dance/Dance Drama
+Neha Asuri
+Kartik Fine Arts • Alwarpet
+☆
 05:00 PM
 Dance/Dance Drama
 Bhavyaa M. V.
@@ -13466,6 +15586,11 @@ Dance/Dance Drama
 Vaibhav Arekar
 Music Academy • Alwarpet
 ☆
+06:00 PM
+Dance/Dance Drama
+Hiranmayi Anand
+Kartik Fine Arts • Alwarpet
+☆
 06:15 PM
 Dance/Dance Drama
 Oviya Meiyyapan
@@ -13481,6 +15606,12 @@ Vocal
 Carnatica Brothers
 V. V. S. Murari, Vijay B. Natesan, S. Sunil Kumar
 Nada Sudha • Baby Nagar, Velachery
+☆
+06:15 PM
+Vocal
+Kalyanapuram Aravind
+B. Anantha Krishnan, N. C. Bharadwaj, Krishna S.
+Naada Inbam • Mylapore
 ☆
 06:30 PM
 Vocal
@@ -13522,6 +15653,11 @@ Brahma Gana Sabha - Brahma Gana Sabha Trust • Mylapore
 Dance/Dance Drama
 Mahalakshmi Ashwin
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
+☆
+07:30 PM
+Dance/Dance Drama
+Shriya Srinivas
+Kartik Fine Arts • Alwarpet
 ☆
 07:45 PM - 09:15 PM
 Dance/Dance Drama
@@ -13592,6 +15728,12 @@ Mohan Santhanam
 M. Vijay, Melakaveri K. Balaji, H. Prasanna
 Nada Sudha • Baby Nagar, Velachery
 ☆
+04:00 PM
+Vocal
+Sri Sri Sisters (Sriya & Sreeja Srinivas)
+Mridula V., Nandan Kashyap
+Naada Inbam • Mylapore
+☆
 05:00 PM
 Dance/Dance Drama
 Taniya Panda
@@ -13642,6 +15784,12 @@ Vocal
 Akkarai Sisters
 B. Vittal Rangan, Delhi Sairam, Dr. S. Karthick
 Nada Sudha • Baby Nagar, Velachery
+☆
+06:15 PM
+Vocal
+Sunil R. Gargyan
+B. U. Ganesh Prasad, Tiruvarur Bhaktavatsalam, K. V. Gopalakrishnan
+Naada Inbam • Mylapore
 ☆
 06:30 PM
 Dance/Dance Drama
@@ -13757,6 +15905,17 @@ Special
 Shishir Kumar
 Nada Sudha • Baby Nagar, Velachery
 ☆
+04:00 PM
+Vocal
+Aathreyee Krishna
+Shyam Raghav, Jayendra Kumar
+Naada Inbam • Mylapore
+☆
+04:30 PM
+Dance/Dance Drama
+Sadhwi Vijayakumar
+Kartik Fine Arts • Alwarpet
+☆
 05:00 PM
 Dance/Dance Drama
 Ananya Bharathwaj
@@ -13792,6 +15951,11 @@ Dance/Dance Drama
 Nritya Kalanidhi Dr. Neena Prasad
 Music Academy • Alwarpet
 ☆
+06:00 PM
+Dance/Dance Drama
+Vatsalya Narayan
+Kartik Fine Arts • Alwarpet
+☆
 06:15 PM
 Dance/Dance Drama
 Sruti Srinidhi
@@ -13807,6 +15971,12 @@ Vocal
 Sriranjani Tapasya Santhanagopalan
 VSP Gayatri Sivani, Delhi Sairam
 Nada Sudha • Baby Nagar, Velachery
+☆
+06:15 PM
+Vocal
+Sikkil Gurucharan
+Vivek Dinesh, Trivandrum Balaji, Sriram Ramesh (Kanjira)
+Naada Inbam • Mylapore
 ☆
 06:30 PM
 Dance/Dance Drama
@@ -13842,6 +16012,11 @@ Brahma Gana Sabha - Brahma Gana Sabha Trust • Mylapore
 Dance/Dance Drama
 Kripa's Fine Arts Centre
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
+☆
+07:30 PM
+Dance/Dance Drama
+Megha Suresh
+Kartik Fine Arts • Alwarpet
 ☆
 07:45 PM - 09:15 PM
 Dance/Dance Drama
@@ -13912,6 +16087,17 @@ Swarathmika Srikanth
 Karthick Iyer, Ramsmaran Krishnakumar
 Nada Sudha • Baby Nagar, Velachery
 ☆
+04:00 PM
+Vocal
+Pranathi Ganapuram
+Bargava Vignesh, Sudarshan Srinivas
+Naada Inbam • Mylapore
+☆
+04:30 PM
+Dance/Dance Drama
+Ashmita Babu
+Kartik Fine Arts • Alwarpet
+☆
 05:00 PM
 Dance/Dance Drama
 Sanjana Narayan
@@ -13947,6 +16133,11 @@ Dance/Dance Drama
 Bharatanatyam concert
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 ☆
+06:00 PM
+Dance/Dance Drama
+Swetha Sankaran
+Kartik Fine Arts • Alwarpet
+☆
 06:15 PM
 Dance/Dance Drama
 Sahana Venkatraman
@@ -13957,6 +16148,12 @@ Vocal
 Ramakrishnan Murthy
 L. Ramakrishnan, Vijay B. Natesan
 Nada Sudha • Baby Nagar, Velachery
+☆
+06:15 PM
+Vocal
+Dr. Ushalakshmi
+R. Raghul, Ganapathyraman
+Naada Inbam • Mylapore
 ☆
 06:30 PM
 Dance/Dance Drama
@@ -13992,6 +16189,11 @@ Brahma Gana Sabha - Brahma Gana Sabha Trust • Mylapore
 Dance/Dance Drama
 Lavanya Sankar
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
+☆
+07:30 PM
+Dance/Dance Drama
+Jakathalaya's Margazhi Nrityotsav
+Kartik Fine Arts • Alwarpet
 ☆
 07:45 PM - 09:15 PM
 Dance/Dance Drama
@@ -14104,6 +16306,11 @@ Dance/Dance Drama
 Neha Asuri
 Mylapore Fine Arts Club • Mylapore
 ☆
+04:30 PM
+Dance/Dance Drama
+Nisha Nithyashree
+Kartik Fine Arts • Alwarpet
+☆
 05:00 PM
 Dance/Dance Drama
 V. Sree Baala & P. Manjhari
@@ -14124,6 +16331,12 @@ Dance/Dance Drama
 Rukshita Elanchezhian
 Mylapore Fine Arts Club • Mylapore
 ☆
+05:45 PM
+Vocal
+Prasanna Venkataraman
+B. U. Ganesh Prasad, Sanjay Tharanathan, Dr. Trichy Murali
+Naada Inbam • Mylapore
+☆
 06:00 PM
 Special
 SPB Charan
@@ -14133,6 +16346,11 @@ Abbas Cultural • Teynampet
 Dance/Dance Drama
 Parshwanath S. Upadhye
 Music Academy • Alwarpet
+☆
+06:00 PM
+Dance/Dance Drama
+R. Shruthi
+Kartik Fine Arts • Alwarpet
 ☆
 06:15 PM
 Dance/Dance Drama
@@ -14175,6 +16393,17 @@ Dance/Dance Drama
 Deepa Anand's Natya Gurukul
 Brahma Gana Sabha - Brahma Gana Sabha Trust • Mylapore
 ☆
+07:30 PM
+Dance/Dance Drama
+M. Divyalaxmi
+Kartik Fine Arts • Alwarpet
+☆
+07:30 PM
+Vocal
+Dr. Sumithra Vasudev
+B. U. Ganesh Prasad, Nakul Sridhar, Dr. Trichy Murali
+Naada Inbam • Mylapore
+☆
 07:45 PM - 09:15 PM
 Dance/Dance Drama
 Nrityagram
@@ -14212,6 +16441,12 @@ Bharat Kalachar • T. Nagar
 Vocal
 B. U. Ganesh Prasad
 Carnatica - Sri Parthasarathy Swami Sabha • Mylapore
+☆
+10:30 AM
+Vocal
+N. Manoj Siva & disciples
+Poorna Vaidhyanathan (Violin), S. Kavichelvan (Mridangam), S. Krishna (Ghatam)
+Naada Inbam • Mylapore
 ☆
 10:45 AM
 Vocal
@@ -14265,6 +16500,11 @@ Vocal
 Carnatica Brothers
 Bharat Kalachar • T. Nagar
 ☆
+04:30 PM
+Dance/Dance Drama
+Sharadha Thiyagarajan
+Kartik Fine Arts • Alwarpet
+☆
 05:00 PM
 Dance/Dance Drama
 N. Rithika
@@ -14284,6 +16524,11 @@ Mylapore Fine Arts Club • Mylapore
 Special
 Rajessh Iyer, Anil Bajpai, Vishvanath Batunge, Samanvitha Sharma, Sruthi Bhide & Anusha Karthick
 Abbas Cultural • Teynampet
+☆
+06:00 PM
+Dance/Dance Drama
+Daya Shivani S.
+Kartik Fine Arts • Alwarpet
 ☆
 06:15 PM
 Dance/Dance Drama
@@ -14326,6 +16571,11 @@ Mylapore Fine Arts Club • Mylapore
 Dance/Dance Drama
 Shobana Bhalchandra
 Brahma Gana Sabha - Brahma Gana Sabha Trust • Mylapore
+☆
+07:30 PM
+Dance/Dance Drama
+Aarthi Narain
+Kartik Fine Arts • Alwarpet
 ☆
 January 11, 2027
 Monday
@@ -14923,6 +17173,11 @@ Dance/Dance Drama
 G. Sarada
 Nada Sudha • Baby Nagar, Velachery
 ☆
+04:30 PM
+Dance/Dance Drama
+Maya Neelakandan
+Kartik Fine Arts • Alwarpet
+☆
 05:00 PM
 Dance/Dance Drama
 Sahana Bharadwaj
@@ -14942,6 +17197,11 @@ Bharat Kalachar • T. Nagar
 Dance/Dance Drama
 Krithi Gopinath
 Nada Sudha • Baby Nagar, Velachery
+☆
+06:00 PM
+Dance/Dance Drama
+Mahathi Kannan
+Kartik Fine Arts • Alwarpet
 ☆
 06:15 PM
 Dance/Dance Drama
@@ -14978,6 +17238,11 @@ Dance/Dance Drama
 Gyana Mudhra
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 ☆
+07:30 PM
+Dance/Dance Drama
+Aparna Vinod Menon
+Kartik Fine Arts • Alwarpet
+☆
 January 18, 2027
 Monday
 04:15 PM
@@ -14999,6 +17264,11 @@ Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 Dance/Dance Drama
 Students of Saradha Sethuraman
 Nada Sudha • Baby Nagar, Velachery
+☆
+06:00 PM
+Dance/Dance Drama
+Sudarkodi
+Kartik Fine Arts • Alwarpet
 ☆
 06:15 PM
 Dance/Dance Drama
@@ -15025,6 +17295,11 @@ Dance/Dance Drama
 Dr. Archana Narayanamurthy
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 ☆
+07:30 PM
+Dance/Dance Drama
+Aarthi Sundar
+Kartik Fine Arts • Alwarpet
+☆
 January 19, 2027
 Tuesday
 04:15 PM
@@ -15046,6 +17321,11 @@ Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 Dance/Dance Drama
 Students of Sri Ranga Vrikksham
 Nada Sudha • Baby Nagar, Velachery
+☆
+06:00 PM
+Dance/Dance Drama
+K. Shivaani
+Kartik Fine Arts • Alwarpet
 ☆
 06:15 PM
 Dance/Dance Drama
@@ -15072,6 +17352,11 @@ Dance/Dance Drama
 Kavya Muralidharan
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 ☆
+07:30 PM
+Dance/Dance Drama
+Ananga Manjari
+Kartik Fine Arts • Alwarpet
+☆
 January 20, 2027
 Wednesday
 04:15 PM
@@ -15093,6 +17378,11 @@ Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 Dance/Dance Drama
 Anushiya Hariharan
 Nada Sudha • Baby Nagar, Velachery
+☆
+06:00 PM
+Dance/Dance Drama
+Mishkala Ranjeev
+Kartik Fine Arts • Alwarpet
 ☆
 06:15 PM
 Dance/Dance Drama
@@ -15119,6 +17409,11 @@ Dance/Dance Drama
 Sowmya Tilak
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 ☆
+07:30 PM
+Dance/Dance Drama
+Sanjena Ramesh
+Kartik Fine Arts • Alwarpet
+☆
 January 21, 2027
 Thursday
 04:15 PM
@@ -15135,6 +17430,11 @@ Brahma Gana Sabha - Brahma Gana Sabha Trust • Mylapore
 Dance/Dance Drama
 Chinmayee Devarayan
 Nada Sudha • Baby Nagar, Velachery
+☆
+06:00 PM
+Dance/Dance Drama
+Kirtana Parthasarathy
+Kartik Fine Arts • Alwarpet
 ☆
 06:15 PM
 Dance/Dance Drama
@@ -15160,6 +17460,11 @@ Brahma Gana Sabha - Brahma Gana Sabha Trust • Mylapore
 Dance/Dance Drama
 Janani Sethunarayanan
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
+☆
+07:30 PM
+Dance/Dance Drama
+Abirami Rammohan
+Kartik Fine Arts • Alwarpet
 ☆
 January 22, 2027
 Friday
@@ -15230,6 +17535,11 @@ Dance/Dance Drama
 Srisandhya Ganesan
 Nada Sudha • Baby Nagar, Velachery
 ☆
+06:00 PM
+Dance/Dance Drama
+Krishnabhadra
+Kartik Fine Arts • Alwarpet
+☆
 06:15 PM
 Dance/Dance Drama
 Maitri Vittal Prasad & Sanjana Chandrasekaran
@@ -15255,6 +17565,11 @@ Dance/Dance Drama
 Padmasri Kalamandir
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 ☆
+07:30 PM
+Dance/Dance Drama
+Chitra Nair
+Kartik Fine Arts • Alwarpet
+☆
 January 24, 2027
 Sunday
 04:15 PM
@@ -15276,6 +17591,11 @@ Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 Dance/Dance Drama
 Harini Sreenivasan
 Nada Sudha • Baby Nagar, Velachery
+☆
+06:00 PM
+Dance/Dance Drama
+Students of Lavanya Iyer
+Kartik Fine Arts • Alwarpet
 ☆
 06:15 PM
 Dance/Dance Drama
@@ -15302,12 +17622,22 @@ Dance/Dance Drama
 Kavitha Ramu
 Brahma Gana Sabha - Rasika Ranjani Sabha • Mylapore
 ☆
+07:30 PM
+Dance/Dance Drama
+Poornashri Srivathsan
+Kartik Fine Arts • Alwarpet
+☆
 January 25, 2027
 Monday
 05:00 PM
 Dance/Dance Drama
 Dhayanand R.
 Brahma Gana Sabha - Brahma Gana Sabha Trust • Mylapore
+☆
+06:00 PM
+Dance/Dance Drama
+Rashmikha K.
+Kartik Fine Arts • Alwarpet
 ☆
 06:15 PM
 Dance/Dance Drama
@@ -15319,12 +17649,41 @@ Dance/Dance Drama
 Shruthipriya Vignesh
 Brahma Gana Sabha - Brahma Gana Sabha Trust • Mylapore
 ☆
+07:30 PM
+Dance/Dance Drama
+Kavishna Maya
+Kartik Fine Arts • Alwarpet
+☆
+January 26, 2027
+Tuesday
+06:00 PM
+Dance/Dance Drama
+Madhuvanthi Muliya & Vanishree Ravi Shankar
+Kartik Fine Arts • Alwarpet
+☆
+07:30 PM
+Dance/Dance Drama
+Annika & Nandini
+Kartik Fine Arts • Alwarpet
+☆
+January 27, 2027
+Wednesday
+06:00 PM
+Dance/Dance Drama
+Nivedha
+Kartik Fine Arts • Alwarpet
+☆
+07:30 PM
+Dance/Dance Drama
+Rith Murari
+Kartik Fine Arts • Alwarpet
+☆
 Join Rasikas Community
 Concert reviews, audio/video bytes & discussions
 200+ rasikas sharing their love for Carnatic music
 Join WhatsApp Group
 Compiled by Dr. Sundararaman Chintamani
-Last updated: December 16, 2026
+Last updated: December 17, 2026
 For accurate timings, please verify with respective Sabhas.
 +91-9840923764
 For corrections, omissions, or appreciation

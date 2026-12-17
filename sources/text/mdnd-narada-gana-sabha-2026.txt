@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400
-# fetched 2026-12-16T23:30Z
+# fetched 2026-12-17T19:34Z
 Select Language
 English
 Tamil
@@ -25,12 +25,7 @@ Daily Passes & Concerts
 Each day shows the Day Pass first, followed by individual concert passes.
 Filter & search artists
 ▼
-17 days shown
-16 December 2026
-Wednesday
-3.30 PM Carnatic Vocal by Gayatri K | 6.30 PM Carnatic Vocal by Unnikrishnan and Uthra | Narada Gana Sabha
-Narada Gana Sabha, Chennai
-3:30 PM
+16 days shown
 17 December 2026
 Thursday
 3.30 PM Carnatic Veena by Nirmala Rajasekar | 6.30 PM Carnatic Vocal by Nisha Rajagopal | Narada Gana Sabha

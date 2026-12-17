@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-16T23:30Z
+# fetched 2026-12-17T19:34Z
 Today's Visitors
-133887
+19820
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -51,12 +51,12 @@ Bharatiya Vidya Bhavan (Main Auditorium)
 East Mada Street, Near Radha Silk Emporium
 Mylapore , 2464 0811
 December 2026 Events Count
-42
+44
 Bharatiya Vidya Bhavan - Mini Hall
 East Mada Street, next to Radha silks
 Mylapore
 December 2026 Events Count
-47
+57
 Bharatiya Vidya Bhavan - Mini Hall (1 FLOOR)
 East Mada Street Next to Radha Silk Emporium
 Mylapore, 2464 0811
@@ -66,7 +66,7 @@ Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Hall (2nd Floor)
 East Mada St
 Mylapore
 December 2026 Events Count
-22
+27
 Brahmashri Subramania Deekshitar Swamy Home
 4/11, Venkateshwara street, Radhanagaram,
 Chromepet,, 9444060535, 44 22653535
@@ -75,7 +75,7 @@ December 2026 Events Count
 Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel
 -
 December 2026 Events Count
-15
+19
 Desiga Vidya Bhavanam
 27, Venkatesa Agraharam Road (Diagonally opp. to Sai Baba Temple)
 Mylapore, 99406 18269 94440 18269, 044 2461 0042
@@ -86,6 +86,11 @@ No:1, Norton 2nd Street
 Mandaveli,
 December 2026 Events Count
 5
+Dr. MGR Janaki College
+11&13, Durgabai Deshmuk Road
+Raja Annamalai Puram, 98841 90454, 044 2493 7382
+December 2026 Events Count
+2
 ER RajaniKanth Old Age Home
 Ranganathan Nagar
 Near Bharat Engineering College, Selaiyur,
@@ -100,7 +105,7 @@ Ganamritha Hall
 No:27/15, Sambandham Street,
 Devanathan Road, Mandavelli, 9840971562
 December 2026 Events Count
-3
+4
 Gari Care - Mogappair
 3/1, Kamadhenu 2nd Street (Behind Narayana Olympiad School)
 Golden Geroge Nagar, Mogappair - East, 099444 59444, 099444 59444
@@ -135,7 +140,7 @@ Kamakoti Hall - (Krishna Gana Sabha Mini Hall)
 Sri Krishna Gana Sabha, 20, Maharajapuram Santhanam Salai
 T. Nagar, 09840619255, 044 2814 0806
 December 2026 Events Count
-4
+6
 Kamarajar Arangam Hall
 No 492, Near E 3 Police Station, Anna Salai
 Teynampet, 9790770149, 044-24349040
@@ -165,7 +170,7 @@ MDnD Performance Centre
 149/1: First Floor
 Luz Church Road
 December 2026 Events Count
-27
+28
 Museum Theatre
 No 406, Pantheon Road
 Egmore, 044 2819 3238, 044 2819 3238
@@ -190,7 +195,7 @@ Mylapore Fine Arts Club Hall - TAG
 New No 45 Old No 16, Musiri Subramanian Road/ Oliver Road, LANDMARK: Next Isabels Hospital
 Mylapore, 044 2499 7755, 044 2499 7755
 December 2026 Events Count
-24
+25
 Narada Gana Sabha - Main Hall
 #314, TTK Road
 Alwarpet, 044 2499 3201
@@ -200,7 +205,7 @@ Narada Gana Sabha - Swami Haridhos Giri - Mini Hall
 314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-35
+36
 NDFC - Tagore Film Centre
 Music College Road, State Bank of India Colony,,
 Raja Annamalai Puram,, 24622939
@@ -225,7 +230,7 @@ Ragasudha Hall
 85/ Near Nageshwararao Park, 3/2, Luz Ave, Bhaskarapuram
 Mylapore, 044 2499 2672 , 044 2499 2672
 December 2026 Events Count
-48
+51
 Rajah Annamalai Mandram
 No 5, Rajah Annamalai Mandram, Esplanade Road, Opp to Tiruvalluvar Bus Terminus
 BROADWAY, 044 2534 1958
@@ -245,12 +250,12 @@ Rasika Ranjani Sabha Mini Hall
 No.30/1, Sundareswarar Street Near Lady Sivaswamy School
 Mylapore, 86103 57987, 044 2464 1767
 December 2026 Events Count
-36
+39
 RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall
 No 30/1, Sundareswarar Street, Mylapore, Near Sivaswamy School
 Mylapore, 9884190454, 044 - 24641767
 December 2026 Events Count
-35
+36
 Sasthri Hall (Srinivasa Sastri Hall - Auditorium)
 Luz Church Rd, Kapali Thottam, Near Mylapore Club Auditorium (044) 24460767, (044) 24997608 Luz Church Road,
 Mylapore, 044 24997608, 044 24460767 or 044 24997608
@@ -260,7 +265,7 @@ Sastra University - Chennai Campus
 Vadapalani (Behind AVM Theatre)
 Vadapalani, 04362 350001 ext 9
 December 2026 Events Count
-5
+7
 Sath Sangam Hall
 Sath Sangam Street, Venkatapuram
 Near: Karur Vysya Bank, Ambattur, 9444087452
@@ -325,7 +330,7 @@ Srikara Anjaneya Raghavendra Sannidhanam
 No:8 Salai Street, (Near R.R. Sabha)
 Girija Garden, Mylapore, 9841054106/9677216295
 December 2026 Events Count
-4
+10
 Sringeri Bharathi Vidyashram
 Number 20, Venkatanarayana Road Parthasarathi Puram
 T. Nagar, 04424348964 , 04424348964
@@ -335,7 +340,7 @@ Sringeri Jagadguru Pravachana Mandiram
 New no:23 (old no:9) Jeth Nagar, (opp to Mandavelli MRTS), Sringeri Mutt Road
 Raja Annamalai Puram, **, 044-24957074
 December 2026 Events Count
-9
+10
 Sriram Ganesh Mahal
 Dr. Rajendra Prasad Road, Raghava Nagar
 Hasthinapuram
@@ -385,12 +390,12 @@ Vani Mahal - Sri P. Obul Reddy Hall
 103, Gopathi Narayanaswami Chetty Rd, Parthasarathi Puram
 T. Nagar, 09840619255, 09840619255
 December 2026 Events Count
-26
+30
 Vidya Bharathi Kalyana Mandapam
 55, Bheema Sena Garden St, Rangaiah Garden
 Mylapore, 044 2499 1248
 December 2026 Events Count
-34
+44
 VIRTUAL MEDIA - ONLINE
 Online
 December 2026 Events Count
