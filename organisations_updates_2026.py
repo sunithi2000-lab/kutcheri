@@ -72,3 +72,10 @@ _append("Bharatiya Vidya Bhavan, Chennai Kendra", "Note 17 Dec 2026: the second 
 _append("Anujan Broadcast & Sreedaya Trust", "Note 17 Dec 2026: allevents.in lists the same series at Sri Ramanujar Millennium Hall (15–31 Dec, tickets on BookMyShow) as \"Margazhi Utsavam 2026\" at \"Arangam 360\" – the \"Aragngam 360\" entry in Mylapore Times' sabha-schedules list is this festival.")
 _append("Kartik Fine Arts", "Also 2 Jan 2027, 6.30 pm, Vishruthi Girish at GRT Grand, T. Nagar (\"Karthik Fine Arts, GRT Grand\" on violinist Dr. Subhashree Sivaramakrishna's schedule sheet, 17 Dec 2026 – not in the society's own PDF; check before going).")
 _append("Charsur Arts Foundation", "Also 6 Jan 2027, 6 pm, Spoorthi Rao at My Bungalow (her season schedule sheet on mychennaicity.in, 17 Dec 2026).")
+
+# 2026-12-18: Bharatiya Vidya Bhavan (17 Dec concerts of the second part), VVS Foundation (Swagatham Festival evenings seen), Thumbai Centre for Arts (TAG Centre concert),
+#   Tamil Cultural Academy (conflicting 19 Dec listing).
+_append("Bharatiya Vidya Bhavan, Chennai Kendra", "Note 18 Dec 2026: four 17 Dec concerts of the second part (10 am, 11.30 am, 4.30 pm and 7.30 pm, Bhavan Mini Hall) added from chennaievent.com's listing; later dates still not printed.")
+_append("VVS Foundation & SaMaa Arts", "Note 18 Dec 2026: chennaievent.com's listing shows the Swagatham Festival's evening concerts at the same Sannidhanam (16 Dec: 5 pm Lavanya Balasubramanian, 6.45 pm Sattur Krishna Ramarathinam – past, not listed); the Swagatham programme itself has not been seen.")
+_append("Thumbai Centre for Arts", "Also held a Carnatic concert on 16 Dec 2026, 6.30 pm, at the TAG Centre, Alwarpet (S. Mahathi; chennaievent.com – past, not listed).")
+_append("Tamil Cultural Academy", "Note 18 Dec 2026: for 19 Dec evening chennaievent.com prints Dr. Sudha Raghunathan (\"Mahakavi Padalkal\", 6.30 pm) while RagaFlow's listing from the academy's posters prints Nithyasree Mahadevan (7 pm) – check before going.")

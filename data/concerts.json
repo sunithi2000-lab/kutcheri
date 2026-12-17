@@ -13485,6 +13485,32 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "as-2026-12-17-1000-madhumitad",
+  "date": "2026-12-17",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Madhumita Doraiswamy",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Madhumita Doraiswamy",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Vocal\", Thu 17 Dec, 10 am, Bhavan Mini Hall (PAC Ramasamy Hall) (watcher snapshot of 16 Dec 2026, read 18 Dec 2026). Accompanists and entry not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-17-1000-nachiketha",
   "date": "2026-12-17",
   "start": "10:00",
@@ -13664,6 +13690,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "as-2026-12-17-1130-swathisrik",
+  "date": "2026-12-17",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Swathi Srikrishna",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Swathi Srikrishna",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Vocal\", Thu 17 Dec, 11.30 am, Bhavan Mini Hall (PAC Ramasamy Hall) (watcher snapshot of 16 Dec 2026, read 18 Dec 2026). Accompanists and entry not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "md-2026-12-17-1130",
@@ -14665,6 +14717,32 @@
   "note": ""
  },
  {
+  "id": "as-2026-12-17-1630-poojasupra",
+  "date": "2026-12-17",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Pooja & Supraja Suresh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Pooja & Supraja Suresh",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Vocal Duo\", Thu 17 Dec, 4.30 pm, Bhavan Mini Hall (PAC Ramasamy Hall) (watcher snapshot of 16 Dec 2026, read 18 Dec 2026). Accompanists and entry not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-17-1630-ksvishnude",
   "date": "2026-12-17",
   "start": "16:30",
@@ -15171,6 +15249,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "'Isai Peroli' title. Listed with B. Ananthakrishnan, Poongulam Subramaniam, N. Rajaraman (ghatam) (instruments not printed except where shown). No category printed (vocal assumed). Hall printed as Bharatiya Vidya Bhavan Main Hall. Entry not printed.",
   "fetched": "2026-11-26"
+ },
+ {
+  "id": "as-2026-12-17-1930-shimogakku",
+  "date": "2026-12-17",
+  "start": "19:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Shimoga K. Kumaraswamy",
+  "main_instrument": "Saxophone",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Shimoga K. Kumaraswamy",
+    "instrument": "Saxophone",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Saxophone\", Thu 17 Dec, 7.30 pm, Bhavan Mini Hall (PAC Ramasamy Hall), with \"Master Pravin Pundit\" (role not printed) (watcher snapshot of 16 Dec 2026, read 18 Dec 2026). Accompanists and entry not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "vvs-2026-12-18-0600",
@@ -19895,7 +19999,7 @@
   "area": "R.A. Puram",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Printed \"31st year Celebration – Mega Isai Vizha – Mahakavi Padalkal – Live – For Tickets/Pass visit www.mdnd.in\", Sat 19 Dec, 7 pm, Image Auditorium (watcher snapshot of 2 Dec 2026, read 3 Dec 2026). No organiser printed (NatyaNetwork lists the same \"31st Year Celebrations\" at Image Auditorium under Tamil Cultural Academy – not assumed). A concert of Mahakavi Bharathi's songs. Organiser found 9 Dec 2026: RagaFlow lists it under Tamil Cultural Academy (Chennaiyil Mega Isai Vizha; it credits the organiser's posters) as \"Perumalin Perumai\" – the theme differs between listings, so check the programme.",
+  "note": "Printed \"31st year Celebration – Mega Isai Vizha – Mahakavi Padalkal – Live – For Tickets/Pass visit www.mdnd.in\", Sat 19 Dec, 7 pm, Image Auditorium (watcher snapshot of 2 Dec 2026, read 3 Dec 2026). No organiser printed (NatyaNetwork lists the same \"31st Year Celebrations\" at Image Auditorium under Tamil Cultural Academy – not assumed). A concert of Mahakavi Bharathi's songs. Organiser found 9 Dec 2026: RagaFlow lists it under Tamil Cultural Academy (Chennaiyil Mega Isai Vizha; it credits the organiser's posters) as \"Perumalin Perumai\" – the theme differs between listings, so check the programme. Note 18 Dec 2026: chennaievent.com's listing prints the academy's 19 Dec evening at Image Auditorium as \"31st year Celebration – Mega Isai Vizha – Mahakavi Padalkal\", 6.30 pm, with Dr. Sudha Raghunathan, while RagaFlow's listing (from the academy's posters) prints Nithyasree Mahadevan, \"Perumalin Perumai\", 7 pm – check before going.",
   "fetched": "2026-10-12"
  },
  {
@@ -21916,6 +22020,16 @@
     "name": "Ramana Balachandhran",
     "instrument": "Veena",
     "role": "main"
+   },
+   {
+    "name": "Sumesh Narayanan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "G. Guruprasanna",
+    "instrument": "Kanjira",
+    "role": "accompanist"
    }
   ],
   "entry": "Ticketed",
@@ -21925,7 +22039,7 @@
   "area": "Thiruvanmiyur",
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
-  "note": "Accompanists per the artist's season poster: Sumesh Narayanan (mridangam), G. Guruprasanna (kanjira). Presented by Carnatica and Sri Parthasarathy Swami Sabha (MDnD listing); festival name and venue from indian-heritage.org's 2026–27 season page. Accompanists not listed.",
+  "note": "Accompanists per the artist's season poster: Sumesh Narayanan (mridangam), G. Guruprasanna (kanjira). Presented by Carnatica and Sri Parthasarathy Swami Sabha (MDnD listing); festival name and venue from indian-heritage.org's 2026–27 season page. Accompanists not listed. Accompanists added 18 Dec 2026 from the artist's own Margazhi 2026 page (\"Carnatica, veena slot\", Sumesh Narayanan, G. Guruprasanna; tickets on MDnD).",
   "fetched": "2026-11-17"
  },
  {
@@ -27117,6 +27231,16 @@
     "name": "Ramana Balachandhran",
     "instrument": "Veena",
     "role": "main"
+   },
+   {
+    "name": "Patri Satishkumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Chandrasekara Sharma",
+    "instrument": "Ghatam",
+    "role": "accompanist"
    }
   ],
   "entry": "Ticketed",
@@ -27126,7 +27250,7 @@
   "area": "Mylapore",
   "source_url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304",
   "source_label": "MDnD listing",
-  "note": "Accompanists per the artist's season poster: Patri Satishkumar (mridangam), Chandrasekara Sharma (ghatam). Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website.",
+  "note": "Accompanists per the artist's season poster: Patri Satishkumar (mridangam), Chandrasekara Sharma (ghatam). Venue as printed on the sabha's MDnD festival page (Vidya Bharathi Kalyana Mandapam); street address from the sabha's website. Accompanists added 18 Dec 2026 from the artist's own Margazhi 2026 page (Patri Satish Kumar, Chandrasekara Sharma; tickets on MDnD).",
   "fetched": "2026-10-25"
  },
  {
@@ -47117,6 +47241,11 @@
     "name": "Ramana Balachandhran",
     "instrument": "Veena",
     "role": "main"
+   },
+   {
+    "name": "Patri Satishkumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
    }
   ],
   "entry": "Ticketed",
@@ -47126,7 +47255,7 @@
   "area": "Teynampet",
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
-  "note": "Accompanists per the artist's season poster: Patri Satishkumar (mridangam).",
+  "note": "Accompanists per the artist's season poster: Patri Satishkumar (mridangam). Accompanist added 18 Dec 2026 from the artist's own Margazhi 2026 page (Patri Satish Kumar; tickets on MDnD or Charsur).",
   "fetched": "2026-10-18"
  },
  {
@@ -50741,6 +50870,16 @@
     "name": "Ramana Balachandhran",
     "instrument": "Veena",
     "role": "main"
+   },
+   {
+    "name": "Anantha R. Krishnan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "G. Guruprasanna",
+    "instrument": "Kanjira",
+    "role": "accompanist"
    }
   ],
   "entry": "Ticketed",
@@ -50750,7 +50889,7 @@
   "area": "Alwarpet / TTK Road",
   "source_url": "https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400",
   "source_label": "MDnD listing",
-  "note": "Accompanists per the artist's season poster: Anantha R. Krishnan (mridangam), G. Guruprasanna (kanjira).",
+  "note": "Accompanists per the artist's season poster: Anantha R. Krishnan (mridangam), G. Guruprasanna (kanjira). Accompanists added 18 Dec 2026 from the artist's own Margazhi 2026 page (Anantha R. Krishnan, G. Guruprasanna; tickets on MDnD).",
   "fetched": "2026-11-12"
  },
  {
