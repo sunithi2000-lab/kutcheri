@@ -1,6 +1,9 @@
 # https://www.bandsintown.com/c/chennai-india
-# fetched 2026-12-10T07:04Z
+# fetched 2026-12-18T21:16Z
 Get app
+Get the app
+Sign up
+Log in
 Venues
 Cities
 Festivals
@@ -15,9 +18,6 @@ Français
 Português
 日本語
 Deutsch
-Get the app
-Sign up
-Log in
 City
 Chennai, India
 Get tickets to upcoming concerts, live shows, festivals, and events in Chennai, India. Enjoy personalized concert recommendations and stay connected with your favorite artists. Explore live music events near you, or browse by genre, venues, artists, and more.
@@ -26,36 +26,36 @@ All dates
 Free shows
 All genres
 Popular concerts & live events in Chennai, India
-Veeramani Raju
-Tue, Dec 15 • 5 PM
-GKS Convention Centre
 Sid Sriram
 Sun, Dec 20 • 4 PM
 Bharat Kalachar
-Sanjay Subrahmanyan
-Thu, Dec 24 • 6:30 PM
-Muthamizh Peravai ,T.N Rajarathinam Kalai Arangam
 Sivasri Skandaprasad
 Fri, Dec 25 • 4:30 PM
 Bharat Kalachar
 Rajhesh Vaidhya
 Sat, Dec 26 • 10:30 AM
 Bharat Kalachar
+Sooryagayathri
+Sat, Dec 26 • 4:30 PM
+Bharat Kalachar
 Lydian Nadhaswaram
 Sat, Dec 26 • 6 PM
 Sir Mutha Venkatasubba Rao Concert Hall
-Ganesh Kumaresh
-Fri, Jan 1, 2027 • 10:30 AM
-Bharat Kalachar
+Sanjay Subrahmanyan
+Mon, Dec 28 • 6:30 PM
+M. S. Subbulakshmi Auditorium
 Siennor
 Sat, Jan 2, 2027 • 6:30 PM
 Aura Studios
-S. J. Jananiy
-Sun, Jan 3, 2027 • 5 PM
-Panigraha
-Saindhavi
-Fri, Jan 15, 2027 • 7 PM
+Mahesh Kale
+Mon, Jan 11, 2027 • 7 PM
 Kamarajar Arangam
+Unnikrishnan
+Tue, Jan 12, 2027 • 7 PM
+Kamarajar Arangam
+S. J. Jananiy
+Sat, Jan 16, 2027 • 4:30 PM
+Bharat Kalachar
 Harris Jayaraj
 Sat, Feb 27, 2027 • 7 PM
 YMCA Ground
@@ -65,54 +65,54 @@ Four Points by Sheraton Chennai OMR
 Shreya Ghoshal
 Sat, Mar 20, 2027 • 6 PM
 YMCA Ground
+Hiphop Tamizha
+Sat, May 29, 2027 • 6:30 PM
+YMCA Ground
 Recently announced
-Sid Sriram
-Sun, Jan 17, 2027 • 4 PM
+Hiphop Tamizha
+Sat, May 29, 2027 • 6:30 PM
+YMCA Ground
+Mahesh Kale
+Mon, Jan 11, 2027 • 7 PM
 Kamarajar Arangam
-Saindhavi
-Fri, Jan 15, 2027 • 7 PM
-Kamarajar Arangam
-Siennor
-Sat, Jan 2, 2027 • 6:30 PM
-Aura Studios
-Vishaka Hari
-Sun, Jan 17, 2027 • 7 PM
-Kamarajar Arangam
-Sandeep Narayan
-Sat, Jan 16, 2027 • 7 PM
+Tripla Music
+Sat, Dec 19 • 5:30 PM
+Lucky V5 Mini Party Hall & Lawn
+Ghibran
+Sat, Jan 9, 2027 • 5 PM
+YMCA Royapettah
+Anbu Original
+Sat, Jan 9, 2027 • 5 PM
+YMCA Royapettah
+Anbu Maanthra Shakti Potri
+Sat, Jan 9, 2027 • 5 PM
+YMCA Royapettah
+Anbu Maanthra Kutti Vocals
+Sat, Jan 9, 2027 • 5 PM
+YMCA Royapettah
+Anbu Maanthra Arumuga Thunai
+Sat, Jan 9, 2027 • 5 PM
+YMCA Royapettah
+Sai Vignesh
+Sun, Dec 27 • 4 PM
+SRI RAMANUJAR MILLENNIUM HALL
+Navin Kumar
+Sun, Dec 27 • 6 PM
+Trinity Studio
+Aayush Thapliyal
+Sat, Dec 19 • 8 PM
+Trinity Studio
+Srinidhi Sriprakash
+Sun, Mar 21, 2027 • 6:05 PM
 Kamarajar Arangam
 S.P. Charan
-Sat, Jan 9, 2027 • 7 PM
+Sun, Mar 21, 2027 • 6:05 PM
 Kamarajar Arangam
-Sooryagayathri
-Wed, Jan 13, 2027 • 4 PM
+Mano
+Sun, Mar 21, 2027 • 6:05 PM
 Kamarajar Arangam
-Sivasri Skandaprasad
-Sat, Jan 16, 2027 • 4 PM
-Kamarajar Arangam
-Trichur Brothers
-Wed, Jan 13, 2027 • 7 PM
-Kamarajar Arangam
-KiLLATK
-Sat, Dec 19 • 6 PM
-Mirabilis
-Uthara Unnikrishnan
-Tue, Jan 12, 2027 • 7 PM
-Kamarajar Arangam
-Unnikrishnan
-Tue, Jan 12, 2027 • 7 PM
-Kamarajar Arangam
-Rajhesh Vaidhya
-Thu, Jan 14, 2027 • 7 PM
-Kamarajar Arangam
-Nithyasree Mahadevan
-Thu, Jan 14, 2027 • 4 PM
-Kamarajar Arangam
-Haricharan
-Fri, Jan 15, 2027 • 7 PM
-Kamarajar Arangam
-Ranjani-Gayatri
-Fri, Jan 15, 2027 • 4 PM
+Vishaka Hari
+Sun, Jan 17, 2027 • 7 PM
 Kamarajar Arangam
 Chennai venue map
 View all
@@ -120,42 +120,42 @@ YMCA Royapettah
 2 events coming up
 345 followers
 YMCA Ground
-2 events coming up
-247 followers
+3 events coming up
+253 followers
 Sir Mutha Venkatasubba Rao Concert Hall
 5 events coming up
 236 followers
 Kamarajar Arangam
-16 events coming up
-156 followers
+20 events coming up
+159 followers
 Narada Gana Sabha
 2 events coming up
 108 followers
 Bharat Kalachar
-18 events coming up
-86 followers
+15 events coming up
+87 followers
 Aura Studios
 2 events coming up
-82 followers
+83 followers
 Vani Mahal
 1 events coming up
 70 followers
 Muthamizh Peravai ,T.N Rajarathinam Kalai Arangam
 2 events coming up
-56 followers
+57 followers
 M. S. Subbulakshmi Auditorium
 1 events coming up
-35 followers
-Sri Krishna Gana Sabha Main Hall
-2 events coming up
-7 followers
+37 followers
 Sri Thyaga Brahma Gana Sabha
 1 events coming up
 7 followers
-GKS Convention Centre
+Sri Krishna Gana Sabha Main Hall
+2 events coming up
+7 followers
+Four Points by Sheraton Chennai OMR
 1 events coming up
-1 followers
-Raja Annamalai Mandram
+2 followers
+SRI RAMANUJAR MILLENNIUM HALL
 1 events coming up
 0 followers
 Mirabilis
@@ -181,6 +181,9 @@ Indian Institute Of Technology–Madras (IIT–Madras) - Chennai, India
 Circus Bangalore 2026
 December 18 – 19, 2026
 District Arena @ Terraform - Bengaluru, India
+Bloom In Green 2027
+February 5 – 7, 2027
+Terrea by Wonderla - Bengaluru, India
 Concerts near Chennai, India
 Tiruvottiyur, India
 Manali, India
@@ -210,23 +213,23 @@ Free shows
 All genres
 All artists
 Akshay Anantapadmanabhan
-Fri, Dec 11 • 4:00 PM
-Anahita & Apoorva w/ Dushyanth Sridhar | Bharatiya Vidya Bhavan | Margazhi Music Season
+Sat, Dec 19 • 2:00 PM
+Spoorthi Rao | Image Auditorium | Margazhi Music Season
+S. J. Jananiy
+Sat, Dec 19 • 4:00 PM
+Kalaimamani S. J. Jananiy, Carnatic Classical Keyboard Concert
+Tripla Music
+Sat, Dec 19 • 5:30 PM
+Lucky V5 Mini Party Hall & Lawn
 Akshay Anantapadmanabhan
-Sun, Dec 13 • 4:00 PM
-Kruthi Vittal | Karthik Fine Arts | Margazhi Music Season
-S. P. Sailaja
-Sun, Dec 13 • 6:30 PM
-Thenisai Saaral
-Trichur Brothers
-Mon, Dec 14 • 6:30 PM
-Trichur Brothers Present Classical Concert
-Veeramani Raju
-Tue, Dec 15 • 5:00 PM
-Pallikattu Sabarimalaikku Veeramani Raju
-Anil Srinivasan
-Thu, Dec 17 • 6:30 PM
-Mandolin Day: U Rajesh & Anil Srinivasan
+Sat, Dec 19 • 6:00 PM
+Trichur Brothers | APL Global | Margazhi Music Season
+KiLLATK
+Sat, Dec 19 • 6:00 PM
+DJ Killa - Live In Chennai - Mirabilis, ECR
+Unnikrishnan
+Sat, Dec 19 • 6:30 PM
+Unnikrishnan & Uthara Present Classical Concert
 View all
 Frequently asked questions about Chennai
 What are the most popular concert and event venues in Chennai?
