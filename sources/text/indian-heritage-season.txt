@@ -1,12 +1,12 @@
 # https://www.indian-heritage.org/musicseason/sch.html
-# fetched 2026-12-17T21:27Z
+# fetched 2026-12-18T19:31Z
 Music Season
 Schedule
 Awards
 Sabhas
 Schedule for 2026 - 2027
 December (Madras) Chennai Music Season Concerts
-Chennai -- A | B | C | G | H | I | K | L | M | N | P | R | S | T | Other Cities | Awards
+Chennai -- A | B | C | G | H | I | K | L | M | N | P | R | S | T | W | Other Cities | Awards
 Aalap
 THE DIASPORA DANCE FESTIVAL 4th edition (29 Dec 2026)
 9:30 AM - Shreya Murthy (Singapore)
@@ -194,6 +194,8 @@ Sri Thyaga Brahma Gana Sabha
 37th Bharatham Festival (2 Jan - 3 Feb 2027)
 Venue: Sri.P.Obul Reddy Hall, Vani Mahal, 103, GN Raod, TNagar, Chennai
 Schedule ; Tickets (mdnd.in)
+* There is a change in the schedule on 19th Dec 2026, 4pm
+It is a Carnatic classical keyboard concert by S. J. Jananiy (not vocal)
 Sruthi Laya Kendra (Guru Karaikudi R Mani)
 39th Winter Music Festival (26-27 Dec 2026)
 Schedule ; fb
@@ -243,6 +245,14 @@ The Rotary Club of Madras Coromandel
 22nd Edition of Sterling - Rotary Parallel Music Fest 2026 (3 Dec 2026)
 Schedule (rizones45678.org)
 Venue: Kasturi Srinivasan Hall, The Music Academy, Chennai
+World Brahmins Welfare Association WBWA
+13th Anniversary Celebrations (3 Jan 2027)
+Award Ceremony and Carnatic Vocal Concert by S.J.Jananiy & Team (3 Jan 2027, 5.00pm)
+Vocal: Cuddalore S.J.Jananiy
+Violin: Shraddha Ravindran
+Mridangam: Melakaveri K.Balaji
+Kanjira: Dr. K.R.Sivaramakrishna
+Tambura: Girija
 Awards 2026 - 2027
 FESTIVALS / PROGRAMMES IN OTHER CITIES
 *
@@ -357,7 +367,7 @@ karnatikbuzz.com
 chennaidecemberseason.com
 natyanetwork.com
 fb (brahmanandha.saraswathi)
-TOP -- Chennai -- A | B | C | G | H | I | K | L | M | N | P | R | S | T | Other Cities | Awards
+TOP -- Chennai -- A | B | C | G | H | I | K | L | M | N | P | R | S | T | W | Other Cities | Awards
 COMMENT
 indian-heritage.org maintained by Sumathi, Saigan Connection
 Indian Heritage (indian-heritage.org) is a web site (only) to share information, not an organisation. I do not conduct or organise events

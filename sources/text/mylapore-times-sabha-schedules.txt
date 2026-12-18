@@ -1,8 +1,8 @@
 # https://season.mylaporetimes.com/sabha-schedule/
-# fetched 2026-12-17T21:27Z
+# fetched 2026-12-18T19:31Z
 Sabha Schedule
 Sl.No Sabha
-1. Aragngam 360 @ SRM HALL
+1. Arangam 360 @ SRM HALL
 2. Bharatiya Vidya Bhavan
 3. Brahma Gana Sabha
 4. Charsur Arts Foundation

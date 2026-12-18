@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi?day=all&type=music
-# fetched 2026-12-17T21:27Z
+# fetched 2026-12-18T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -51,13 +51,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 971 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 972 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 190
 Music
-720
+721
 Everything
-971
+972
 Sabhas
 Artists
 Add your programme
@@ -149,9 +149,9 @@ Aalaap
 Roshini Fine Arts
 Beachville Coffee Roasters
 Chennaiyil Sangeeth Utsav
+Anandha Margazhi
 Crazy Creations
 MDnD
-Anandha Margazhi
 Gems of Margazhi - From the House of Meenu Subbiah
 Kutcheri Labs by Voxguru
 Tamil Isai Sangam
@@ -182,7 +182,7 @@ Luz (2)
 Main Hall (1)
 Mandaveli-R.A. Puram (2)
 Mini Hall (5)
-Mylapore (289)
+Mylapore (290)
 Nanganallur (1)
 Royapettah (1)
 T-Nagar (1)
@@ -417,6 +417,7 @@ Gayatri Venkataraghavan - Vocal
 Gayatri Venkatraghavan
 Ghatam Ensemble
 Giridharan
+Gowri Salem
 Guru Bharadwaaj, Christopher Gurusamy & Dr Apoorva Jayaraman
 Guru Rhadha
 H. Sooryanarayanan
@@ -929,13 +930,9 @@ Search
 Next up
 Free entry only
 7:00 am
-in 3 h 51 min
+in 5 h 45 min
 Namasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj
 Sri Krishna Gana Sabha · T. Nagar · Free
-9:00 am
-in 5 h 51 min
-U.P. Raju & Nagamani
-The Music Academy · Mylapore · Free
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -1057,8 +1054,8 @@ Sat
 Jan 23
 Sun
 Jan 24
-All music 720
-Vocal 384
+All music 721
+Vocal 385
 Instrumental 104
 Harikatha & Namasankeerthanam 39
 Lec-dems & talks 2
@@ -1067,7 +1064,7 @@ Concert (type not listed) 61
 Students' music performance 2
 Devotional music 2
 The whole season
-720 CONCERTS FOUND
+721 CONCERTS FOUND
 Free
 Ticketed
 SUN 15 NOV
@@ -3311,6 +3308,13 @@ Music
 Vijayanti Pappu for Anandha Margazhi
 INSTRUMENTAL
 INDIAN STAGE
+MDnD Performance Centre, MylaporeFree
+MON 21 DEC
+10:00 am
+Music
+Gowri Salem
+VOCAL
+Anandha Margazhi
 MDnD Performance Centre, MylaporeFree
 MON 21 DEC
 11:00 am

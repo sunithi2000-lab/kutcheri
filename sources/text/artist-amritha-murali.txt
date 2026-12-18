@@ -1,27 +1,17 @@
 # https://amrithamurali.com/concerts.html
-# fetched 2026-12-17T21:27Z
+# fetched 2026-12-18T19:31Z
 Skip to content
 Concerts
 Chennai
 NEXT
-Thursday 17 December
-6:45 pm
-The Music Academy
+Saturday 19 December
+3:30 pm
+Narada Gana Sabha
 View all upcoming ↓
 Margazhi Season
 December 2026 – January 2027
 View Schedule
 Upcoming concerts
-CHENNAI
-17
-December
-Ticketed
-The Music Academy
-Thursday · 6:45 pm
-Violin: RK Shriramkumar
-Mridangam: N Manoj Siva
-Kanjira: KV Gopalakrishnan
-Add to Calendar
 CHENNAI
 19
 December
@@ -131,6 +121,13 @@ Kanjira: Anirudh Athreya
 Add to Calendar
 Recently
 CHENNAI
+17
+December
+The Music Academy
+Violin: RK Shriramkumar
+Mridangam: N Manoj Siva
+Kanjira: KV Gopalakrishnan
+CHENNAI
 14
 December
 Krishna Gana Sabha
@@ -178,12 +175,4 @@ Kartik Fine Arts
 Violin: RK Shriramkumar
 Mridangam: N Manoj Siva
 Ghatam: S Krishna
-DUBAI
-1
-November
-Tour of Dubai: Live Concert
-Musico · Sports Bay, Karama, Dubai
-Violin: Karthik Menon
-Mridangam: NJ Nandagopal
-Morsing: N Amruth Kumar
 © 2026 Amritha Murali
