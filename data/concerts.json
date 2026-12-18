@@ -15416,6 +15416,32 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "as-2026-12-18-1000-vaishnaviv",
+  "date": "2026-12-18",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Vaishnavi Venkat",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vaishnavi Venkat",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Vocal\", Fri 18 Dec, 10 am, Bhavan Mini Hall (PAC Ramasamy Hall) (watcher snapshot of 17 Dec 2026, read 19 Dec 2026). Accompanists and entry not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-18-1000-vigneshsha",
   "date": "2026-12-18",
   "start": "10:00",
@@ -15621,6 +15647,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "as-2026-12-18-1130-karthikraj",
+  "date": "2026-12-18",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Karthik Raju",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Karthik Raju",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Vocal Event\", Fri 18 Dec, 11.30 am, Bhavan Mini Hall (PAC Ramasamy Hall) (watcher snapshot of 17 Dec 2026, read 19 Dec 2026). Accompanists and entry not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "md-2026-12-18-1130",
@@ -16701,6 +16753,32 @@
   "note": ""
  },
  {
+  "id": "as-2026-12-18-1630-maharajapu",
+  "date": "2026-12-18",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Maharajapuram S. Ganesh Viswanathan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Maharajapuram S. Ganesh Viswanathan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Vocal Event\", Fri 18 Dec, 4.30 pm, Bhavan Mini Hall (PAC Ramasamy Hall) (watcher snapshot of 17 Dec 2026, read 19 Dec 2026). Accompanists and entry not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "cg-2026-12-18-1630",
   "date": "2026-12-18",
   "start": "16:30",
@@ -16891,6 +16969,32 @@
   "source_label": "Organiser's website",
   "note": "From the festival's website; entry not printed.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-18-1800-arunaprabh",
+  "date": "2026-12-18",
+  "start": "18:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Aruna Prabha Ranganathan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aruna Prabha Ranganathan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Vocal Event\", Fri 18 Dec, 6 pm, Bhavan Mini Hall (PAC Ramasamy Hall), as \"Arunaprabha Ranganathan\" (watcher snapshot of 17 Dec 2026, read 19 Dec 2026). Accompanists and entry not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-18-1800-charumathi",
@@ -17443,6 +17547,32 @@
   "source_url": "https://sandeepnarayan.in/concerts",
   "source_label": "Artist's website",
   "note": "Listed under \"Indian Fine Arts\" on the artist's site; tickets \"TBA\". Confirmed 24 Nov 2026 in the society's programme on NatyaNetwork's Margazhi 2026 listing (Fri 18 Dec, 7 pm, ticketed, Ethiraja Kalyana Nilayam).",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-18-1930-nskamakshi",
+  "date": "2026-12-18",
+  "start": "19:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "N.S. Kamakshi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "N.S. Kamakshi",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Vocal Event\", Fri 18 Dec, 7.30 pm, Bhavan Mini Hall (PAC Ramasamy Hall) (watcher snapshot of 17 Dec 2026, read 19 Dec 2026). Accompanists and entry not printed.",
   "fetched": "2026-10-12"
  },
  {
@@ -19977,6 +20107,32 @@
   "note": ""
  },
  {
+  "id": "as-2026-12-19-1845-karthiknar",
+  "date": "2026-12-19",
+  "start": "18:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Karthik Narayanan R.",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Karthik Narayanan R.",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "VVS Foundation & SaMaa Arts",
+  "festival": "Swagatham Festival",
+  "venue": "Sri Srikara Anjaneya Raghavendra Swami Sannidhanam, Girija Garden, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Swagatham Festival – Vocal Event\", Sat 19 Dec, 6.45 pm, Srikara Anjaneya Raghavendra Sannidhanam, Girija Garden, with Nanthesh Sivarajah (instrument not printed) (watcher snapshot of 17 Dec 2026, read 19 Dec 2026). Organiser not printed: the Swagatham Festival is one of VVS Foundation & SaMaa Arts' five festivals at this Sannidhanam (Mylapore Times). Entry not printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-19-1900-nithyasree",
   "date": "2026-12-19",
   "start": "19:00",
@@ -19999,7 +20155,7 @@
   "area": "R.A. Puram",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Printed \"31st year Celebration – Mega Isai Vizha – Mahakavi Padalkal – Live – For Tickets/Pass visit www.mdnd.in\", Sat 19 Dec, 7 pm, Image Auditorium (watcher snapshot of 2 Dec 2026, read 3 Dec 2026). No organiser printed (NatyaNetwork lists the same \"31st Year Celebrations\" at Image Auditorium under Tamil Cultural Academy – not assumed). A concert of Mahakavi Bharathi's songs. Organiser found 9 Dec 2026: RagaFlow lists it under Tamil Cultural Academy (Chennaiyil Mega Isai Vizha; it credits the organiser's posters) as \"Perumalin Perumai\" – the theme differs between listings, so check the programme. Note 18 Dec 2026: chennaievent.com's listing prints the academy's 19 Dec evening at Image Auditorium as \"31st year Celebration – Mega Isai Vizha – Mahakavi Padalkal\", 6.30 pm, with Dr. Sudha Raghunathan, while RagaFlow's listing (from the academy's posters) prints Nithyasree Mahadevan, \"Perumalin Perumai\", 7 pm – check before going.",
+  "note": "Printed \"31st year Celebration – Mega Isai Vizha – Mahakavi Padalkal – Live – For Tickets/Pass visit www.mdnd.in\", Sat 19 Dec, 7 pm, Image Auditorium (watcher snapshot of 2 Dec 2026, read 3 Dec 2026). No organiser printed (NatyaNetwork lists the same \"31st Year Celebrations\" at Image Auditorium under Tamil Cultural Academy – not assumed). A concert of Mahakavi Bharathi's songs. Organiser found 9 Dec 2026: RagaFlow lists it under Tamil Cultural Academy (Chennaiyil Mega Isai Vizha; it credits the organiser's posters) as \"Perumalin Perumai\" – the theme differs between listings, so check the programme. Note 18 Dec 2026: chennaievent.com's listing prints the academy's 19 Dec evening at Image Auditorium as \"31st year Celebration – Mega Isai Vizha – Mahakavi Padalkal\", 6.30 pm, with Dr. Sudha Raghunathan, while RagaFlow's listing (from the academy's posters) prints Nithyasree Mahadevan, \"Perumalin Perumai\", 7 pm – check before going. Update 19 Dec 2026: chennaievent.com's listing (watcher snapshot of 17 Dec 2026) now also prints Dr. Nithyashri Mahadevan for the academy's \"Mega Isai Vizha – Mahakavi Padalkal\", 19 Dec, 7 pm, Image Auditorium, MRC Nagar – the two listings now agree.",
   "fetched": "2026-10-12"
  },
  {
@@ -22398,6 +22554,32 @@
   "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
   "note": ""
+ },
+ {
+  "id": "as-2026-12-20-1845-nskamakshi",
+  "date": "2026-12-20",
+  "start": "18:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "N.S. Kamakshi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "N.S. Kamakshi",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "VVS Foundation & SaMaa Arts",
+  "festival": "Swagatham Festival",
+  "venue": "Sri Srikara Anjaneya Raghavendra Swami Sannidhanam, Girija Garden, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Swagatham Festival – Vocal\", Sun 20 Dec, 6.45 pm, Srikara Anjaneya Raghavendra Sannidhanam, Girija Garden, with Sanjay Sharma, Karun Salvady and Vivek Chellappa (instruments not printed) (watcher snapshot of 17 Dec 2026, read 19 Dec 2026). Organiser not printed: the Swagatham Festival is one of VVS Foundation & SaMaa Arts' five festivals at this Sannidhanam (Mylapore Times). Entry not printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "yadasts-2026-12-20-1900",
@@ -57095,11 +57277,11 @@
   "entry": "Free",
   "organisation": "Organiser not stated",
   "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sikkil Gurucharan\", Thu 31 Dec 2026, 6.30 pm, free (watcher snapshot read 7 Dec 2026); organiser, venue and accompanists not printed – check before going.",
+  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sikkil Gurucharan\", Thu 31 Dec 2026, 6.30 pm, free (watcher snapshot read 7 Dec 2026); organiser, venue and accompanists not printed – check before going. Venue found 19 Dec 2026 on events.apps4u.net's Margazhi 2026 season calendar: Thu 31 Dec, 6.30 pm, Tag Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar (organiser not printed).",
   "fetched": "2026-10-12"
  },
  {
@@ -67464,6 +67646,32 @@
   "fetched": "2026-11-21"
  },
  {
+  "id": "as-2027-01-11-1530-ashwathnar",
+  "date": "2027-01-11",
+  "start": "15:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Ashwath Narayanan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Ashwath Narayanan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Bharathi Vidyalaya Higher Secondary School, Perumbakkam",
+  "area": "Perumbakkam",
+  "source_url": "https://events.apps4u.net/",
+  "source_label": "apps4u season calendar",
+  "note": "Printed Mon 11 Jan 2027, 3.30 pm, \"Bharathi Vidyalaya Hr Sec School, Perumbakkam\", vocal, on events.apps4u.net's Margazhi 2026 season calendar (watcher snapshot of 17 Dec 2026, read 19 Dec 2026). Organiser, accompanists and entry not printed. A school venue (Amritha Murali, 11 Jan 10 am, and Anahita & Apoorva, 8 Jan 10 am, are listed at the same school) – check that visitors are welcome before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "nsu-2027-01-11-1600",
   "date": "2027-01-11",
   "start": "16:00",
@@ -67979,6 +68187,32 @@
   "source_label": "Organiser's website",
   "note": "Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-11-21"
+ },
+ {
+  "id": "as-2027-01-13-1530-ramakrishn",
+  "date": "2027-01-13",
+  "start": "15:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Ramakrishnan Murthy",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Ramakrishnan Murthy",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Bharathi Vidyalaya School",
+  "area": "Not stated",
+  "source_url": "https://events.apps4u.net/",
+  "source_label": "apps4u season calendar",
+  "note": "Printed Wed 13 Jan 2027, 3.30 pm, \"Bharathi Vidyalaya School, Chennai\", vocal, on events.apps4u.net's Margazhi 2026 season calendar (watcher snapshot of 17 Dec 2026, read 19 Dec 2026). Organiser, accompanists, entry and area not printed (possibly the Perumbakkam school). A school venue – check that visitors are welcome before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "nsu-2027-01-13-1600",
@@ -68546,6 +68780,32 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
   "source_label": "RagaFlow listing",
   "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2027-01-18-1700-kgayathri",
+  "date": "2027-01-18",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "K. Gayathri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "K. Gayathri",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Bharatiya Vidya Bhavan, East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://events.apps4u.net/",
+  "source_label": "apps4u season calendar",
+  "note": "Printed Mon 18 Jan 2027, 5 pm, \"Bharatiya Vidya Bhavan, East Mada Street, Mylapore\", vocal, on events.apps4u.net's Margazhi 2026 season calendar (watcher snapshot of 17 Dec 2026, read 19 Dec 2026). Organiser (not assumed to be the Bhavan), hall, accompanists and entry not printed – check before going.",
   "fetched": "2026-10-12"
  },
  {
