@@ -1,27 +1,27 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-18T21:16Z
+# fetched 2026-12-19T19:31Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(286)
-, 286 concerts
+(268)
+, 268 concerts
 Today
-(18)
-, 18 concerts
+(24)
+, 24 concerts
 This weekend
-(42)
-, 42 concerts
+(24)
+, 24 concerts
 This week
-(42)
-, 42 concerts
+(24)
+, 24 concerts
 All cities
 Chennai
-(286)
-, 286 concerts
+(268)
+, 268 concerts
 Bengaluru
-(56)
-, 56 concerts
+(60)
+, 60 concerts
 Mylapore
 (3)
 , 3 concerts
@@ -29,97 +29,6 @@ Free only
 (off)
 List
 WhatsApp text
-Sat, 19 Dec(18)
-, 18 events
-9:00 am IST
-Carnatic Vocal by Srinithya Parthasarathy
-The Mylapore Fine Arts Club
-Srinithya Parthasarathy (vocal), Tejas Murali (violin), Abinav Arvind (mridangam)
-Free
-9:00 am IST
-Vocal: Delhi P.Sunderrajan (Vocal)
-The Music Academy
-Delhi P. Sunder Rajan (vocal)
-Ticketed
-10:15 am IST
-Carnatic Vocal by Prithi Narasimhan
-The Mylapore Fine Arts Club
-Prithi Narasimhan (vocal), Saketh Pantula (violin), Gopal Ravindran (mridangam)
-Free
-11:45 am IST
-Vocal: R. Ratipriya (Vocal)
-The Music Academy
-R. Ratipriya (vocal)
-Ticketed
-1:30 pm IST
-Vocal: Vani Ramamurthi (Vocal)
-The Music Academy
-Vani Ramamurthi (vocal)
-Ticketed
-3:30 pm IST
-3.30 PM Carnatic Vocal by Amritha Murali | 6.30 PM Bharatanatyam by Shobana | Narada Gana Sabha
-Narada Gana Sabha
-Amritha Murali (vocal)
-Ticketed
-4:00 pm IST
-4.00 PM | Anahita Apoorva | 6.30 PM | K Bharat Sundar | Charsur Arts Foundation
-My Bungalow
-Anahita Apoorva, Bharat Sundar
-Ticketed
-4:00 pm IST
-Carnatic Vocal by Mambalam Sisters (Vijayalakshmi & Chitra)
-The Mylapore Fine Arts Club
-Vijayalakshmi (vocal), Chitra (vocal), Dr. R. Hemalatha (violin), Poongulam Subramaniam (mridangam) and 1 more
-Ticketed
-4:00 pm IST
-Carnatic Vocal Concert by S Mahathi
-Krishna Gana Sabha
-S. Mahathi (vocal), Anantha Krishnan (violin), Parupalli Phalgun (mridangam), G Guru Prasanna (kanjira)
-Ticketed
-4:00 pm IST
-4.00 PM Dr. SRIRAM PARASURAM (Vocal) | 6.30 PM SUDHA RAGUNATHAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam
-Sriram Parasuram (vocal), Sudha Ragunathan
-Ticketed
-4:00 pm IST
-Vocal: Trivandrum Dr.N.J.Nandini (Vocal)
-The Music Academy
-Trivandrum Dr.N.J.Nandini (vocal)
-Ticketed
-4:00 pm IST
-31st Year Celebrations - Mega Isai Vizha - Ramba Menaka & Oorvasi
-Image Auditorium
-Srekala Bharath (bharatanatyam), Thejas (bharatanatyam)
-Ticketed
-6:30 pm IST
-Unnikrishnan & Uthara | Carnatic Vocal Concert | Bharat Kalchar
-Bharat Kalachar
-P. Unnikrishnan (vocal), Uthara (vocal)
-Ticketed
-6:30 pm IST
-Carnatic Vocal by Sikkil C. Gurucharan
-The Mylapore Fine Arts Club
-Sikkil C. Gurucharan (vocal), S.R. Mahadeva Sharma (violin), S.V. Ramani (mridangam), S. Krishna (ghatam)
-Ticketed
-6:45 pm IST
-Vocal: Madurai T.N.S.Krishna (Vocal)
-The Music Academy
-Madurai T.N.S.Krishna (vocal)
-Ticketed
-7:00 pm IST
-31st Year Celebrations - Mega Isai Vizha - Perumalin Perumai
-Image Auditorium
-Nithyasree Mahadevan (vocal)
-Ticketed
-7:00 pm IST
-'Prism' by Nritya Choodamani - Bharatanatyam by Anita Ratnam
-Krishna Gana Sabha
-Anita Ratnam (bharatanatyam)
-Ticketed
-7:00 pm IST
-Ethiraja Kalyana Nilayam
-Trichur Brothers (vocal)
-Ticketed
 Sun, 20 Dec(24)
 , 24 events
 9:00 am IST
@@ -1575,8 +1484,7 @@ Fri, Dec
 no concerts
 19
 Sat, Dec
-18
-concerts
+no concerts
 20
 Sun, Dec
 24

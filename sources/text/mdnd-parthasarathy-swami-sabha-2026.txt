@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304
-# fetched 2026-12-18T21:16Z
+# fetched 2026-12-19T19:31Z
 Select Language
 English
 Tamil
@@ -23,12 +23,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-20 days shown
-18 December 2026
-Friday
-4.00 PM PRINCE RAMA VARMA (Vocal) | 6.30 PM N. VIJAY SIVA (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam, Chennai
-4:00 PM
+19 days shown
 19 December 2026
 Saturday
 4.00 PM Dr. SRIRAM PARASURAM (Vocal) | 6.30 PM SUDHA RAGUNATHAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA
