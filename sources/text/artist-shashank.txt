@@ -1,11 +1,7 @@
 # https://www.shashank.org/tours
-# fetched 2026-12-19T19:31Z
+# fetched 2026-12-19T20:26Z
 Skip to Main Content
 Upcoming Concerts
-Bhubaneshwar, India
-Sat, 19 Dec
-More info
-RSVP
 Chennai, India
 Sun, 20 Dec
 More info
@@ -27,6 +23,10 @@ Sun, 03 Jan
 More info
 Details
 Past Concerts
+Bhubaneshwar, India
+Sat, 19 Dec
+More info
+Details
 Chennai, India
 Fri, 18 Dec
 More info
@@ -93,10 +93,6 @@ More info
 Details
 Dharwad, Karnataka
 Mon, 07 Sept
-More info
-Details
-Bangalore, India
-Sat, 15 Aug
 More info
 Details
 Bangalore, India
