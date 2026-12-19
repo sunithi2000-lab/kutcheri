@@ -20547,27 +20547,27 @@
   "fetched": "2026-10-12"
  },
  {
-  "id": "bk-2026-12-20-1030-ritvikvadd",
+  "id": "as-2026-12-20-1030-athulkumar",
   "date": "2026-12-20",
   "start": "10:30",
   "end": "",
   "slot": "Morning",
-  "main_artist": "Ritvik Vaddi Rao",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
+  "main_artist": "Athul Kumar",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
   "performers": [
    {
-    "name": "Ritvik Vaddi Rao",
-    "instrument": "Vocal",
+    "name": "Athul Kumar",
+    "instrument": "Flute",
     "role": "main"
    },
    {
-    "name": "R. Naveen",
+    "name": "Indalur Shyam Raghav",
     "instrument": "Violin",
     "role": "accompanist"
    },
    {
-    "name": "Sriram Srinivasan",
+    "name": "G.N. Bhuvan",
     "instrument": "Mridangam",
     "role": "accompanist"
    },
@@ -20583,9 +20583,9 @@
   "venue": "Sri YGP Auditorium, No. 17, Thirumalai Road, T. Nagar, Chennai 600017",
   "area": "T. Nagar",
   "source_url": "https://www.bharatkalachar.com/38-bharat-kalachar.html",
-  "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
-  "note": "Details updated 8 Dec 2026 from Bharat Kalachar's own page (accompanists)."
+  "note": "Changed 20 Dec 2026: the sabha's own page prints \"Athul Kumar, Flute\" with Indalur Shyam Raghav (violin), G N Bhuvan (mridangam) and Samyuktha Sreeram (ghatam), Sun 20 Dec, 10.30 am, \"All Are Welcome\" – in the slot earlier listed as Ritvik Vaddi Rao (vocal), who now appears on 16 Jan.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "nsb-2026-12-20-1045",
@@ -39951,7 +39951,7 @@
   "source_url": "https://www.bharatkalachar.com/38-bharat-kalachar.html",
   "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
-  "note": ""
+  "note": "Note 20 Dec 2026: the sabha's page prints \"Surya Gayatri and Party, Vocal\" (ticketed), but allevents.in's listing (watcher snapshot of 18 Dec 2026) bills it \"Soorya Gayathri presents Devotional Songs\" – check before going."
  },
  {
   "id": "ct-2026-12-26-1630",
@@ -68535,28 +68535,33 @@
   "fetched": "2026-10-12"
  },
  {
-  "id": "bk-2027-01-16-1030-atulkumar",
+  "id": "as-2027-01-16-1030-ritvikyv",
   "date": "2027-01-16",
   "start": "10:30",
   "end": "",
   "slot": "Morning",
-  "main_artist": "Atul Kumar",
-  "main_instrument": "Flute",
-  "concert_type": "Instrumental",
+  "main_artist": "Ritvik YV",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
   "performers": [
    {
-    "name": "Atul Kumar",
-    "instrument": "Flute",
+    "name": "Ritvik YV",
+    "instrument": "Vocal",
     "role": "main"
    },
    {
-    "name": "Madurai M. Vijayaganesh",
+    "name": "M.K. Anantha Balasubramaniam",
     "instrument": "Violin",
     "role": "accompanist"
    },
    {
-    "name": "G.N. Bhuvan",
+    "name": "Sriram Srinivasan",
     "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "G. Ganapathy",
+    "instrument": "Ghatam",
     "role": "accompanist"
    }
   ],
@@ -68566,9 +68571,9 @@
   "venue": "Sri YGP Auditorium, No. 17, Thirumalai Road, T. Nagar, Chennai 600017",
   "area": "T. Nagar",
   "source_url": "https://www.bharatkalachar.com/38-bharat-kalachar.html",
-  "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
-  "note": "Details updated 8 Dec 2026 from Bharat Kalachar's own page (accompanists)."
+  "note": "Changed 20 Dec 2026: the sabha's own page prints \"Ritvik YV, Vocal\" with M K Anantha Balasubramaniam (violin), Sriram Srinivasan (mridangam) and G Ganapathy (ghatam), Sat 16 Jan, 10.30 am, \"All Are Welcome\" – in the slot earlier listed as Atul Kumar (flute), who now appears on 20 Dec.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2027-01-16-1400-gurupriyav",

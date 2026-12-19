@@ -74,3 +74,8 @@
 #   "Tag Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar"; organiser still not printed. And the Tamil Cultural Academy 19 Dec evening conflict is resolved.
 2026-12-31|18:30|Organiser not stated|Sikkil Gurucharan|SET|venue=TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar;area=T. Nagar|Venue found 19 Dec 2026 on events.apps4u.net's Margazhi 2026 season calendar: Thu 31 Dec, 6.30 pm, Tag Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar (organiser not printed).
 2026-12-19|19:00|Tamil Cultural Academy|Nithyasree Mahadevan|SET||Update 19 Dec 2026: chennaievent.com's listing (watcher snapshot of 17 Dec 2026) now also prints Dr. Nithyashri Mahadevan for the academy's "Mega Isai Vizha – Mahakavi Padalkal", 19 Dec, 7 pm, Image Auditorium, MRC Nagar – the two listings now agree.
+# 2026-12-20: Bharat Kalachar's own page (read 20 Dec 2026) swaps the 10.30 am artists of 20 Dec and 16 Jan – old rows removed; the corrected rows are in
+#   raw_artist_sites_more_2026.txt. And a note on 26 Dec 4.30 pm (billed "Devotional Songs" on allevents.in / Bandsintown-type listings fed by BookMyShow).
+2026-12-20|10:30|Bharat Kalachar|Ritvik Vaddi Rao|REMOVE||
+2027-01-16|10:30|Bharat Kalachar|Atul Kumar|REMOVE||
+2026-12-26|16:30|Bharat Kalachar|Surya Gayatri and Party|SET||Note 20 Dec 2026: the sabha's page prints "Surya Gayatri and Party, Vocal" (ticketed), but allevents.in's listing (watcher snapshot of 18 Dec 2026) bills it "Soorya Gayathri presents Devotional Songs" – check before going.
