@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=44564
-# fetched 2026-12-19T20:26Z
+# fetched 2026-12-20T19:31Z
 Select Language
 English
 Tamil
@@ -18,15 +18,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-13 days shown
-19 December 2026
-Saturday
-Carnatic Vocal by Aditya Madhavan | Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore, Chennai
-4:00 PM
-Carnatic Violin by Akkarai Sisters | Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore, Chennai
-6:30 PM
+12 days shown
 20 December 2026
 Sunday
 Divya Prabandam by Bhavya Hari | Anujan Broadcasts and Sri Dayaa Trust

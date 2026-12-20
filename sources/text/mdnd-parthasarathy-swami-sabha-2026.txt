@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304
-# fetched 2026-12-19T20:26Z
+# fetched 2026-12-20T19:31Z
 Select Language
 English
 Tamil
@@ -23,12 +23,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-19 days shown
-19 December 2026
-Saturday
-4.00 PM Dr. SRIRAM PARASURAM (Vocal) | 6.30 PM SUDHA RAGUNATHAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam, Chennai
-4:00 PM
+18 days shown
 20 December 2026
 Sunday
 4.00 PM CARNATICA BROTHERS (K.N.Shashikiran & P. Ganesh) (Vocal) | 6.30 PM RAMAKRISHNAN MURTHY (Vocal) | SRI PARTHASARATHY SWAMI SABHA

@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=30992
-# fetched 2026-12-19T20:26Z
+# fetched 2026-12-20T19:31Z
 Select Language
 English
 Tamil
@@ -25,18 +25,10 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-4 days shown
-19 December 2026
-Saturday
-10 AM Y.Gee Mahendra – United Amateur Artists Varadu Kutty Partichaikku Neramachu 2 | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
-SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM, Thiruvanmiyur, Chennai
-10:00 AM
-4.30 PM Katha Kutchery by Tulasidasa Charithram by U.Ve. Dushyant Sridhar and R.P. Shravan | 6.45 PM Carnatic Vocal Concert by Kunnakudi M. Balamuralikrishna | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
-SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
-4:30 PM
+3 days shown
 20 December 2026
 Sunday
-10 AM Crazy Creations Presents Maadhu Balaji and his team in Madhil Mel Maadhu | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
+10 AM TOM Mediaas presents Mounam Sangadam by YG Madhuvanthi and S Sureshvar | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
 SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM, Thiruvanmiyur, Chennai
 10:00 AM
 4.00 PM Carnatic Vocal Concert by Rahul Vellal | 6.30 PM Carnatic Veena Concert by Ramana Balachandhran | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
