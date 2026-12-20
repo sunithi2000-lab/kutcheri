@@ -568,7 +568,11 @@
    {"slug": "ragaflow-chennaiyil-sangeeth-utsav", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/chennaiyil-sangeeth-utsav", "follow_pdfs": false},
    {"slug": "mylapore-times-aragngam-360-2026", "kind": "sabha", "url": "https://season.mylaporetimes.com/schedules-2026/aragngam-schedule-2026.pdf", "follow_pdfs": true},
    {"slug": "allevents-chennai-festival", "kind": "aggregator", "url": "https://allevents.in/chennai/festival", "follow_pdfs": false},
-   {"slug": "apps4u-margazhi-2026", "kind": "aggregator", "url": "https://events.apps4u.net/", "follow_pdfs": false}
+   {"slug": "apps4u-margazhi-2026", "kind": "aggregator", "url": "https://events.apps4u.net/", "follow_pdfs": false},
+   {"slug": "ragaflow-sri-nandalala-religious-trust", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/sri-nandalala-religious-trust", "follow_pdfs": false},
+   {"slug": "ragaflow-gayatri-fine-arts", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/gayatri-fine-arts", "follow_pdfs": false},
+   {"slug": "ragaflow-anujan-broadcasts", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/anujan-broadcasts", "follow_pdfs": false},
+   {"slug": "ragaflow-live4you", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/live4you", "follow_pdfs": false}
  ],
  "_blocked_note": "BookMyShow, District, Bandsintown and chennaidecemberseason.com refuse automated visits (403/429); the research job checks them by web search instead."
 }

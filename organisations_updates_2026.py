@@ -88,3 +88,18 @@ _note("Tamil Cultural Academy", "for 19 Dec evening chennaievent.com prints Dr. 
 
 # 2026-12-20: Bharat Kalachar – two 10.30 am slots swapped on the sabha's own page; note on the 26 Dec 4.30 pm concert.
 _append("Bharat Kalachar", "Note 20 Dec 2026: the sabha's page now prints Athul Kumar (flute) on 20 Dec, 10.30 am, and Ritvik YV (vocal) on 16 Jan, 10.30 am (the two artists' dates were swapped, with new accompanists) – both rows changed. Its 26 Dec 4.30 pm Surya Gayatri concert is billed \"Devotional Songs\" on allevents.in – check before going.")
+
+# 2026-12-21: Sri Nandalala Religious Trust (new – its Margazhi Utsav & Music Festival programme on RagaFlow), Sruthi Laya Kendra (full programme on RagaFlow),
+#   Gayatri Fine Arts Global, Anujan and Live4You (accompanists from RagaFlow), Bharatiya Vidya Bhavan (second part free; chennaievent.com unreachable).
+ORGS += [
+    ("Sri Nandalala Religious Trust", FEST, PUB, "Mylapore", "Nandalala Cultural Centre, 2 & 4 Dr. Ranga Road",
+     "Margazhi Utsav & Music Festival · 28 Dec 2026 – 14 Jan 2027",
+     "Thirteen evening programmes (6.15–6.45 pm), 28 Dec – 14 Jan, \"All Are Welcome\" (free), from RagaFlow's listing of the trust's programme (read 21 Dec 2026). The Carnatic concerts are listed (two of them – S.R. Eshwar 28 Dec, now 6.30 pm, and Sreeranjane Kaushik 3 Jan – were listed before without an organiser); four \"Devotional Songs\" evenings (29 Dec, 4, 9 and 13 Jan) and an 8 Jan group recital by a teacher's disciples are not listed here.",
+     "https://ragaflow.com/season/2026/organizer/sri-nandalala-religious-trust"),
+]
+_set("Sruthi Laya Kendra", status=PUB, url="https://ragaflow.com/season/2026/organizer/sruthi-laya-kendra")
+_append("Sruthi Laya Kendra", "Note 21 Dec 2026: RagaFlow's listing (it credits The Hindu, 1 Dec, and indian-heritage.org) prints the full five-concert programme, all free; it gives Shashank's recital at 10 am (his site: 11 am) – check the time.")
+_append("Gayatri Fine Arts Global", "Updated 21 Dec 2026 from RagaFlow's listing: accompanists added for all concerts; B. Priyadarshini (veena) and Srikar Satish (flute) swapped slots (now 24 Dec 9 am and 28 Dec 3 pm), and a 27 Dec 9.15 am vocal concert (Dr. Sanjay Subramanian) added.")
+_append("Anujan Broadcast & Sreedaya Trust", "Accompanists added 21 Dec 2026 from RagaFlow's listing of the series (21–31 Dec); a 28 Dec discourse and a 29 Dec lecture-demonstration are not listed here.")
+_append("Live4You", "Accompanists added 21 Dec 2026 from RagaFlow's listing of Jyothirgamaya 2026 – Diya Dhvani (it prints every concert as ticketed through MDnD, incl. the 29 Dec 3.30 pm trio listed here as free – check).")
+_append("Bharatiya Vidya Bhavan, Chennai Kendra", "Note 21 Dec 2026: Mylapore Times describes the second part (from 13 Dec, 19 days, to 1 Jan; 75 Carnatic concerts) as \"non-ticketed and open to all\"; chennaievent.com, the only source of its day-by-day artists, has been unreachable since 19 Dec, so no later dates are listed yet.")
