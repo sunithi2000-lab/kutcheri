@@ -1,218 +1,477 @@
-# Source watcher — 2026-12-20 20:39 UTC
+# Source watcher — 2026-12-21 19:31 UTC
 
-164 sources checked: 29 changed, 0 new, 50 failed, 85 unchanged.
+164 sources checked: 56 changed, 0 new, 42 failed, 66 unchanged.
 Full page text for every source: `sources/text/<slug>.txt` (https://kutcheri-dec.netlify.app/sources/text/<slug>.txt).
 Lines marked **[season]** mention 2026/2027, December, Margazhi, season, kutcheri or concert.
 
 ## Changed since the last run
 
-### carnatica (sabha) — https://carnatica.net/
-1 line(s) added, 3 removed. Full text: sources/text/carnatica.txt
+### vani-mahal (sabha) — https://www.vanimahal.com/
+0 line(s) added, 2 removed. Full text: sources/text/vani-mahal.txt
 
-- + Please wait while your request is being verified...
-- − Future home of something quite cool.
-- − If you're the site owner, log in to launch this site
-- − If you are a visitor, check back soon.
+- − 20-12-2026
+- − Carnatic Vocal By Palghat R Ramprasad
+
+### carnatica (sabha) — https://carnatica.net/
+3 line(s) added, 1 removed. Full text: sources/text/carnatica.txt
+
+- + Future home of something quite cool.
+- + If you're the site owner, log in to launch this site
+- + If you are a visitor, check back soon.
+- − Please wait while your request is being verified...
+
+### mylapore-times-season (aggregator) — https://season.mylaporetimes.com/
+8 line(s) added, 8 removed. Full text: sources/text/mylapore-times-season.txt
+
+- + Umayalpuram Sivaraman makes history
+- + Rasikas witnessed history being made one recent evening at the Madras Music Academy 100th Annual Conference & Concerts, reports A. S. Diwakar. Sangita Kalanidhi Vidwan Umayalpuram Sivaraman, who is celebrating his 92nd birthday, performed i **[season]**
+- + December 21, 2026 **[season]**
+- + Music
+- + Umayalpuram Sivaraman makes history
+- + December 21, 2026 **[season]**
+- + Umayalpuram Sivaraman makes history
+- + December 21, 2026 **[season]**
+- − Tiffin @ Music Academy Canteen
+- − Rasika Ashok Kumar Kovalavally’s note on his sabha canteen experience ; extracted from his FB page – After the Academy’s 100th Conference inauguration by Tamil Nadu chief minister C. Joseph Vijay, we had nearly an hour to spare before the v
+- − December 16, 2026
+- − Music in Mini-Hall: Madness & Ecstasy
+- − December 16, 2026
+- − Music
+- − The Young Voices
+- − December 10, 2026
+
+### mylapore-times-arts (news) — https://www.mylaporetimes.com/category/arts/
+11 line(s) added, 11 removed. Full text: sources/text/mylapore-times-arts.txt
+
+- + Tuesday, December 22, 2026 **[season]**
+- + Tuesday, December 1, 2026 - by Team MyTimes **[season]**
+- + Veteran basketball player and club owner, M. S. Venkataraman hosts a party for journalists of his time
+- + Monday, December 21, 2026 **[season]**
+- + Free events for seniors
+- + Monday, December 21, 2026 **[season]**
+- + Speedbreaker erected on D’ Silva Road
+- + Monday, December 21, 2026 **[season]**
+- + Civic (1,994)
+- + Community (4,673)
+- + Sports (347)
+- − Monday, December 21, 2026
+- − Tuesday, December 1, 2026 - by Team MyTimes - Leave a Comment
+- − Sunday, December 20, 2026
+- − Teens present Christmas-themed play
+- − Sunday, December 20, 2026
+- − Christmas shopping buzz at Sri Sankara Hall
+- − Sunday, December 20, 2026
+- − Remembering Mahakavi Subramania Bharathiyar . . .
+- − Civic (1,993)
+- − Community (4,672)
+
+### icarnatic (aggregator) — https://www.icarnatic.org/
+1 line(s) added, 1 removed. Full text: sources/text/icarnatic.txt
+
+- + Monday December 21. 2026 **[season]**
+- − Sunday December 20. 2026
 
 ### ragarasa (aggregator) — https://ragarasa.in/
-7 line(s) added, 7 removed. Full text: sources/text/ragarasa.txt
+8 line(s) added, 16 removed. Full text: sources/text/ragarasa.txt
 
-- + Classical Dance
-- + Hindustani Classical Music
-- + Carnatic Instrumental
-- + Folk Percussion
-- + Classical Dance
-- + Carnatic Instrumental
+- + Carnatic Vocal
 - + Carnatic Devotional Music
-- − Classical Dance
+- + View Details
+- + 3 Days
+- + Classical Dance
+- + 44th Natya Kala Conference 2026 – Adipadaiyum Azhagum **[season]**
+- + 26 Dec – 28 Dec 2026 **[season]**
+- + Krishna Gana Sabha, Chennai, Tamil Nadu
 - − Hindustani Classical Music
-- − Carnatic Instrumental
 - − Folk Percussion
-- − Classical Dance
-- − Carnatic Instrumental
-- − Carnatic Devotional Music
+- − Folk Dance
+- − Folk Music
+- − Carnatic Vocal
+- − Fusion
+- − Kutty Kutchery Festival 2026 – Rasoham, Alwarpet
+- − G. Ramanathan
+- − 12 Dec – 21 Dec 2026
+- − Rasoham, Chennai, Tamil Nadu
+
+### chennaievent (aggregator) — https://www.chennaievent.com/
+16 line(s) added, 1 removed. Full text: sources/text/chennaievent.txt
+
+- + This is a default webpage generated for www.chennaievent.com by Plesk
+- + Log in to Plesk to create websites and set up hosting
+- + New to Plesk? Learn how to log in and start working with it.
+- + Log in to Plesk
+- + If you are a site owner, try Sitejet Builder - a free, beginner-friendly low code/no-code site builder and editor seamlessly integrated within the Plesk control panel. ​Design professional, conversion-driven websites in half the time.
+- + If you are the service provider and you host WordPress sites outside of Plesk. Try WP Guardian - it provides complete visibility into the health of your WordPress websites in one place and keeps them protected with flexible updates manageme
+- + What is Plesk
+- + Plesk is a hosting control panel with simple and secure web server, website and web apps management tools. It is specially designed to help web professionals manage web, DNS, mail and other services through a comprehensive and user-friendly
+- + Try Online Demo
+- + Plesk Guides
+- + Knowledge Base
+- + Forum
+- + Developer Blog
+- + Video Guides
+- + Facebook
+- + This page was generated by Plesk. Plesk is the leading WebOps platform to run, automate and grow applications, websites and hosting businesses. Learn more at plesk.com
+- − Database connection temporarily unavailable. Please refresh the page.
 
 ### the-hindu-friday-review (news) — https://www.thehindu.com/entertainment/music/
-6 line(s) added, 6 removed. Full text: sources/text/the-hindu-friday-review.txt
+42 line(s) added, 39 removed. Full text: sources/text/the-hindu-friday-review.txt
 
-- + Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study
-- + Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi
+- + Chennai 24°CWeather News
+- + Margazhi Magic: How singer Madhu Iyer is bringing Andal’s ‘Thiruppavai’ to children through animation **[season]**
+- + SRINIVASA RAMANUJAM
+- + When Zakir Hussain turned singer for brother Taufiq Qureshi’s ‘Asha wali dhoop’
+- + SHILPA ANANDRAJ
+- + Avakai Festival in Vijayawada: Cinema, literature and culture take centre stage
+- + NIVEDITA GANGULY
+- + CHENNAI
+- + Umayalpuram Sivaraman: 75 years with the Music Academy
+- + B. KOLAPPAN
+- + The Lalgudi siblings’ violin concert celebrated a treasured musical inheritance **[season]**
+- + Lalgudi G.J.R. Krishnan and Vijayalakshmi remained true to the aesthetics and compositional traditions of their bani, while veteran mridangam vidwan Tiruchi Sankaran displayed the remarkable depth of his rhythmic vocabulary.
+- + N.C. SRINIVASARAGHAVAN
+- + The changing relationship of the diaspora with the Chennai Music Season **[season]**
+- + LAKSHMI ANAND
+- + Imagination anchored in classicism at Carnatic vocalist Sandeep Narayan’s concert **[season]**
+- + Young Carnatic vocalists Deepika and Nandhika presented a well-knit musical conversation
+- + Most Popular
+- + Woman dies after jumping from 16th-floor flat as fire engulfs Gurugram high-rise; husband, child critical
 - + Mysuru Railways urges passengers to use earphones for music, videos
-- + AMPRS develops plant-based mosquito-repellent cream
-- + Temple funds cannot be used to pay salaries, pension, and allowances to HR&CE officials, rules Madras High Court
-- + Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered
-- − Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll inclusion before acquiring Indian citizenship
-- − Temple funds cannot be used to pay salaries, pension, and allowances to HR&CE officials, rules Madras High Court
-- − Population policies need clarity, sensitivity, realism
-- − Preparing for a harsh summer
-- − Measure the brain, don’t judge the mind
-- − Karnataka Legislature’s special session set to adopt resolution against delimitation
-
-### artist-shashank (artist) — https://www.shashank.org/tours
-4 line(s) added, 8 removed. Full text: sources/text/artist-shashank.txt
-
-- + Chennai, India
-- + Sun, 20 Dec
-- + More info
-- + Details
-- − Chennai, India
-- − Sun, 20 Dec
-- − More info
-- − RSVP
-- − More info
-- − Details
-- − Dharwad, Karnataka
-- − Mon, 07 Sept
+- + Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi
+- + More stories from Music
+- + Coach of Mangaluru Junction-CSMT Express derails on Konkan Railway route; no casualty
+- + Annamalai slams TVK-led government for hiking MLA salaries and allowances
+- + Photojournalist who captured iconic Kasab image during Mumbai 26/11 attacks dies
+- + Tamil Thai Vazhthu must be played first during convocations of State-run universities: Justice N. Anand Venkatesh of Madras HC
+- + Stalin welcomes government’s all-party meeting, cancels DMK meeting
+- + Home Ministry bars foreigners/OCIs from taking part in anti-government protests
+- + CM Vijay hails discovery of 3,000-year-old human skeletons in Tenkasi as milestone in Tamil history
+- + IPL vs PSL: Can The IPL Afford to Lose its Foreign Stars? | In Focus Podcast
+- + TDP leaders condole death of former Bhadrachalam MP Dumpa Mary Vijayakumari
+- + CLAT UG counselling put on hold, students divided over possibility of retest
+- + The Lalgudi siblings’ violin concert celebrated a treasured musical inheritance **[season]**
+- + Kannadiyan Channel farmers appeal to Tirunelveli Collector to sustain release of water to save standing paddy
+- + Amara Raja Group honours 190 employees on 41st foundation day
+- + Revenue survey fails to find any govt. land in KCR farmhouse: BRS
+- + Apollo Hospitals launches clinic for joint preservation
+- + ISL: Bengaluru looks for an improved defensive display against Punjab
+- + India’s Nuclear Ambition: The Road to 100 GW by 2047
+- + COOKIE PREFERENCES
+- … 2 more added lines
+- − Chennai 27°CWeather News
+- − DANCE
+- − Margazhi Magic: How singer Madhu Iyer is bringing Andal’s ‘Thiruppavai’ to children through animation
+- − Margazhi Magic: Singer Madhu Iyer is using animation to take the stories of Andal’s Thiruppavai to children
+- − SRINIVASA RAMANUJAM
+- − When Zakir Hussain turned singer for brother Taufiq Qureshi’s ‘Asha wali dhoop’
+- − SHILPA ANANDRAJ
+- − Avakai Festival in Vijayawada: Cinema, literature and culture take centre stage
+- − Umayalpuram Sivaraman: 75 years with the Music Academy
+- − Most Popular
 
 ### artist-jayanthi-kumaresh (artist) — https://www.jayanthikumaresh.com/schedule/
-1 line(s) added, 73 removed. Full text: sources/text/artist-jayanthi-kumaresh.txt
+73 line(s) added, 1 removed. Full text: sources/text/artist-jayanthi-kumaresh.txt
 
-- + Please wait while your request is being verified...
-- − JAYANTHI KUMARESH
-- − JK
-- − SCHEDULE
-- − UPCOMING SCHEDULE
-- − Date / Time : Dec 24, 2026 / 8:10 am
-- − Venue :
-- − LecDem - Pathbreakers and Parampara - Music Academy, Chennai
-- − December Music Conference
-- − Date / Time : Dec 26, 2026 / 4:00 pm
-- − Venue :
+- + JAYANTHI KUMARESH
+- + JK
+- + SCHEDULE
+- + UPCOMING SCHEDULE
+- + Date / Time : Dec 24, 2026 / 8:10 am **[season]**
+- + Venue :
+- + LecDem - Pathbreakers and Parampara - Music Academy, Chennai
+- + December Music Conference **[season]**
+- + Date / Time : Dec 26, 2026 / 4:00 pm **[season]**
+- + Venue :
+- + Veena Concert - Music Academy, Margazhi music festival, 2026, Chennai **[season]**
+- + Margazhi music festival, 2026 **[season]**
+- + Date / Time : Dec 29, 2026 / 6:30 pm **[season]**
+- + Venue :
+- + Veena Concert - Margazhi music festival, 2026, Charsur, Chennai **[season]**
+- + Charsur Foundation
+- + Date / Time : Jan 01, 2027 / 5:00 pm **[season]**
+- + Venue :
+- + Award - Sangeetha Kalanidhi, The Music Academy, Chennai
+- + The Music Academy SADAS
+- + Date / Time : Jan 02, 2027 / 6:30 pm **[season]**
+- + Venue :
+- + Strings Attached - Margazhi music festival, 2026, Vani Mahal, Chennai **[season]**
+- + Margazhi music festival, 2026, Vani Mahal **[season]**
+- + Date / Time : Jan 03, 2027 / 9:30 am **[season]**
+- + Venue :
+- + Collaboration with Pianist Anil Srinivasan, Kalakshetra, Chennai
+- + Margazhi music festival, 2026 **[season]**
+- + PAST SCHEDULE
+- + Date / Time : Dec 20, 2026 / 6:30 pm **[season]**
+- + Venue :
+- + Veena Concert - Mylapore Fine Arts, Chennai **[season]**
+- + Margazhi music festival, 2026 **[season]**
+- + Date / Time : Dec 15, 2026 / 4:00 pm **[season]**
+- + Venue :
+- + Music Academy, Chennai
+- + Music Conference Inauguration-Music Academy
+- + Date / Time : Dec 12, 2026 / 6:00 pm **[season]**
+- + Venue :
+- + Veena Concert - Yadugiri Matt, Malleswaram, Bengaluru **[season]**
+- … 33 more added lines
+- − Please wait while your request is being verified...
 
 ### artist-sudha-ragunathan (artist) — https://www.sudharagunathan.com/
-1 line(s) added, 35 removed. Full text: sources/text/artist-sudha-ragunathan.txt
+35 line(s) added, 1 removed. Full text: sources/text/artist-sudha-ragunathan.txt
 
-- + Please wait while your request is being verified...
-- − Padmabhushan awardee,
-- − Sangita Kalanidhi,
-- − Kalaimamani Sudha Ragunathan
-- − Sudha Ragunathan
-- − One of the brightest stars of Carnatic music in India, her distinctly stunning vocal style has ignited musical imagination and spirit across languages, frontiers and ideologies. Explore this website to know more about this diamond in the sk
-- − Know More
-- − Gurukulam
-- − Shraddha
-- − Global Presence
-- − My Raagas
-
-### artist-nithyasree (artist) — https://www.nithyasree.com/
-3 line(s) added, 0 removed. Full text: sources/text/artist-nithyasree.txt
-
-- + Privacy Preferences
-- + We and our partners share information on your use of this website to help improve your experience. For more information, or to opt out click the Do Not Sell My Information button below.
-- + Consent Do Not Sell My Information
+- + Padmabhushan awardee,
+- + Sangita Kalanidhi,
+- + Kalaimamani Sudha Ragunathan
+- + Sudha Ragunathan
+- + One of the brightest stars of Carnatic music in India, her distinctly stunning vocal style has ignited musical imagination and spirit across languages, frontiers and ideologies. Explore this website to know more about this diamond in the sk
+- + Know More
+- + Gurukulam
+- + Shraddha
+- + Global Presence
+- + My Raagas
+- + Sudha Ragunathan
+- + One of the brightest stars of Carnatic music in India, her distinctly stunning vocal style has ignited musical imagination and spirit across languages, frontiers and ideologies. Explore this website to know more about this diamond in the sk
+- + Explore
+- + Upcoming concerts / events **[season]**
+- + 21
+- + Dec
+- + Bharat Kalachar
+- + Chennai
+- + 23
+- + Dec
+- + Chennaiyil Tiruvaiyaru
+- + Chennai
+- + 25
+- + Dec
+- + Sri Krishna Gana Sabha
+- + Chennai
+- + View All
+- + Gurukulam
+- + Speech by Honourable Smt. Nirmala Sitharaman, Minister for Defence, Govt. of India, during MLV 90 on 3rd July, 2018 at Chennai.
+- + Global Presence
+- + Sudha’s music is diverse and so are her audience. She has participated in numerous festivals across the globe and collaborated with world musicians.
+- + Singing in the United Nations
+- + Sudha Ragunathan is the only carnatic musician after Bharat Ratna M. S. Subbulakshmi to have sung in the United Nations.
+- + Copyright © 2026 Sudharagunathan. All Rights Reserved. **[season]**
+- + Designed by ImagiNET Ventures
+- − Please wait while your request is being verified...
 
 ### artist-bharat-sundar (artist) — https://www.bharatsundar.com/
-1 line(s) added, 22 removed. Full text: sources/text/artist-bharat-sundar.txt
+22 line(s) added, 1 removed. Full text: sources/text/artist-bharat-sundar.txt
 
-- + Please wait while your request is being verified...
-- − Bharat Sundar
-- − Carnatic Vocalist / Composer
-- − BIOGRAPHY
-- − Singer, composer and a layam-enthusiast, K Bharat Sundar is an award-winning Carnatic vocalist based out of Chennai, Tamil Nadu. With a distinct originality in his voice that glides through his quintessential weight-laden Carnatic tone — Bh
-- − SCHEDULE
-- − 09TH JAN 2021 - THIRUVAIYARU INTERNETTIL (BUY TICKETS HERE!)
-- − Accompanists - L. Ramakrishnan, Sumesh Narayanan, Chandrasekara Sharma
-- − 12TH JAN 2021 6PM - SHASTRA SATSANG (KODAMBAKKAM)
-- − Accompanists - HN Bhaskar, Neyveli Narayanan, S Krishna
-- − 6TH FEB 2021 6PM - COIMBATORE TYAGARAJA FESTIVAL
+- + Bharat Sundar
+- + Carnatic Vocalist / Composer
+- + BIOGRAPHY
+- + Singer, composer and a layam-enthusiast, K Bharat Sundar is an award-winning Carnatic vocalist based out of Chennai, Tamil Nadu. With a distinct originality in his voice that glides through his quintessential weight-laden Carnatic tone — Bh
+- + SCHEDULE
+- + 09TH JAN 2021 - THIRUVAIYARU INTERNETTIL (BUY TICKETS HERE!)
+- + Accompanists - L. Ramakrishnan, Sumesh Narayanan, Chandrasekara Sharma
+- + 12TH JAN 2021 6PM - SHASTRA SATSANG (KODAMBAKKAM)
+- + Accompanists - HN Bhaskar, Neyveli Narayanan, S Krishna
+- + 6TH FEB 2021 6PM - COIMBATORE TYAGARAJA FESTIVAL
+- + Accompanists - Vittal Rangan, Sumesh Narayanan, Anirudh Athreya
+- + COMPOSITIONS
+- + DVIJAVANTI THILLANA
+- + VARALI THILLANA
+- + SINDUBHAIRAVI THILLANA
+- + NILAME NILAME - A SONG ON EQUALITY
+- + AMALANDHIPARAN (TUNED & RENDERED)
+- + YAADHUMAAGI
+- + CONCERTS **[season]**
+- + GALLERY
+- + For any queries, write to me at bharatsundar.music@gmail.com
+- + Crafted with care by NativeCreativ
+- − Please wait while your request is being verified...
 
 ### mylapore-times-season-2026-tag (news) — https://www.mylaporetimes.com/tag/december-season-2026
-7 line(s) added, 0 removed. Full text: sources/text/mylapore-times-season-2026-tag.txt
+13 line(s) added, 13 removed. Full text: sources/text/mylapore-times-season-2026-tag.txt
 
-- + Discover more
-- + Mylapore Times subscription
-- + Local news updates
-- + Digital newspaper access
-- + Christmas events calendar
-- + School event listings
-- + Teacher training resources
+- + Tuesday, December 22, 2026 **[season]**
+- + Video Player
+- + 00:00
+- + 01:19
+- + Veteran basketball player and club owner, M. S. Venkataraman hosts a party for journalists of his time
+- + Monday, December 21, 2026 **[season]**
+- + Free events for seniors
+- + Monday, December 21, 2026 **[season]**
+- + Speedbreaker erected on D’ Silva Road
+- + Monday, December 21, 2026 **[season]**
+- + Civic (1,994)
+- + Community (4,673)
+- + Sports (347)
+- − Monday, December 21, 2026
+- − Video Player
+- − 00:00
+- − 01:19
+- − Sunday, December 20, 2026
+- − Teens present Christmas-themed play
+- − Sunday, December 20, 2026
+- − Christmas shopping buzz at Sri Sankara Hall
+- − Sunday, December 20, 2026
+- − Remembering Mahakavi Subramania Bharathiyar . . .
 
-### chennaicentral-events (aggregator) — https://chennaicentral.in/events/
-1 line(s) added, 1 removed. Full text: sources/text/chennaicentral-events.txt
+### mylapore-times-kartik-fine-arts (news) — https://www.mylaporetimes.com/tag/kartik-fine-arts/
+10 line(s) added, 10 removed. Full text: sources/text/mylapore-times-kartik-fine-arts.txt
 
-- + 21 Dec – 27 Dec
-- − 20 Dec – 26 Dec
+- + Tuesday, December 22, 2026 **[season]**
+- + Veteran basketball player and club owner, M. S. Venkataraman hosts a party for journalists of his time
+- + Monday, December 21, 2026 **[season]**
+- + Free events for seniors
+- + Monday, December 21, 2026 **[season]**
+- + Speedbreaker erected on D’ Silva Road
+- + Monday, December 21, 2026 **[season]**
+- + Civic (1,994)
+- + Community (4,673)
+- + Sports (347)
+- − Monday, December 21, 2026
+- − Sunday, December 20, 2026
+- − Teens present Christmas-themed play
+- − Sunday, December 20, 2026
+- − Christmas shopping buzz at Sri Sankara Hall
+- − Sunday, December 20, 2026
+- − Remembering Mahakavi Subramania Bharathiyar . . .
+- − Civic (1,993)
+- − Community (4,672)
+- − Sports (346)
+
+### mylapore-times-narada-gana-sabha (news) — https://www.mylaporetimes.com/tag/narada-gana-sabha
+10 line(s) added, 10 removed. Full text: sources/text/mylapore-times-narada-gana-sabha.txt
+
+- + Tuesday, December 22, 2026 **[season]**
+- + Veteran basketball player and club owner, M. S. Venkataraman hosts a party for journalists of his time
+- + Monday, December 21, 2026 **[season]**
+- + Free events for seniors
+- + Monday, December 21, 2026 **[season]**
+- + Speedbreaker erected on D’ Silva Road
+- + Monday, December 21, 2026 **[season]**
+- + Civic (1,994)
+- + Community (4,673)
+- + Sports (347)
+- − Monday, December 21, 2026
+- − Sunday, December 20, 2026
+- − Teens present Christmas-themed play
+- − Sunday, December 20, 2026
+- − Christmas shopping buzz at Sri Sankara Hall
+- − Sunday, December 20, 2026
+- − Remembering Mahakavi Subramania Bharathiyar . . .
+- − Civic (1,993)
+- − Community (4,672)
+- − Sports (346)
+
+### vani-mahal-events (sabha) — https://www.vanimahal.com/events.php
+0 line(s) added, 2 removed. Full text: sources/text/vani-mahal-events.txt
+
+- − 20-12-2026
+- − Carnatic Vocal By Palghat R Ramprasad
+
+### mdnd-carnatic-chennai (ticketing) — https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
+48 line(s) added, 138 removed. Full text: sources/text/mdnd-carnatic-chennai.txt
+
+- + Carnatic Vocal Concert by Padmashree Srinivasan **[season]**
+- + Mon, 21st Dec 2026 | 2:30 PM **[season]**
+- + Free | Offline
+- + Mon, 21st Dec 2026 | 6:30 PM **[season]**
+- + Free | Offline
+- + Carnatic Veena Concert by Shri Ramana Balachandran **[season]**
+- + Carnatic Flute Concert by J A Jayanth **[season]**
+- + Tue, 22nd Dec 2026 | 6:30 PM **[season]**
+- + Free | Offline
+- + Carnatic Vocal Concert by Malladi Yasashvi Anand **[season]**
+- + Fri, 25th Dec 2026 | 2:00 PM **[season]**
+- + Free | Offline
+- + Carnatic Vocal Duet by S. Aishwarya and S. Soundarya
+- + Sun, 27th Dec 2026 | 2:00 PM **[season]**
+- + Free | Offline
+- + Carnatic Vocal Concert by Rishabh Kaushik **[season]**
+- + Sun, 27th Dec 2026 | 2:00 PM **[season]**
+- + Free | Offline
+- + Carnatic Vocal Concert by Unnikrishnan & Uthara Unnikrishnan **[season]**
+- + Sun, 27th Dec 2026 | 6:30 PM **[season]**
+- + Free | Offline
+- + Carnatic Vocal by Vivek Sadasivam | Anujan Broadcasts and Sri Dayaa Trust
+- + Sun, 27th Dec 2026 | 6:30 PM **[season]**
+- + Ticketed | Offline
+- + Carnatic Vocal by Ramakrishnan Murthy | Sri Thyaga Brahma Gana Sabha
+- + Sun, 27th Dec 2026 | 6:30 PM **[season]**
+- + Ticketed | Offline
+- + Carnatic LecDem by Kunnakudi M. Balamuralikrishna
+- + Sun, 27th Dec 2026 | 8:30 AM **[season]**
+- + Free | Offline
+- + Carnatic LecDem by Kunnakudi M. Balamuralikrishna
+- + Sun, 27th Dec 2026 | 8:30 AM **[season]**
+- + Free | Offline
+- + Carnatic Vocal Concert by Aditya Madhavan **[season]**
+- + Mon, 28th Dec 2026 | 2:00 PM **[season]**
+- + Free | Offline
+- + Carnatic Veena Concert by Veena Venkatramani **[season]**
+- + Tue, 29th Dec 2026 | 2:00 PM **[season]**
+- + Free | Offline
+- + Carnatic Vocal Concert by Sai Vignesh **[season]**
+- … 8 more added lines
+- − Carnatic Vocal Duet by Anahita & Apoorva Ravindran
+- − Sun, 20th Dec 2026 | 10:00 AM
+- − Free | Offline
+- − Carnatic Vocal Concert by Shashank Ganeshan
+- − Sun, 20th Dec 2026 | 10:00 AM
+- − Free | Offline
+- − R K Shriramkumar - Lec Dem | Charsur Arts Foundation
+- − Sun, 20th Dec 2026 | 10:00 AM
+- − Ticketed | Offline
+- − Carnatic Vocal Concert by Anahita & Apoorva
 
 ### krishna-gana-sabha-tikkl (ticketing) — https://tikkl.com/krishnaganasabha/c/d6ccf06f/?section=overview
-6 line(s) added, 6 removed. Full text: sources/text/krishna-gana-sabha-tikkl.txt
+15 line(s) added, 15 removed. Full text: sources/text/krishna-gana-sabha-tikkl.txt
 
-- + Hymavathy Madhavan3 hours ago
-- + Mrudula K3 hours ago
-- + Lalitha Dwivedula3 hours ago
-- + Narmadha Narasimman3 hours ago
-- + Rajiv Jeyabalan (Rajiv)3 hours ago
-- + Diwakar Rathnam R (Diwa)4 hours ago
-- − Hymavathy Madhavanan hour ago
-- − Mrudula Kan hour ago
-- − Lalitha Dwivedula2 hours ago
-- − Narmadha Narasimman2 hours ago
-- − Rajiv Jeyabalan (Rajiv)2 hours ago
-- − Diwakar Rathnam R (Diwa)2 hours ago
+- + 45.1k
+- + HR
+- + Harini R2 hours ago
+- + KG
+- + Karthikeyan Gurusamy2 hours ago
+- + SS
+- + Sruti Srinivasan (Sruti)3 hours ago
+- + Grabbed 4 tickets.
+- + SG
+- + Swarnam Gnanasivam3 hours ago
+- + VK
+- + Vibha Krishna (Vibha)3 hours ago
+- + KG
+- + Kameshwari Gonella3 hours ago
+- + Grabbed 3 tickets.
+- − 43.9k
+- − HM
+- − Hymavathy Madhavan3 hours ago
+- − MK
+- − Mrudula K3 hours ago
+- − LD
+- − Lalitha Dwivedula3 hours ago
+- − NN
+- − Narmadha Narasimman3 hours ago
+- − RJ
+
+### mdnd-kalakshetra-2026 (ticketing) — https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2420
+1 line(s) added, 11 removed. Full text: sources/text/mdnd-kalakshetra-2026.txt
+
+- + 6 days shown
+- − 8 days shown
+- − 20 December 2026
+- − Sunday
+- − Carnatic Vocal | Sandeep Narayan | Kalakshetra Foundation
+- − Bharata Kalakshetra Foundation, Chennai
+- − 6:00 PM
+- − 21 December 2026
+- − Monday
+- − Bharatanatyam Dance by Meenakshi Sreenivasan | Kalakshetra Foundation
+- − Bharata Kalakshetra Foundation, Chennai
 
 ### ticket9-sanjay-sabha-live (ticketing) — https://www.theticket9.com/event/sanjay-sabha-live-chennai-dec-24
 1 line(s) added, 1 removed. Full text: sources/text/ticket9-sanjay-sabha-live.txt
 
-- + Exclusive
-- − Trending
+- + Trending
+- − Exclusive
 
-### artist-sj-jananiy-site (artist) — https://sjjananiy.com/shows
-46 line(s) added, 75 removed. Full text: sources/text/artist-sj-jananiy-site.txt
+### mylapore-times-bharat-sangeet-utsav (news) — https://www.mylaporetimes.com/tag/bharat-sangeet-utsav
+17 line(s) added, 10 removed. Full text: sources/text/mylapore-times-bharat-sangeet-utsav.txt
 
-- + S. J. JANANIY HOME
-- + BIO
-- + AWARDS
-- + ON MEDIA
-- + REVIEWS & ARTICLES
-- + ARTICLES & REVIEWS
-- + PHOTO GALLERY
-- + MUSIC
-- + VIDEO
-- + DISCOGRAPHY
-- + SHOWS
-- + PRESS KIT
-- + JSJ AUDIO STORE
-- + CONTACT
-- + S. J. JANANIY - SONGS/ALBUMS @ YOU TUBE JUKE BOX
-- + S. J. JANANIY LATEST MUSIC
-- + FOR YOUR CONSIDERATION - KARPAGA ANDHADHI
-- + FOR YOUR CONSIDERATION - MUTHAITHARU
-- + SPOTIFY
-- + S. J. JANANIY
-- + Sat, Dec 19 @ 4:00PM
-- + NOTIFY ME
-- + Sat, Dec 26 @ 7:00PM
-- + NOTIFY ME
-- + Sun, Jan 3, 2027 @ 5:00PM **[season]**
-- + NOTIFY ME
-- + Sat, Jan 16, 2027 @ 4:30PM **[season]**
-- + GET TICKETS SET REMINDER
-- + Follow us
-- + Request a show
-- + PREVIOUS EVENTS
-- + Mon, Dec 7 @ 4:30PM
-- + SHARE
-- + Thu, Apr 25, 2024 @ 7:30PM
-- + GET TICKETS
-- + SHARE
-- + Sat, Jan 25, 2020 @ 4:30PM — 6:30PM
-- + SHARE
-- + Wed, Dec 25, 2019 @ 10:00AM — 12:00PM
-- + SHARE
-- … 6 more added lines
-- − S. J. Jananiy Home
-- − Bio
-- − Awards
-- − On Media
-- − Reviews & Articles
-- − Articles & Reviews
-- − Photo Gallery
-- − Music
-- − Video
-- − Discography
-
-### mylapore-times-arkay-16th-anniversary-2026 (news) — https://www.mylaporetimes.com/2026/11/music-festival-over-16-days-to-mark-16th-anniversary-of-arkay-center-luz/
-7 line(s) added, 0 removed. Full text: sources/text/mylapore-times-arkay-16th-anniversary-2026.txt
-
+- + Tuesday, December 22, 2026 **[season]**
 - + Discover more
 - + Mylapore Times subscription
 - + Local news updates
@@ -220,301 +479,1134 @@ Lines marked **[season]** mention 2026/2027, December, Margazhi, season, kutcher
 - + Christmas events calendar
 - + School event listings
 - + Teacher training resources
+- + Veteran basketball player and club owner, M. S. Venkataraman hosts a party for journalists of his time
+- + Monday, December 21, 2026 **[season]**
+- + Free events for seniors
+- + Monday, December 21, 2026 **[season]**
+- + Speedbreaker erected on D’ Silva Road
+- + Monday, December 21, 2026 **[season]**
+- + Civic (1,994)
+- + Community (4,673)
+- + Sports (347)
+- − Monday, December 21, 2026
+- − Sunday, December 20, 2026
+- − Teens present Christmas-themed play
+- − Sunday, December 20, 2026
+- − Christmas shopping buzz at Sri Sankara Hall
+- − Sunday, December 20, 2026
+- − Remembering Mahakavi Subramania Bharathiyar . . .
+- − Civic (1,993)
+- − Community (4,672)
+- − Sports (346)
 
-### livechennai-mudhra-2026 (news) — https://www.livechennai.com/detailnews.asp?newsid=84566
-3 line(s) added, 17 removed. Full text: sources/text/livechennai-mudhra-2026.txt
+### brahma-gana-sabha (sabha) — https://www.brahmaganasabha.com/
+4 line(s) added, 4 removed. Full text: sources/text/brahma-gana-sabha.txt
 
-- + 12824 views
-- + The Mudhra 32nd Fine Arts Festival 2026 will be held from December 1 to December 27, 2026. The festival will feature performances by renowned Carnatic musicians and instrumental artists. **[season]**
-- + ENTERTAINMENT NEWS
-- − Discover more
-- − Chennai Power Updates
-- − Power Outage Alerts
-- − TNEB Maintenance Schedule
-- − Electricity Supply News
-- − Chennai Tourist Guides
-- − TNEB Bill Pay
-- − 12809 views
-- − Discover more
-- − Chennai Business Directory
+- + 298 Programmes Live
+- + 21 Dec 2026 – 24 Jan 2027 **[season]**
+- + 93 programmes
+- + 19 Upcoming Days
+- − 306 Programmes Live
+- − 20 Dec 2026 – 24 Jan 2027
+- − 101 programmes
+- − 20 Upcoming Days
 
-### casualwalker-festival-guide-2026 (aggregator) — https://casualwalker.com/complete-guide-to-music-festivals-in-chennai-2025-all-sabha-schedules-season-schedules-kutcheri-schedule-events-carnatic-concerts-classical-performances-margazhi-festival-highlights-chennai-a/
-8 line(s) added, 3 removed. Full text: sources/text/casualwalker-festival-guide-2026.txt
+### mdnd-narada-gana-sabha-2026 (ticketing) — https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400
+1 line(s) added, 9 removed. Full text: sources/text/mdnd-narada-gana-sabha-2026.txt
 
+- + 12 days shown
+- − 13 days shown
+- − 20 December 2026
+- − Sunday
+- − Ghatam Ensemble | Narada Gana Sabha
+- − Narada Gana Sabha, Chennai
+- − 3:30 PM
+- − Carnatic Vocal by Abhishek Raghuram | Narada Gana Sabha
+- − Narada Gana Sabha, Chennai
+- − 6:00 PM
+
+### mdnd-parthasarathy-swami-sabha-2026 (ticketing) — https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304
+1 line(s) added, 6 removed. Full text: sources/text/mdnd-parthasarathy-swami-sabha-2026.txt
+
+- + 17 days shown
+- − 18 days shown
+- − 20 December 2026
+- − Sunday
+- − 4.00 PM CARNATICA BROTHERS (K.N.Shashikiran & P. Ganesh) (Vocal) | 6.30 PM RAMAKRISHNAN MURTHY (Vocal) | SRI PARTHASARATHY SWAMI SABHA
+- − Vidya Bharathi Kalyana Mandapam, Chennai
+- − 4:00 PM
+
+### chennaitop10-entertainment (aggregator) — https://www.chennaitop10.com/entertainment/
+40 line(s) added, 51 removed. Full text: sources/text/chennaitop10-entertainment.txt
+
+- + Cultural Events in Chennai: Rajhesh Vaidhya Veena Recital at Bhavan’s Margazhi Mahotsav 2026 **[season]**
+- + CLASSICAL MUSIC EVENTS CHENNAI
+- + ENTERTAINMENT
+- + MUSIC EVENTS
+- + Read More
+- + Cultural Events in Chennai: Naama Sankeerthanam (26th Year – Bhajan Jamming) at Krishna Gana Sabha, T. Nagar
+- + CLASSICAL MUSIC EVENTS CHENNAI
+- + ENTERTAINMENT
+- + MUSIC EVENTS
+- + Read More
+- + S. Mahathi Carnatic Vocal Concert (“Varnamalika”) at Youth Hostel Auditorium, Indira Nagar **[season]**
+- + CLASSICAL MUSIC EVENTS CHENNAI
+- + ENTERTAINMENT
+- + MUSIC EVENTS
+- + Read More
+- + Cultural Events in Chennai: Rithvik Raja Carnatic Vocal Concert at Bhavan’s Margazhi Mahotsav 2026 **[season]**
+- + CLASSICAL MUSIC EVENTS CHENNAI
+- + ENTERTAINMENT
+- + MUSIC EVENTS
+- + Read More
+- + Cultural Events in Chennai: Cotah Sisters Thematic Carnatic Vocal Concert at Bharatiya Vidya Bhavan Mini Hall, Mylapore **[season]**
+- + CLASSICAL MUSIC EVENTS CHENNAI
+- + ENTERTAINMENT
+- + MUSIC EVENTS
+- + Read More
+- + Kunnakudi M. Balamuralikrishna Carnatic Vocal Concert at Arkay Convention Center, Mylapore **[season]**
+- + CLASSICAL MUSIC EVENTS CHENNAI
+- + ENTERTAINMENT
+- + MUSIC EVENTS
+- + Read More
+- + Kartik Fine Arts 52nd Year Arts Festival Inauguration & Title Awards at Narada Gana Sabha
+- + CLASSICAL MUSIC EVENTS CHENNAI
+- + ENTERTAINMENT
+- + MUSIC EVENTS
+- + Read More
+- + Priya Sisters Carnatic Vocal Duo Concert at Bhavan’s Margazhi Mahotsav 2026 **[season]**
+- + CLASSICAL MUSIC EVENTS CHENNAI
+- + ENTERTAINMENT
+- + MUSIC EVENTS
+- + Read More
+- − Tamil Musical Night Live Concert at Hard Rock Cafe, Nungambakkam (Dec 19, 2026)
+- − CITY TOUR
+- − ENTERTAINMENT
+- − ENTERTAINMENT NEWS
+- − GAMES
+- − KIDS PLAY AREAS
+- − MUSIC EVENTS
+- − Read More
+- − Crazy Creations’ Tamil Comedy Drama “Marriage Made in Saloon” Starring Maadhu Balaji at Vani Mahal Mini Hall (Dec 19, 2026)
+- − DRAMA
+
+### mdnd-carnatica-global-heritage-2026 (sabha) — https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=30992
+1 line(s) added, 9 removed. Full text: sources/text/mdnd-carnatica-global-heritage-2026.txt
+
+- + 2 days shown
+- − 3 days shown
+- − 20 December 2026
+- − Sunday
+- − 10 AM TOM Mediaas presents Mounam Sangadam by YG Madhuvanthi and S Sureshvar | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
+- − SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM, Thiruvanmiyur, Chennai
+- − 10:00 AM
+- − 4.00 PM Carnatic Vocal Concert by Rahul Vellal | 6.30 PM Carnatic Veena Concert by Ramana Balachandhran | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
+- − SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
+- − 4:00 PM
+
+### mdnd-anujan-2026 (sabha) — https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=44564
+1 line(s) added, 9 removed. Full text: sources/text/mdnd-anujan-2026.txt
+
+- + 11 days shown
+- − 12 days shown
+- − 20 December 2026
+- − Sunday
+- − Divya Prabandam by Bhavya Hari | Anujan Broadcasts and Sri Dayaa Trust
+- − Sri Ramanujar Millenium Hall, Mylapore, Chennai
+- − 4:00 PM
+- − Abhang by Savita Sreeram | Anujan Broadcasts and Sri Dayaa Trust
+- − Sri Ramanujar Millenium Hall, Mylapore, Chennai
+- − 6:30 PM
+
+### natyanetwork-margazhi-music (aggregator) — https://natyanetwork.com/margazhi?day=all&type=music
+432 line(s) added, 14 removed. Full text: sources/text/natyanetwork-margazhi-music.txt
+
+- + Every concert from Chennai’s sabhas — 1035 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place. **[season]**
+- + 191
 - + Music
-- + Discover more
-- + Stream Albums
-- + Musical
-- + music
-- + Concerts **[season]**
-- + Stream Desi Music
-- + Take Dance Class
-- − Musical
-- − Stream Albums
-- − Concerts
+- + 769
+- + 1035
+- + Sri Parthasarathy Swami Sabha
+- + Kartik Fine Arts
+- + Mylapore (353)
+- + Akshara Samskriti
+- + Archana and Samanvi
+- + Barghav Hariharan and Krupaa Lakshmi
+- + Bhakti - from the mundane to the Supreme - Nandini Ramani
+- + Bhargavi Balasubramanian
+- + Chitravina N. Ravikiran & Dr. N.J. Nandini.
+- + Closing Remarks - Dr. Ananda Shankar Jayant
+- + Dhanush Anantharaman
+- + Dhanya Rudrapatna
+- + disciples of Padma S Raghavan, Shree Padmam Academy of Fine Arts
+- + Dr. Methil Devika
+- + Dr. Pantula Rama
+- + Dr. Radha Bhaskar
+- + Dr. T.S. Satyavathi
+- + Dushyant Sridhar
+- + Flowing with it Mahati Kannan
+- + Haveli Sangeet, Bhakti and Bharatanatyam - Geeta Chandran
+- + Inauguration & Keynote Address - Dr Sandhya Purecha.
+- + J.A. Jayant
+- + K. Bharat Sundar.
+- + Kalyanapuram Aravind Soundararajan
+- + Keynote Address - Dr Padma Subrahmanyam
+- + Kiranavali Vidyasankar
+- + Krtajnata - Gratitude to Guru Ramaa Bharadwaj
+- + Malladi Brothers Sreeramprasad and Ravikumar
+- + Nadopasana - Accessing Transcendence Through Music
+- + Nagai R. Muralidharan, Delhi P. Sunder Rajan & Neyveli R. Santhanagopalan
+- + Nation First - Lt Gen Arun
+- + Performing Bhakti - Meera Sreenarayanan
+- + Prince Rama Varma & Amrutha Venkatesh
+- + Puja Unni with Nitara Nair
+- + R.K. Shriramkumar.
+- … 392 more added lines
+- − Every concert from Chennai’s sabhas — 972 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+- − 190
+- − Music
+- − 721
+- − 972
+- − Kartik Fine Arts
+- − Sri Parthasarathy Swami Sabha
+- − Mylapore (290)
+- − in 5 h 46 min
+- − All music 721
 
-### chennaievent-listing (aggregator) — https://chennaievent.com/index_search.php?q=Kamarajar
-15205 line(s) added, 1 removed. Full text: sources/text/chennaievent-listing.txt
+### natyanetwork-margazhi-sabhas (aggregator) — https://natyanetwork.com/margazhi/sabhas
+6 line(s) added, 6 removed. Full text: sources/text/natyanetwork-margazhi-sabhas.txt
 
-- + Programmes by Venue, Organization & Artiste can be done using the SEARCH . Click on RESET to start a new search.
-- + Venue
-- + Organization
-- + Artiste
-- + Date
-- + DATE TIME ARTIST / CATEGORY PHOTO PROGRAMME VENUE FREE
-- + 20/12/2026 **[season]**
-- + 11:45 AM
-- + Charulatha Chandrasekar
-- + Sunaadha Krishna Amai
-- + Murali Varadarajan
-- + 100th Annual Concerts - 2026 - Veena Recital **[season]**
-- + Music Academy Main Hall (T.T.K. Auditorium) , Royapettah, Mylapore
-- + 20/12/2026 **[season]**
-- + 04:30 PM
-- + Dr. Lakshmi Ramaswami
-- + OMR Margazi Festival - Evening of Music , Dance & Devotion - Group Dance Presentation by Sri Mudhraalaya
-- + Shri Umadri Mahal , Sholinganallur
-- + 20/12/2026 **[season]**
-- + 04:00 PM
-- + Sid Sriram
-- + 38th Margazhi Mahotsav For Tickets click Bookmyshow.com 10AM, 7th Dec 26 Contact No: 8248871089, 9941907993 **[season]**
-- + YGP Auditorium , T. Nagar
-- + 20/12/2026 **[season]**
-- + 07:00 AM
-- + Madhusudhanan Kalaichelvan
-- + Margazhi Mela - 2026 - 2027 - Discourse **[season]**
-- + Sastra University - Chennai Campus , Vadapalani
-- + 20/12/2026 **[season]**
-- + 04:30 PM
-- + Dharini Veeraraghavan
-- + Pantula Vennela
-- + Jeyendra Kumar
-- + Vocal Concert **[season]**
-- + Sri Ganapathi Sachchidananda Ashram Hall (A/c) , Velachery
-- + 20/12/2026 **[season]**
-- + 07:00 AM
-- + Brahmasri Vittaldas Jayakrishna Deekshithar Mahara
-- + 70th Margazhi Mela - 2026 - Namasankeerthanam **[season]**
-- + Krishna Gana Sabha (Dr.Nalli GanaVihar) , T. Nagar
-- … 15165 more added lines
-- − Database connection temporarily unavailable. Please refresh the page.
+- + PS
+- + Sri Parthasarathy Swami Sabha
+- + Luz · 90 programmes
+- + KF
+- + Kartik Fine Arts
+- + Main Hall · 60 programmes
+- − KF
+- − Kartik Fine Arts
+- − Main Hall · 44 programmes
+- − PS
+- − Sri Parthasarathy Swami Sabha
+- − Luz · 43 programmes
 
-### ifas-annual-music-festival-2026 (sabha) — https://theindianfineartssociety1932.com/events/music-competition-2026/
-1 line(s) added, 52 removed. Full text: sources/text/ifas-annual-music-festival-2026.txt
+### mdnd-mylapore-fine-arts-club-2026 (ticketing) — https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2293
+1 line(s) added, 6 removed. Full text: sources/text/mdnd-mylapore-fine-arts-club-2026.txt
 
-- + Please wait while your request is being verified...
-- − Skip to content
-- − Home
-- − About Us
-- − Events
-- − Awards & Recognitions
-- − Announcements
-- − Contact
-- − ifas75@rediffmail.com
-- − +91 7845755481
-- − 94th Annual Music Festival 2026–27
+- + 16 days shown
+- − 17 days shown
+- − 20 December 2026
+- − Sunday
+- − RAMNATH VENKAT BAGAVATH - Vocal | 4 :00 PM | Dr. JAYANTHI KUMARESH - Veena | 6:30 PM | Mylapore Fine Arts Club
+- − The Mylapore Fine Arts Club, Chennai
+- − 4:00 PM
 
-### artist-jayalakshmi-sekhar-yathra-2026 (news) — https://www.yathraemagazine.com/jayalakshmi-sekhar-veena-concerts-margazhi-2026-six-chennai-december-season-performances/
-21 line(s) added, 0 removed. Full text: sources/text/artist-jayalakshmi-sekhar-yathra-2026.txt
+### mylapore-times-arkay-16th-anniversary-2026 (news) — https://www.mylaporetimes.com/2026/11/music-festival-over-16-days-to-mark-16th-anniversary-of-arkay-center-luz/
+13 line(s) added, 13 removed. Full text: sources/text/mylapore-times-arkay-16th-anniversary-2026.txt
 
-- + Discover more
-- + Concerts **[season]**
-- + Book Concerts **[season]**
-- + Buy Guitars
-- + travel
-- + Travel
-- + Support Causes
-- + Discover more
-- + Explore History
-- + Buy Maps
-- + Book Train Trips
-- + musical
-- + Stream Albums
-- + CONCERTS **[season]**
-- + Discover more
-- + Discover Crafts
-- + Discover Events
-- + Shop Puja Supplies
-- + Order Calendars
-- + Shop Holiday Decor
-- + Violins
-
-### ragarasa-suryaprakash-2026-27 (artist) — https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27
-7 line(s) added, 7 removed. Full text: sources/text/ragarasa-suryaprakash-2026-27.txt
-
-- + Folk Percussion
-- + Folk Dance
-- + Hindustani Classical Music
-- + Carnatic Instrumental
-- + Carnatic Vocal
-- + Fusion
-- + Carnatic Instrumental
-- − Folk Percussion
-- − Carnatic Instrumental
-- − Folk Dance
-- − Hindustani Classical Music
-- − Carnatic Vocal
-- − Fusion
-- − Carnatic Instrumental
-
-### chennaievent-venues (aggregator) — https://www.chennaievent.com/venues.php?v=1796324681
-1 line(s) added, 1 removed. Full text: sources/text/chennaievent-venues.txt
-
-- + 22282
-- − 21677
-
-### ragarasa-narada-gana-sabha-2026 (aggregator) — https://ragarasa.in/events/narada-gana-sabha-isai-natya-nataka-vizha-2026
-3 line(s) added, 3 removed. Full text: sources/text/ragarasa-narada-gana-sabha-2026.txt
-
-- + Carnatic Vocal
-- + Hindustani Classical Music
-- + Carnatic Instrumental
-- − Hindustani Classical Music
-- − Carnatic Instrumental
-- − Carnatic Vocal
-
-### artist-akshay-ram-mridangam (artist) — https://akshayrammridangam.com/upcoming-events/
-1 line(s) added, 306 removed. Full text: sources/text/artist-akshay-ram-mridangam.txt
-
-- + Please wait while your request is being verified...
-- − Skip to content
-- − HOME
-- − ABOUT
-- − ABOUT TRIMUKHI MRUDANGAM
-- − AWARDS
-- − CLASSES
-- − EVENTS
-- − GALLERY
-- − CONTACT
-- − Upcoming Events
-
-### sastra-satsangh (sabha) — https://sastrasatsangh.org/
-1 line(s) added, 1 removed. Full text: sources/text/sastra-satsangh.txt
-
-- + PG0.0038 sec.
-- − PG0.0095 sec.
-
-### artist-akkarai-schedule (artist) — https://akkarai.in/schedule/
-1 line(s) added, 42 removed. Full text: sources/text/artist-akkarai-schedule.txt
-
-- + Please wait while your request is being verified...
-- − Home
-- − Akkarai Sisters
-- − The Akkarai Family
-- − Indian Classical Violin
-- − Gallery
-- − Publicity
-- − Projects
-- − Schedule
-- − Contact
-- − X
-
-### artist-sunil-gargyan (artist) — https://www.sunilgargyan.com/
-1 line(s) added, 55 removed. Full text: sources/text/artist-sunil-gargyan.txt
-
-- + Please wait while your request is being verified...
-- − Skip to content
-- − Home
-- − About Me
-- − Showcase
-- − Classes
-- − Contact
-- − Sunil R. Gargyan
-- − Carnatic Musician
-- − Sunil R. Gargyan
-- − Carnatic Musician
-
-### mylapore-times-bhavans-part2-2026 (news) — https://www.mylaporetimes.com/2026/12/december-season-bhavans-second-part-of-music-concerts-from-dec-13/
-3 line(s) added, 3 removed. Full text: sources/text/mylapore-times-bhavans-part2-2026.txt
-
+- + Tuesday, December 22, 2026 **[season]**
 - + Video Player
 - + 00:00
 - + 01:19
+- + Veteran basketball player and club owner, M. S. Venkataraman hosts a party for journalists of his time
+- + Monday, December 21, 2026 **[season]**
+- + Free events for seniors
+- + Monday, December 21, 2026 **[season]**
+- + Speedbreaker erected on D’ Silva Road
+- + Monday, December 21, 2026 **[season]**
+- + Civic (1,994)
+- + Community (4,673)
+- + Sports (347)
+- − Monday, December 21, 2026
 - − Video Player
 - − 00:00
 - − 01:19
+- − Sunday, December 20, 2026
+- − Teens present Christmas-themed play
+- − Sunday, December 20, 2026
+- − Christmas shopping buzz at Sri Sankara Hall
+- − Sunday, December 20, 2026
+- − Remembering Mahakavi Subramania Bharathiyar . . .
+
+### casualwalker-festival-guide-2026 (aggregator) — https://casualwalker.com/complete-guide-to-music-festivals-in-chennai-2025-all-sabha-schedules-season-schedules-kutcheri-schedule-events-carnatic-concerts-classical-performances-margazhi-festival-highlights-chennai-a/
+9 line(s) added, 9 removed. Full text: sources/text/casualwalker-festival-guide-2026.txt
+
+- + 316197
+- + Stream Albums
+- + This must-visit cultural festival in India 2026 offers travelers, music enthusiasts, and heritage seekers an unparalleled immersion into Indian classical arts within Chennai’s vibrant cultural landscape, making it a top destination for cult **[season]**
+- + Internationally recognized as the Chennai December Season Festival 2026 among global travelers, this world heritage music festival draws thousands of international visitors annually to experience the transcendent beauty of Carnatic ragas an **[season]**
+- + Discover more
+- + Concert **[season]**
+- + Take Music Lessons
+- + 316197
+- + © Casual Walker - culture and travel, photo journal and guide. CasualWalker.com 2017 - 2027. All Rights Reserved. **[season]**
+- − 316196
+- − This must-visit cultural festival in India 2026 offers travelers, music enthusiasts, and heritage seekers an unparalleled immersion into Indian classical arts within Chennai’s vibrant cultural landscape, making it a top destination for cult
+- − Internationally recognized as the Chennai December Season Festival 2026 among global travelers, this world heritage music festival draws thousands of international visitors annually to experience the transcendent beauty of Carnatic ragas an
+- − Discover more
+- − Stream Albums
+- − music
+- − Concert
+- − 316196
+- − © Casual Walker - culture and travel, photo journal and guide. CasualWalker.com 2017 - 2026. All Rights Reserved.
+
+### ifas-annual-music-festival-2026 (sabha) — https://theindianfineartssociety1932.com/events/music-competition-2026/
+52 line(s) added, 1 removed. Full text: sources/text/ifas-annual-music-festival-2026.txt
+
+- + Skip to content
+- + Home
+- + About Us
+- + Events
+- + Awards & Recognitions
+- + Announcements
+- + Contact
+- + ifas75@rediffmail.com
+- + +91 7845755481
+- + 94th Annual Music Festival 2026–27 **[season]**
+- + December 17, 2026 **[season]**
+- + Ethiraja Kalyana Nilayam, Alwarpet, Chennai – 600018
+- + Home » Events » 94th Annual Music Festival 2026–27 **[season]**
+- + 16 Days
+- + Music, Dance
+- + 50+
+- + Musical Performances
+- + 60+
+- + Eminent Artists
+- + 70+
+- + Cultural Programmes
+- + About the Festival
+- + Celebrating the Richness of South Indian Classical Music
+- + Founded in 1932, The Indian Fine Arts Society (IFAS) is one of Chennai’s established cultural organisations dedicated to the promotion and preservation of Indian classical music and performing arts.
+- + Continuing its rich tradition, the 94th South Indian Music Conference and Festival 2026–2027 brings together distinguished musicians, dancers, scholars and emerging talents for an extended celebration of India’s artistic heritage. **[season]**
+- + The festival features classical music performances, devotional programmes, lecture demonstrations, award presentations and Bharatanatyam performances, providing a platform for both celebrated artists and the next generation of performers.
+- + Invitation
+- + Programme Booklet
+- + Support the Annual Music Festival
+- + Align your organisation with over 90 years of cultural excellence. Sponsor a festival day, monthly programme, or contribute to our corpus fund for a lasting legacy.
+- + Sponsor Now
+- + Download Brochure
+- + The Indian Fine Arts Society (Regd.)
+- + Contact
+- + Flat No. 16, First Floor
+- + #15, Dr. Nair Road, T. Nagar,
+- + Chennai – 600017,
+- + Tamil Nadu, India
+- + ifas75@rediffmail.com
+- + +91 48574360
+- … 12 more added lines
+- − Please wait while your request is being verified...
+
+### natyanetwork-margazhi-full (aggregator) — https://natyanetwork.com/margazhi
+269 line(s) added, 195 removed. Full text: sources/text/natyanetwork-margazhi-full.txt
+
+- + Every concert from Chennai’s sabhas — 1035 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place. **[season]**
+- + 191
+- + Music
+- + 769
+- + 1035
+- + Sri Parthasarathy Swami Sabha
+- + Kartik Fine Arts
+- + Mylapore (353)
+- + Akshara Samskriti
+- + Archana and Samanvi
+- + Barghav Hariharan and Krupaa Lakshmi
+- + Bhakti - from the mundane to the Supreme - Nandini Ramani
+- + Bhargavi Balasubramanian
+- + Chitravina N. Ravikiran & Dr. N.J. Nandini.
+- + Closing Remarks - Dr. Ananda Shankar Jayant
+- + Dhanush Anantharaman
+- + Dhanya Rudrapatna
+- + disciples of Padma S Raghavan, Shree Padmam Academy of Fine Arts
+- + Dr. Methil Devika
+- + Dr. Pantula Rama
+- + Dr. Radha Bhaskar
+- + Dr. T.S. Satyavathi
+- + Dushyant Sridhar
+- + Flowing with it Mahati Kannan
+- + Haveli Sangeet, Bhakti and Bharatanatyam - Geeta Chandran
+- + Inauguration & Keynote Address - Dr Sandhya Purecha.
+- + J.A. Jayant
+- + K. Bharat Sundar.
+- + Kalyanapuram Aravind Soundararajan
+- + Keynote Address - Dr Padma Subrahmanyam
+- + Kiranavali Vidyasankar
+- + Krtajnata - Gratitude to Guru Ramaa Bharadwaj
+- + Malladi Brothers Sreeramprasad and Ravikumar
+- + Nadopasana - Accessing Transcendence Through Music
+- + Nagai R. Muralidharan, Delhi P. Sunder Rajan & Neyveli R. Santhanagopalan
+- + Nation First - Lt Gen Arun
+- + Performing Bhakti - Meera Sreenarayanan
+- + Prince Rama Varma & Amrutha Venkatesh
+- + Puja Unni with Nitara Nair
+- + R.K. Shriramkumar.
+- … 229 more added lines
+- − Every concert from Chennai’s sabhas — 972 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+- − 190
+- − Music
+- − 721
+- − 972
+- − Kartik Fine Arts
+- − Sri Parthasarathy Swami Sabha
+- − Mylapore (290)
+- − in 5 h 43 min
+- − Monday, 21 December
+
+### artist-jayalakshmi-sekhar-yathra-2026 (news) — https://www.yathraemagazine.com/jayalakshmi-sekhar-veena-concerts-margazhi-2026-six-chennai-december-season-performances/
+7 line(s) added, 14 removed. Full text: sources/text/artist-jayalakshmi-sekhar-yathra-2026.txt
+
+- + When Chennai’s December Festival fills the city with music, a few artists become part of its rhythm. Smt. Jayalakshmi Sekhar, the renowned veena exponent, returns to the Margazhi stage this year with six concerts across the city.Explore His **[season]**
+- + Discover Crafts
+- + Discover Events
+- + Her musical world grew richer through other mentors. Through her husband, TV Sekhar, a nephew of Sangeetha Kalanidhi Padmabhushan Dr. Sripada Pinakapani, she came under the maestro’s influence and wove his distinctive style into her own pla
+- + As a teacher, she has inspired disciples across the world. She served as Associate Professor at the Tamil Nadu Music and Fine Arts University. From 2007 to 2010 she taught children at the Cleveland Festival through the Sustaining Sampradaya
+- + Concerts **[season]**
+- + Book Concerts **[season]**
+- − When Chennai’s December Festival fills the city with music, a few artists become part of its rhythm. Smt. Jayalakshmi Sekhar, the renowned veena exponent, returns to the Margazhi stage this year with six concerts across the city.
+- − Concerts
+- − Book Concerts
+- − Her musical world grew richer through other mentors. Through her husband, TV Sekhar, a nephew of Sangeetha Kalanidhi Padmabhushan Dr. Sripada Pinakapani, she came under the maestro’s influence and wove his distinctive style into her own pla
+- − As a teacher, she has inspired disciples across the world. She served as Associate Professor at the Tamil Nadu Music and Fine Arts University. From 2007 to 2010 she taught children at the Cleveland Festival through the Sustaining Sampradaya
+- − Explore History
+- − Stream Albums
+- − Discover more
+- − Discover Crafts
+- − Discover Events
+
+### ragarasa-suryaprakash-2026-27 (artist) — https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27
+34 line(s) added, 62 removed. Full text: sources/text/ragarasa-suryaprakash-2026-27.txt
+
+- + Carnatic Vocal
+- + Carnatic Devotional Music
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- + Vocal
+- + Carnatic Vocal
+- − Folk Percussion
+- − Folk Dance
+- − Folk Music
+- − Hindustani Classical Music
+- − Carnatic Instrumental
+- − Carnatic Vocal
+- − Fusion
+- − Kutty Kutchery Festival 2026 – Rasoham, Alwarpet
+- − G. Ramanathan
+- − 12 Dec – 21 Dec 2026
+
+### madhuradhwani-concerts (sabha) — https://madhuradhwani.in/public/concerts.php
+25 line(s) added, 5 removed. Full text: sources/text/madhuradhwani-concerts.txt
+
+- + 25
+- + Dec 2026 Fri **[season]**
+- + Madhuradhwani – TEST CONCERT - YouTube Metadata Sync **[season]**
+- + 10:30 PM · Arkay Convention Center
+- + ▶ Watch Live
+- + Details
+- + Monday, 21 December **[season]**
+- + MADHURADHWANI'S SEASON CONCERT SERIES 2026 – N Ravikiran – Chitravina **[season]**
+- + 6:30 PM · Arkay Convention Center
+- + View Details
+- + MADHURADHWANI'S SEASON CONCERT SERIES 2026 – D B Ashvin – Vocal **[season]**
+- + 4:30 PM · Arkay Convention Center
+- + View Details
+- + MADHURADHWANI'S SEASON CONCERT SERIES 2026 – Madhuri Kaushik – Vocal **[season]**
+- + 3:00 PM · Arkay Convention Center
+- + View Details
+- + MADHURADHWANI'S SEASON CONCERT SERIES 2026 – Vidyut Prasad – Vocal **[season]**
+- + 1:30 PM · Arkay Convention Center
+- + View Details
+- + MADHURADHWANI'S SEASON CONCERT SERIES 2026 – Uma Ranganathan – Vocal **[season]**
+- + 11:30 AM · Arkay Convention Center
+- + View Details
+- + MADHURADHWANI'S SEASON CONCERT SERIES 2026 – Sakthi Muralidharan – Vocal **[season]**
+- + 10:00 AM · Arkay Convention Center
+- + View Details
+- − 28
+- − Nov 2026 Sat
+- − test
+- − 11:20 PM · Arkay Convention Center
+- − Details
+
+### mdnd-sri-thyaga-brahma-gana-sabha-2026 (ticketing) — https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2302
+1 line(s) added, 6 removed. Full text: sources/text/mdnd-sri-thyaga-brahma-gana-sabha-2026.txt
+
+- + 28 days shown
+- − 29 days shown
+- − 20 December 2026
+- − Sunday
+- − Carnatic Vocal by Palghat R Ramprasad | Sri Thyaga Brahma Gana Sabha
+- − Vani Mahal, Chennai
+- − 6:30 PM
+
+### sunaadalahari-linktree (sabha) — https://linktr.ee/sunaadalahari
+23 line(s) added, 24 removed. Full text: sources/text/sunaadalahari-linktree.txt
+
+- + Tate McRae
+- + @tatemcrae
+- + Keiko Lynn
+- + @keikolynn
+- + Substack
+- + @substackinc
+- + davestewart
+- + @davestewart
+- + neekolul
+- + @neekolul
+- + zoltancomedy
+- + @zoltancomedy
+- + Guy Raz
+- + @guy.raz
+- + Alyson Stoner
+- + @alysonstoner
+- + Gabby Windey
+- + @gabbywindey
+- + Art portfolio website or link in bio: which do you need?
+- + How do influencers make money, and how much do they earn?
+- + How to sell art online: originals, prints, digital downloads and commissions
+- + UGC gigs: where to find them and how to land your first
+- + UGC videos: the types companies pay for, with examples
+- − View on mobile
+- − Spanx
+- − @spanx
+- − Hunter Vought
+- − @huntervought
+- − Kara Harms
+- − @thewhimsysoul
+- − Heather Traska
+- − @heathertraska
+- − Melissa Becraft
+
+### mylapore-times-season-buzz (news) — https://season.mylaporetimes.com/the-buzz/
+2 line(s) added, 2 removed. Full text: sources/text/mylapore-times-season-buzz.txt
+
+- + Umayalpuram Sivaraman makes history
+- + December 21, 2026 **[season]**
+- − Only Prasanna; on stage
+- − December 15, 2026
+
+### mylapore-times-season-nadaswaram-2026 (news) — https://season.mylaporetimes.com/nadaswaram-thavil-festival/
+2 line(s) added, 2 removed. Full text: sources/text/mylapore-times-season-nadaswaram-2026.txt
+
+- + Umayalpuram Sivaraman makes history
+- + December 21, 2026 **[season]**
+- − Pre-Dawn Concerts. In temple.
+- − December 9, 2026
+
+### outandabout-margazhi-2026 (aggregator) — https://outandabouthq.com/margazhi-2026/
+1 line(s) added, 1 removed. Full text: sources/text/outandabout-margazhi-2026.txt
+
+- + Schedules as published by the sabhas; last updated 2026-12-21. Times are IST. Line-ups change, so check with the sabha before you travel. Open the interactive planner to filter by sabha, type, time of day and free concerts. **[season]**
+- − Schedules as published by the sabhas; last updated 2026-12-16. Times are IST. Line-ups change, so check with the sabha before you travel. Open the interactive planner to filter by sabha, type, time of day and free concerts.
+
+### ragarasa-narada-gana-sabha-2026 (aggregator) — https://ragarasa.in/events/narada-gana-sabha-isai-natya-nataka-vizha-2026
+4 line(s) added, 18 removed. Full text: sources/text/ragarasa-narada-gana-sabha-2026.txt
+
+- + Odissi
+- + Kuchipudi
+- + Kuchipudi
+- + Mohiniyattam
+- − 10 Days
+- − Classical Dance
+- − Carnatic Vocal
+- − Hindustani Classical Music
+- − Carnatic Instrumental
+- − Folk Percussion
+- − Folk Dance
+- − Folk Music
+- − Fusion
+- − Kutty Kutchery Festival 2026 – Rasoham, Alwarpet
+
+### ragaflow-organizers (aggregator) — https://ragaflow.com/season/2026/organizers
+18 line(s) added, 12 removed. Full text: sources/text/ragaflow-organizers.txt
+
+- + 2,548 concerts · 60 organizers · **[season]**
+- + T. Nagar · 14 Dec to 17 Jan
+- + Mylapore · 20 Nov to 1 Jan · 5 today
+- + 107
+- + Mylapore · 21 Dec to 30 Dec · 5 today
+- + 48
+- + Teynampet · 21 Dec to 27 Dec · 6 today
+- + GanaMandir Fine Arts
+- + T. Nagar · 24 Dec
+- + 1
+- + Alwarpet · 18 Dec to 30 Dec · 6 today
+- + Maarga
+- + Alwarpet · 24 Dec to 25 Dec
+- + 17
+- + Royapettah · 15 Dec to 1 Jan · 7 today
+- + Velachery · 19 Dec to 13 Jan · 3 today
+- + Alwarpet · 12 Dec to 21 Dec
+- + George Town · 21 Dec to 1 Jan · 5 today
+- − 2,479 concerts · 58 organizers ·
+- − T. Nagar · 14 Dec to 17 Jan · 1 today
+- − Mylapore · 1 Dec to 1 Jan · 2 today
+- − 57
+- − Mylapore · 21 Dec to 30 Dec · 2 today
+- − 47
+- − Teynampet · 21 Dec to 27 Dec · 4 today
+- − Alwarpet · 18 Dec to 30 Dec · 7 today
+- − Royapettah · 15 Dec to 1 Jan · 6 today
+- − Velachery · 19 Dec to 13 Jan · 6 today
+
+### rasika-life-chennai (aggregator) — https://rasika.life/events/chennai
+11 line(s) added, 89 removed. Full text: sources/text/rasika-life-chennai.txt
+
+- + (229)
+- + , 229 concerts **[season]**
+- + (12)
+- + , 12 concerts **[season]**
+- + (96)
+- + , 96 concerts **[season]**
+- + (229)
+- + , 229 concerts **[season]**
+- + (32)
+- + , 32 concerts **[season]**
+- + no concerts **[season]**
+- − (244)
+- − , 244 concerts
+- − (15)
+- − , 15 concerts
+- − (111)
+- − , 111 concerts
+- − (244)
+- − , 244 concerts
+- − (34)
+- − , 34 concerts
+
+### nadasudha-events (sabha) — https://nadasudha.in/#/events
+12 line(s) added, 12 removed. Full text: sources/text/nadasudha-events.txt
+
+- + December 21, 2026, 9:15 AM - 10:45 AM **[season]**
+- + S. AJEITESH - Veena (Saketh Prabha - Mridangam)
+- + December 21, 2026, 10:45 AM - 12:15 PM **[season]**
+- + VEDASRENI SISTERS - R SARASIJA & R SUMEDHA - Vocal Duet (R Harish Narayanan - Violin, Ageeth Sridhar - Mridangam)
+- + December 21, 2026, 12:15 PM - 1:45 PM **[season]**
+- + NAHAR GURUDATHA - Vocal (Abinav Harishankar - Violin, Saketh Prabha - Mridangam)
+- + December 21, 2026, 3:00 PM - 4:30 PM **[season]**
+- + UMA KUMAR - Vocal (Nividitha Doraiswamy - Violin, Nadapallava Madhav Manikantan - Mridangam)
+- + December 21, 2026, 4:30 PM - 6:00 PM **[season]**
+- + BARGAVI BALASUBRAMANIAN N - Vocal (Chidambaram G Badrinath - Violin, Mumbai Rohit Prasad - Mridangam)
+- + December 21, 2026, 6:15 PM - 8:15 PM **[season]**
+- + MADURAI T N S KRISHNA - Vocal (Trivandurm N Sampath - Violin, Nada Vallabha Trichur C Narendran - Mridangam, B S Purushotham - Kanjira)
+- − December 20, 2026, 9:15 AM - 10:45 AM
+- − Palghat Sisters - SOWMYA & SWETHA - Vocal (Shreeya Anand - Violin, Bombay Sairam - Mridangam)
+- − December 20, 2026, 10:45 AM - 12:15 PM
+- − BHAVANA & DHARSHNA - Vocal Duet (Mukunthan Samraj - Violin, Myan Sudharshan - Mridangam)
+- − December 20, 2026, 12:15 PM - 1:45 PM
+- − DYUVAN PRASANTH - Violin Solo (Arnav Sudarshan - Mridangam, Kriti Sriram - Ghatam)
+- − December 20, 2026, 3:00 PM - 4:30 PM
+- − SUBHASHREE RAMACHANDRAN - Vocal (V V Ravi - Violin, Gopal Ravindran - Mridangam, Sivaramakrishnan - Ghatam)
+- − December 20, 2026, 4:30 PM - 6:00 PM
+- − DHARANI VEERARAGHAVEN - Vocal (Vennela Pantula - Violin, Nadapallava Jeyendrakumar - Mridangam)
+
+### chennai-fine-arts-2026 (sabha) — https://chennaifinearts.com/event/annual-music-festival-2026/
+1 line(s) added, 1 removed. Full text: sources/text/chennai-fine-arts-2026.txt
+
+- + 50
+- − 49
+
+### artist-akshay-ram-mridangam (artist) — https://akshayrammridangam.com/upcoming-events/
+306 line(s) added, 1 removed. Full text: sources/text/artist-akshay-ram-mridangam.txt
+
+- + Skip to content
+- + HOME
+- + ABOUT
+- + ABOUT TRIMUKHI MRUDANGAM
+- + AWARDS
+- + CLASSES
+- + EVENTS
+- + GALLERY
+- + CONTACT
+- + Upcoming Events
+- + R. Akshay Ram
+- + Where to Experience Akshay Ram Concert Schedule **[season]**
+- + Date
+- + December 2, 2026 **[season]**
+- + Time
+- + 4:15 PM
+- + Organisation & Venue
+- + Madhuradwani, Arkay Convention Centre
+- + Artist
+- + Vid. Santhosh Subramaniam
+- + Date
+- + December 3, 2026 **[season]**
+- + Time
+- + 6:45 PM
+- + Organisation & Venue
+- + Margazhi Maha Utsavam, Youth Hostel, Adyar **[season]**
+- + Artist
+- + Vid. Trichur Brothers
+- + Date
+- + December 4, 2026 **[season]**
+- + Time
+- + 7:15 PM
+- + Organisation & Venue
+- + ParthaParampara Series- BVB Mini Hall
+- + Artist
+- + Vid. Madurai Sivaganesh
+- + Date
+- + December 5, 2026 **[season]**
+- + Time
+- + 5:15 PM
+- … 266 more added lines
+- − Please wait while your request is being verified...
+
+### mychennaicity-events (aggregator) — https://mychennaicity.in/chennai-local-events
+58 line(s) added, 78 removed. Full text: sources/text/mychennaicity-events.txt
+
+- + 92
+- + Akshay Sridhar — Madhuradhwani (22 Dec 2026) **[season]**
+- + Tue, 22 Dec, 10:00 am · Arkay Convention Center · Mylapore
+- + Spoorthi Rao — Chennaiyil Thiruvaiyaru (22 Dec 2026) **[season]**
+- + Tue, 22 Dec, 2:45 pm · Kamarajar Arangam · Chennai
+- + Ramana Balachandran — Parthasarathi Swami Sabha (22 Dec 2026) **[season]**
+- + Tue, 22 Dec, 6:00 pm · Parthasarathi Swami Sabha · Chennai
+- + 92
+- + Fri, 25 Dec
+- + See details
+- + Rajhesh Vaidhya & U Rajesh - Veena & Mandolin (25 Dec 2026) **[season]**
+- + Vani Mahal, T-Nagar
+- + Dr Jayanthi Kumaresh — Music Academy (26 Dec 2026) **[season]**
+- + Music Academy, Chennai
+- + Sat, 26 Dec
+- + See details
+- + S.Mahathi - Vocal (26 Dec 2026) **[season]**
+- + Vani Mahal, T-Nagar
+- + Charumathi Raghuraman — Krishna Gana Sabha (31 Dec 2026) **[season]**
+- + Krishna Gana Sabha, T. Nagar
+- + Thu, 31 Dec
+- + See details
+- + Ramana Balachandran — Krishna Gana Sabha (31 Dec 2026) **[season]**
+- + Krishna Gana Sabha, Chennai
+- + Thu, 31 Dec
+- + See details
+- + Fri, 1 Jan
+- + See details
+- + J.A.Jayant - Flute (1 Jan 2027) **[season]**
+- + Vani Mahal, T-Nagar
+- + 4.
+- + 5.
+- + 6.
+- + 7.
+- + 8.
+- + 9.
+- + 10.
+- + 11.
+- + 12.
+- + 13.
+- … 18 more added lines
+- − 97
+- − Kolkata Padmavathi Saranathan — vocal, Music Academy, 21 Dec 2026
+- − Mon, 21 Dec, 1:30 pm · T.T. Krishnamachari Auditorium, The Music Academy Madras · Chennai
+- − Dr. Subhashree Sivaramakrishna — Sri Parthasarathy Swami Sabha (21 Dec 2026)
+- − Mon, 21 Dec, 4:30 pm · Sanskrit College · Chennai
+- − Ramana Balachandran — Sastra Satsangh (21 Dec 2026)
+- − Mon, 21 Dec, 6:30 pm · Sastra Satsangh · Chennai
+- − 97
+- − Mon, 21 Dec
+- − See details
+
+### chennai2go-music (aggregator) — https://chennai2go.in/events/music
+34 line(s) added, 40 removed. Full text: sources/text/chennai2go-music.txt
+
+- + 37 events coming up across Chennai: mostly music (37). 2 are free.
+- + PARTNER
+- + OddFounder
+- + FOR FOUNDERS · SUNDAYS, 1 PM · CHENNAI
+- + Six founders.
+- + No pitching.
+- + A supper club for founders and business owners, over Sunday lunch in Chennai. Stages and sectors are mixed, and nobody pitches.
+- + See how it works
+- + Copper Chimney Velachery - Live Music
+- + 7:00 PM · Copper Chimney, Velachery
+- + Runs until Sun 27 Dec
+- + Hosting something in Chennai?
+- + List your event free, or get it featured on the site.
+- + Submit an event
+- + Know before the weekend
+- + One email every Thursday with the best of Chennai.
+- + Get the list
+- + Saturday
+- + 16 January
+- + Cuddalore SJ Jananiy Band Presents Eternal Fusion
+- + 4:30 PM · Bharat Kalachar, T. Nagar
+- + Saturday
+- + 27 February
+- + Sounds of Harris Jayaraj Live in Concert **[season]**
+- + 7:00 PM · YMCA Nandanam
+- + Know before the weekend
+- + One email every Thursday with the best of Chennai.
+- + Get the list
+- + Started earlier and on for a while yet · 8
+- + The Sunset Hour
+- + 4:00 PM · Rewind by Radioroom, Anna Salai (Mount Road)
+- + Runs until Sat 26 Dec
+- + ₹100
+- + T. Nagar
+- − 39 events coming up across Chennai: mostly music (39). 2 are free.
+- − Today
+- − Monday 21 December
+- − The Sunset Hour
+- − 4:00 PM · Rewind by Radioroom, Anna Salai (Mount Road)
+- − Runs until Sat 26 Dec
+- − ₹100
+- − Sudha Ragunathan Presents Classical Concert
+- − 6:30 PM · Bharat Kalachar, T. Nagar
+- − PARTNER
+
+### artist-akkarai-schedule (artist) — https://akkarai.in/schedule/
+42 line(s) added, 1 removed. Full text: sources/text/artist-akkarai-schedule.txt
+
+- + Home
+- + Akkarai Sisters
+- + The Akkarai Family
+- + Indian Classical Violin
+- + Gallery
+- + Publicity
+- + Projects
+- + Schedule
+- + Contact
+- + X
+- + Schedule
+- + Home
+- + >
+- + Schedule
+- + Duets
+- + Subhalakshmi
+- + Sornalatha
+- + Quick Links
+- + Home
+- + Akkarai Sisters
+- + Indian Classical Violin
+- + Schedule
+- + Publicity
+- + Akkarai Sisters
+- + Akkarai S Subhalakshmi
+- + Akkarai S Sornalatha
+- + Akkarai S Swamynathan
+- + Gallery
+- + Photos
+- + Videos
+- + Album Releases
+- + Publications
+- + Contact Us
+- + akkaraioffice@gmail.com
+- + Follow Us
+- + Youtube
+- + Instagram
+- + Facebook
+- + X-twitter
+- + Spotify
+- … 2 more added lines
+- − Please wait while your request is being verified...
+
+### artist-sunil-gargyan (artist) — https://www.sunilgargyan.com/
+55 line(s) added, 1 removed. Full text: sources/text/artist-sunil-gargyan.txt
+
+- + Skip to content
+- + Home
+- + About Me
+- + Showcase
+- + Classes
+- + Contact
+- + Sunil R. Gargyan
+- + Carnatic Musician
+- + Sunil R. Gargyan
+- + Carnatic Musician
+- + Sunil R. Gargyan
+- + Carnatic Musician
+- + Sunil R. Gargyan
+- + Carnatic Musician
+- + Sunil R. Gargyan
+- + Carnatic Musician
+- + Sunil R. Gargyan
+- + Carnatic Musician
+- + ABOUT SUNIL R. GARGYAN
+- + INITIATION INTO CARNATIC MUSIC
+- + Playlist
+- + 9 Videos
+- + Sri Rangapura Vihara by Sunil Gargyan
+- + Full concert in color WHITE **[season]**
+- + 0:16
+- + Margazhi Maha Utsavam 2021 **[season]**
+- + 0:16
+- + The Music Academy, 31st December 2020 **[season]**
+- + 0:16
+- + Deva Deva
+- + Pallavi Darbar 2023
+- + Saagaavaram Arulvai - Varamu
+- + Sampradaya Sankeertanotsav 2022
+- + Seshamsa Sambhutham - Yamuna Kalyani - Khanda Chapu
+- + Capture the Harmony Download Profile
+- + Explore the musical odyssey of Sunil R. Gargyan with our downloadable profile. Dive into the intricate notes of his Carnatic vocals and rhythmic expressions on the Mirudhangam. Download now to have a harmonious snapshot of the artist’s jour
+- + Download Profile
+- + Stay Tuned for Musical Updates
+- + Subscribe to receive the latest news, performance schedules, and exclusive insights into Sunil R. Gargyan’s musical journey. Join our community for a harmonious experience of melodies and rhythm, delivered right to your inbox.
+- + SUBSCRIBE
+- … 15 more added lines
+- − Please wait while your request is being verified...
+
+### mylapore-times-bhavans-part2-2026 (news) — https://www.mylaporetimes.com/2026/12/december-season-bhavans-second-part-of-music-concerts-from-dec-13/
+13 line(s) added, 13 removed. Full text: sources/text/mylapore-times-bhavans-part2-2026.txt
+
+- + Tuesday, December 22, 2026 **[season]**
+- + Video Player
+- + 00:00
+- + 01:19
+- + Veteran basketball player and club owner, M. S. Venkataraman hosts a party for journalists of his time
+- + Monday, December 21, 2026 **[season]**
+- + Free events for seniors
+- + Monday, December 21, 2026 **[season]**
+- + Speedbreaker erected on D’ Silva Road
+- + Monday, December 21, 2026 **[season]**
+- + Civic (1,994)
+- + Community (4,673)
+- + Sports (347)
+- − Monday, December 21, 2026
+- − Video Player
+- − 00:00
+- − 01:19
+- − Sunday, December 20, 2026
+- − Teens present Christmas-themed play
+- − Sunday, December 20, 2026
+- − Christmas shopping buzz at Sri Sankara Hall
+- − Sunday, December 20, 2026
+- − Remembering Mahakavi Subramania Bharathiyar . . .
 
 ### yadatv-home (sabha) — https://yadatv.org/
-1 line(s) added, 6 removed. Full text: sources/text/yadatv-home.txt
+12 line(s) added, 11 removed. Full text: sources/text/yadatv-home.txt
 
-- + YADA’s 7th Margazhi Yuva Utsav Dec 20 2026 Chenna **[season]**
-- − YADA’s Yuva Spotlight Series – Edition 10 Featurin
-- − Yada youth festival of arts 2026 concluded with a
-- − On behalf of YADA - Youth Artists Development Asso
-- − There is never a dull moment for Gurus who inspire
-- − 🎶✨ YADA Nottuswaram Ensemble – A Journey of Music,
-- − If you’ve been visiting our page, enjoying our eve
+- + YADA’s 7th Margazhi Yuva Utsav Dec 21 2026 Concer **[season]**
+- + Instagram post 18117047057228097
+- + YADA’s 7th Margazhi Yuva Utsav Dec 21 2026 Chenna **[season]**
+- + YADA’s 7th Margazhi Yuva Utsav Dec 2026 | Carnatic **[season]**
+- + 00004
+- + 00006
+- + 00008
+- + 00005
+- + 00003
+- + 00007
+- + 00002
+- + 00000
+- − 🎶🐄 **MUSIC • COMMUNITY • COW SEVA** 🐄🎶 YADA and A
+- − YADA’s 7th Margazhi Yuva Utsav 2026 | Chennai-yil
+- − An invitation to all Gurus and Youth Artists YADA
+- − Kalashri Asha Gopal conferred upon with Life Time Achievement Award - Prathiba Ratna Title
+- − YADA YFA 2026 - Namasankeerthanam presented by Amudam Fine Arts, artistic director Amritha Shekhar
+- − YADA YFA 2026 - presenting thematic presentation by NAADA nanda Sangeetha vidyalaya
+- − Yada youth festival of arts 2026
+- − YADA YFA 2026 - Tambura Presentation to YADA by Jivana Kala Seva Ratna Vid Shri Seattle Raman
+- − YADA YFA 2026 - Presenting Dhivyadhwani School of Music : Vaikunta Vaibhavam
+- − YADA YFA 2026 - Presenting Dhivyadhwani School of Music Thematic Presentation : Guru Guha Vaibhavam
+
+### karnatikbuzz-season (aggregator) — https://karnatikbuzz.com/
+180 line(s) added, 170 removed. Full text: sources/text/karnatikbuzz-season.txt
+
+- + Tue, 22 Dec
+- + 6:00 AM · A. S. Murali · Vocal · VVS Foundation Samaa Arts & Raghavendra Swami Mutt · Srikara Anjaneya Raghavendra Swami Sannidhanam, Mylapore
+- + 7:00 AM · Shenkottai Hari · Bhakti Sangeet · Lakshman Sruthi · Kamarajar Arangam, Anna Salai, Teynampet
+- + 8:10 AM · G. Narendra · Lec-Dem · Music Academy · Music Academy - Kasturi Srinivasan Hall, Alwarpet
+- + 8:30 AM · Tejas Murali · Violin · Lakshman Sruthi · Kamarajar Arangam, Anna Salai, Teynampet
+- + 8:30 AM · Rama Ravi, Dr. B. Balasubramanian, Dr. Nanditha Ravi & R. K. Shriramkumar · Lec-Dem · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+- + 8:30 AM · M. Sivanesan Odhuvar & Thirumaran Odhuvar · Bhakti Sangeet · Tamil Isai · Rajah Annamalai Mandram, Broadway
+- + 9:00 AM · J. T. Jeyaraaj Krishnan & Jaysri Jeyaraaj Krishnan · Veena · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+- + 9:00 AM · Sushruti Rasikapriya · Bhakti Sangeet · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+- + 9:00 AM · Madhura Shriram · Vocal · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
+- + 9:10 AM · Patri Satishkumar · Lec-Dem · Music Academy · Music Academy - Kasturi Srinivasan Hall, Alwarpet
+- + 9:15 AM · Taarun Ganesh · Vocal · Nada Sudha · Sri Ganapathi Sachchidananda Ashram Hall, Baby Nagar, Velachery
+- + 9:30 AM · Kalyanapuram S. Aravind · Vocal · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
+- + 9:45 AM · B. Gopalakrishnan · Vocal · Lakshman Sruthi · Kamarajar Arangam, Anna Salai, Teynampet
+- + 10:00 AM · Tejasvi Subramanya · Vocal · Indian Stage · MDnD Performance Centre, Mylapore
+- + 10:00 AM · G. Ravikiran · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+- + 10:00 AM · Thamarakkad Krishnan Namboothiri · Vocal · Naada Inbam · Ragasudha Hall, Mylapore
+- + 10:00 AM · Viji Krishnan · Violin · Chennai Fine Arts · Srinivasa Sastri Hall, Mylapore
+- + 10:15 AM · Pranav Kikkeri · Vocal · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
+- + 10:45 AM · Sudharsan Prasanna · Violin · Nada Sudha · Sri Ganapathi Sachchidananda Ashram Hall, Baby Nagar, Velachery
+- + 11:00 AM · Kandadevi Brothers - Krishna Sai & Mukunda Sai · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+- + 11:00 AM · Uma Kumar · Bhakti Sangeet · Lakshman Sruthi · Kamarajar Arangam, Anna Salai, Teynampet
+- + 11:45 AM · S. Srivathsan · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+- + 12:00 PM · Srisri Sisters · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
+- + 12:15 PM · Shardul Krishnakumar · Vocal · Nada Sudha · Sri Ganapathi Sachchidananda Ashram Hall, Baby Nagar, Velachery
+- + 12:30 PM · Abhishek Ravishankar · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+- + 1:00 PM · Bhargavi Venkatram · Vocal · Krishna Gana Sabha · Dr Nalli Gana Vihar, T. Nagar
+- + 1:00 PM · Hananya Hari · Dance/Dance Drama · Lakshman Sruthi · Kamarajar Arangam, Anna Salai, Teynampet
+- + 1:00 PM · Pallavi Anand · Dance/Dance Drama · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
+- + 1:15 PM · Lakshana Harihara Subramanian · Veena · Chennai Fine Arts · Srinivasa Sastri Hall, Mylapore
+- + 1:30 PM · J. B. Keerthana · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+- + 2:00 PM · Arya Nagarajan · Vocal · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+- + 2:00 PM · Vishruthi Girish · Vocal · Narada Gana Sabha · Narada Gana Sabha Mini Hall, Alwarpet
+- + 2:00 PM · Bhargavi Balasubramanian · Vocal · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+- + 2:00 PM · Jayaprakash Narayanan Odhuvar & Marudhamalai V. Ananda Sivam Odhuvar · Bhakti Sangeet · Tamil Isai · Rajah Annamalai Mandram, Broadway
+- + 2:00 PM · Sanjana Raman · Vocal · Kartik Fine Arts · Bharatiya Vidya Bhavan Mini Hall, Mylapore
+- + 2:30 PM · Sayee Rakshith and Chandrasekara Sharma · Vocal · Beachville Coffee Roasters · Beachville Coffee Roasters, Alwarpet
+- + 2:30 PM · Sathur A. G. Krishna Ramarathinam · Vocal · Chennai Fine Arts · Srinivasa Sastri Hall, Mylapore
+- + 2:45 PM · Spoorthi Rao · Vocal · Lakshman Sruthi · Kamarajar Arangam, Anna Salai, Teynampet
+- + 3:00 PM · Vaishnavi Ramdas · Vocal · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+- … 140 more added lines
+- − Mon, 21 Dec
+- − 6:00 AM · Dr. Sanjay Subramanian (USA) · Vocal · VVS Foundation Samaa Arts & Raghavendra Swami Mutt · Srikara Anjaneya Raghavendra Swami Sannidhanam, Mylapore
+- − 8:10 AM · Amritha Murali, Vidvan Bharat Sundar, Dr K Gayatri, Vidvan Rithvik Raja, Dr Aishwarya Shankar · Lec-Dem · Music Academy · Music Academy - Kasturi Srinivasan Hall, Alwarpet
+- − 8:30 AM · Kiranavali Vidyasankar · Lec-Dem · Sri Parthasarathy Swami Sabha · Vidya Bharathi, Mylapore
+- − 9:00 AM · Sankari Krishnan · Vocal · Music Academy · Music Academy - TTK Auditorium, Alwarpet
+- − 9:00 AM · Chaithanya Bhajana Mandali · Bhakti Sangeet · Indian Fine Arts Society · Ethiraja Kalyana Nilayam, Alwarpet
+- − 9:00 AM · Vishwesh Kasi · Vocal · Mylapore Fine Arts Club · TAG MFAC Auditorium, Mylapore
+- − 9:15 AM · S. Ajeitesh · Veena · Nada Sudha · Sri Ganapathi Sachchidananda Ashram Hall, Baby Nagar, Velachery
+- − 9:30 AM · Carnatica Brothers (K. N. Shashikiran & P. Ganesh) · Vocal · Narada Gana Sabha · Narada Gana Sabha Main Hall, Mylapore
+- − 10:00 AM · Dr. Prema Rangarajan · Lec-Dem · Brahma Gana Sabha - Rasika Ranjani Sabha · Rasika Ranjani Sabha Hall, Mylapore
 
 ### allevents-chennai-festival (aggregator) — https://allevents.in/chennai/festival
-33 line(s) added, 41 removed. Full text: sources/text/allevents-chennai-festival.txt
+69 line(s) added, 64 removed. Full text: sources/text/allevents-chennai-festival.txt
 
 - + ADVERTISEMENT
-- + ADVERTISEMENT
-- + ADVERTISEMENT
-- + Sun, 27 Dec • 11:00 AM
-- + Margazhi Utsavam 2026 **[season]**
-- + Sri Ramanujar Millennium Hall: Chennai
-- + 4+ Interested
-- + Fri, 01 Jan • 07:15 PM
-- + TOM MEDIAS Presents "PERUMALE" DRAMA
+- + Tue, 22 Dec, 2026 - 06:30 PM **[season]**
+- + PRIYADARSINI GOVIND's BHARATHANATYAM PERFORMANCE
 - + Bharat Kalachar: Chennai
+- + 4+ Interested
+- + Sat, 26 Dec, 2026 - 07:15 PM **[season]**
+- + PADMINI KRISHNAMURTHY'S PADUMAIGAL SOLLUM KADAIGAL
+- + Bharat Kalachar: Chennai
+- + Wed, 30 Dec, 2026 - 07:15 PM **[season]**
+- + MEENAKSHI CHITTARANJAN 's BHARATHANATYAM
+- + Bharat Kalachar: Chennai
+- + ADVERTISEMENT
+- + Sun, 03 Jan, 2027 - 04:30 PM **[season]**
+- + SIKKIL GURUCHARAN's TRIBUTE to ILAYARAJA 50
+- + Bharat Kalachar: Chennai
+- + 5+ Interested
+- + Thu, 24 Dec, 2026 - 07:15 PM **[season]**
+- + Mauli – A Timeless Tradition | Bharatanatyam by Bala Devi Chandrashekar
+- + Bharat Kalachar
+- + Dec 21
+- + Dec 25 - 27
+- + 26+ Interested
+- + |
+- + INR 299
+- + Thu, 31 Dec, 2026 - 06:00 PM **[season]**
+- + New year Eve 2027 **[season]**
+- + Chennai
+- + INR 599
+- + Sat, 26 Dec, 2026 - 04:30 PM **[season]**
+- + Vision Board Party!❤️
+- + Chennai
+- + 12+ Interested
+- + |
+- + INR 799
 - + Sun, 10 Jan, 2027 - 09:00 AM **[season]**
 - + State Level Kids & Junior Badminton Tournament
 - + Chennai
 - + INR 800
 - + Sun, 27 Dec, 2026 - 09:30 AM **[season]**
 - + Christmas Handwriting, Drawing & Yoga Championship
-- + Chennai
-- + 5+ Interested
-- + |
-- + INR 250
-- + Sun, 14 Feb, 2027 - 05:00 AM **[season]**
-- + Patriotic Run 2027 - 4th Edition **[season]**
-- + Chennai
-- + 10+ Interested
-- + |
-- + INR 699
-- + PADMINI KRISHNAMURTHY'S PADUMAIGAL SOLLUM KADAIGAL is happening on Sat 26 Dec 2026 from 7:15 PM onwards at Bharat Kalachar: Chennai **[season]**
-- + MEENAKSHI CHITTARANJAN 's BHARATHANATYAM is happening on Wed 30 Dec 2026 from 7:15 PM onwards at Bharat Kalachar: Chennai **[season]**
-- + SOORYA GAYATHRI presents DEVOTIONAL SONGS is happening on Sat 26 Dec 2026 from 4:30 PM onwards at Bharat Kalachar: Chennai **[season]**
-- + NANDHINI SURESH presents HARA HARA NANDHAN is happening on Mon 28 Dec 2026 from 7:15 PM onwards at Bharat Kalachar: Chennai **[season]**
-- + Dance Events In Chennai
-- + Christmas Events In Chennai Christmas Services In Chennai New Year Events In Chennai Kolkata Events Chennai Events Pune Events Mumbai Events Indore Events Leela Ghosh Foundation presents Christmas Special – Art Baithak (S5) Curated by Prach **[season]**
-- + Spot Light India Christmas Coffee Brunch CHRISTMAS SPL TURKEY BUFFET Dudhsagar tour from Chennai - MY HIKES New Year Kirtan Jam Sridhar Navarox (OORELLAM UN PATTU THAN)
-- − Sun, 20 Dec, 2026 - 04:00 PM
-- − SID SRIRAM CLASSICAL CONCERT
+- … 29 more added lines
+- − Mon, 21 Dec, 2026 - 06:30 PM
+- − SUDHA RAGUNATHAN presents CLASSICAL CONCERT
 - − Bharat Kalachar: Chennai
-- − 66+ Interested
+- − 7+ Interested
 - − ADVERTISEMENT
-- − Fri, 25 Dec • 04:00 PM + 4 More
-- − Margazhi Utsavam 2026
-- − Sri Ramanujar Millennium Hall: Chennai
-- − ADVERTISEMENT
-- − ADVERTISEMENT
+- − Tue, 22 Dec, 2026 - 06:30 PM
+- − PRIYADARSINI GOVIND's BHARATHANATYAM PERFORMANCE
+- − Bharat Kalachar: Chennai
+- − Sat, 26 Dec, 2026 - 07:15 PM
+- − PADMINI KRISHNAMURTHY'S PADUMAIGAL SOLLUM KADAIGAL
+
+### apps4u-margazhi-2026 (aggregator) — https://events.apps4u.net/
+492 line(s) added, 386 removed. Full text: sources/text/apps4u-margazhi-2026.txt
+
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- + More Info
+- … 452 more added lines
+- − 🎶 2026-12-20 Sun 6:00 am Dr. S. Karthick Srikara Anjaneya Raghavendra Sannidhanam More Info
+- − 🕉️ 2026-12-20 Sun 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+- − 🎶 2026-12-20 Sun 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+- − 💬 2026-12-20 Sun 7:00 am Madhusudhanan Kalaichelvan Sastra University - Chennai Campus More Info
+- − 💬 2026-12-20 Sun 7:15 am U. Ve. Kidambi Narayanan Swami Narada Gana Sabha - Swami Haridhos Giri - Mini Hall More Info
+- − 🗣️ 2026-12-20 Sun 8:00 am Prince Rama Varma & Amrutha Venkatesh Vidya Bharathi Kalyana Mandapam, Mylapore More Info
+- − 💬 2026-12-20 Sun 8:10 am Anuthama Murali Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
+- − 💬 2026-12-20 Sun 8:30 am Prince Rama Varma Vidya Bharathi Kalyana Mandapam More Info
+- − 🗣️ 2026-12-20 Sun 8:30 am Prince Rama Varma & Amrutha Venkatesh Vidhya Bharathi Kalyana Mandapam, Mylapore, Chennai More Info
+- − 🗣️ 2026-12-20 Sun 9:00 am A. S. Murali Music Academy Main Hall (T.T.K. Auditorium) More Info
 
 ## Could not be read (check by web search instead)
 
-- **bharat-kalachar** — https://www.bharatkalachar.com/38-bharat-kalachar.html: Page.goto: Timeout 45000ms exceeded.
 - **krishna-gana-sabha** — https://www.krishnaganasabha.org/: HTTP 200, 7 characters of text
 - **rasika-ranjani-sabha** — https://rrsabha.org/: HTTP 503, 63 characters of text
-- **rasoham** — https://rasoham.org/: Page.goto: Timeout 45000ms exceeded.
 - **bookmyshow-carnatic-chennai** — https://in.bookmyshow.com/explore/music-shows-chennai: HTTP 403, 683 characters of text
 - **district-chennai-music** — https://www.district.in/events/music-in-chennai: HTTP 403, 218 characters of text
 - **kutcheribuzz** — https://www.kutcheribuzz.com/: HTTP 403, 266 characters of text
-- **artist-sanjay-subrahmanyan** — https://sanjaysub.com/: Page.goto: Timeout 45000ms exceeded.
+- **bandsintown-chennai** — https://www.bandsintown.com/c/chennai-india: HTTP 403, 265 characters of text
 - **artist-bombay-jayashri** — https://www.bombayjayashri.com/: HTTP 403, 268 characters of text
 - **artist-ganesh-kumaresh** — https://www.ganeshkumaresh.com/: Page.goto: net::ERR_CONNECTION_REFUSED at https://www.ganeshkumaresh.com/
+- **artist-malladi-brothers** — https://www.malladibrothers.com/: HTTP 503, 23 characters of text
 - **rasika-ranjani-sabha-events** — https://rrsabha.org/cevent.html: HTTP 503, 63 characters of text
 - **krishna-gana-sabha-com** — https://krishnaganasabha.com/: HTTP 200, 7 characters of text
-- **thamizhumnaanum** — https://www.thamizhumnaanum.com/: Page.goto: Timeout 45000ms exceeded.
-- **natyanetwork-margazhi-music** — https://natyanetwork.com/margazhi?day=all&type=music: Page.goto: Timeout 45000ms exceeded.
-- **natyanetwork-margazhi-sabhas** — https://natyanetwork.com/margazhi/sabhas: Page.goto: Timeout 45000ms exceeded.
-- **mudhra** — https://www.mudhra.org/: Page.goto: Timeout 45000ms exceeded.
-- **ramana-balachandhran-margazhi-2026** — https://ramanabalachandhran.com/events/margazhi-2026/: Page.goto: Timeout 45000ms exceeded.
-- **natyanetwork-margazhi-full** — https://natyanetwork.com/margazhi: Page.goto: Timeout 45000ms exceeded.
-- **madhuradhwani-concerts** — https://madhuradhwani.in/public/concerts.php: Page.goto: Timeout 45000ms exceeded.
+- **livechennai-mudhra-2026** — https://www.livechennai.com/detailnews.asp?newsid=84566: Page.goto: Timeout 45000ms exceeded.
+- **chennaievent-listing** — https://chennaievent.com/index_search.php?q=Kamarajar: HTTP 404, 158 characters of text
 - **vanimahal-programme-booklet-2026** — https://vanimahal.com/47th-Iyal-Isai-Nataka-Vizha-2026-27-Prog-Booklet.pdf: PDF HTTP 200, 9140813 bytes
 - **indian-heritage-tbgs-2026-pdf** — https://www.indian-heritage.org/musicseason/2627/tbgs1.pdf: PDF HTTP 200, 9140813 bytes
+- **chennaievent-venues** — https://www.chennaievent.com/venues.php?v=1796324681: HTTP 404, 158 characters of text
 - **kalaverse-brahma-gana-sabha-2026** — https://www.kalaverse.com/festivals/brahma-gana-sabha-margazhi-fest-2026: HTTP 403, 263 characters of text
 - **ragaflow-brahma-gana-sabha** — https://ragaflow.com/season/2026/organizer/brahma-gana-sabha: HTTP 403, 258 characters of text
 - **ragaflow-chennaiyil-thiruvaiyaru** — https://ragaflow.com/season/2026/organizer/chennaiyil-thiruvaiyaru: HTTP 403, 258 characters of text
@@ -524,19 +1616,16 @@ Lines marked **[season]** mention 2026/2027, December, Margazhi, season, kutcher
 - **ragaflow-sunaada-lahari** — https://ragaflow.com/season/2026/organizer/sunaada-lahari: HTTP 403, 258 characters of text
 - **ragaflow-tamil-isai-sangam** — https://ragaflow.com/season/2026/organizer/tamil-isai-sangam: HTTP 403, 258 characters of text
 - **ragaflow-indian-fine-arts-society** — https://ragaflow.com/season/2026/organizer/indian-fine-arts-society: HTTP 403, 258 characters of text
-- **chennai-fine-arts-2026** — https://chennaifinearts.com/event/annual-music-festival-2026/: Page.goto: Timeout 45000ms exceeded.
-- **chennaidecemberseason-artistes-schedules-2026** — https://www.chennaidecemberseason.com/p/artistes-schedules.html: HTTP 429, 312 characters of text
-- **chennai2go-music** — https://chennai2go.in/events/music: Page.goto: Timeout 45000ms exceeded.
 - **ragaflow-sastra-satsangh** — https://ragaflow.com/season/2026/organizer/sastra-satsangh: HTTP 403, 258 characters of text
 - **ragaflow-kauvery-hospital** — https://ragaflow.com/season/2026/organizer/kauvery-hospital: HTTP 403, 258 characters of text
 - **ragaflow-kala-rasa** — https://ragaflow.com/season/2026/organizer/kala-rasa: HTTP 403, 258 characters of text
+- **sastra-satsangh** — https://sastrasatsangh.org/: Page.goto: net::ERR_TIMED_OUT at https://sastrasatsangh.org/
 - **ragaflow-yada** — https://ragaflow.com/season/2026/organizer/yada: HTTP 403, 258 characters of text
 - **ragaflow-kalai-vizha** — https://ragaflow.com/season/2026/organizer/kalai-vizha: HTTP 403, 258 characters of text
 - **ragaflow-ttvv** — https://ragaflow.com/season/2026/organizer/ttvv: HTTP 403, 258 characters of text
 - **ragaflow-sanjay-sabha-live** — https://ragaflow.com/season/2026/organizer/sanjay-sabha-live: HTTP 403, 258 characters of text
 - **kalaverse-abbas-kalai-vizha-2027** — https://www.kalaverse.com/festivals/abbas-kalai-vizha-2027: HTTP 403, 263 characters of text
 - **brahma-gana-sabha-daf-2026-main** — https://www.brahmaganasabha.com/events?series=daf-2026-main: HTTP 404, 0 characters of text
-- **chennaidecemberseason-concert-calendar** — https://www.chennaidecemberseason.com/p/concert-calendar.html: HTTP 429, 306 characters of text
 - **ragaflow-vvs-foundation** — https://ragaflow.com/season/2026/organizer/vvs-foundation: HTTP 403, 258 characters of text
 - **ragaflow-chennaiyil-sangeeth-utsav** — https://ragaflow.com/season/2026/organizer/chennaiyil-sangeeth-utsav: HTTP 403, 258 characters of text
 - **mylapore-times-aragngam-360-2026** — https://season.mylaporetimes.com/schedules-2026/aragngam-schedule-2026.pdf: PDF has 0 characters of text

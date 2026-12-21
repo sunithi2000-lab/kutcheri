@@ -1,5 +1,5 @@
 # https://madhuradhwani.in/public/concerts.php
-# fetched 2026-12-20T19:31Z
+# fetched 2026-12-21T19:31Z
 Madhuradhwani
 Where Music is a Way of Life
 Concerts & Events
@@ -115,11 +115,6 @@ Nov 2026 Sat
 16th Anniversary Concerts - Sruti Sagar – Flute
 6:30 PM · Arkay Convention Center
 ▶ Watch Live
-Details
-28
-Nov 2026 Sat
-test
-11:20 PM · Arkay Convention Center
 Details
 29
 Nov 2026 Sun
@@ -742,6 +737,12 @@ MADHURADHWANI'S SEASON CONCERT SERIES 2026 – D Raghavachari – Vocal
 6:30 PM · Arkay Convention Center
 ▶ Watch Live
 Details
+25
+Dec 2026 Fri
+Madhuradhwani – TEST CONCERT - YouTube Metadata Sync
+10:30 PM · Arkay Convention Center
+▶ Watch Live
+Details
 31
 Dec 2026 Thu
 Madhuradhwani – Aditi Natarajan – Vocal
@@ -947,6 +948,25 @@ Past Events
 ‹ Previous
 December 2026
 Next ›
+Monday, 21 December
+MADHURADHWANI'S SEASON CONCERT SERIES 2026 – N Ravikiran – Chitravina
+6:30 PM · Arkay Convention Center
+View Details
+MADHURADHWANI'S SEASON CONCERT SERIES 2026 – D B Ashvin – Vocal
+4:30 PM · Arkay Convention Center
+View Details
+MADHURADHWANI'S SEASON CONCERT SERIES 2026 – Madhuri Kaushik – Vocal
+3:00 PM · Arkay Convention Center
+View Details
+MADHURADHWANI'S SEASON CONCERT SERIES 2026 – Vidyut Prasad – Vocal
+1:30 PM · Arkay Convention Center
+View Details
+MADHURADHWANI'S SEASON CONCERT SERIES 2026 – Uma Ranganathan – Vocal
+11:30 AM · Arkay Convention Center
+View Details
+MADHURADHWANI'S SEASON CONCERT SERIES 2026 – Sakthi Muralidharan – Vocal
+10:00 AM · Arkay Convention Center
+View Details
 Sunday, 20 December
 MADHURADHWANI'S SEASON CONCERT SERIES 2026 – Charumathi Raghuraman – Violin
 6:30 PM · Arkay Convention Center

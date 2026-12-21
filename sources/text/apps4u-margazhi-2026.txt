@@ -1,5 +1,5 @@
 # https://events.apps4u.net/
-# fetched 2026-12-20T20:39Z
+# fetched 2026-12-21T19:31Z
 Margazhi in Chennai
 A collection of events happening in Chennai during Margazhi music season, every year.
 2026
@@ -12,120 +12,6 @@ Time
 Artists
 Location
 Link
-🎶 2026-12-20 Sun 6:00 am Dr. S. Karthick Srikara Anjaneya Raghavendra Sannidhanam More Info
-🕉️ 2026-12-20 Sun 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
-🎶 2026-12-20 Sun 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
-💬 2026-12-20 Sun 7:00 am Madhusudhanan Kalaichelvan Sastra University - Chennai Campus More Info
-💬 2026-12-20 Sun 7:15 am U. Ve. Kidambi Narayanan Swami Narada Gana Sabha - Swami Haridhos Giri - Mini Hall More Info
-🗣️ 2026-12-20 Sun 8:00 am Prince Rama Varma & Amrutha Venkatesh Vidya Bharathi Kalyana Mandapam, Mylapore More Info
-💬 2026-12-20 Sun 8:10 am Anuthama Murali Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
-💬 2026-12-20 Sun 8:30 am Prince Rama Varma Vidya Bharathi Kalyana Mandapam More Info
-🗣️ 2026-12-20 Sun 8:30 am Prince Rama Varma & Amrutha Venkatesh Vidhya Bharathi Kalyana Mandapam, Mylapore, Chennai More Info
-🗣️ 2026-12-20 Sun 9:00 am A. S. Murali Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-20 Sun 9:00 am A.S.Murali (Vocal) The Music Academy More Info
-🗣️ 2026-12-20 Sun 9:00 am Aravindalochana Swamy, TELUGU TARANNI MUSIC, Anjana Thirumalai, K C Vidyuth Ethiraja Kalyana Nilayam, Alwarpet, Chennai More Info
-💬 2026-12-20 Sun 9:10 am Dr. Hemalatha. R Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
-🗣️ 2026-12-20 Sun 9:15 am Palghat Sisters (Sowmya & Shwetha) Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
-🎶 2026-12-20 Sun 9:55 am Anushree Iyer More Info
-🗣️ 2026-12-20 Sun 10:00 am Anahita & Apoorva Vidhya Bharathi Kalyana Mandapam, Mylapore, Chennai More Info
-🗣️ 2026-12-20 Sun 10:00 am Anahita & Apoorva Vidya Bharathi Kalyana Mandapam, Mylapore More Info
-🗣️ 2026-12-20 Sun 10:00 am Anahita & Ms. Apoorva Ravindran Vidya Bharathi Kalyana Mandapam More Info
-🗣️ 2026-12-20 Sun 10:00 am Anushree Iyer MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
-🗣️ 2026-12-20 Sun 10:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Image Auditoriuim More Info
-🗣️ 2026-12-20 Sun 10:00 am Delhi P. Sunder Rajan Ragasudha Hall More Info
-💃🏻 2026-12-20 Sun 10:00 am Maadhu Balaji Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
-💬 2026-12-20 Sun 10:00 am Melatur Baghavatha Mela Natya Natak Rasika Ranjani Sabha Mini Hall More Info
-🗣️ 2026-12-20 Sun 10:00 am R K Shriramkumar My Bungalow, Teynampet, Chennai More Info
-🗣️ 2026-12-20 Sun 10:00 am R. K. Shriramkumar My Bungalow More Info
-🗣️ 2026-12-20 Sun 10:00 am Shashank Ganeshan Arkay Convention Center More Info
-🗣️ 2026-12-20 Sun 10:00 am Shashank Ganeshan Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-20 Sun 10:00 am Sri Vittaldas Maharaj Image Auditorium, 3, Thandavarayan St, MRC Nagar, Raja Annamalaipuram, Chennai, Tamil Nadu 600028, India More Info
-💬 2026-12-20 Sun 10:00 am U. Ve. Aravindalochanan Ethiraj Kalyana Mandapam More Info
-🗣️ 2026-12-20 Sun 10:30 am Ritvik Rao Vaddi YGP Auditorium More Info
-🗣️ 2026-12-20 Sun 10:30 am Ritvik Vaddi Rao YGP Auditorium, T nagar More Info
-🗣️ 2026-12-20 Sun 10:45 am Bhavana & Dharshana Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
-🗣️ 2026-12-20 Sun 11:00 am V. Deepika and V. Nandika Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
-🗣️ 2026-12-20 Sun 11:30 am Shankar Ramani Arkay Convention Centre,OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-20 Sun 11:30 am Shankar Ramani Arkay Convention Center More Info
-🎶 2026-12-20 Sun 11:45 am Charulatha Chandrasekar Music Academy Main Hall (T.T.K. Auditorium) More Info
-🎶 2026-12-20 Sun 11:45 am Charulatha Chandrasekar (Veena) The Music Academy More Info
-🗣️ 2026-12-20 Sun 12:30 pm Dhanush Anantharaman Vidya Bharathi Kalyana Mandapam, Mylapore More Info
-🗣️ 2026-12-20 Sun 12:30 pm Dhanush Anantharaman Vidya Bharathi Kalyana Mandapam More Info
-🗣️ 2026-12-20 Sun 1:15 pm Aditi Iyer Rasika Ranjani Sabha Mini Hall More Info
-🗣️ 2026-12-20 Sun 1:30 pm Aishwarya Shankar Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-20 Sun 1:30 pm Dr. Aishwarya Shankar (Vocal) The Music Academy More Info
-🗣️ 2026-12-20 Sun 1:30 pm Preethi Sethuraman Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-20 Sun 1:30 pm Preeti Sethuraman Arkay Convention Center More Info
-🗣️ 2026-12-20 Sun 2:00 pm Dr.K. C. Vidyuth Ethiraj Kalyana Mandapam More Info
-🗣️ 2026-12-20 Sun 2:00 pm Sooryagayathri Vidya Bharathi Kalyana Mandapam, Mylapore More Info
-🗣️ 2026-12-20 Sun 2:00 pm SooryaGayathri Vidya Bharathi Kalyana Mandapam More Info
-🎶 2026-12-20 Sun 2:20 pm Vishaal R Sapuram Rasika Ranjani Sabha Mini Hall More Info
-🗣️ 2026-12-20 Sun 2:30 pm Archana and Samanvi (Lathangi Sisters) Rasika Ranjani Sabha Mini Hall More Info
-🗣️ 2026-12-20 Sun 2:30 pm Kalyanapuram S Aravind M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-20 Sun 2:30 pm Kalyanapuram S Aravind M. S. Subbulakshmi Auditorium, Chennai More Info
-🗣️ 2026-12-20 Sun 3:00 pm Anjana Thirumalai Ethiraj Kalyana Mandapam More Info
-🗣️ 2026-12-20 Sun 3:00 pm Bhargavi Balasubramaniam Arkay Convention Center More Info
-🗣️ 2026-12-20 Sun 3:00 pm Bhargavi Balasubramaniyam Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🎶 2026-12-20 Sun 3:30 pm Ensemble Narada Gana Sabha - Main Hall More Info
-🗣️ 2026-12-20 Sun 3:30 pm N. Guruprasad, G. Chandrasekhara Sharma Narada Gana Sabha, Chennai More Info
-🗣️ 2026-12-20 Sun 4:00 pm Anahita & Apoorva Vani Mahal, T-Nagar, Chennai More Info
-🗣️ 2026-12-20 Sun 4:00 pm Bhavya Hari Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-20 Sun 4:00 pm Bhavya Hari Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
-🗣️ 2026-12-20 Sun 4:00 pm C. R. Vaidyanathan RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
-🗣️ 2026-12-20 Sun 4:00 pm Carnatica Brothers Vidya Bharathi Kalyana Mandapam More Info
-🗣️ 2026-12-20 Sun 4:00 pm CARNATICA BROTHERS (K.N.Shashikiran & P. Ganesh) (Vocal), RAMAKRISHNAN MURTHY Vidya Bharathi Kalyana Mandapam, Chennai More Info
-🗣️ 2026-12-20 Sun 4:00 pm Dr. Baby Sreeram My Bungalow More Info
-🗣️ 2026-12-20 Sun 4:00 pm Dr. Praveena Thodge Ragasudha Hall More Info
-🗣️ 2026-12-20 Sun 4:00 pm Dr. S. Sowmya Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-20 Sun 4:00 pm J B Sruthi Sagar, Dr. Baby Sreeram My Bungalow, Teynampet, Chennai More Info
-🗣️ 2026-12-20 Sun 4:00 pm Rahul Vellal Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
-🗣️ 2026-12-20 Sun 4:00 pm Ramana Balachandhran, Rahul Vellal SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai More Info
-🗣️ 2026-12-20 Sun 4:00 pm RAMNATH VENKAT BAGAVATH, Dr. JAYANTHI KUMARESH The Mylapore Fine Arts Club, Chennai More Info
-🗣️ 2026-12-20 Sun 4:00 pm Ranjani & Gayatri Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
-🗣️ 2026-12-20 Sun 4:00 pm Sangeetha Choodamani' Ranjani & 'Sangeetha Choodamani' Gayatri Krishna Gana Sabha, Chennai More Info
-🗣️ 2026-12-20 Sun 4:00 pm Sangita Kalanidhi Dr.S.Sowmya (Vocal) The Music Academy More Info
-🗣️ 2026-12-20 Sun 4:00 pm Sid Sriram Bharat Kalachar, T Nagar, Chennai More Info
-🗣️ 2026-12-20 Sun 4:30 pm Chandana Bala Kalyan Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-20 Sun 4:30 pm Chandana Balakalyan Arkay Convention Center More Info
-💃🏻 2026-12-20 Sun 4:30 pm Dr. Lakshmi Ramaswami Shri Umadri Mahal More Info
-🗣️ 2026-12-20 Sun 4:30 pm Gayathri Satya The Madras Sanskrit College Auditorium More Info
-🗣️ 2026-12-20 Sun 4:30 pm Ramnath Venkat Bhagavath Mylapore Fine Arts Club Hall - TAG More Info
-🗣️ 2026-12-20 Sun 4:30 pm V Venkatanagarajan, Sivasri Tejasvi Surya Ethiraja Kalyana Nilayam, Chennai More Info
-🗣️ 2026-12-20 Sun 4:30 pm V. Venkatanagarajan. Ethiraj Kalyana Mandapam More Info
-💃🏻 2026-12-20 Sun 5:30 pm Narmadha Janarthan Shri Umadri Mahal More Info
-🗣️ 2026-12-20 Sun 6:00 pm Abhishek Raghuram Narada Gana Sabha, Chennai More Info
-💃🏻 2026-12-20 Sun 6:00 pm Priyadarsini Govind M. S. Subbulakshmi Auditorium, Chennai More Info
-🗣️ 2026-12-20 Sun 6:00 pm Sandeep Narayan Bharata Kalakshetra Foundation, Chennai More Info
-🗣️ 2026-12-20 Sun 6:00 pm Smt. Sreeranjane Kaushik Giri Showroom More Info
-💬 2026-12-20 Sun 6:00 pm Varsha Bhuvaneshwari Sriram Ganesh Mahal More Info
-🗣️ 2026-12-20 Sun 6:15 pm Madurai. T. N. S. Krishna Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel More Info
-🗣️ 2026-12-20 Sun 6:15 pm Nisha P. Rajagopalan RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
-🗣️ 2026-12-20 Sun 6:15 pm Nisha Rajagopalan Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-20 Sun 6:15 pm Rama Ravi Ragasudha Hall More Info
-🗣️ 2026-12-20 Sun 6:15 pm Shashank Subramanyam Sri Ganapathy Sachchidananda Ashram Hall, Chennai More Info
-🎶 2026-12-20 Sun 6:15 pm Shashank. Subramanyam Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
-🗣️ 2026-12-20 Sun 6:30 pm Charumathi Raghuram Arkay Convention Center, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-20 Sun 6:30 pm Charumathi Raghuraman Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🎻 2026-12-20 Sun 6:30 pm Charumathi Raghuraman Arkay Convention Center More Info
-🎶 2026-12-20 Sun 6:30 pm Dr. Jayanthi Kumaresh Mylapore Fine Arts Club Hall - TAG More Info
-🪈 2026-12-20 Sun 6:30 pm J. B. Sruthi Sagar My Bungalow More Info
-🗣️ 2026-12-20 Sun 6:30 pm Kalaimamani Dr. O.S. Arun Chellammal Vidyalaya, Nanganallur More Info
-🗣️ 2026-12-20 Sun 6:30 pm Palghat Dr. R. Ramprasad Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
-🗣️ 2026-12-20 Sun 6:30 pm Palghat Ramprasad Vani Mahal, Chennai More Info
-🗣️ 2026-12-20 Sun 6:30 pm Ramakrishnan Murthy Vidya Bharathi Kalyana Mandapam More Info
-🎶 2026-12-20 Sun 6:30 pm Ramana Balachandran Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
-🗣️ 2026-12-20 Sun 6:30 pm Savita Sreeram Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
-🗣️ 2026-12-20 Sun 6:30 pm Trichur Brothers Shri Umadri Mahal More Info
-🗣️ 2026-12-20 Sun 6:45 pm Dr. Mrs. R. S. Jayalakshmi The Madras Sanskrit College Auditorium More Info
-🗣️ 2026-12-20 Sun 6:45 pm K. Bharat Sundar Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-20 Sun 6:45 pm K.Bharat Sundar (Vocal) The Music Academy More Info
-🗣️ 2026-12-20 Sun 6:45 pm N. S. Kamakshi Srikara Anjaneya Raghavendra Sannidhanam More Info
-💃🏻 2026-12-20 Sun 7:00 pm Anitha Guha Krishna Gana Sabha, Chennai More Info
-2026-12-20 Sun 7:00 pm Maadhu Balaji Vani Mahal - Sri P. Obul Reddy Hall More Info
-🗣️ 2026-12-20 Sun 7:00 pm Smt. Sivasri Skandaprasad Ethiraj Kalyana Mandapam More Info
-🗣️ 2026-12-20 Sun 7:00 pm Vishaka Hari Bharat Kalachar, T Nagar, Chennai More Info
-🗣️ 2026-12-20 Sun 7:00 pm Vishakha Hari YGP Auditorium More Info
-2026-12-20 Sun 7:00 pm Y. Gee. Mahendra Dr. MGR Janaki College More Info
 🕉️ 2026-12-21 Mon 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🎶 2026-12-21 Mon 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 💬 2026-12-21 Mon 7:00 am Madhusudhanan Kalaichelvan Sastra University - Chennai Campus More Info
@@ -139,8 +25,7 @@ Link
 🗣️ 2026-12-21 Mon 9:00 am C. S. Subramanian / Chaithanya Bhajana Mandali Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-21 Mon 9:00 am Chaithanya Bhajana Mandali, Aravindalochana Swamy, Supraja & Pooja, S R Eashwar Ethiraja Kalyana Nilayam, Alwarpet, Chennai More Info
 🗣️ 2026-12-21 Mon 9:00 am Sankari Krishnan Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-21 Mon 9:00 am Sankari Krishnan The Music Academy, Chennai More Info
-🗣️ 2026-12-21 Mon 9:00 am Sankari Krishnan (Vocal) The Music Academy More Info
+More Info
 🎶 2026-12-21 Mon 9:55 am Vijayanti Pappu More Info
 🗣️ 2026-12-21 Mon 10:00 am Bharathi Ramasubban Ragasudha Hall More Info
 💬 2026-12-21 Mon 10:00 am Dr. Prema Rangarajan Rasika Ranjani Sabha Mini Hall More Info
@@ -151,15 +36,15 @@ Link
 🗣️ 2026-12-21 Mon 10:00 am Vijayanti Pappu MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
 🎶 2026-12-21 Mon 11:00 am Charulatha Chandrasekar Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-21 Mon 11:30 am Uma Ranganathan Arkay Convention Centre,OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-21 Mon 11:30 am Uma Ranganathan Arkay Convention Center More Info
+More Info
 🗣️ 2026-12-21 Mon 11:45 am Abilash Giriprasad Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-21 Mon 11:45 am Abilash Giriprasad (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-21 Mon 12:30 pm Veena Venkatramani Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-21 Mon 1:00 pm Kruthi (Bhat) Vittal Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-21 Mon 1:30 pm Kolkata Padmavathi Saranathan (Vocal) The Music Academy More Info
 🗣️ 2026-12-21 Mon 1:30 pm Kolkatta Padmavathi Saranathan Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2026-12-21 Mon 1:30 pm Vidyut Prasad Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-21 Mon 1:30 pm Vidyut Prasad Arkay Convention Center More Info
+More Info
 🗣️ 2026-12-21 Mon 2:00 pm S. Adityanarayanan Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-21 Mon 2:00 pm S. R. Eshwar Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-21 Mon 2:30 pm Ashwath Narayanan BeachVille Cofee Roasters, 99, St Marys Rd, Subbaraya Avenue, Vidhya Thirtha Nagar, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
@@ -177,12 +62,12 @@ Link
 🗣️ 2026-12-21 Mon 4:00 pm TRICHUR BROTHERS (Srikrishna Mohan & Ramkumar Mohan), ASHOK RAMANI (Vocal) Vidya Bharathi Kalyana Mandapam, Chennai More Info
 🗣️ 2026-12-21 Mon 4:00 pm U. Ve. Dushyanth Sridhar Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-21 Mon 4:00 pm Vidya Kalyanaraman Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-21 Mon 4:00 pm Vidya Kalyanaraman (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-21 Mon 4:00 pm Vishruthi Girish Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
 🗣️ 2026-12-21 Mon 4:00 pm Vivek Sadasivam Vani Mahal, Chennai More Info
 🗣️ 2026-12-21 Mon 4:30 pm Amrutha Venkatesh Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-21 Mon 4:30 pm D B Ashvin Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-21 Mon 4:30 pm D.B. Ashvin Arkay Convention Center More Info
+More Info
 🗣️ 2026-12-21 Mon 4:30 pm Dr. Brinda Manikavasakam Mylapore Fine Arts Club Hall - TAG More Info
 🗣️ 2026-12-21 Mon 4:30 pm QFR fame Subhashree Thanikachalam, Amrutha Venkatesh SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai More Info
 💬 2026-12-21 Mon 4:30 pm Revathi Subramanian The Madras Sanskrit College Auditorium More Info
@@ -193,12 +78,12 @@ Link
 🎶 2026-12-21 Mon 6:00 pm Veena Venkatramani Bharatiya Vidya Bhavan, 2nd Floor mini Hall, Mylapore, Chennai 600 004 More Info
 🗣️ 2026-12-21 Mon 6:15 pm Dr. Pantula Rama Ragasudha Hall More Info
 🗣️ 2026-12-21 Mon 6:15 pm GANESH & KUMARESH Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🎻 2026-12-21 Mon 6:15 pm Ganesh & Kumaresh RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
 🗣️ 2026-12-21 Mon 6:15 pm T N S KRISHNA Sri Ganapathy Sachchidananda Ashram Hall, Chennai More Info
 🗣️ 2026-12-21 Mon 6:30 pm Chitravina N. Ravikiran Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
 🗣️ 2026-12-21 Mon 6:30 pm Dr. Sudha Raghunathan YGP Auditorium More Info
 🗣️ 2026-12-21 Mon 6:30 pm J B Sruthi Sagar Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🪈 2026-12-21 Mon 6:30 pm J. B. Sruthi Sagar Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-21 Mon 6:30 pm K. S. Vishnudev My Bungalow More Info
 🗣️ 2026-12-21 Mon 6:30 pm Kunnakudi M Balamurali Krishna Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-21 Mon 6:30 pm Kunnakudi M. Balamuralikrishna Narada Gana Sabha - Main Hall More Info
@@ -212,7 +97,7 @@ Link
 🎻 2026-12-21 Mon 6:45 pm Charumathi Raghuraman The Madras Sanskrit College Auditorium More Info
 🕉️ 2026-12-21 Mon 6:45 pm Dr. R. Ganesh The Kalyan Nagar Association Hall More Info
 🗣️ 2026-12-21 Mon 6:45 pm Sikkil C.Gurucharan (Vocal) The Music Academy More Info
-🗣️ 2026-12-21 Mon 6:45 pm Sikkil. C. Gurucharan Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2026-12-21 Mon 7:00 pm Dr. Sriram Parasuram Ethiraj Kalyana Mandapam More Info
 💃🏻 2026-12-21 Mon 7:00 pm Srikanth & Aswathi Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 💃🏻 2026-12-21 Mon 7:00 pm Srikanth & Aswathy Srikanth Krishna Gana Sabha, Chennai More Info
@@ -241,7 +126,7 @@ Link
 🗣️ 2026-12-22 Tue 11:00 am Kandadevi Brothers ( V. krishna Sai - V. Mukunda Sai ) Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-22 Tue 11:30 am Sahana Sivakumar Arkay Convention Cnetre,OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
 🗣️ 2026-12-22 Tue 11:45 am S. Srivathsan Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-22 Tue 11:45 am S. Srivathsan (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-22 Tue 12:15 pm Shardul Krishnakumar Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-22 Tue 12:30 pm Abhishek Ravishankar Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-22 Tue 1:00 pm Bhargavi Venkatram Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
@@ -252,7 +137,7 @@ Link
 🗣️ 2026-12-22 Tue 2:00 pm Bhargavi Balasubramanian Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-22 Tue 2:00 pm Vishruthi Girish Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-22 Tue 2:30 pm Sayee Rakshith Beach Ville Cofee Roasters, 99, St Marys Rd, Subbaraya Avenue, Vidhya Thirtha Nagar, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
-🎶 2026-12-22 Tue 2:30 pm Sayee Rakshith BeachVille Cofee Roasters, More Info
+More Info
 🗣️ 2026-12-22 Tue 3:00 pm Dr. Vaishnavi Ramadas Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-22 Tue 3:00 pm Savitha Namuduri Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
 🎶 2026-12-22 Tue 3:30 pm U. Ve. Dushyanth Sridhar Narada Gana Sabha - Main Hall More Info
@@ -261,12 +146,12 @@ Link
 🗣️ 2026-12-22 Tue 4:00 pm BAKTHIRASAMRUTHAM | Upanyasam, (K.N. Sashikiran & P. Ganesh, Carnatica Brothers, VISAKA HARI The Mylapore Fine Arts Club, Chennai More Info
 🗣️ 2026-12-22 Tue 4:00 pm Carnatica Brothers Mylapore Fine Arts Club Hall - TAG More Info
 🗣️ 2026-12-22 Tue 4:00 pm Rakshita Ramesh Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🎶 2026-12-22 Tue 4:00 pm Rakshita Ramesh Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-22 Tue 4:00 pm S. Adithya Narayanan My Bungalow More Info
 🗣️ 2026-12-22 Tue 4:00 pm Sandeep Narayan Krishna Gana Sabha, Chennai More Info
-🗣️ 2026-12-22 Tue 4:00 pm Sandeep Narayan Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 🪈 2026-12-22 Tue 4:00 pm Shashank Subramanyam (Flute) The Music Academy More Info
-🪈 2026-12-22 Tue 4:00 pm Shashank. Subramanyam Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2026-12-22 Tue 4:00 pm Sriranjani Tapasya Santhanagopalan, S Adithyanarayanan My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-22 Tue 4:00 pm V. Subhashri Ragasudha Hall More Info
 🗣️ 2026-12-22 Tue 4:30 pm A Keerthana Arkay Convetion Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
@@ -282,7 +167,7 @@ Link
 💃🏻 2026-12-22 Tue 6:00 pm Kalakshetra Foundation Bharata Kalakshetra Auditorium More Info
 🗣️ 2026-12-22 Tue 6:15 pm Madurai. T. N. S. Krishna Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-22 Tue 6:15 pm Ramakrishnan Murthy Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-22 Tue 6:15 pm Ramakrishnan Murthy RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
 🗣️ 2026-12-22 Tue 6:15 pm Weslyan B. Balasubrahmaniyan Ragasudha Hall More Info
 🗣️ 2026-12-22 Tue 6:30 pm A Srini Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
 🗣️ 2026-12-22 Tue 6:30 pm Ashwath Narayanan Chellammal Vidyalaya, Nanganallur More Info
@@ -290,11 +175,11 @@ Link
 🗣️ 2026-12-22 Tue 6:30 pm Dr. R. Ramprasad - Palghat Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-22 Tue 6:30 pm Kalaimamani Dr. O.S. Arun Muthamizh Peravai, TN Rajarathinam Hall, RA Puram More Info
 🗣️ 2026-12-22 Tue 6:30 pm N. Vijay Siva Vani Mahal, Chennai More Info
-🗣️ 2026-12-22 Tue 6:30 pm N. Vijay Siva Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-22 Tue 6:30 pm Nithyasree Mahadevan Rajah Annamalai Mandram, Chennai More Info
 🗣️ 2026-12-22 Tue 6:30 pm Palghat Ramprasad Narada Gana Sabha, Chennai More Info
 💃🏻 2026-12-22 Tue 6:30 pm Priyadarshini Govind Bharat Kalachar, T Nagar, Chennai More Info
-💃🏻 2026-12-22 Tue 6:30 pm Priyadarshini Govind YGP Auditorium More Info
+More Info
 🗣️ 2026-12-22 Tue 6:30 pm Ramana Balachandran Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2026-12-22 Tue 6:30 pm Sriranjani Tapasya Santhanagopalan My Bungalow More Info
 🎶 2026-12-22 Tue 6:30 pm Vishakha Hari Mylapore Fine Arts Club Hall - TAG More Info
@@ -308,7 +193,7 @@ Link
 💃🏻 2026-12-22 Tue 7:00 pm Sreelakshmi Govardhan Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 💃🏻 2026-12-22 Tue 7:00 pm Sreelakshmy Govardhanan Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-22 Tue 7:15 pm Sid Sriram Kamarajar Arangam, Chennai More Info
-🗣️ 2026-12-22 Tue 7:15 pm Sid Sriram Kamarajar Arangam Hall More Info
+More Info
 🕉️ 2026-12-23 Wed 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🕉️ 2026-12-23 Wed 7:00 am Chennai A. Srikanth Bhagavathar Sastra University - Chennai Campus More Info
 🎶 2026-12-23 Wed 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
@@ -317,7 +202,7 @@ Link
 💬 2026-12-23 Wed 8:10 am Trichur Narendran Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
 💬 2026-12-23 Wed 8:30 am Nagai R Muralidharan Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-23 Wed 9:00 am Delhi V. Muthukumar Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-23 Wed 9:00 am Delhi V. Muthukumar (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-23 Wed 9:00 am Shreya Ramkumar & G K Baanu Priya, Shanthala Subramaniam, Samanvitha Nagarajan, Aravindlochana Swamy Ethiraja Kalyana Nilayam, Alwarpet, Chennai More Info
 💬 2026-12-23 Wed 9:10 am Praveen D. Rao Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
 🎶 2026-12-23 Wed 9:55 am Charulatha Chandrasekar More Info
@@ -329,7 +214,7 @@ Link
 🗣️ 2026-12-23 Wed 11:00 am Abhishek Ravishankar Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-23 Wed 11:30 am Shruthy Raj Arkay Convention Centre , OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
 🗣️ 2026-12-23 Wed 11:45 am Shruthi Shankar Kumar The Music Academy, Chennai More Info
-🗣️ 2026-12-23 Wed 11:45 am Shruthi Shankar Kumar (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-23 Wed 11:45 am Shruthi Shankarkumar Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2026-12-23 Wed 12:30 pm Dhanya Rudrapatna Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-23 Wed 1:00 pm Anirudh Venkatesh Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
@@ -344,10 +229,10 @@ Link
 🗣️ 2026-12-23 Wed 3:00 pm Sruti Ravali Manda Arkay Convention Centre , OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
 🕉️ 2026-12-23 Wed 3:15 pm Smt. Sreeranjane Kaushik Sri Vedantha Desikar Devasthanam More Info
 🗣️ 2026-12-23 Wed 3:30 pm Gayathri Venkataraghavan Narada Gana Sabha, Chennai More Info
-🗣️ 2026-12-23 Wed 3:30 pm Gayathri Venkataraghavan Narada Gana Sabha - Main Hall More Info
+More Info
 🗣️ 2026-12-23 Wed 4:00 pm A Kanyakumari, Embar Kannan & L Ramakrishnan Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-23 Wed 4:00 pm Abhishek Raghuram Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-23 Wed 4:00 pm Abhishek Raghuram (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-23 Wed 4:00 pm C. R. Vaidyanathan Ragasudha Hall More Info
 🗣️ 2026-12-23 Wed 4:00 pm Dr. Charulatha Mani Mylapore Fine Arts Club Hall - TAG More Info
 🗣️ 2026-12-23 Wed 4:00 pm Dr. R. Lakshmipriya Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
@@ -360,7 +245,7 @@ Link
 🗣️ 2026-12-23 Wed 4:15 pm Ganapriya School of Music Shakthi Palace AC Kalyana Mandapam More Info
 🗣️ 2026-12-23 Wed 4:30 pm Aishwarya Shankar The Madras Sanskrit College Auditorium More Info
 🗣️ 2026-12-23 Wed 4:30 pm J B Keerthana Arkay Convention Center, Mylapore, Chennai - 04 More Info
-🗣️ 2026-12-23 Wed 4:30 pm J B Keerthana Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
+More Info
 🗣️ 2026-12-23 Wed 4:30 pm Sangeetha Swaminathan Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-23 Wed 4:30 pm Sangeetha Swaminathan, Ramana Balachandhran Ethiraja Kalyana Nilayam, Chennai More Info
 🗣️ 2026-12-23 Wed 4:30 pm Vishaka Hari Kamarajar Arangam, Chennai More Info
@@ -385,7 +270,7 @@ Link
 🗣️ 2026-12-23 Wed 6:30 pm Prasan Rao YGP Auditorium More Info
 🗣️ 2026-12-23 Wed 6:30 pm RajheshVaidhya Rajah Annamalai Mandram, Chennai More Info
 🗣️ 2026-12-23 Wed 6:30 pm Sikkil C.Gurucharan Narada Gana Sabha, Chennai More Info
-🗣️ 2026-12-23 Wed 6:30 pm Sikkil. C. Gurucharan Narada Gana Sabha - Main Hall More Info
+More Info
 🗣️ 2026-12-23 Wed 6:30 pm T N S Krishna Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
 🎶 2026-12-23 Wed 6:30 pm U. Ve. Dushyanth Sridhar Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 🗣️ 2026-12-23 Wed 6:45 pm Dr. Pantula Rama The Madras Sanskrit College Auditorium More Info
@@ -407,7 +292,7 @@ Link
 💬 2026-12-24 Thu 8:10 am Dr. Jayanthi Kumaresh Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
 🗣️ 2026-12-24 Thu 8:30 am Dr. Pantula Rama Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-24 Thu 9:00 am Malladi Suribabu Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-24 Thu 9:00 am Malladi Suribabu (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-24 Thu 9:00 am Sowmya Acharya Desiga Vidya Bhavanam More Info
 🗣️ 2026-12-24 Thu 9:00 am Suchithra BalaSubramanian, Pavetasri Sakthivel, Amatra Jagannathan Ranjani Hall, Nanganallur More Info
 🗣️ 2026-12-24 Thu 9:55 am Delhi Sisters (Madhavi Sitaraman & Vaishnavi Sitaraman) More Info
@@ -421,7 +306,7 @@ Link
 🗣️ 2026-12-24 Thu 11:00 am Kum. Spoorthi Rao Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-24 Thu 11:30 am Manickam Yogeshwaran Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
 🗣️ 2026-12-24 Thu 11:45 am Deepthi Suresh Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-24 Thu 11:45 am Deepthi Suresh (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-24 Thu 12:00 pm K. Giridharan Sri Krishna Saras Hall More Info
 💃🏻 2026-12-24 Thu 12:00 pm Puja Unni with Nitara Nair Bharatiya Vidya Bhavan, Mylapore, Chennai More Info
 🗣️ 2026-12-24 Thu 12:15 pm Dhrithi Balaji Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
@@ -431,19 +316,19 @@ Link
 🗣️ 2026-12-24 Thu 1:00 pm Vignesh Shankaranarayanan Sri Krishna Saras Hall More Info
 🗣️ 2026-12-24 Thu 1:15 pm Vishwesh Kasi Desiga Vidya Bhavanam More Info
 🗣️ 2026-12-24 Thu 1:30 pm Dr. N. Jayakrishnan Unni Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-24 Thu 1:30 pm Dr. N.Jayakrishnan Unni (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-24 Thu 1:30 pm Supriya Raja Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
 🗣️ 2026-12-24 Thu 2:00 pm Aditya Sridhar Sri Krishna Saras Hall More Info
 🗣️ 2026-12-24 Thu 2:00 pm Barghav Hariharan and Krupaa Lakshmi Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-24 Thu 2:20 pm Veena Venkatramani RR Sabha, Mylapore, Chennai More Info
 🗣️ 2026-12-24 Thu 2:30 pm Dr. Vaishnavi Ramadas RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
 🗣️ 2026-12-24 Thu 2:30 pm G Ravikiran Beachville Cofee Roasters, 25, Second Seaward Rd, Valmiki Nagar, Thiruvalluvar Nagar, Thiruvanmiyur, Chennai, Tamil Nadu 600041, India More Info
-🗣️ 2026-12-24 Thu 2:30 pm G. Ravikiran BeachVille Cofee Roasters, More Info
+More Info
 🗣️ 2026-12-24 Thu 3:00 pm Kruti kartik More Info
 🗣️ 2026-12-24 Thu 3:00 pm Shruthi Raj Sri Krishna Saras Hall More Info
 🗣️ 2026-12-24 Thu 3:00 pm Srividya Vadlamani Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
 🗣️ 2026-12-24 Thu 3:30 pm Charumathi Raghuraman Narada Gana Sabha, Chennai More Info
-🎻 2026-12-24 Thu 3:30 pm Charumathi Raghuraman Narada Gana Sabha - Main Hall More Info
+More Info
 🗣️ 2026-12-24 Thu 3:30 pm Rohit Chandrasekhar Desiga Vidya Bhavanam More Info
 🗣️ 2026-12-24 Thu 4:00 pm Amritha Murali, N J Nandini My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-24 Thu 4:00 pm Ashwath Narayanan Vidya Bharathi Kalyana Mandapam More Info
@@ -456,19 +341,19 @@ Link
 🗣️ 2026-12-24 Thu 4:00 pm S. Swaminathan Ragasudha Hall More Info
 🗣️ 2026-12-24 Thu 4:00 pm Srirangam Venkatanagarajan Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
 🗣️ 2026-12-24 Thu 4:00 pm Sriranjani Tapasya Santhanagopalan Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-24 Thu 4:00 pm Sriranjani Tapasya Santhanagopalan (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-24 Thu 4:00 pm Venkatanagarajan Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
 🗣️ 2026-12-24 Thu 4:00 pm Vignesh Ishwar Mylapore Fine Arts Club Hall - TAG More Info
 🗣️ 2026-12-24 Thu 4:15 pm Padmashree Srinivasan Shakthi Palace AC Kalyana Mandapam More Info
 🗣️ 2026-12-24 Thu 4:30 pm Dr. A Sabari, Trichur Brothers Ethiraja Kalyana Nilayam,Chennai More Info
 🗣️ 2026-12-24 Thu 4:30 pm Dr. A. Sabari Girish Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-24 Thu 4:30 pm Vivek Sadasivam Vidya Bharathi Kalyana Mandapam, Mylapore More Info
-🗣️ 2026-12-24 Thu 4:30 pm Vivek Sadasivam The Madras Sanskrit College Auditorium More Info
+More Info
 🗣️ 2026-12-24 Thu 5:00 pm Bhargavi Balasubramaniam Sri Krishna Saras Hall More Info
 🎶 2026-12-24 Thu 5:00 pm Dr. Suma Sudhindra Desiga Vidya Bhavanam More Info
 💃🏻 2026-12-24 Thu 5:30 pm Abhyasa Ensemble and Lavanya Sankar, Dr. Vyshnavie Sainath Bharatiya Vidya Bhavan, Mylapore, Chennai More Info
 💃🏻 2026-12-24 Thu 5:30 pm Sakshi Ashok YGP Auditorium, T nagar More Info
-💃🏻 2026-12-24 Thu 5:30 pm Sakshi Ashok YGP Auditorium More Info
+More Info
 💃🏻 2026-12-24 Thu 6:00 pm Dr. Ananda Shankar Jayanth Bharata Kalakshetra Auditorium More Info
 💃🏻 2026-12-24 Thu 6:00 pm Smt. Ananda Shankar Jayanth, Smt. Anitha Guha Bharata Kalakshetra Foundation, Chennai More Info
 🗣️ 2026-12-24 Thu 6:15 pm Anil Srinivasan RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
@@ -477,14 +362,14 @@ Link
 🗣️ 2026-12-24 Thu 6:30 pm Amritha Murali My Bungalow More Info
 🗣️ 2026-12-24 Thu 6:30 pm Dr. R. Ramprasad - Palghat Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2026-12-24 Thu 6:30 pm K S Vishnudev Vani Mahal, Chennai More Info
-🗣️ 2026-12-24 Thu 6:30 pm K. S. Vishnudev Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-24 Thu 6:30 pm Mylai Karthikeyan Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
 🎶 2026-12-24 Thu 6:30 pm Mylai M. Karthikeyan Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
 🗣️ 2026-12-24 Thu 6:30 pm Nisha P. Rajagopalan Mylapore Fine Arts Club Hall - TAG More Info
 🗣️ 2026-12-24 Thu 6:30 pm Nithyasree Mahadevan Jayagopal Garodia School, West Mambalam More Info
 🗣️ 2026-12-24 Thu 6:30 pm Prince Rama Varma Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-24 Thu 6:30 pm Ramakrishnan Murthy Narada Gana Sabha, Chennai More Info
-🗣️ 2026-12-24 Thu 6:30 pm Ramakrishnan Murthy Narada Gana Sabha - Main Hall More Info
+More Info
 🗣️ 2026-12-24 Thu 6:30 pm Sanjay Subrahmanyan Muthamizh Peravai, Chennai More Info
 🕉️ 2026-12-24 Thu 6:45 pm Govindapuram Shri Srinathdass Maharaj The Kalyan Nagar Association Hall More Info
 🎶 2026-12-24 Thu 6:45 pm Rajhesh Vaidhya The Madras Sanskrit College Auditorium More Info
@@ -493,7 +378,7 @@ Link
 🎶 2026-12-24 Thu 6:45 pm Ramana Balachandran Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2026-12-24 Thu 7:00 pm Delhi P. Sunder Rajan Sri Krishna Saras Hall More Info
 💃🏻 2026-12-24 Thu 7:00 pm Indira Kadambi Krishna Gana Sabha, Chennai More Info
-💃🏻 2026-12-24 Thu 7:00 pm Indira Kadambi Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 🪈 2026-12-24 Thu 7:00 pm J. B. Sruthi Sagar Desiga Vidya Bhavanam More Info
 🗣️ 2026-12-24 Thu 7:00 pm Trichur Brothers Ethiraj Kalyana Mandapam More Info
 💃🏻 2026-12-24 Thu 7:15 pm Bala Devi Chandrashekar YGP Auditorium More Info
@@ -516,13 +401,13 @@ Link
 🗣️ 2026-12-25 Fri 10:00 am Mahesh Madhu MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
 🎶 2026-12-25 Fri 10:00 am Pazhaya Seevaram G. Kalidoss Rasika Ranjani Sabha Mini Hall More Info
 🗣️ 2026-12-25 Fri 10:00 am Seetha Narayanan My Bungalow, Teynampet, Chennai More Info
-🗣️ 2026-12-25 Fri 10:00 am Seetha Narayanan My Bungalow More Info
+More Info
 🗣️ 2026-12-25 Fri 10:00 am Sudha Raghunathan Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-25 Fri 10:30 am B Kannan and Party YGP Auditorium, T nagar More Info
 🎶 2026-12-25 Fri 10:30 am B. Kannan (Kannan Balakrishnan) YGP Auditorium More Info
 🗣️ 2026-12-25 Fri 11:00 am K S Vishnudev Kamarajar Arangam, Chennai More Info
 🗣️ 2026-12-25 Fri 11:45 am B J Madhuri Kaushik (Vocal) The Music Academy More Info
-🗣️ 2026-12-25 Fri 11:45 am Madhuri Kaushik B. J Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2026-12-25 Fri 12:30 pm Swarathmika Srikanth Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-25 Fri 1:00 pm Delhi P Sunder Rajan, Mandolin Sisters, Aditya Venkatesh, Rishabh Kaushik, Usha Chari Bharatiya Vidya Bhavan, Mini Hall, Mylapore More Info
 🗣️ 2026-12-25 Fri 1:30 pm Kruthi (Bhat) Vittal Music Academy Main Hall (T.T.K. Auditorium) More Info
@@ -545,7 +430,7 @@ Link
 🗣️ 2026-12-25 Fri 4:00 pm S. Mahathi Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2026-12-25 Fri 4:00 pm S.M. VILASINI, Bharat Sundar, S M.Vilasini The Mylapore Fine Arts Club, Chennai More Info
 🗣️ 2026-12-25 Fri 4:00 pm Sid Sriram Krishna Gana Sabha, Chennai More Info
-🗣️ 2026-12-25 Fri 4:00 pm Sid Sriram Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 🗣️ 2026-12-25 Fri 4:00 pm Sikkil C. GURUCHARAN, S. MAHATHI (Vocal) Vidya Bharathi Kalyana Mandapam, Chennai More Info
 🗣️ 2026-12-25 Fri 4:00 pm Smt. S. M. Vilasini Mylapore Fine Arts Club Hall - TAG More Info
 🗣️ 2026-12-25 Fri 4:00 pm Sruthhi Ravali Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
@@ -566,7 +451,7 @@ Link
 🗣️ 2026-12-25 Fri 6:00 pm Ranjani Gayatri Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-25 Fri 6:15 pm Dr. Sumithra Vasudev Ragasudha Hall More Info
 🗣️ 2026-12-25 Fri 6:15 pm Gayathri Venkataraghavan Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-25 Fri 6:15 pm Gayathri Venkataraghavan RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
 🗣️ 2026-12-25 Fri 6:15 pm Ramana Balachandhran Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
 🎶 2026-12-25 Fri 6:15 pm Ramana Balachandran Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-25 Fri 6:15 pm T. V. S. Mahadevan Shakthi Palace AC Kalyana Mandapam More Info
@@ -584,13 +469,12 @@ Link
 🗣️ 2026-12-25 Fri 6:45 pm D. Ragavachary (Hyd. Bros.) The Madras Sanskrit College Auditorium More Info
 🕉️ 2026-12-25 Fri 6:45 pm Erode Rajamani Bhagavathar The Kalyan Nagar Association Hall More Info
 🗣️ 2026-12-25 Fri 6:45 pm Sandeep Narayan Music Academy Main Hall, T.T.K Road More Info
-🗣️ 2026-12-25 Fri 6:45 pm Sandeep Narayan Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-25 Fri 6:45 pm Sandeep Narayan (Vocal) The Music Academy More Info
+More Info
 💃🏻 2026-12-25 Fri 7:00 pm Rama Vaidhyanathan Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 💃🏻 2026-12-25 Fri 7:00 pm Rama Vaidyanathan Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-25 Fri 7:00 pm SooryaGayathri Ethiraj Kalyana Mandapam More Info
 💃🏻 2026-12-25 Fri 7:15 pm Dr Padma Subrahmanyam Bharat Kalachar, T Nagar, Chennai More Info
-💃🏻 2026-12-25 Fri 7:15 pm Dr. Padma Subrahmanyam YGP Auditorium More Info
+More Info
 🕉️ 2026-12-26 Sat 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🎶 2026-12-26 Sat 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 💬 2026-12-26 Sat 7:00 am Suchithra Balasubramanian Sastra University - Chennai Campus More Info
@@ -607,30 +491,31 @@ Link
 🗣️ 2026-12-26 Sat 10:00 am Aditya Ravidas MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
 🗣️ 2026-12-26 Sat 10:00 am Aishwarya Shankar Ragasudha Hall More Info
 🗣️ 2026-12-26 Sat 10:00 am K Arun Prakash My Bungalow, Teynampet, Chennai More Info
-🎶 2026-12-26 Sat 10:00 am K. Arun Prakash My Bungalow More Info
+More Info
 🗣️ 2026-12-26 Sat 10:00 am Kalyanapuram Aravind Soundararajan Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 💃🏻 2026-12-26 Sat 10:00 am Kathadi S. Ramamurthy RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
 🗣️ 2026-12-26 Sat 10:00 am N. Vijay Siva Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🎶 2026-12-26 Sat 10:30 am Rajhesh Vaidhya YGP Auditorium More Info
 🗣️ 2026-12-26 Sat 10:30 am RAJHESH VAIDHYA & FLUTE JAYANTH Bharat Kalachar, T Nagar, Chennai More Info
 🗣️ 2026-12-26 Sat 11:45 am R. Sai Vignesh Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-26 Sat 11:45 am R.Sai Vignesh (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-26 Sat 12:30 pm S MAHADEVAN Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-26 Sat 1:00 pm Suthikshna Veervalli, Avaneesh Polaconda, Naveen Padmanabhan, K S Vishnudev, KS Vishnudev, Akshaya P Bharatiya Vidya Bhavan, Mini Hall, Mylapore More Info
 🗣️ 2026-12-26 Sat 1:30 pm Anahita & Apoorva The Music Academy, Chennai More Info
-🗣️ 2026-12-26 Sat 1:30 pm Anahita & Apoorva (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-26 Sat 1:30 pm Anahita & Ms. Apoorva Ravindran Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2026-12-26 Sat 2:00 pm Dr. N. J. Nandini MDnD Performance Centre More Info
 🗣️ 2026-12-26 Sat 2:00 pm Niranjan Dindodi & Dhanush Anantharaman, Kiran and Nivi (Sai Sisters), Thiruvambadi Vineesh Marar, Sai Sisters Kiran & Nivi, Durai Srinivasan, Amritha Murali, N.J. Nandini, R.P. Shravan, R P Shravan MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
 🗣️ 2026-12-26 Sat 2:00 pm Shruthi Shankar Kumar Vidya Bharathi Kalyana Mandapam, Mylapore More Info
+More Info
 🗣️ 2026-12-26 Sat 2:15 pm Shashank Ganeshan Desiga Vidya Bhavanam More Info
 🗣️ 2026-12-26 Sat 2:30 pm Aishwarya Vidhya Raghunath Beachville Cofee Roasters, 99, St Marys Rd, Subbaraya Avenue, Vidhya Thirtha Nagar, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
-🗣️ 2026-12-26 Sat 2:30 pm Aishwarya Vidhya Raghunath BeachVille Cofee Roasters, More Info
+More Info
 🗣️ 2026-12-26 Sat 2:30 pm Akshara Samskriti Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-26 Sat 2:35 pm R. P. Shravan MDnD Performance Centre More Info
 🗣️ 2026-12-26 Sat 3:10 pm Sai Sisters MDnD Performance Centre More Info
 🗣️ 2026-12-26 Sat 3:30 pm Akkarai Sisters Narada Gana Sabha, Chennai More Info
-🎻 2026-12-26 Sat 3:30 pm Akkarai sisters Narada Gana Sabha - Main Hall More Info
+More Info
 🗣️ 2026-12-26 Sat 3:45 pm Niranjan Dindodi MDnD Performance Centre More Info
 🗣️ 2026-12-26 Sat 4:00 pm Archana and Samanvi Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
 🗣️ 2026-12-26 Sat 4:00 pm Archana and Samanvi (Lathangi Sisters) Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
@@ -643,7 +528,7 @@ Link
 🗣️ 2026-12-26 Sat 4:00 pm Rithvik Raja Mylapore Fine Arts Club Hall - TAG More Info
 🗣️ 2026-12-26 Sat 4:00 pm Shakthi Muralidaran Ragasudha Hall More Info
 🗣️ 2026-12-26 Sat 4:00 pm Sikkil C.Gurucharan Krishna Gana Sabha, Chennai More Info
-🗣️ 2026-12-26 Sat 4:00 pm Sikkil. C. Gurucharan Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 🗣️ 2026-12-26 Sat 4:00 pm Vignesh Ishwar Vidya Bharathi Kalyana Mandapam More Info
 🎻 2026-12-26 Sat 4:00 pm Vittal Rangan. B My Bungalow More Info
 🗣️ 2026-12-26 Sat 4:15 pm Suchitra Sridhar Shakthi Palace AC Kalyana Mandapam More Info
@@ -677,8 +562,7 @@ Link
 🕉️ 2026-12-26 Sat 6:45 pm Chennai C. Nagarajan Baghavathar The Kalyan Nagar Association Hall More Info
 🗣️ 2026-12-26 Sat 6:45 pm K S Vishnudev Bharatiya Vidya Bhavan, Chennai More Info
 🗣️ 2026-12-26 Sat 6:45 pm Ramakrishnan Murthy Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-26 Sat 6:45 pm Ramakrishnan Murthy The Music Academy, Chennai More Info
-🗣️ 2026-12-26 Sat 6:45 pm Ramakrishnan Murthy (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-26 Sat 6:45 pm Thiruvarur Girish The Madras Sanskrit College Auditorium More Info
 🗣️ 2026-12-26 Sat 6:45 pm Trichur Brothers Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-26 Sat 7:00 pm Cuddalore S. J. Jananiy Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -695,9 +579,9 @@ Link
 💬 2026-12-27 Sun 8:10 am Weslyan B. Balasubrahmaniyan Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
 🗣️ 2026-12-27 Sun 8:30 am Abilash Giriprasad, Akshara Balaji, Ritvik Y.V. Bharatiya Vidya Bhavan, Mini Hall, Mylapore More Info
 🗣️ 2026-12-27 Sun 8:30 am Kunnakudi M Balamurali Krishna Srinivasa Sastri Hall, Luz, Chennai More Info
-🗣️ 2026-12-27 Sun 8:30 am Kunnakudi M Balamurali Krishna Vidya Bharathi Kalyana Mandapam, Mylapore More Info
+More Info
 🗣️ 2026-12-27 Sun 9:00 am T. V. S. Mahadevan Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-27 Sun 9:00 am T.V.S. Mahadevan (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-27 Sun 10:00 am Ashwath Narayanan My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-27 Sun 10:00 am G. Ravikiran Ragasudha Hall More Info
 🗣️ 2026-12-27 Sun 10:00 am J A Jayanth Vidya Bharathi Kalyana Mandapam, Mylapore More Info
@@ -712,7 +596,7 @@ Link
 🎶 2026-12-27 Sun 11:45 am Veena Venkatramani Tag Ramakrishna Hall, T Nagar More Info
 🗣️ 2026-12-27 Sun 12:30 pm Anirudh Subramanian Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-27 Sun 1:30 pm Akshay Padmanabhan Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-27 Sun 1:30 pm Akshay Padmanabhan (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-27 Sun 2:00 pm Aditi Prahlad & Dhanya Dinesh Rudrapatnam, K.S Vishnudev & Lakshmi Vijayaraghavan, Preeti Sethuraman & Sri Sri Sisters, Aditya Madhavan & Sujith Naik, Avaneeswaram S.R. Vinu, Prince Rama Varma, Nandan Kashyap, K S Vishnudev MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
 🗣️ 2026-12-27 Sun 2:00 pm Prince Rama Varma MDnD Performance Centre More Info
 🗣️ 2026-12-27 Sun 2:00 pm Rishabh Kaushik YGP Auditorium, T nagar More Info
@@ -726,7 +610,7 @@ Link
 🗣️ 2026-12-27 Sun 3:45 pm Preeti Sethuraman MDnD Performance Centre More Info
 🗣️ 2026-12-27 Sun 4:00 pm Abhishek Raghuram, Vignesh Ishwar My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-27 Sun 4:00 pm Amrutha Venkatesh Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-27 Sun 4:00 pm Amrutha Venkatesh (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-27 Sun 4:00 pm Anirudh. E.R. Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-27 Sun 4:00 pm Dr. N. J. Nandini Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2026-12-27 Sun 4:00 pm Nandita Kannan Ragasudha Hall More Info
@@ -744,7 +628,7 @@ Link
 🗣️ 2026-12-27 Sun 4:30 pm Dr. Gayathri Girish Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-27 Sun 4:30 pm Gayathri Girish, K Gayathri Ethiraja Kalyana Nilayam,Chennai More Info
 🗣️ 2026-12-27 Sun 4:30 pm Malladi Brothers Bharat Kalachar, T Nagar, Chennai More Info
-🗣️ 2026-12-27 Sun 4:30 pm Malladi Brothers YGP Auditorium More Info
+More Info
 🗣️ 2026-12-27 Sun 5:00 pm Rithuu Rajendran Chromepet Cultural Academy, Chennai More Info
 🗣️ 2026-12-27 Sun 5:00 pm Visaki Aura Studios, Yogambal Street, T. Nagar More Info
 🗣️ 2026-12-27 Sun 5:15 pm Shruthi Shankar Kumar Tag Auditorium Sri Ramakrishna Mission School Burkit road, Tnagar, Chennai More Info
@@ -753,10 +637,10 @@ Link
 🗣️ 2026-12-27 Sun 6:00 pm Ranjani & Gayatri Bharata Kalakshetra Auditorium More Info
 🗣️ 2026-12-27 Sun 6:00 pm Ranjani Gayatri Bharata Kalakshetra Foundation, Chennai More Info
 🗣️ 2026-12-27 Sun 6:00 pm Sandeep Narayan Narada Gana Sabha, Chennai More Info
-🗣️ 2026-12-27 Sun 6:00 pm Sandeep Narayan Narada Gana Sabha - Main Hall More Info
+More Info
 🗣️ 2026-12-27 Sun 6:00 pm Vidya Kalyanaraman Bharatiya Vidya Bhavan - Mini Hall More Info
 🗣️ 2026-12-27 Sun 6:15 pm Sankari Krishnan Shakthi Sangeetha Sabha, Chennai More Info
-🗣️ 2026-12-27 Sun 6:15 pm Sankari Krishnan Shakthi Palace AC Kalyana Mandapam More Info
+More Info
 🗣️ 2026-12-27 Sun 6:15 pm Subhashree Thanikachalam Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 💬 2026-12-27 Sun 6:15 pm Vinay Varanasi RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
 🗣️ 2026-12-27 Sun 6:30 pm Abhishek Raghuram My Bungalow More Info
@@ -764,17 +648,17 @@ Link
 🎻 2026-12-27 Sun 6:30 pm R. K. Shriramkumar Ragasudha Hall More Info
 🗣️ 2026-12-27 Sun 6:30 pm RajheshVaidhya Avichi College, Virugambakkam More Info
 🗣️ 2026-12-27 Sun 6:30 pm Ramakrishnan Murthy Vani Mahal, Chennai More Info
-🗣️ 2026-12-27 Sun 6:30 pm Ramakrishnan Murthy Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-27 Sun 6:30 pm Sid Sriram Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2026-12-27 Sun 6:30 pm Unnikrishnan & Uthara Unnikrishnan Chromepet Cultural Academy, Chennai More Info
 🗣️ 2026-12-27 Sun 6:30 pm Vivek Sadasivam Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-27 Sun 6:30 pm Vivek Sadasivam Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-27 Sun 6:45 pm Sangita Kalanidhi Sanjay Subrahmanyan (Vocal) The Music Academy More Info
 🗣️ 2026-12-27 Sun 6:45 pm Sanjay Subrahmanyan Music Academy More Info
-🗣️ 2026-12-27 Sun 6:45 pm Sanjay Subrahmanyan Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2026-12-27 Sun 7:00 pm Dr. K. Gayathri Ethiraj Kalyana Mandapam More Info
 💃🏻 2026-12-27 Sun 7:00 pm Malavika Sarukkai Krishna Gana Sabha, Chennai More Info
-💃🏻 2026-12-27 Sun 7:00 pm Malavika Sarukkai Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 💃🏻 2026-12-27 Sun 7:15 pm Anitha Guha & Dushyanth Sridhar Bharat Kalachar, T Nagar, Chennai More Info
 💃🏻 2026-12-27 Sun 7:15 pm U. Ve. Dushyanth Sridhar YGP Auditorium More Info
 🕉️ 2026-12-28 Mon 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
@@ -783,7 +667,7 @@ Link
 💬 2026-12-28 Mon 8:10 am Dr. Suresh Vaidyanathan Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
 🗣️ 2026-12-28 Mon 8:30 am Dr. Sriram Parasuram Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-28 Mon 9:00 am C R Vaidyanathan (Vocal) The Music Academy More Info
-🗣️ 2026-12-28 Mon 9:00 am C. R. Vaidyanathan Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2026-12-28 Mon 9:00 am Madurai M. Vijayaganesh with shri sisters Madhuvanthi Vijayaganesh & Sumedha Vijayaganesh, J B Keerthana, Dr. N. Manoj, JB Keerthana Hamsadhwani Sabha, Adyar More Info
 💬 2026-12-28 Mon 9:10 am Sugandha Kalamegam Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
 🗣️ 2026-12-28 Mon 10:00 am Kruthi Bhat Vidya Bharathi Kalyana Mandapam, Mylapore More Info
@@ -793,7 +677,7 @@ Link
 🪈 2026-12-28 Mon 11:45 am Master C. S. Keshav Chandra Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2026-12-28 Mon 12:30 pm Charulatha Chandrasekar Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-28 Mon 1:30 pm V. Venkatanagarajan. Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-28 Mon 1:30 pm V.Venkatanagarajan (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-28 Mon 2:00 pm Aditya Madhavan Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🗣️ 2026-12-28 Mon 2:00 pm Kruthi (Bhat) Vittal MDnD Performance Centre More Info
 🗣️ 2026-12-28 Mon 2:00 pm Malladi Sindu Rageswari & Malladi Sivanand Yasasvi, Shruthi Shankar Kumar & Padmashree Srinivasan, Shakthi Muralidharan & Nandita Kannan, Sunil Gargyan & Akshay Padmanabhan, Kruthi Vittal & Vittal Rangan, Shakthi Muralidaran, Vignesh Thyagarajan, NANDITHA KANNAN MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
@@ -804,14 +688,14 @@ Link
 🗣️ 2026-12-28 Mon 2:35 pm Sunil R. Gargyan MDnD Performance Centre More Info
 🗣️ 2026-12-28 Mon 3:10 pm Shruthi Shankarkumar MDnD Performance Centre More Info
 🗣️ 2026-12-28 Mon 3:30 pm Ashwath Narayanan Narada Gana Sabha, Chennai More Info
-🗣️ 2026-12-28 Mon 3:30 pm Ashwath Narayanan Narada Gana Sabha - Main Hall More Info
+More Info
 🗣️ 2026-12-28 Mon 3:45 pm Shakthi Muralidaran MDnD Performance Centre More Info
 🗣️ 2026-12-28 Mon 4:00 pm Dr. Sudha Raghunathan Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2026-12-28 Mon 4:00 pm Kalyanapuram Aravind Soundararajan Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-28 Mon 4:00 pm Kalyanapuram S Aravind Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-28 Mon 4:00 pm Nisha P. Rajagopalan My Bungalow More Info
 🗣️ 2026-12-28 Mon 4:00 pm Prarthana Sai Narasimhan Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-28 Mon 4:00 pm Prarthana Sai Narasimhan Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-28 Mon 4:00 pm R. SURYAPRAKASH, Suryaprakash R, Amritha Murali The Mylapore Fine Arts Club, Chennai More Info
 🗣️ 2026-12-28 Mon 4:00 pm Ramana Balachandhran, Nisha Rajagopalan My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-28 Mon 4:00 pm Sangita Kalanidhi Sudha Ragunathan (Vocal) The Music Academy More Info
@@ -837,7 +721,7 @@ Link
 🗣️ 2026-12-28 Mon 6:30 pm K. Bharat Sundar Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-28 Mon 6:30 pm Kumbakonam Shankararaman Sri Thiagaraja Sangeetha Vidwath Samajam (Regd) More Info
 🗣️ 2026-12-28 Mon 6:30 pm Malladi Brothers Vani Mahal, Chennai More Info
-🗣️ 2026-12-28 Mon 6:30 pm Malladi Brothers Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-28 Mon 6:30 pm NJ Nandini Chromepet Cultural Academy, Chennai More Info
 🎶 2026-12-28 Mon 6:30 pm Ramana Balachandran My Bungalow More Info
 🗣️ 2026-12-28 Mon 6:30 pm S. Saketharaman Vidya Bharathi Kalyana Mandapam More Info
@@ -846,9 +730,9 @@ Link
 🎶 2026-12-28 Mon 6:30 pm U. Ve. Dushyanth Sridhar Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
 🗣️ 2026-12-28 Mon 6:45 pm Kunnakudi M Balamurali Krishna The Music Academy, Chennai More Info
 🗣️ 2026-12-28 Mon 6:45 pm Kunnakudi M. Balamuralikrishna Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-28 Mon 6:45 pm Kunnakudi M.Balamuralikrishna (Vocal) The Music Academy More Info
+More Info
 💃🏻 2026-12-28 Mon 7:00 pm Priyadarshini Govind Krishna Gana Sabha, Chennai More Info
-💃🏻 2026-12-28 Mon 7:00 pm Priyadarshini Govind Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 🗣️ 2026-12-28 Mon 7:00 pm RajheshVaidhya Lasya APL Global, Thoraipakkam More Info
 🗣️ 2026-12-28 Mon 7:00 pm Sikkil. C. Gurucharan Ethiraj Kalyana Mandapam More Info
 💃🏻 2026-12-28 Mon 7:15 pm Nandhini Suresh Bharat Kalachar, T Nagar, Chennai More Info
@@ -861,7 +745,7 @@ Link
 💬 2026-12-29 Tue 8:10 am T. K. V. Ramanujacharlu Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
 🗣️ 2026-12-29 Tue 8:30 am R.K. Shriramkumar Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🪈 2026-12-29 Tue 9:00 am B. V. Balasai Music Academy Main Hall (T.T.K. Auditorium) More Info
-🪈 2026-12-29 Tue 9:00 am B.V. Balasai (Flute) The Music Academy More Info
+More Info
 🗣️ 2026-12-29 Tue 9:00 am Saarang Arun, Kruthi Bhat, Natesan. S Hamsadhwani Sabha, Adyar More Info
 💬 2026-12-29 Tue 9:10 am Dr. R. Ganesh Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
 💃🏻 2026-12-29 Tue 9:30 am Shreya Murthy Medai,3 rd floor 16, 1st Cross St, Cooperative Colony, Sri Ram Nagar, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
@@ -870,20 +754,20 @@ Link
 💃🏻 2026-12-29 Tue 10:30 am Arrthami Siva Kuruvinth Medai, 3 rd floor 16, 1st Cross St, Cooperative Colony, Sri Ram Nagar, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
 🎶 2026-12-29 Tue 10:30 am Jayalakshmi Sekhar Desiga Vidya Bhavanam More Info
 🗣️ 2026-12-29 Tue 10:30 am Sanjay Suresh YGP Auditorium, T nagar More Info
-🎻 2026-12-29 Tue 10:30 am Sanjay Suresh YGP Auditorium More Info
+More Info
 🗣️ 2026-12-29 Tue 11:00 am Swarathmika Srikanth Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 💃🏻 2026-12-29 Tue 11:30 am Nandhini Subbulakshmi Medai, 3 rd floor 16, 1st Cross St, Cooperative Colony, Sri Ram Nagar, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
 🗣️ 2026-12-29 Tue 11:45 am R. P. Shravan Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-29 Tue 11:45 am R.P.Shravan (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-29 Tue 12:30 pm Akshara Samskriti Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 💃🏻 2026-12-29 Tue 12:30 pm Snigdha Venkataramani Medai, 3 rd floor 16, 1st Cross St, Cooperative Colony, Sri Ram Nagar, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
 🎻 2026-12-29 Tue 1:00 pm Kamalakiran Vinjumuri Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-29 Tue 1:30 pm Ananya Ashok Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-29 Tue 1:30 pm Ananya Ashok (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-29 Tue 2:00 pm Anahita & Ms. Apoorva Ravindran MDnD Performance Centre More Info
 🗣️ 2026-12-29 Tue 2:00 pm Anirudh Subramanian & Anirudh Athreya, Anahita Ravindran & Apoorva Ravindran, Vivek Sadasivam & Vivek Moozhikulam, Akshara Samskriti & Sruthi Ramesh, Adityanarayanan & S. Srivathsan, Akshay Ananthapadmanabhan, V.G. Vigneshwar MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
 🗣️ 2026-12-29 Tue 2:00 pm Karthik Raju YGP Auditorium, T nagar More Info
-🗣️ 2026-12-29 Tue 2:00 pm Karthik Raju YGP Auditorium More Info
+More Info
 🗣️ 2026-12-29 Tue 2:00 pm Sai Vignesh Vidya Bharathi Kalyana Mandapam, Mylapore More Info
 🎶 2026-12-29 Tue 2:00 pm Veena Venkatramani Narada Gana Sabha, Mini Hall, Chennai More Info
 🗣️ 2026-12-29 Tue 2:15 pm Dr. Srivaralaxmi Maya Abhishek, Vignesh Shankar, Kanmoni Sasi, Venkatesan Bharatiya Vidya Bhavan, Mini Hall, Mylapore More Info
@@ -902,16 +786,16 @@ Link
 🗣️ 2026-12-29 Tue 4:00 pm Carnatic Vocal Concert byAshwath Narayanan, Dr. Jayanthi Kumaresh, Ashwath Narayanan My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-29 Tue 4:00 pm Chinmaya Sisters (UMA & RADHIKA), S. SAKETHARAMAN The Mylapore Fine Arts Club, Chennai More Info
 🪈 2026-12-29 Tue 4:00 pm J. A. Jayant Music Academy Main Hall (T.T.K. Auditorium) More Info
-🪈 2026-12-29 Tue 4:00 pm J.A.Jayant (Flute) The Music Academy More Info
+More Info
 🎶 2026-12-29 Tue 4:00 pm Madhusudhanan Kalaichelvan Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
 🗣️ 2026-12-29 Tue 4:00 pm Sriranjani Tapasya Santhanagopalan Krishna Gana Sabha, Chennai More Info
-🗣️ 2026-12-29 Tue 4:00 pm Sriranjani Tapasya Santhanagopalan Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 💃🏻 2026-12-29 Tue 4:15 pm Sooraj Subramaniam Medai, 3 rd floor 16, 1st Cross St, Cooperative Colony, Sri Ram Nagar, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
 🗣️ 2026-12-29 Tue 4:20 pm S. Adithya Narayanan MDnD Performance Centre More Info
 🗣️ 2026-12-29 Tue 4:30 pm Dr. Subha Ganesan Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-29 Tue 4:30 pm Dr. Subha Ganesan, Abhishek Raghuram Ethiraja Kalyana Nilayam, Chennai More Info
 💃🏻 2026-12-29 Tue 5:00 pm Akshara Ramachandran YGP Auditorium, T nagar More Info
-💃🏻 2026-12-29 Tue 5:00 pm Akshara Ramachandran YGP Auditorium More Info
+More Info
 🗣️ 2026-12-29 Tue 5:00 pm K S Vishnudev Sri Krishna Saras Hall, Mylapore More Info
 🗣️ 2026-12-29 Tue 5:00 pm Kalaimamani Dr. O.S. Arun Muthamizh Peravai, TN Rajarathinam Hall More Info
 🗣️ 2026-12-29 Tue 5:00 pm Shruthi Shankar Kumar Chromepet Cultural Academy, Chennai More Info
@@ -924,19 +808,19 @@ Link
 🗣️ 2026-12-29 Tue 6:15 pm Kunnakudi M Balamurali Krishna Rasika Ranjani Sabha, Mylapore, Chennai More Info
 🗣️ 2026-12-29 Tue 6:15 pm Kunnakudi M. Balamuralikrishna RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
 🗣️ 2026-12-29 Tue 6:30 pm Akkarai Sisters Vani Mahal, Chennai More Info
-🗣️ 2026-12-29 Tue 6:30 pm Akkarai sisters Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-29 Tue 6:30 pm Carnatica Brothers Chromepet Cultural Academy, Chennai More Info
 🎶 2026-12-29 Tue 6:30 pm Dr. Jayanthi Kumaresh My Bungalow More Info
 🗣️ 2026-12-29 Tue 6:30 pm Prasanna Venkataraman Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-29 Tue 6:30 pm Prasanna Venkataraman Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-29 Tue 6:30 pm Ramakrishnan Murthy Museum Theatre, Egmore, Chennai More Info
-🗣️ 2026-12-29 Tue 6:30 pm Ramakrishnan Murthy Museum Theatre More Info
+More Info
 🗣️ 2026-12-29 Tue 6:30 pm Ramana Balachandhran Narada Gana Sabha, Chennai More Info
 🎶 2026-12-29 Tue 6:30 pm Ramana Balachandran Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-29 Tue 6:30 pm Sandeep Narayan Parthasarthy Swami Sabha, Vidyabharathi Kalyana Mandapam, Sullivan Garden, Mylapore More Info
-🗣️ 2026-12-29 Tue 6:30 pm Sandeep Narayan Vidya Bharathi Kalyana Mandapam More Info
+More Info
 🗣️ 2026-12-29 Tue 6:45 pm Vignesh Ishwar Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-29 Tue 6:45 pm Vignesh Ishwar (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-29 Tue 7:00 pm Abhishek Raghuram Ethiraj Kalyana Mandapam More Info
 💃🏻 2026-12-29 Tue 7:00 pm Dr. Sheela Unnikrishnan Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 💃🏻 2026-12-29 Tue 7:00 pm Students of Sridevi Nrithyalaya Krishna Gana Sabha, Chennai More Info
@@ -967,7 +851,7 @@ Link
 🗣️ 2026-12-30 Wed 2:35 pm Swarathmika Srikanth MDnD Performance Centre More Info
 🗣️ 2026-12-30 Wed 3:10 pm G. Ravikiran MDnD Performance Centre More Info
 🗣️ 2026-12-30 Wed 3:30 pm Rithvik Raja Narada Gana Sabha, Chennai More Info
-🗣️ 2026-12-30 Wed 3:30 pm Rithvik Raja Narada Gana Sabha - Main Hall More Info
+More Info
 🗣️ 2026-12-30 Wed 3:45 pm Abilash Giriprasad MDnD Performance Centre More Info
 🗣️ 2026-12-30 Wed 4:00 pm Akkarai sisters My Bungalow More Info
 🗣️ 2026-12-30 Wed 4:00 pm Dr. K. Gayathri Vidya Bharathi Kalyana Mandapam More Info
@@ -993,10 +877,11 @@ Link
 🗣️ 2026-12-30 Wed 5:30 pm Smt. Sreeranjane Kaushik Sri Durga Lakshmi Saraswathi Temple More Info
 💃🏻 2026-12-30 Wed 6:00 pm Dr. Padmaja Suresh Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-30 Wed 6:15 pm Amritha Murali Ragasudha Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-30 Wed 6:15 pm Amritha Murali Ragasudha Hall More Info
+More Info
 🗣️ 2026-12-30 Wed 6:15 pm Dr. N. J. Nandini Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-30 Wed 6:15 pm NJ Nandhini Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
 🗣️ 2026-12-30 Wed 6:15 pm Ranjani & Gayatri RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
 🗣️ 2026-12-30 Wed 6:15 pm Ranjani Gayatri Rasika Ranjani Sabha, Mylapore, Chennai More Info
 🗣️ 2026-12-30 Wed 6:30 pm Dr. Sudha Raghunathan Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-30 Wed 6:30 pm K. Bharat Sundar Vidya Bharathi Kalyana Mandapam More Info
@@ -1004,16 +889,15 @@ Link
 🗣️ 2026-12-30 Wed 6:30 pm Malladi Sreeramprasad & Malladi Ravikumar Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
 🗣️ 2026-12-30 Wed 6:30 pm Ramakrishnan Murthy My Bungalow More Info
 🗣️ 2026-12-30 Wed 6:30 pm Sanjay Subrahmanyan Raja Annamalai Mandram More Info
-🗣️ 2026-12-30 Wed 6:30 pm Sanjay Subrahmanyan Rajah Annamalai Mandram, Chennai More Info
+More Info
 🗣️ 2026-12-30 Wed 6:30 pm Saravanapriyan Sriraman & Prahlad Saravanapriyan Chromepet Cultural Academy, Chennai More Info
 🗣️ 2026-12-30 Wed 6:30 pm Sikkil C.Gurucharan Jayagopal Garodia School, West Mambalam More Info
 🗣️ 2026-12-30 Wed 6:30 pm Sudha Ragunathan Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-30 Wed 6:30 pm Trichur Brothers Museum Theatre, Egmore, Chennai More Info
-🗣️ 2026-12-30 Wed 6:30 pm Trichur Brothers Museum Theatre More Info
+More Info
 🎶 2026-12-30 Wed 6:30 pm Vishakha Hari Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 🗣️ 2026-12-30 Wed 6:45 pm K S Vishnudev The Musical Academy, Chennai More Info
-🗣️ 2026-12-30 Wed 6:45 pm K. S. Vishnudev Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-30 Wed 6:45 pm K.S. Vishnudev (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-30 Wed 7:00 pm Dr. B. Vijaya Gopal Sri Durga Lakshmi Saraswathi Temple More Info
 💃🏻 2026-12-30 Wed 7:00 pm Lakshmi Parthasarathy Athreya and Pravaaha Centre for Movement, Dr. Narthaki Nataraj Bharatiya Vidya Bhavan, Mylapore, Chennai More Info
 💃🏻 2026-12-30 Wed 7:00 pm Nirupama Rajendra Krishna Gana Sabha, Chennai More Info
@@ -1024,13 +908,14 @@ Link
 🕉️ 2026-12-31 Thu 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🎶 2026-12-31 Thu 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 🕉️ 2026-12-31 Thu 7:00 am Raghavi Venkat Sastra University - Chennai Campus More Info
+More Info
 🗣️ 2026-12-31 Thu 7:00 am Smt. Sreeranjane Kaushik Sri Kanchi Mahaperiyava Aalayam More Info
 💬 2026-12-31 Thu 7:15 am U. Ve. Kidambi Narayanan Swami Narada Gana Sabha - Swami Haridhos Giri - Mini Hall More Info
 💬 2026-12-31 Thu 8:30 am Dr. S. Sowmya Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
 🎶 2026-12-31 Thu 8:30 am Jayalakshmi Sekhar Hayagrivar Temple (Sri Lakshmi Hayavadhana Perumal Temple) More Info
 🗣️ 2026-12-31 Thu 9:00 am Aditya Mohan Sri Durga Lakshmi Saraswathi Temple More Info
 🗣️ 2026-12-31 Thu 9:00 am D.B. Ashvin Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-31 Thu 9:00 am D.B. Ashvin (Vocal) The Music Academy More Info
+More Info
 💬 2026-12-31 Thu 9:30 am R. Parthasarathy Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
 🪈 2026-12-31 Thu 10:00 am J. A. Jayant Ragasudha Hall More Info
 🗣️ 2026-12-31 Thu 10:00 am Malladi Suribabu Rasika Ranjani Sabha Mini Hall More Info
@@ -1038,10 +923,10 @@ Link
 2026-12-31 Thu 10:30 am Bharathi Thirumagan YGP Auditorium More Info
 🗣️ 2026-12-31 Thu 11:00 am R. P. Shravan Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-31 Thu 11:45 am Sidharth Prakash Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-31 Thu 11:45 am Sidharth Prakash (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-31 Thu 1:00 pm Aishwarya Shankar Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-31 Thu 1:30 pm Anirudh Venkatesh Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-31 Thu 1:30 pm Anirudh Venkatesh (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-31 Thu 2:00 pm Bharadwaj Subramaniam YGP Auditorium More Info
 🗣️ 2026-12-31 Thu 2:15 pm Vishruthi Girish Vani Mahal, T-Nagar, Chennai More Info
 🎻 2026-12-31 Thu 2:30 pm Sanjay Suresh Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
@@ -1052,7 +937,7 @@ Link
 🗣️ 2026-12-31 Thu 4:00 pm Abhiram G. Bode Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
 🗣️ 2026-12-31 Thu 4:00 pm Abhirama Bode Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
 🗣️ 2026-12-31 Thu 4:00 pm Akkarai Sisters The Music Academy, Chennai More Info
-🎻 2026-12-31 Thu 4:00 pm Akkarai sisters Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🎻 2026-12-31 Thu 4:00 pm Akkarai Sisters - S.Subhalakshmi & S. Sornalatha (Violin Duet) The Music Academy More Info
 🗣️ 2026-12-31 Thu 4:00 pm Charumathi Raghuraman Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-31 Thu 4:00 pm Charumathi Raghuraman - Violin, JB Sruthi Sagar - Flute, Ramana Balachandhran - Veena, Anantha R Krishnan - Mridangam Krishna Gana Sabha, Chennai More Info
@@ -1077,14 +962,13 @@ Link
 🎶 2026-12-31 Thu 6:15 pm Rajhesh Vaidhya Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-31 Thu 6:15 pm RajheshVaidhya, J A Jayanth Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
 🗣️ 2026-12-31 Thu 6:15 pm Sandeep Narayan Brahma Gana Sabha, RR Sabha Main Hall, Mylapore More Info
-🗣️ 2026-12-31 Thu 6:15 pm Sandeep Narayan Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-31 Thu 6:15 pm Sandeep Narayan RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
 🗣️ 2026-12-31 Thu 6:30 pm A. S. Murali My Bungalow More Info
 🗣️ 2026-12-31 Thu 6:30 pm Abhishek Raghuram Vani Mahal, Chennai More Info
-🗣️ 2026-12-31 Thu 6:30 pm Abhishek Raghuram Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-31 Thu 6:30 pm Arun O. S Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2026-12-31 Thu 6:30 pm Gayathri Venkataraghavan Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-31 Thu 6:30 pm Gayathri Venkataraghavan Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-31 Thu 6:30 pm J B Keerthana Arkay Convention Center, Mylapore, Chennai - 04 More Info
 💬 2026-12-31 Thu 6:30 pm Madhusudhanan Kalaichelvan Arkay Convention Center More Info
 🗣️ 2026-12-31 Thu 6:30 pm Pandit Venkatesh Kumar Museum Theatre, Egmore, Chennai More Info
@@ -1094,7 +978,7 @@ Link
 🗣️ 2026-12-31 Thu 6:30 pm Sikkil C.Gurucharan Tag Auditorium Sri Ramakrishna Mission School Burkit road, Tnagar, Chennai More Info
 🗣️ 2026-12-31 Thu 6:30 pm Smt. Sreeranjane Kaushik Sringeri Jagadguru Pravachana Mandiram More Info
 🗣️ 2026-12-31 Thu 6:30 pm Sriranjani Tapasya Santhanagopalan Narada Gana Sabha, Chennai More Info
-🗣️ 2026-12-31 Thu 6:30 pm Sriranjani Tapasya Santhanagopalan Narada Gana Sabha - Main Hall More Info
+More Info
 🗣️ 2026-12-31 Thu 6:45 pm Kalyanapuram Aravind Soundararajan Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2026-12-31 Thu 6:45 pm Kalyanapuram S.Aravind (Vocal) The Music Academy More Info
 💃🏻 2026-12-31 Thu 7:00 pm Arushi Mudgal Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
@@ -1107,7 +991,7 @@ Link
 🎻 2027-01-01 Fri 9:15 am Mysore M. Nagaraj Music Academy Main Hall (T.T.K. Auditorium) More Info
 🎻 2027-1-1 Fri 9:15 am Mysore M.Nagaraj & Dr. Mysore Manjunath (Violin Duet) The Music Academy More Info
 🗣️ 2027-01-01 Fri 9:30 am Sanjay Subrahmanyan Sundareswarar Hall (RR Sabha), Chennai More Info
-🗣️ 2027-01-01 Fri 9:30 am Sanjay Subrahmanyan Rasika Ranjani Sabha, Mylapore, Chennai More Info
+More Info
 🗣️ 2027-01-01 Fri 10:00 am Uma Kumar Sri Durga Lakshmi Saraswathi Temple More Info
 🗣️ 2027-01-01 Fri 10:30 am Ganesh & Kumaresh Bharat Kalachar, T Nagar, Chennai More Info
 🗣️ 2027-01-01 Fri 12:00 pm Sriranjani Haran Sri Durga Lakshmi Saraswathi Temple More Info
@@ -1126,7 +1010,7 @@ Link
 🗣️ 2027-01-01 Fri 5:30 pm Giridharan YGP Auditorium, T nagar More Info
 🕉️ 2027-01-01 Fri 6:00 pm Kadayanallur K. S. Rajagopal Das Bhagavathar Sri Durga Lakshmi Saraswathi Temple More Info
 🗣️ 2027-01-01 Fri 6:15 pm Sikkil C.Gurucharan Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
-🗣️ 2027-01-01 Fri 6:15 pm Sikkil. C. Gurucharan Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+More Info
 🗣️ 2027-01-01 Fri 6:30 pm Dr. Nithyashri Mahadevan Vidya Bharathi Kalyana Mandapam More Info
 💃🏻 2027-01-01 Fri 6:30 pm Dr. Padma Subrahmanyam Narada Gana Sabha - Main Hall More Info
 🗣️ 2027-01-01 Fri 6:30 pm Nirmala Rajasekar, J A Jayanth Vani Mahal, Chennai More Info
@@ -1186,28 +1070,28 @@ Link
 🗣️ 2027-01-03 Sun 6:30 pm Abhishek Raghuram and S Shashank Narada Gana Sabha, Chennai More Info
 💬 2027-01-03 Sun 6:30 pm Neyveli R. Santhanagopalan Arkay Convention Center More Info
 🗣️ 2027-01-03 Sun 6:30 pm Sandeep Narayan Museum Theatre, Egmore, Chennai More Info
-🗣️ 2027-01-03 Sun 6:30 pm Sandeep Narayan Museum Theatre More Info
+More Info
 🗣️ 2027-01-03 Sun 6:30 pm Sid Sriram Vani Mahal, Chennai More Info
 🗣️ 2027-01-03 Sun 6:45 pm Suchithra Balasubramanian Sri Sath Sangam (Ramanujar Hall) More Info
 🗣️ 2027-01-03 Sun 7:00 pm Archana and Samanvi (Lathangi Sisters) Asthika Samajam - (Naimisaranya Mandapam) More Info
 🗣️ 2027-01-03 Sun 7:00 pm Ramana Balachandhran Bharat Kalachar, T Nagar, Chennai More Info
 💃🏻 2027-01-03 Sun 7:00 pm Students of Guru Rhadha Krishna Gana Sabha, Chennai More Info
 💃🏻 2027-01-03 Sun 7:45 pm Kalakshetra Foundation The Music Academy, TTK Road More Info
-💃🏻 2027-01-03 Sun 7:45 pm Kalakshetra Foundation Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 💃🏻 2027-01-04 Mon 9:30 am Bhavya Ramachandran Music Academy Main Hall (T.T.K. Auditorium) More Info
 💃🏻 2027-01-04 Mon 9:30 am Vaishnavi Vitthal Dhore The Music Academy, TTK Road More Info
 💃🏻 2027-01-04 Mon 11:00 am Christopher Gurusamy The Music Academy, TTK Road More Info
-💃🏻 2027-01-04 Mon 11:00 am Christopher Gurusamy Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 💃🏻 2027-01-04 Mon 12:30 pm Aishwarya Balasubramanian The Music Academy, TTK Road More Info
-💃🏻 2027-01-04 Mon 12:30 pm Aishwarya Balasubramanian Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🎻 2027-01-04 Mon 4:00 pm K. Sivaraman Sri Sath Sangam (Ramanujar Hall) More Info
 🗣️ 2027-01-04 Mon 4:00 pm Shruthi S. Bhat Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 💃🏻 2027-01-04 Mon 5:30 pm Disciple of Sikkil Vasantha Kumari, Sanji Piranthapan, Nivrithi Mahesh YGP Auditorium, Chennai More Info
 🗣️ 2027-01-04 Mon 5:30 pm Rasika Murali Asthika Samajam - (Naimisaranya Mandapam) More Info
 💃🏻 2027-01-04 Mon 6:00 pm G. Narendra The Music Academy, TTK Road More Info
-💃🏻 2027-01-04 Mon 6:00 pm G. Narendra Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2027-01-04 Mon 6:15 pm T V S Mahadevan Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
-🗣️ 2027-01-04 Mon 6:15 pm T. V. S. Mahadevan Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+More Info
 💬 2027-01-04 Mon 6:30 pm Ravi Rajagopalan Arkay Convention Center More Info
 💃🏻 2027-01-04 Mon 6:30 pm Students of Sri Saraswathy Gana Nilayam Narada Gana Sabha, Chennai More Info
 💃🏻 2027-01-04 Mon 6:30 pm Students of Sridevi Nrithyalaya Vani Mahal, Chennai More Info
@@ -1216,19 +1100,19 @@ Link
 💃🏻 2027-01-04 Mon 7:45 pm Ratikant Mohapatra The Music Academy, TTK Road More Info
 💃🏻 2027-01-04 Mon 7:45 pm Ratikanth Mahopatra Music Academy Main Hall (T.T.K. Auditorium) More Info
 💃🏻 2027-01-05 Tue 9:30 am Lekha Prasad The Music Academy, TTK Road More Info
-💃🏻 2027-01-05 Tue 9:30 am Lekha Prasad Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 💃🏻 2027-01-05 Tue 11:00 am Pritam Das The Music Academy, TTK Road More Info
-💃🏻 2027-01-05 Tue 11:00 am Pritam Das Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 💃🏻 2027-01-05 Tue 12:30 pm Lakshmi Parthasarathy Athreya The Music Academy, TTK Road More Info
-💃🏻 2027-01-05 Tue 12:30 pm Lakshmi Parthasarathy Athreya Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2027-01-05 Tue 2:30 pm Lavanya Rupakula Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2027-01-05 Tue 4:00 pm Dr. R. Lakshmipriya Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2027-01-05 Tue 5:30 pm Lavanya V. Sudarshan Asthika Samajam - (Naimisaranya Mandapam) More Info
 💃🏻 2027-01-05 Tue 5:30 pm M V N Murthy & Disciples of Siva Foundation, Disciple of Gayathri Chandrasekaran, Sanjana Chandrasekaran YGP Auditorium, T nagar More Info
 💃🏻 2027-01-05 Tue 6:00 pm Vaibhav Arekar The Music Academy, TTK Road More Info
-💃🏻 2027-01-05 Tue 6:00 pm Vaibhav Arekar Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2027-01-05 Tue 6:15 pm Carnatica Brothers Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
-🗣️ 2027-01-05 Tue 6:15 pm Carnatica Brothers Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+More Info
 💬 2027-01-05 Tue 6:30 pm Dr. Sriram Parasuram Arkay Convention Center More Info
 🗣️ 2027-01-05 Tue 6:30 pm Harish Sivaramakrishnan Narada Gana Sabha, Chennai More Info
 🗣️ 2027-01-05 Tue 6:30 pm Kalaimamani Dr. O.S. Arun Desiga Vidya Bhavanam, Venkatesa Agraharam Road, Mylapore More Info
@@ -1239,11 +1123,11 @@ Link
 💃🏻 2027-01-05 Tue 7:45 pm Shivamohanam - Mosalikanti's School of Kuchipudi The Music Academy, TTK Road More Info
 💃🏻 2027-01-05 Tue 7:45 pm Shivamohanam Kuchipudi Artiste Music Academy Main Hall (T.T.K. Auditorium) More Info
 💃🏻 2027-01-06 Wed 9:30 am Bhavya Kumaran The Music Academy, TTK Road More Info
-💃🏻 2027-01-06 Wed 9:30 am Bhavya Kumaran Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 💃🏻 2027-01-06 Wed 11:00 am Shweta Prachande The Music Academy, TTK Road More Info
-💃🏻 2027-01-06 Wed 11:00 am Shweta Prachande Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 💃🏻 2027-01-06 Wed 12:30 pm Bhavajan Kumar The Music Academy, TTK Road More Info
-💃🏻 2027-01-06 Wed 12:30 pm Bhavajan Kumar Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2027-01-06 Wed 2:30 pm Ranjani Radha Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2027-01-06 Wed 4:00 pm Mohan Santhanam Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2027-01-06 Wed 5:00 pm Aadhya Sreedharan Sri Sath Sangam (Ramanujar Hall) More Info
@@ -1253,16 +1137,16 @@ Link
 💃🏻 2027-01-06 Wed 6:00 pm Nritya Kalanidhi Rama Vaidyanathan The Music Academy, TTK Road More Info
 💃🏻 2027-01-06 Wed 6:00 pm Rama Vaidhyanathan Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2027-01-06 Wed 6:15 pm Akkarai Sisters Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
-🗣️ 2027-01-06 Wed 6:15 pm Akkarai sisters Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+More Info
 💃🏻 2027-01-06 Wed 6:30 pm Staff and students of Sri Satya Sai University for Human Excellence. Vani Mahal, Chennai More Info
 🎻 2027-01-06 Wed 6:45 pm Dr. Usha Rajagopalan Sri Sath Sangam (Ramanujar Hall) More Info
 🗣️ 2027-01-06 Wed 7:00 pm Rithu Asthika Samajam - (Naimisaranya Mandapam) More Info
 💃🏻 2027-01-06 Wed 7:45 pm Anitha Guha's Bharathanjali The Music Academy, TTK Road More Info
 💃🏻 2027-01-06 Wed 7:45 pm Students - Anitha Guhas Bharathanjali. Music Academy Main Hall (T.T.K. Auditorium) More Info
 💃🏻 2027-01-07 Thu 9:30 am P. V. Adithya Music Academy Main Hall (T.T.K. Auditorium) More Info
-💃🏻 2027-01-07 Thu 9:30 am P.V. Adithya The Music Academy, TTK Road More Info
+More Info
 💃🏻 2027-01-07 Thu 11:00 am K. R. Manasvini The Music Academy, TTK Road More Info
-💃🏻 2027-01-07 Thu 11:00 am K. R. Manasvini Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 💃🏻 2027-01-07 Thu 12:30 pm B.K.Shafeekudeen & Shabana The Music Academy, TTK Road More Info
 💃🏻 2027-01-07 Thu 12:30 pm Shafeekudeen & Shabana Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2027-01-07 Thu 2:30 pm Shreya Ravikumar Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
@@ -1271,7 +1155,7 @@ Link
 💃🏻 2027-01-07 Thu 6:00 pm Nritya Kalanidhi Dr. Neena Prasad The Music Academy, TTK Road More Info
 🗣️ 2027-01-07 Thu 6:00 pm Sikkil C.Gurucharan Ragasudha Hall Mylapore,Chennai More Info
 🗣️ 2027-01-07 Thu 6:15 pm Sriranjani Tapasya Santhanagopalan Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
-🗣️ 2027-01-07 Thu 6:15 pm Sriranjani Tapasya Santhanagopalan Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+More Info
 🎶 2027-01-07 Thu 6:30 pm Mylai M. Karthikeyan Asthika Samajam - (Naimisaranya Mandapam) More Info
 💃🏻 2027-01-07 Thu 6:30 pm Nrithyakshethra Dance Academy Vani Mahal, Chennai More Info
 🗣️ 2027-01-07 Thu 6:30 pm Ramakrishnan Murthy Madurai Sadguru Samajam More Info
@@ -1279,10 +1163,10 @@ Link
 💃🏻 2027-01-07 Thu 7:45 pm Shijith & Parvathy Music Academy Main Hall (T.T.K. Auditorium) More Info
 💃🏻 2027-01-07 Thu 7:45 pm Shijith Nambiar & Parvathy Menon The Music Academy, TTK Road More Info
 💃🏻 2027-01-08 Fri 9:30 am Shabin Bright The Music Academy, TTK Road More Info
-💃🏻 2027-01-08 Fri 9:30 am Shabin Bright Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2027-01-08 Fri 10:00 am Anahita & Apoorva Bharathi Vidyalaya School, Chennai More Info
 💃🏻 2027-01-08 Fri 11:00 am Medha Hari The Music Academy, TTK Road More Info
-💃🏻 2027-01-08 Fri 11:00 am Medha Hari Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 💃🏻 2027-01-08 Fri 12:30 pm Pavithra Bhat Music Academy Main Hall (T.T.K. Auditorium) More Info
 💃🏻 2027-01-08 Fri 12:30 pm Pavitra Bhatt The Music Academy, TTK Road More Info
 🗣️ 2027-01-08 Fri 2:30 pm Kanchana Rajesh Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
@@ -1296,7 +1180,7 @@ Link
 💃🏻 2027-01-08 Fri 6:00 pm Sruthy Thampuratty Rasika Ranjani Sabha, 30/1, Sundareswarar St, near Lady Sivaswamy School, Girija Garden, Mylapore, Chennai, Tamil Nadu 600004, India More Info
 🗣️ 2027-01-08 Fri 6:15 pm Amritha Murali RA Puram Bhakta Jana Sabha, Chennai More Info
 🗣️ 2027-01-08 Fri 6:15 pm Ramakrishnan Murthy Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
-🗣️ 2027-01-08 Fri 6:15 pm Ramakrishnan Murthy Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+More Info
 🗣️ 2027-01-08 Fri 6:30 pm Kunnakudi M Balamurali Krishna Venus Colony, Chennai More Info
 🗣️ 2027-01-08 Fri 6:30 pm Kunnakudi M. Balamuralikrishna Asthika Samajam - (Naimisaranya Mandapam) More Info
 💃🏻 2027-01-08 Fri 6:30 pm Saila Sudha Dance Academy Vani Mahal, Chennai More Info
@@ -1305,13 +1189,13 @@ Link
 💃🏻 2027-01-08 Fri 7:45 pm P. S. V. Natyasangham Music Academy Main Hall (T.T.K. Auditorium) More Info
 💃🏻 2027-01-08 Fri 7:45 pm PSV Natyasangham The Music Academy, TTK Road More Info
 💃🏻 2027-01-09 Sat 9:30 am Shreema Upadhyaya The Music Academy, TTK Road More Info
-💃🏻 2027-01-09 Sat 9:30 am Shreema Upadhyaya Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2027-01-09 Sat 10:00 am Kalaimamani Dr. O.S. Arun Bharathi Vidyalaya School, Sholinganallur Medavakkam High Road, Perumbakkam More Info
 💃🏻 2027-01-09 Sat 11:00 am Vidhun Kumar The Music Academy, TTK Road More Info
-💃🏻 2027-01-09 Sat 11:00 am Vidhun Kumar Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 💃🏻 2027-01-09 Sat 12:15 pm Meera Sreenarayanan, Pranathi Ramadorai, Pallavi Anand Krishna Gana Sabha, Chennai More Info
 💃🏻 2027-01-09 Sat 12:30 pm Harinie Jeevitha The Music Academy, TTK Road More Info
-💃🏻 2027-01-09 Sat 12:30 pm Harinie Jeevitha Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2027-01-09 Sat 2:30 pm Aditya Sridhar Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2027-01-09 Sat 3:30 pm Anahita & Apoorva Shanmukhananda Sangeetha Sabha More Info
 🗣️ 2027-01-09 Sat 4:00 pm Kruthi (Bhat) Vittal Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
@@ -1320,7 +1204,7 @@ Link
 💃🏻 2027-01-09 Sat 6:00 pm Parshwanath S. Upadhye The Music Academy, TTK Road More Info
 🗣️ 2027-01-09 Sat 6:00 pm Prathibha Sarathy and Vandana Krishnamoorthy Alliance Francaise, Chennai More Info
 🗣️ 2027-01-09 Sat 6:15 pm Sandeep Narayan Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
-🗣️ 2027-01-09 Sat 6:15 pm Sandeep Narayan Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+More Info
 🗣️ 2027-01-09 Sat 6:30 pm Kum. Spoorthi Rao RK Convention Centre ( A M R K Hall) More Info
 🗣️ 2027-01-09 Sat 6:30 pm Sandeep Narayan Nada Sudha, Ganapathy Sachidananda Ashram, Sheshadripuram Main Rd, Velachery More Info
 🗣️ 2027-01-09 Sat 6:30 pm Sikkil C.Gurucharan Sastra Satsangh, Chennai More Info
@@ -1329,17 +1213,17 @@ Link
 🗣️ 2027-01-09 Sat 6:45 pm R. P. Shravan Sri Sath Sangam (Ramanujar Hall) More Info
 💃🏻 2027-01-09 Sat 7:00 pm Bhavajan Kumar Krishna Gana Sabha, Chennai More Info
 💃🏻 2027-01-09 Sat 7:45 pm Nrityagram The Music Academy, TTK Road More Info
-💃🏻 2027-01-09 Sat 7:45 pm Nrityagram Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2027-01-09 Sat 10:30 pm Disciple of Dr Shobhana Chandrasekar, Jayashree Vaidyanathan, Vrindha Parthasarathy, Cotah Sisters YGP Auditorium, T nagar More Info
 🗣️ 2027-01-10 Sun 8:00 am Vishruthi Girish Mahaperiyava Alayam, Pitchu St., Mylapore More Info
 🗣️ 2027-01-10 Sun 10:30 am Charulatha Chandrasekar, V Deepika & V Nandhika, Carnatica Brothers, Bharath Narayanan YGP Auditorium, T nagar More Info
 💃🏻 2027-01-10 Sun 12:15 pm Mridula Sivakumar, Sarath Naik, Avijith Das Krishna Gana Sabha, Chennai More Info
 🗣️ 2027-01-10 Sun 2:30 pm S. Mahanya shree Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2027-01-10 Sun 6:15 pm Sid Sriram Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
-🗣️ 2027-01-10 Sun 6:15 pm Sid Sriram Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+More Info
 💃🏻 2027-01-10 Sun 6:30 pm Dr Rajeswari Sainath & Dr Vyshnavi Sainath Prabhu and disciples of Savitha Shreeram and A.V. Manikandan Vani Mahal, Chennai More Info
 🗣️ 2027-01-10 Sun 6:30 pm Sikkil C.Gurucharan RK Convention Centre, ECR, Chennai More Info
-🗣️ 2027-01-10 Sun 6:30 pm Sikkil. C. Gurucharan RK Convention Centre ( A M R K Hall) More Info
+More Info
 🗣️ 2027-01-10 Sun 6:45 pm T. M. Krishna Sri Sath Sangam (Ramanujar Hall) More Info
 💃🏻 2027-01-10 Sun 7:00 pm jyotsna jagannathan Krishna Gana Sabha, Chennai More Info
 💃🏻 2027-01-10 Sun 7:15 pm Mahathi Kannan Bharat Kalachar, T Nagar, Chennai More Info
@@ -1375,7 +1259,7 @@ Link
 🎶 2027-01-13 Wed 4:00 pm Thirumanur Brothers Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 💃🏻 2027-01-13 Wed 5:30 pm Disciple of Himaja Atul Kumar, Sindhu Shyam, M Oviya YGP Auditorium, T nagar More Info
 🗣️ 2027-01-13 Wed 6:15 pm Gayathri Venkataraghavan Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
-🗣️ 2027-01-13 Wed 6:15 pm Gayathri Venkataraghavan Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+More Info
 🗣️ 2027-01-13 Wed 6:30 pm Dr. Sudha Raghunathan RK Convention Centre ( A M R K Hall) More Info
 💃🏻 2027-01-13 Wed 6:30 pm Kripas Centre for Fine Arts Vani Mahal, Chennai More Info
 🗣️ 2027-01-13 Wed 6:30 pm Sudha Ragunathan RK Convention Centre, ECR, Chennai More Info
@@ -1386,7 +1270,7 @@ Link
 💃🏻 2027-01-14 Thu 5:30 pm Pravarthika Balaji YGP Auditorium, T nagar More Info
 💃🏻 2027-01-14 Thu 7:00 pm Amrita Lahiri Krishna Gana Sabha, Chennai More Info
 🗣️ 2027-01-14 Thu 7:00 pm RajheshVaidhya Kamaraj Memorial Hall, Chennai More Info
-🗣️ 2027-01-14 Thu 7:00 pm RajheshVaidhya Kamarajar Arangam, Chennai More Info
+More Info
 💃🏻 2027-01-14 Thu 7:00 pm Students of Dr Lakshmi Ramaswamy's Sri Mudhraalaya Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai -42 More Info
 💃🏻 2027-01-14 Thu 7:15 pm Artistic Direction and Visual Composition by Dr. DIYASENA Resource by Dr. S. Raghuraman, GANAPATHYAM – Tales of Ganesa The Mylapore Fine Arts Club, Chennai More Info
 💃🏻 2027-01-14 Thu 7:15 pm Harinie Jeevitha Bharat Kalachar, T Nagar, Chennai More Info
@@ -1419,7 +1303,7 @@ Link
 🗣️ 2027-01-23 Sat 4:15 pm J B Keerthana Tag Centre, Chennai More Info
 💃🏻 2027-01-23 Sat 7:00 pm Students of Smt LATHA ARAVINDAN, PREMALAYA NATIYANIKETAN Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai -42 More Info
 💃🏻 2027-01-24 Sun 7:00 pm Students of Smt H N Nandhini Suresh Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai -42 More Info
-Showing all 1412 upcoming events.
+Showing all 1164 upcoming events.
 All programs are subject to change. Please verify details with the respective organizers. Refer to our terms of use for more information.
 ⌛Past Events
 Date
@@ -1481,7 +1365,7 @@ Link
 🗣️ 2026-10-14 Wed 6:15 pm Dr. Subha Ganesan - Vocal Ragasudha Hall, Chennai More Info
 🗣️ 2026-10-14 Wed 6:30 pm Bhavya Hari Sri Kanchi Mahaperiyava Aalayam More Info
 🗣️ 2026-10-14 Wed 6:30 pm Lalgudi Vijayalakshmi Sringeri Bharathi Vidyashram, Chennai More Info
-🗣️ 2026-10-14 Wed 6:30 pm Lalgudi. Vijayalakshmi Sringeri Bharathi Vidyashram More Info
+More Info
 🗣️ 2026-10-14 Wed 6:30 pm Mambalam Sisters Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-10-14 Wed 6:30 pm Y. G. Srilatha Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 🗣️ 2026-10-14 Wed 6:30 pm Y. G. Srilatha Nikshith - Veena Vani Mahal, T. Nagar More Info
@@ -1522,7 +1406,7 @@ Link
 🗣️ 2026-10-18 Sun 10:00 am Delhi P. Sunder Rajan - LecDem Vani Mahal, T. Nagar More Info
 🗣️ 2026-10-18 Sun 5:00 pm Kum. Spoorthi Rao Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-10-18 Sun 6:15 pm Shruthi S Bhat Ragasudha Hall, Chennai More Info
-🗣️ 2026-10-18 Sun 6:15 pm Shruthi S. Bhat Ragasudha Hall More Info
+More Info
 🗣️ 2026-10-18 Sun 6:30 pm A. S. Murali Sri Kanchi Mahaperiyava Aalayam More Info
 🗣️ 2026-10-18 Sun 6:30 pm BU Ganeshprasad - Vocal Narada Gana Sabha, Chennai More Info
 🗣️ 2026-10-18 Sun 6:30 pm Dr. R. Lakshmipriya Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
@@ -1691,7 +1575,7 @@ Link
 🕉️ 2026-11-17 Tue 6:30 pm Srivanchiyam Murali Bhagavathar OM MURUKASRAMAM More Info
 🗣️ 2026-11-17 Tue 7:00 pm Jayashree Jayaramakrishnan OM MURUKASRAMAM More Info
 🗣️ 2026-11-18 Wed 6:15 pm Dr. Hemalatha. R Ragasudha Hall More Info
-🗣️ 2026-11-18 Wed 6:15 pm Dr. R Hemalatha Ragasudha Hall, Chennai More Info
+More Info
 🗣️ 2026-11-18 Wed 6:15 pm Dr. Sudha Seshayyan Arkay Convention Center More Info
 🗣️ 2026-11-18 Wed 6:30 pm Kaladi Rajaraman Bhagavathar Brahmashri Subramania Deekshitar Swamy Home More Info
 🗣️ 2026-11-19 Thu 6:15 pm Dr. Premeela Gurumurthy Ragasudha Hall More Info
@@ -1822,7 +1706,7 @@ Link
 🎶 2026-11-29 Sun 6:30 pm Pandit Rahul Sharma Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2026-11-29 Sun 6:30 pm Sandeep Narayan Bharatiya Vidya Bhavan Main Hall, Vinayaka Nagar Colony, Mylapore More Info
 🗣️ 2026-11-29 Sun 6:30 pm Sikkil C.Gurucharan AAI Community Hall, Meenambakkam More Info
-🗣️ 2026-11-29 Sun 6:30 pm Sikkil. C. Gurucharan Airport Authority of India - Community Hall More Info
+More Info
 🗣️ 2026-11-29 Sun 6:45 pm Sandeep Narayan Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-11-30 Mon 4:15 pm Shruthi Shankarkumar Arkay Convention Center More Info
 🗣️ 2026-11-30 Mon 4:30 pm R. P. Shravan Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -1838,7 +1722,7 @@ Link
 🗣️ 2026-12-01 Tue 6:30 pm Kunnakudi M. Balamuralikrishna Arkay Convention Center More Info
 🗣️ 2026-12-01 Tue 6:45 pm Amritha Murali Narada Gana Sabha, Main Hall, Chennai More Info
 🗣️ 2026-12-01 Tue 6:45 pm Gayathri Venkataraghavan Youth Hostel Auditorium, Hamsadwani, Indra Nagar, Chennai More Info
-🗣️ 2026-12-01 Tue 6:45 pm Gayathri Venkataraghavan Youth Hostel Auditorium More Info
+More Info
 🗣️ 2026-12-01 Tue 6:45 pm Malladi Brothers Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🪈 2026-12-01 Tue 7:00 pm Shashank. Subramanyam Vani Mahal - Sri P. Obul Reddy Hall More Info
 🗣️ 2026-12-02 Wed 2:30 pm Snigdha Desiraju Bharatiya Vidya Bhavan - Mini Hall More Info
@@ -1894,6 +1778,7 @@ Link
 🗣️ 2026-12-05 Sat 4:30 pm Aadithyadev. V. Punnayarkulam Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 2026-12-05 Sat 4:30 pm H. H. Pujyasri Sankara Vijayendra Sarawathi Swamigal Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-05 Sat 4:30 pm Swarathmika Srikanth Sasthri Hall (Srinivasa Sastri Hall - Auditorium) More Info
+More Info
 🎻 2026-12-05 Sat 4:30 pm Viji Krishnan Natarajan Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-12-05 Sat 4:45 pm Kunnakudi M Balamurali Krishna, Sudha Ragunathan Youth Hostel Auditorium, Hamsadwani, Indra Nagar, Chennai More Info
 🗣️ 2026-12-05 Sat 4:45 pm Kunnakudi M. Balamuralikrishna Youth Hostel Auditorium More Info
@@ -1917,7 +1802,7 @@ Link
 🗣️ 2026-12-05 Sat 6:45 pm Dr. Sudha Raghunathan Youth Hostel Auditorium More Info
 🗣️ 2026-12-05 Sat 6:45 pm S. Saketharaman Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-12-05 Sat 6:45 pm Sandeep Narayan Karthik Fine Arts, Narada Gana Sabha Main Hall, TTK Rd, Parthasarathypuram, Teynampet More Info
-🗣️ 2026-12-05 Sat 6:45 pm Sandeep Narayan Narada Gana Sabha - Main Hall More Info
+More Info
 🎶 2026-12-05 Sat 6:45 pm Suchithra Balasubramanian Sasthri Hall (Srinivasa Sastri Hall - Auditorium) More Info
 🗣️ 2026-12-05 Sat 7:00 pm Abilash Giriprasad Narada Gana Sabha - Swami Haridhos Giri - Mini Hall More Info
 🎶 2026-12-05 Sat 7:00 pm H. H. Vidyashankara Saraswathi Swamiji Sringeri Jagadguru Pravachana Mandiram More Info
@@ -1998,7 +1883,7 @@ Link
 💃🏻 2026-12-08 Tue 6:00 pm Divya Kasturi PSBB School, KK Nagar More Info
 🗣️ 2026-12-08 Tue 6:15 pm Aathreyee Krishnaa K. Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel More Info
 🗣️ 2026-12-08 Tue 6:30 pm Amritha Murali Indira Ranganathan Trust, 52, CP Ramaswamy Rd, Sriram Colony, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
-🗣️ 2026-12-08 Tue 6:30 pm Amritha Murali Sunaadalahari More Info
+More Info
 🎶 2026-12-08 Tue 6:30 pm Brahmashri Yagnarama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🎶 2026-12-08 Tue 6:30 pm G. Ramanathan Sri Thiagaraja Sangeetha Vidwath Samajam (Regd) More Info
 🗣️ 2026-12-08 Tue 6:45 pm Anahita & Ms. Apoorva Ravindran Sasthri Hall (Srinivasa Sastri Hall - Auditorium) More Info
@@ -2010,7 +1895,7 @@ Link
 🗣️ 2026-12-09 Wed 4:00 pm Adithi Prahlad Banavadi Bharatiya Vidya Bhavan - Mini Hall More Info
 🗣️ 2026-12-09 Wed 4:30 pm Dr. K. Gayathri Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-09 Wed 4:30 pm K S Vishnudev Bharatiya Vidya Bhavan, Chennai More Info
-🗣️ 2026-12-09 Wed 4:30 pm K. S. Vishnudev Bharatiya Vidya Bhavan (Main Auditorium) More Info
+More Info
 🗣️ 2026-12-09 Wed 4:30 pm Kunnakudi M Balamurali Krishna, Kunnakudi M. Balamuralikrishna, Dr.K. Gayatri Narada Gana Sabha, Chennai More Info
 🪈 2026-12-09 Wed 4:45 pm J. A. Jayant Youth Hostel Auditorium More Info
 🗣️ 2026-12-09 Wed 4:45 pm Sandeep Narayan, J A Jayanth Youth Hostel Auditorium, Hamsadwani, Indra Nagar, Chennai More Info
@@ -2021,13 +1906,13 @@ Link
 🗣️ 2026-12-09 Wed 6:15 pm S. Swaminathan Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel More Info
 🗣️ 2026-12-09 Wed 6:30 pm Amritha Murali Arkay Convention Center, Mylapore, Chennai More Info
 🗣️ 2026-12-09 Wed 6:30 pm Amrutha Venkatesh Indira Ranganathan Trust, 52, CP Ramaswamy Rd, Sriram Colony, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
-🗣️ 2026-12-09 Wed 6:30 pm Amrutha Venkatesh Sunaadalahari More Info
+More Info
 🎶 2026-12-09 Wed 6:30 pm Brahmashri Yagnarama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🗣️ 2026-12-09 Wed 6:45 pm Ashwath Narayanan Sasthri Hall (Srinivasa Sastri Hall - Auditorium) More Info
 🗣️ 2026-12-09 Wed 6:45 pm Kunnakudi M. Balamuralikrishna Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-09 Wed 6:45 pm S. Mahathi Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-12-09 Wed 6:45 pm Sandeep Narayan Hamsadhwani, Indira Nagar, Adyar More Info
-🗣️ 2026-12-09 Wed 6:45 pm Sandeep Narayan Youth Hostel Auditorium More Info
+More Info
 🗣️ 2026-12-09 Wed 7:15 pm Abhiram G. Bode Bharatiya Vidya Bhavan - Mini Hall More Info
 💃🏻 2026-12-09 Wed 7:15 pm Thiruveezhimizhalai Kanaka Krishna Prasanth Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 🪈 2026-12-10 Thu 4:30 pm J. A. Jayant Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -2043,7 +1928,7 @@ Link
 🎶 2026-12-10 Thu 6:30 pm Brahmashri Yagnarama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🗣️ 2026-12-10 Thu 6:30 pm Dr. K. Gayathri Sunaadalahari More Info
 🗣️ 2026-12-10 Thu 6:30 pm G. Ravikiran Vani Mahal, Chennai More Info
-🗣️ 2026-12-10 Thu 6:30 pm G. Ravikiran Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-10 Thu 6:30 pm K S Vishnudev Arkay Convention Center, Mylapore, Chennai - 04 More Info
 🗣️ 2026-12-10 Thu 6:30 pm K. Gayathri Indira Ranganathan Trust, 52, CP Ramaswamy Rd, Sriram Colony, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
 🗣️ 2026-12-10 Thu 6:45 pm Dr. R. Ramprasad - Palghat Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -2054,7 +1939,7 @@ Link
 2026-12-11 Fri 9:30 am Brahmashri Yagnarama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🎻 2026-12-11 Fri 10:30 am Akshay Ganesh Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-12-11 Fri 10:30 am Bhargavi Venkatram Asian College of Journalism More Info
-🗣️ 2026-12-11 Fri 10:30 am Bhargavi Venkatram Chamber Music Sadas, 2nd Main Rd, Tharamani, CIT Campus, Tharamani, Chennai, Tamil Nadu 600113, India More Info
+More Info
 🗣️ 2026-12-11 Fri 4:00 pm Jaya Jaya Devi a Sangita Nritya Natakam, Lyrics and Music, Mysore brothers Narada Gana Sabha, Chennai More Info
 🎻 2026-12-11 Fri 4:00 pm Mysore M. Nagaraj Narada Gana Sabha - Main Hall More Info
 💃🏻 2026-12-11 Fri 4:30 pm Bhavajan Kumar M. S. Subbulakshmi Auditorium, Chennai More Info
@@ -2067,17 +1952,17 @@ Link
 🎶 2026-12-11 Fri 5:15 pm Govindapuram Shri Srinathdass Maharaj Sringeri Bharathi Vidyashram More Info
 💃🏻 2026-12-11 Fri 6:15 pm Divya Nayar Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-11 Fri 6:15 pm K S Vishnudev Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-11 Fri 6:15 pm K. S. Vishnudev RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
 🗣️ 2026-12-11 Fri 6:30 pm Sikkil C.Gurucharan Vani Mahal, Chennai More Info
-🗣️ 2026-12-11 Fri 6:30 pm Sikkil. C. Gurucharan Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-11 Fri 6:30 pm Vignesh Ishwar Indira Ranganathan Trust, 52, CP Ramaswamy Rd, Sriram Colony, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
-🗣️ 2026-12-11 Fri 6:30 pm Vignesh Ishwar Sunaadalahari More Info
+More Info
 🎶 2026-12-11 Fri 6:45 pm Dr. Nirmala Rajasekar Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-11 Fri 6:45 pm P. Unnikrishnan Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-12-11 Fri 6:45 pm S. Adithya Narayanan Sasthri Hall (Srinivasa Sastri Hall - Auditorium) More Info
 🗣️ 2026-12-11 Fri 6:45 pm Subhashree Thanikachalam Youth Hostel Auditorium More Info
 🗣️ 2026-12-11 Fri 7:00 pm Amritha Murali M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-11 Fri 7:00 pm Amritha Murali M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 🗣️ 2026-12-11 Fri 7:00 pm Sankari Krishnan Narada Gana Sabha, Chennai More Info
 2026-12-12 Sat 9:00 am Govindapuram Shri Srinathdass Maharaj Sringeri Bharathi Vidyashram More Info
 🗣️ 2026-12-12 Sat 9:00 am Triplican Rajoo Bhagavathar Dr. Leelavathi Center More Info
@@ -2094,7 +1979,7 @@ Link
 🗣️ 2026-12-12 Sat 2:15 pm Dhanush Anantharaman Vani Mahal - Sri P. Obul Reddy Hall More Info
 🗣️ 2026-12-12 Sat 2:20 pm Anugrah Lakshmanan Rasika Ranjani Sabha Mini Hall More Info
 🗣️ 2026-12-12 Sat 2:30 pm Bharat Sundar M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-12 Sat 2:30 pm Bharat Sundar M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 🗣️ 2026-12-12 Sat 2:30 pm Ramnath Venkat Bhagavath Rasika Ranjani Sabha Mini Hall More Info
 🗣️ 2026-12-12 Sat 4:00 pm Anahita & Ms. Apoorva Ravindran RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
 🎶 2026-12-12 Sat 4:00 pm B. Sai Harini Ragasudha Hall More Info
@@ -2111,7 +1996,7 @@ Link
 🎻 2026-12-12 Sat 5:00 pm M. Shrikanth Sasthri Hall (Srinivasa Sastri Hall - Auditorium) More Info
 2026-12-12 Sat 5:00 pm Tiruvarur Vaidyanathan Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-12 Sat 6:00 pm Ramakrishnan Murthy M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-12 Sat 6:00 pm Ramakrishnan Murthy M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 🗣️ 2026-12-12 Sat 6:15 pm C. R. Vaidyanathan Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel More Info
 🗣️ 2026-12-12 Sat 6:15 pm S. Saketharaman RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
 🗣️ 2026-12-12 Sat 6:15 pm Saketharaman Rasika Ranjani Sabha, Mylapore, Chennai More Info
@@ -2122,7 +2007,7 @@ Link
 🗣️ 2026-12-12 Sat 6:30 pm Keerthana Sreeram Kauvery Hospital - Vadapalani More Info
 🗣️ 2026-12-12 Sat 6:30 pm N. Vijay Siva Sunaadalahari More Info
 🗣️ 2026-12-12 Sat 6:30 pm Sandeep Narayan Thyaga Brahma Gana Sabha, Vani Mahal Main Hall, T. Nagar More Info
-🗣️ 2026-12-12 Sat 6:30 pm Sandeep Narayan Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-12 Sat 6:30 pm Vijay Siva Indira Ranganathan Trust, 52, CP Ramaswamy Rd, Sriram Colony, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
 🗣️ 2026-12-12 Sat 6:45 pm Abhishek Raghuram Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-12 Sat 6:45 pm Dr. Pantula Rama Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -2140,13 +2025,13 @@ Link
 🎶 2026-12-13 Sun 10:00 am Raghav Krishna MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
 💃🏻 2026-12-13 Sun 10:00 am T. V. Varadarajan Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-13 Sun 10:30 am Spoorthi Rao Asian College of Journalism More Info
-🗣️ 2026-12-13 Sun 10:30 am Spoorthi Rao Chamber Music Sadas, Asian College of Journalism campusus, 2nd Main Rd, Tharamani, CIT Campus, Tharamani, Chennai, Tamil Nadu 600113, India More Info
+More Info
 🗣️ 2026-12-13 Sun 11:00 am Anirudh. E.R. Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🎶 2026-12-13 Sun 11:30 am Jayalakshmi Sekhar Arkay Convention Center More Info
 🗣️ 2026-12-13 Sun 1:00 pm Anahita & Ms. Apoorva Ravindran Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-13 Sun 1:00 pm Shashank Ganeshan Vani Mahal - Sri P. Obul Reddy Hall More Info
 🗣️ 2026-12-13 Sun 2:30 pm Amrutha Venkatesh M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-13 Sun 2:30 pm Amrutha Venkatesh M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 🗣️ 2026-12-13 Sun 4:00 pm Dr. Malavi Hari Ragasudha Hall More Info
 🗣️ 2026-12-13 Sun 4:00 pm Vishakha Hari Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🎻 2026-12-13 Sun 4:30 pm R. K. Shriramkumar Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
@@ -2155,10 +2040,10 @@ Link
 🗣️ 2026-12-13 Sun 5:00 pm Sriranjani Tapasya Santhanagopalan Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-12-13 Sun 5:00 pm T. R. Govindarajan P.S. Dakshinamurthy Hall More Info
 🗣️ 2026-12-13 Sun 6:00 pm J B Sruthi Sagar M. S. Subbulakshmi Auditorium, Chennai More Info
-🗣️ 2026-12-13 Sun 6:00 pm J.B. Sruthi Sagar M. S. Subbulakshmi Auditorium More Info
+More Info
 🗣️ 2026-12-13 Sun 6:00 pm Sanjay Subrahmanyan Sundareswarar Hall (RR Sabha), Chennai More Info
 🗣️ 2026-12-13 Sun 6:15 pm Sanjay Subrahmanyan Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-13 Sun 6:15 pm Sanjay Subrahmanyan RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
 🗣️ 2026-12-13 Sun 6:15 pm T. V. S. Mahadevan Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel More Info
 🗣️ 2026-12-13 Sun 6:15 pm Vignesh Ishwar Ragasudha Hall More Info
 🗣️ 2026-12-13 Sun 6:30 pm A Kanyakumari & Embar S. Kannan Narada Gana Sabha, Chennai More Info
@@ -2190,13 +2075,13 @@ Link
 🗣️ 2026-12-14 Mon 5:00 pm Vasudha Ravi Bharatiya Vidya Bhavan (Main Auditorium) More Info
 2026-12-14 Mon 6:00 pm Dr. U. Ve. Venkatesh Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-14 Mon 6:15 pm Sikkil C.Gurucharan Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-14 Mon 6:15 pm Sikkil. C. Gurucharan RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
 🎶 2026-12-14 Mon 6:30 pm Brahmasree Govindapuram Ravi Rama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🗣️ 2026-12-14 Mon 6:30 pm Kunnakudi M Balamurali Krishna Tag Centre, Chennai More Info
 🗣️ 2026-12-14 Mon 6:30 pm Lalgudi GJR Krishnan & Vijayalakshmi Narada Gana Sabha - Main Hall More Info
 💃🏻 2026-12-14 Mon 6:30 pm P. Lekha Kauvery Hospital - Vadapalani More Info
 🗣️ 2026-12-14 Mon 6:30 pm Sanjay Subrahmanyan Vani Mahal, Chennai More Info
-🗣️ 2026-12-14 Mon 6:30 pm Sanjay Subrahmanyan Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-14 Mon 6:30 pm Trichur Brothers Bharat Kalachar, T Nagar, Chennai More Info
 🎶 2026-12-14 Mon 6:45 pm Rajhesh Vaidhya Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🎶 2026-12-14 Mon 7:00 pm J. A. Jayant Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -2211,13 +2096,13 @@ Link
 🗣️ 2026-12-15 Tue 3:30 pm G. Ravikiran Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-15 Tue 3:30 pm Saketharaman S, Ravi Kiran G Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-15 Tue 4:00 pm Anugrah Lakshmanan Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-15 Tue 4:00 pm Anugrah Lakshmanan Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🎶 2026-12-15 Tue 4:00 pm Iluppapattu B Vinodh & Thiruthuraipoondi S Poornachandran (Nagaswaram) The Music Academy More Info
 🎶 2026-12-15 Tue 4:00 pm Jayalakshmi Sekhar Bharatiya Vidya Bhavan - Mini Hall More Info
 🗣️ 2026-12-15 Tue 4:00 pm Mambalam S Santhanam, Malladi Suribabu My Bungalow, Teynampet, Chennai More Info
 🎶 2026-12-15 Tue 4:00 pm Mambalam Santhanam My Bungalow More Info
 🗣️ 2026-12-15 Tue 4:00 pm N Vijay Siva Krishna Gana Sabha, T. Nagar More Info
-🗣️ 2026-12-15 Tue 4:00 pm N. Vijay Siva Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 🗣️ 2026-12-15 Tue 4:00 pm Shruthi Shankar Kumar Meenakshi College, Kodambakkam More Info
 🎻 2026-12-15 Tue 4:30 pm Nagai R. Muralidharan Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-15 Tue 4:30 pm Nagai R. Muralidharan, Palghat Ramprasad SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai More Info
@@ -2227,7 +2112,7 @@ Link
 🗣️ 2026-12-15 Tue 6:30 pm Bharat Sundar Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
 🎶 2026-12-15 Tue 6:30 pm Brahmasree Govindapuram Ravi Rama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🗣️ 2026-12-15 Tue 6:30 pm Gayathri Venkataraghavan Vani Mahal, Chennai More Info
-🗣️ 2026-12-15 Tue 6:30 pm Gayathri Venkataraghavan Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-15 Tue 6:30 pm K. Bharat Sundar Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
 🗣️ 2026-12-15 Tue 6:30 pm Malladi Suribabu My Bungalow More Info
 🗣️ 2026-12-15 Tue 6:30 pm S. Saketharaman Narada Gana Sabha - Main Hall More Info
@@ -2235,7 +2120,7 @@ Link
 💃🏻 2026-12-15 Tue 6:30 pm Shobana Chandrakumar YGP Auditorium More Info
 🗣️ 2026-12-15 Tue 6:45 pm Dr. R. Ramprasad - Palghat Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 💃🏻 2026-12-15 Tue 7:00 pm Dr Srinidhi Chidambaram Krishna Gana Sabha, Chennai More Info
-💃🏻 2026-12-15 Tue 7:00 pm Dr. Srinidhi Chidambaram Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 🗣️ 2026-12-15 Tue 7:00 pm Papanasam Ashok Ramani Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🕉️ 2026-12-16 Wed 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🎶 2026-12-16 Wed 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
@@ -2248,37 +2133,37 @@ Link
 🗣️ 2026-12-16 Wed 11:00 am Smt. Vishruthi Girish Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-16 Wed 11:00 am Vishruthi Girish Krishna Gana Sabha Main Hall, Chennai More Info
 🗣️ 2026-12-16 Wed 11:45 am K Radhika (Vocal) The Music Academy More Info
-🗣️ 2026-12-16 Wed 11:45 am K. Radhika Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2026-12-16 Wed 1:00 pm Keerthana Sreeram Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-16 Wed 1:30 pm Maharajapuram S. Ganesh Viswanathan Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-16 Wed 1:30 pm Maharajapuram S.Ganesh Viswanathan (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-16 Wed 3:30 pm Dr. K. Gayathri Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-16 Wed 3:30 pm Unnikrishnan and Uthra, Gayatri K Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-16 Wed 4:00 pm K. P. Nandini My Bungalow More Info
 🎻 2026-12-16 Wed 4:00 pm Lalgudi GJR Krishnan & Vijayalakshmi Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-16 Wed 4:00 pm Padmashree Srinivasan Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-16 Wed 4:00 pm Padmashree Srinivasan Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-16 Wed 4:00 pm Sangeetha Choodamani' Lalgudi GJR Krishnan & 'Sangeetha Choodamani' Lalgudi Vijayalakshmi Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-16 Wed 4:00 pm Sikkil C.Gurucharan, K P Nandini My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-16 Wed 4:00 pm Vasudha Ravi Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-16 Wed 4:00 pm Vasudha Ravi (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-16 Wed 4:15 pm Uma Kumar Tag Auditorium More Info
 🗣️ 2026-12-16 Wed 4:30 pm Prince Rama Varma Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-16 Wed 4:30 pm Ramakrishnan Murthy, Prince Rama Varma SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai More Info
 🗣️ 2026-12-16 Wed 5:00 pm Nisha P. Rajagopalan Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-12-16 Wed 6:15 pm Malladi Brothers Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-16 Wed 6:15 pm Malladi Brothers RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
 🎶 2026-12-16 Wed 6:30 pm Brahmasree Govindapuram Ravi Rama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🎶 2026-12-16 Wed 6:30 pm Dr. U. Ve. Venkatesh Arulmighu Ashtalakshmi Temple More Info
 🗣️ 2026-12-16 Wed 6:30 pm K S Vishnudev Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-16 Wed 6:30 pm K. S. Vishnudev Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-16 Wed 6:30 pm Kunnakudi M Balamurali Krishna Vani Mahal, Chennai More Info
 🗣️ 2026-12-16 Wed 6:30 pm Kunnakudi M. Balamuralikrishna Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 🗣️ 2026-12-16 Wed 6:30 pm P. Unnikrishnan Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-16 Wed 6:30 pm Sikkil. C. Gurucharan My Bungalow More Info
 🗣️ 2026-12-16 Wed 6:45 pm Ramakrishnan Murthy Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-16 Wed 6:45 pm Vivek Sadasivam Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-16 Wed 6:45 pm Vivek Sadasivam (Vocal) The Music Academy More Info
+More Info
 💃🏻 2026-12-16 Wed 7:00 pm Dr. Urmila Sathyanarayanan Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 💃🏻 2026-12-16 Wed 7:00 pm Group performance by Nrithodaya the Academy of Performing Arts, Mumbai Bharatiya Vidya Bhavan, Mylapore, Chennai More Info
 💃🏻 2026-12-16 Wed 7:00 pm Nrithyodaya School of Dance Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -2300,19 +2185,19 @@ Link
 🗣️ 2026-12-17 Thu 11:45 am V.Deepika & V. Nandhika (Vocal Duet) The Music Academy More Info
 🗣️ 2026-12-17 Thu 1:00 pm Smt. Archana Smt. Arathi Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-17 Thu 1:30 pm Shruthi S Bhat (Vocal) The Music Academy More Info
-🗣️ 2026-12-17 Thu 1:30 pm Shruthi S. Bhat Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🎶 2026-12-17 Thu 3:30 pm Dr. Nirmala Rajasekar Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-17 Thu 3:30 pm Nirmala Rajasekar, Nisha Rajagopalan, Nisha Rajagopal Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-17 Thu 4:00 pm Abhishek Raghuram Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-17 Thu 4:00 pm Aishwarya Vidhya Raghunath Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-17 Thu 4:00 pm Aishwarya Vidhya Raghunath (Vocal) The Music Academy More Info
+More Info
 2026-12-17 Thu 4:00 pm Dr. Sriram Parasuram Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-17 Thu 4:00 pm Shertallay Dr. K. N. Renganatha Sharma Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2026-12-17 Thu 4:00 pm Sherthalay K.N Renganatha Sharma, Gayathri Venkataraghavan Vidya Bharathi Kalyana Mandapam, Chennai More Info
 🗣️ 2026-12-17 Thu 4:00 pm Smt. Sreeranjane Kaushik Bharatiya Vidya Bhavan - Mini Hall More Info
 💃🏻 2026-12-17 Thu 4:00 pm Suhasini Shankar Shri Umadri Mahal More Info
 🗣️ 2026-12-17 Thu 4:00 pm Swarathmika Srikanth Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-17 Thu 4:00 pm Swarathmika Srikanth Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-17 Thu 4:00 pm Vidya Kalyanaraman My Bungalow More Info
 🗣️ 2026-12-17 Thu 4:00 pm Vidya Kalyanaraman, Rithvik Raja My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-17 Thu 4:30 pm K. S. Vishnudev Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
@@ -2324,11 +2209,11 @@ Link
 🎻 2026-12-17 Thu 6:15 pm Lalgudi GJR Krishnan & Vijayalakshmi RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
 🗣️ 2026-12-17 Thu 6:15 pm Lalgudi Vijayalakshmi, Lalgudi GJR Krishnan Rasika Ranjani Sabha, Mylapore, Chennai More Info
 🗣️ 2026-12-17 Thu 6:30 pm Amrutha Venkatesh Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-17 Thu 6:30 pm Amrutha Venkatesh Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🎶 2026-12-17 Thu 6:30 pm Brahmasree Govindapuram Ravi Rama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🗣️ 2026-12-17 Thu 6:30 pm Gayathri Venkataraghavan Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2026-12-17 Thu 6:30 pm K. Bharat Sundar Vani Mahal, Chennai More Info
-🗣️ 2026-12-17 Thu 6:30 pm K. Bharat Sundar Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-17 Thu 6:30 pm Nisha P. Rajagopalan Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-17 Thu 6:30 pm RajheshVaidhya Meenakshi College, Kodambakkam More Info
 🗣️ 2026-12-17 Thu 6:30 pm Rithvik Raja My Bungalow More Info
@@ -2336,13 +2221,12 @@ Link
 🗣️ 2026-12-17 Thu 6:30 pm U Rajesh and Anil Srinivasan Bharat Kalachar, T Nagar, Chennai More Info
 🎶 2026-12-17 Thu 6:30 pm U. Rajesh YGP Auditorium More Info
 🗣️ 2026-12-17 Thu 6:45 pm Amritha Murali Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-17 Thu 6:45 pm Amritha Murali Music Academy, Chennai More Info
-🗣️ 2026-12-17 Thu 6:45 pm Amritha Murali (Vocal) The Music Academy More Info
+More Info
 🕉️ 2026-12-17 Thu 6:45 pm Dr. Udayalur Kalyanaraman Bhagavathar The Madras Sanskrit College Auditorium More Info
 🗣️ 2026-12-17 Thu 6:45 pm Vignesh Ishwar Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-17 Thu 7:00 pm Dr. Gayathri Girish Bharatiya Vidya Bhavan (Main Auditorium) More Info
 💃🏻 2026-12-17 Thu 7:00 pm G Narendra Krishna Gana Sabha, Chennai More Info
-💃🏻 2026-12-17 Thu 7:00 pm G. Narendra Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 🕉️ 2026-12-18 Fri 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🎶 2026-12-18 Fri 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 💬 2026-12-18 Fri 8:10 am Dr. Sumithra Vasudev Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
@@ -2357,20 +2241,20 @@ Link
 🗣️ 2026-12-18 Fri 10:00 am Vignesh Shankar MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
 🗣️ 2026-12-18 Fri 11:00 am Dhanya Dinesh Rudrapatnam Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-18 Fri 11:45 am S Swaminathan (Vocal) The Music Academy More Info
-🗣️ 2026-12-18 Fri 11:45 am S. Swaminathan Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🎶 2026-12-18 Fri 1:00 pm Vishwas Hari Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-18 Fri 1:30 pm Bhavya Hari Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-18 Fri 1:30 pm Bhavya Hari (Vocal) The Music Academy More Info
+More Info
 🎶 2026-12-18 Fri 2:00 pm Padmalatha Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-18 Fri 2:30 pm Adithyanarayanan S and Anirudh Venkatesh M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-18 Fri 2:30 pm Adithyanarayanan S and Anirudh Venkatesh M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 🗣️ 2026-12-18 Fri 3:00 pm Madhuvanthi Badri (Rajagopal) Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-18 Fri 3:30 pm S Mahathi, S Sowmya Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-18 Fri 3:30 pm S. Mahathi Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-18 Fri 4:00 pm D.B. Ashvin My Bungalow More Info
 🎶 2026-12-18 Fri 4:00 pm Dr. B. Vijaya Gopal Mylapore Fine Arts Club Hall - TAG More Info
 🗣️ 2026-12-18 Fri 4:00 pm Dr. Pantula Rama Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-18 Fri 4:00 pm Dr.Pantula Rama (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-18 Fri 4:00 pm Gayathri Venkataraghavan, Dr. B. VIJAYAGOPAL The Mylapore Fine Arts Club, Chennai More Info
 🗣️ 2026-12-18 Fri 4:00 pm Kunnakudi M Balamurali Krishna & Shashank Subramanyam Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-18 Fri 4:00 pm Kunnakudi M. Balamuralikrishna Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
@@ -2378,7 +2262,7 @@ Link
 🗣️ 2026-12-18 Fri 4:00 pm PRINCE RAMA VARMA (Vocal), N. VIJAY SIVA (Vocal) Vidya Bharathi Kalyana Mandapam, Chennai More Info
 🗣️ 2026-12-18 Fri 4:00 pm R K Shriramkumar, D B Ashvin My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-18 Fri 4:00 pm Veena Venkatramani Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🎶 2026-12-18 Fri 4:00 pm Veena Venkatramani Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-18 Fri 4:30 pm Anil Srinivasan & Sikkil C. Gurucharan with Madhan Karky, S. Saketharaman SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai More Info
 🗣️ 2026-12-18 Fri 4:30 pm Dr. Nanditha Ravi The Madras Sanskrit College Auditorium More Info
 🗣️ 2026-12-18 Fri 4:30 pm Jayashree Vaidyanathan, Sandeep Narayan Ethiraj Kalyana Nilayam,Chennai More Info
@@ -2387,7 +2271,7 @@ Link
 🗣️ 2026-12-18 Fri 4:30 pm Smt. Jayashree Vaidyanathan Ethiraj Kalyana Mandapam More Info
 💃🏻 2026-12-18 Fri 6:00 pm Artists of Kalakshetra Foundation Bharata Kalakshetra Foundation, Chennai More Info
 🗣️ 2026-12-18 Fri 6:00 pm Charumathi Raghuraman M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-18 Fri 6:00 pm Charumathi Raghuraman M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 💃🏻 2026-12-18 Fri 6:00 pm Kalakshetra Foundation Bharata Kalakshetra Auditorium More Info
 🎶 2026-12-18 Fri 6:00 pm Nidhi Hariharan Sri Thiagaraja Sangeetha Vidwath Samajam (Regd) More Info
 🗣️ 2026-12-18 Fri 6:15 pm Carnatica Brothers RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
@@ -2400,7 +2284,7 @@ Link
 🎻 2026-12-18 Fri 6:30 pm R. K. Shriramkumar My Bungalow More Info
 🎶 2026-12-18 Fri 6:30 pm Rajhesh Vaidhya Shri Umadri Mahal More Info
 🗣️ 2026-12-18 Fri 6:30 pm Trichur Brothers Vani Mahal, Chennai More Info
-🗣️ 2026-12-18 Fri 6:30 pm Trichur Brothers Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-18 Fri 6:30 pm U. Ve. Dushyanth Sridhar YGP Auditorium More Info
 🗣️ 2026-12-18 Fri 6:30 pm Uma Kumar Sath Sangam Hall More Info
 🗣️ 2026-12-18 Fri 6:45 pm Anil Srinivasan Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
@@ -2409,7 +2293,7 @@ Link
 🗣️ 2026-12-18 Fri 6:45 pm The Madras Sanskrit College Auditorium More Info
 💃🏻 2026-12-18 Fri 7:00 pm Mavin Koo Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-18 Fri 7:00 pm Sandeep Narayan Indian Fine Arts, Ethiraja Kalyana Mandapam, TTK Road More Info
-🗣️ 2026-12-18 Fri 7:00 pm Sandeep Narayan Ethiraj Kalyana Mandapam More Info
+More Info
 🗣️ 2026-12-19 Sat 6:00 am Malavika Sundar Srikara Anjaneya Raghavendra Sannidhanam More Info
 🕉️ 2026-12-19 Sat 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🎶 2026-12-19 Sat 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
@@ -2417,7 +2301,7 @@ Link
 💬 2026-12-19 Sat 7:15 am U. Ve. Kidambi Narayanan Swami Narada Gana Sabha - Swami Haridhos Giri - Mini Hall More Info
 💬 2026-12-19 Sat 8:10 am Dr. V. Premalatha Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
 💬 2026-12-19 Sat 8:30 am Dr. Radha Bhaskar Vidya Bharathi Kalyana Mandapam, Mylapore More Info
-💬 2026-12-19 Sat 8:30 am Dr. Radha Bhaskar Vidya Bharathi Kalyana Mandapam More Info
+More Info
 🗣️ 2026-12-19 Sat 9:00 am Delhi P. Sunder Rajan Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2026-12-19 Sat 9:00 am Delhi P.Sunderrajan (Vocal) The Music Academy More Info
 🗣️ 2026-12-19 Sat 9:00 am Duddu V Karthika Manaswini, Sai Yuva Bhajana Mandali, Aravindalochana Swamy, P S Aravamudhan Ethiraja Kalyana Nilayam, Alwarpet, Chennai More Info
@@ -2433,7 +2317,7 @@ Link
 🗣️ 2026-12-19 Sat 10:00 am Krishna Vasudevan MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
 🗣️ 2026-12-19 Sat 10:00 am Prithvi Harish Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Hall (2nd Floor) More Info
 🗣️ 2026-12-19 Sat 10:00 am Smruthi Bhaskar Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-19 Sat 10:00 am Smruthi Bhaskar Arkay Convention Center More Info
+More Info
 🕉️ 2026-12-19 Sat 10:00 am Smt. Sivasri Skandaprasad My Bungalow More Info
 💬 2026-12-19 Sat 10:00 am Subhashree Thanikachalam Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 🗣️ 2026-12-19 Sat 10:00 am Suryaprakash R Vidya Bharathi Kalyana Mandapam, Mylapore More Info
@@ -2441,14 +2325,14 @@ Link
 💃🏻 2026-12-19 Sat 10:00 am Y. Gee. Mahendra Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-19 Sat 10:15 am Prithi Narasimhan Mylapore Fine Arts Club Hall - TAG More Info
 🗣️ 2026-12-19 Sat 10:30 am J B Keerthana Asian College of Journalism More Info
-🗣️ 2026-12-19 Sat 10:30 am J B Keerthana Chamber Music Sadas, Asian College of Journalism campusus, 2nd Main Rd, Tharamani, CIT Campus, Tharamani, Chennai, Tamil Nadu 600113, India More Info
+More Info
 🗣️ 2026-12-19 Sat 10:45 am Shashank Ganeshan Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-19 Sat 11:00 am R. Sai Vignesh Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-19 Sat 11:30 am Dharini Veeraraghavan Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Hall (2nd Floor) More Info
 🗣️ 2026-12-19 Sat 11:30 am Gokul Chandramouli Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-19 Sat 11:30 am Gokul Chandramouli Arkay Convention Center More Info
+More Info
 🗣️ 2026-12-19 Sat 11:45 am R. Ratipriya Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-19 Sat 11:45 am R. Ratipriya (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-19 Sat 12:15 pm Aadhya Sreedharan Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-19 Sat 12:15 pm YV. Ritvik Bharatiya Vidya Bhavan - Mini Hall More Info
 🗣️ 2026-12-19 Sat 12:30 pm Sri Sri Sisters Vidya Bharathi Kalyana Mandapam, Mylapore More Info
@@ -2459,25 +2343,25 @@ Link
 🗣️ 2026-12-19 Sat 1:00 pm Smitha sisters Vani Mahal - Sri P. Obul Reddy Hall More Info
 🗣️ 2026-12-19 Sat 1:30 pm Dhanush Anantharaman Arkay Convention Center More Info
 🗣️ 2026-12-19 Sat 1:30 pm Vani Ramamurthi Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-19 Sat 1:30 pm Vani Ramamurthi (Vocal) The Music Academy More Info
+More Info
 🎶 2026-12-19 Sat 2:00 pm Charulatha Chandrasekar Narada Gana Sabha - Swami Haridhos Giri - Mini Hall More Info
 🗣️ 2026-12-19 Sat 2:00 pm Duddu V. Karthika Manasvini Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-19 Sat 2:00 pm Malladi Sivananda Yasawi Bharatiya Vidya Bhavan - Mini Hall More Info
 🗣️ 2026-12-19 Sat 2:00 pm Rahul Vellal Vidya Bharathi Kalyana Mandapam, Mylapore More Info
-🗣️ 2026-12-19 Sat 2:00 pm Rahul Vellal Vidya Bharathi Kalyana Mandapam More Info
+More Info
 🗣️ 2026-12-19 Sat 2:15 pm Gayathri Mani Vani Mahal - Sri P. Obul Reddy Hall More Info
 🗣️ 2026-12-19 Sat 2:20 pm Swarathmika Srikanth Rasika Ranjani Sabha Mini Hall More Info
 🗣️ 2026-12-19 Sat 2:30 pm V. Subhashri Rasika Ranjani Sabha Mini Hall More Info
 🗣️ 2026-12-19 Sat 2:30 pm Vignesh Ishwar M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-19 Sat 2:30 pm Vignesh Ishwar M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 🗣️ 2026-12-19 Sat 3:00 pm Akshara Samskriti Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-19 Sat 3:00 pm Akshara Samskriti Arkay Convention Center More Info
+More Info
 🗣️ 2026-12-19 Sat 3:00 pm Bhagyashree Sivakumar Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-19 Sat 3:00 pm Krupaa and Barghav Kamakoti Hall - (Krishna Gana Sabha Mini Hall) More Info
 🗣️ 2026-12-19 Sat 3:30 pm Amritha Murali Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-19 Sat 3:30 pm Amritha Murali, Shobana Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-19 Sat 4:00 pm Aditya Madhavan Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-19 Sat 4:00 pm Aditya Madhavan Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-19 Sat 4:00 pm Anahita & Ms. Apoorva Ravindran My Bungalow More Info
 🗣️ 2026-12-19 Sat 4:00 pm Anahita Apoorva, K Bharat Sundar My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-19 Sat 4:00 pm Born to a genius Palam Silks ,22, Oliver Rd, Kattukoil Garden, Mylapore, Chennai, Tamil Nadu 600004, India More Info
@@ -2489,7 +2373,7 @@ Link
 🗣️ 2026-12-19 Sat 4:00 pm Ranjani Radha Ragasudha Hall More Info
 🗣️ 2026-12-19 Sat 4:00 pm S J JANANIY Vani Mahal, T.nagar, Chennai More Info
 🗣️ 2026-12-19 Sat 4:00 pm S Mahathi Krishna Gana Sabha, Chennai More Info
-🗣️ 2026-12-19 Sat 4:00 pm S. Mahathi Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 🎻 2026-12-19 Sat 4:00 pm Shreya Devnath Bharatiya Vidya Bhavan - Mini Hall More Info
 💃🏻 2026-12-19 Sat 4:00 pm Srekala Bharath Image Auditorium, 3, Thandavarayan St, MRC Nagar, Raja Annamalaipuram, Chennai, Tamil Nadu 600028, India More Info
 🗣️ 2026-12-19 Sat 4:00 pm Thiruvarur Girish RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
@@ -2498,7 +2382,7 @@ Link
 🗣️ 2026-12-19 Sat 4:00 pm VIJAYALAKSHMI & CHITRA, Sikkil C. GURUCHARAN, Mambalam Sisters The Mylapore Fine Arts Club, Chennai More Info
 💬 2026-12-19 Sat 4:15 pm Dr. Chitra Madhavan Tamil Virtual Academy More Info
 🎶 2026-12-19 Sat 4:30 pm Balu Masti Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🎶 2026-12-19 Sat 4:30 pm Balu Masti Arkay Convention Center More Info
+More Info
 🗣️ 2026-12-19 Sat 4:30 pm Cuddalore Vikram Saiprasad Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🎶 2026-12-19 Sat 4:30 pm Dr. B. Vijaya Gopal Shri Umadri Mahal More Info
 🗣️ 2026-12-19 Sat 4:30 pm SM Vilasini, Ramakrishnan Murthy Ethiraja Kalyana Vilayam, Chennai More Info
@@ -2508,7 +2392,7 @@ Link
 🗣️ 2026-12-19 Sat 4:30 pm Vasudha Ravi The Madras Sanskrit College Auditorium More Info
 💃🏻 2026-12-19 Sat 6:00 pm Artists of Kalakshetra Foundation Bharata Kalakshetra Foundation, Chennai More Info
 🗣️ 2026-12-19 Sat 6:00 pm Ashwath Narayanan M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-19 Sat 6:00 pm Ashwath Narayanan M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 💃🏻 2026-12-19 Sat 6:00 pm Kalakshetra Foundation Bharata Kalakshetra Auditorium More Info
 🪈 2026-12-19 Sat 6:00 pm Rajaram Subramaniam Kamakoti Hall - (Krishna Gana Sabha Mini Hall) More Info
 💃🏻 2026-12-19 Sat 6:00 pm Sreelakshmi Govardhan Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -2519,11 +2403,10 @@ Link
 🗣️ 2026-12-19 Sat 6:15 pm Gayathri Girish Sri Ganapathy Sachchidananda Ashram Hall, Chennai More Info
 🗣️ 2026-12-19 Sat 6:15 pm Savita Sreeram Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel More Info
 🗣️ 2026-12-19 Sat 6:15 pm Sid Sriram Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-19 Sat 6:15 pm Sid Sriram RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
-🗣️ 2026-12-19 Sat 6:15 pm Sid Sriram Rasika Ranjani Sabha, Mylapore, Chennai More Info
+More Info
 🪈 2026-12-19 Sat 6:15 pm Sikkil Mala chandrasekhar Ragasudha Hall More Info
 🗣️ 2026-12-19 Sat 6:30 pm Akkarai Sisters Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🎻 2026-12-19 Sat 6:30 pm Akkarai sisters Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 💬 2026-12-19 Sat 6:30 pm Anthanallur Brahmmasri Premika Varadha Krishnan Avdesh Illam More Info
 🗣️ 2026-12-19 Sat 6:30 pm Dr. Sudha Raghunathan Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2026-12-19 Sat 6:30 pm K. Bharat Sundar My Bungalow More Info
@@ -2542,6 +2425,7 @@ Link
 🗣️ 2026-12-19 Sat 6:45 pm Madurai T.N.S.Krishna (Vocal) The Music Academy More Info
 🗣️ 2026-12-19 Sat 6:45 pm Madurai TNS Krishna Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2026-12-19 Sat 6:45 pm Malladi Suribabu The Madras Sanskrit College Auditorium More Info
+More Info
 🗣️ 2026-12-19 Sat 6:45 pm Sarada Karthik Youth Hostel Auditorium More Info
 💃🏻 2026-12-19 Sat 7:00 pm Anita Ratnam Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-19 Sat 7:00 pm Dr. Nithyashri Mahadevan Image Auditoriuim More Info
@@ -2553,13 +2437,121 @@ Link
 💃🏻 2026-12-19 Sat 7:00 pm Vaibhav Arekar Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-19 Sat 7:30 pm Vishruthi Girish Bharatiya Vidya Bhavan, Chennai More Info
 🗣️ 2026-12-19 Sat 7:45 pm Madurai T. N. Seshagopalan Rasika Ranjani Sabha Mini Hall More Info
-🎶 2026-12-06 Sun 11:30 am Dr. Mrs. R. S. Jayalakshmi Ragasudha Hall More Info
-🗣️ 2026-12-06 Sun 2:00 pm Neyveli Rajalakshmi Deepak Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
-🗣️ 2026-12-06 Sun 3:00 pm Akshara Samskriti Ragasudha Hall More Info
-🗣️ 2026-12-06 Sun 4:00 pm Pathangi-Brothers-Dathre-Dhruv Bharatiya Vidya Bhavan - Mini Hall More Info
-🗣️ 2026-12-06 Sun 4:00 pm Presented by Satya Sai University for Human Excellence. Live music and Bharathanatyam featuring 36 artists, Abhangavalli Natya Ranjani A Devotional Journey of bhakthi through Natya and Marathi Abhangs, Ranjani and Gayatri Narada Gana Sabha, Chennai More Info
-🗣️ 2026-12-06 Sun 4:00 pm Ranjani & Gayatri Narada Gana Sabha - Main Hall More Info
-🗣️ 2026-12-06 Sun 4:15 pm S. Adithya Narayanan Arkay Convention Center More Info
+🎶 2026-12-20 Sun 6:00 am Dr. S. Karthick Srikara Anjaneya Raghavendra Sannidhanam More Info
+🕉️ 2026-12-20 Sun 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+🎶 2026-12-20 Sun 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+💬 2026-12-20 Sun 7:00 am Madhusudhanan Kalaichelvan Sastra University - Chennai Campus More Info
+💬 2026-12-20 Sun 7:15 am U. Ve. Kidambi Narayanan Swami Narada Gana Sabha - Swami Haridhos Giri - Mini Hall More Info
+🗣️ 2026-12-20 Sun 8:00 am Prince Rama Varma & Amrutha Venkatesh Vidya Bharathi Kalyana Mandapam, Mylapore More Info
+💬 2026-12-20 Sun 8:10 am Anuthama Murali Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
+💬 2026-12-20 Sun 8:30 am Prince Rama Varma Vidya Bharathi Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 8:30 am Prince Rama Varma & Amrutha Venkatesh Vidhya Bharathi Kalyana Mandapam, Mylapore, Chennai More Info
+🗣️ 2026-12-20 Sun 9:00 am A. S. Murali Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
+🗣️ 2026-12-20 Sun 9:00 am Aravindalochana Swamy, TELUGU TARANNI MUSIC, Anjana Thirumalai, K C Vidyuth Ethiraja Kalyana Nilayam, Alwarpet, Chennai More Info
+💬 2026-12-20 Sun 9:10 am Dr. Hemalatha. R Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
+🗣️ 2026-12-20 Sun 9:15 am Palghat Sisters (Sowmya & Shwetha) Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🎶 2026-12-20 Sun 9:55 am Anushree Iyer More Info
+🗣️ 2026-12-20 Sun 10:00 am Anahita & Apoorva Vidhya Bharathi Kalyana Mandapam, Mylapore, Chennai More Info
+More Info
+🗣️ 2026-12-20 Sun 10:00 am Anahita & Ms. Apoorva Ravindran Vidya Bharathi Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 10:00 am Anushree Iyer MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
+🗣️ 2026-12-20 Sun 10:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Image Auditoriuim More Info
+🗣️ 2026-12-20 Sun 10:00 am Delhi P. Sunder Rajan Ragasudha Hall More Info
+💃🏻 2026-12-20 Sun 10:00 am Maadhu Balaji Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
+💬 2026-12-20 Sun 10:00 am Melatur Baghavatha Mela Natya Natak Rasika Ranjani Sabha Mini Hall More Info
+🗣️ 2026-12-20 Sun 10:00 am R K Shriramkumar My Bungalow, Teynampet, Chennai More Info
+More Info
+🗣️ 2026-12-20 Sun 10:00 am Shashank Ganeshan Arkay Convention Center More Info
+More Info
+🗣️ 2026-12-20 Sun 10:00 am Sri Vittaldas Maharaj Image Auditorium, 3, Thandavarayan St, MRC Nagar, Raja Annamalaipuram, Chennai, Tamil Nadu 600028, India More Info
+💬 2026-12-20 Sun 10:00 am U. Ve. Aravindalochanan Ethiraj Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 10:30 am Ritvik Rao Vaddi YGP Auditorium More Info
+More Info
+🗣️ 2026-12-20 Sun 10:45 am Bhavana & Dharshana Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🗣️ 2026-12-20 Sun 11:00 am V. Deepika and V. Nandika Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+🗣️ 2026-12-20 Sun 11:30 am Shankar Ramani Arkay Convention Centre,OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
+More Info
+🎶 2026-12-20 Sun 11:45 am Charulatha Chandrasekar Music Academy Main Hall (T.T.K. Auditorium) More Info
+🎶 2026-12-20 Sun 11:45 am Charulatha Chandrasekar (Veena) The Music Academy More Info
+🗣️ 2026-12-20 Sun 12:30 pm Dhanush Anantharaman Vidya Bharathi Kalyana Mandapam, Mylapore More Info
+More Info
+🗣️ 2026-12-20 Sun 1:15 pm Aditi Iyer Rasika Ranjani Sabha Mini Hall More Info
+🗣️ 2026-12-20 Sun 1:30 pm Aishwarya Shankar Music Academy Main Hall (T.T.K. Auditorium) More Info
+🗣️ 2026-12-20 Sun 1:30 pm Dr. Aishwarya Shankar (Vocal) The Music Academy More Info
+🗣️ 2026-12-20 Sun 1:30 pm Preethi Sethuraman Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
+🗣️ 2026-12-20 Sun 1:30 pm Preeti Sethuraman Arkay Convention Center More Info
+🗣️ 2026-12-20 Sun 2:00 pm Dr.K. C. Vidyuth Ethiraj Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 2:00 pm Sooryagayathri Vidya Bharathi Kalyana Mandapam, Mylapore More Info
+More Info
+🎶 2026-12-20 Sun 2:20 pm Vishaal R Sapuram Rasika Ranjani Sabha Mini Hall More Info
+🗣️ 2026-12-20 Sun 2:30 pm Archana and Samanvi (Lathangi Sisters) Rasika Ranjani Sabha Mini Hall More Info
+🗣️ 2026-12-20 Sun 2:30 pm Kalyanapuram S Aravind M. S. Subbulakshmi Auditorium More Info
+More Info
+🗣️ 2026-12-20 Sun 3:00 pm Anjana Thirumalai Ethiraj Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 3:00 pm Bhargavi Balasubramaniam Arkay Convention Center More Info
+🗣️ 2026-12-20 Sun 3:00 pm Bhargavi Balasubramaniyam Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
+🎶 2026-12-20 Sun 3:30 pm Ensemble Narada Gana Sabha - Main Hall More Info
+🗣️ 2026-12-20 Sun 3:30 pm N. Guruprasad, G. Chandrasekhara Sharma Narada Gana Sabha, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm Anahita & Apoorva Vani Mahal, T-Nagar, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm Bhavya Hari Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
+More Info
+🗣️ 2026-12-20 Sun 4:00 pm C. R. Vaidyanathan RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+🗣️ 2026-12-20 Sun 4:00 pm Carnatica Brothers Vidya Bharathi Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 4:00 pm CARNATICA BROTHERS (K.N.Shashikiran & P. Ganesh) (Vocal), RAMAKRISHNAN MURTHY Vidya Bharathi Kalyana Mandapam, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm Dr. Baby Sreeram My Bungalow More Info
+🗣️ 2026-12-20 Sun 4:00 pm Dr. Praveena Thodge Ragasudha Hall More Info
+🗣️ 2026-12-20 Sun 4:00 pm Dr. S. Sowmya Music Academy Main Hall (T.T.K. Auditorium) More Info
+🗣️ 2026-12-20 Sun 4:00 pm J B Sruthi Sagar, Dr. Baby Sreeram My Bungalow, Teynampet, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm Rahul Vellal Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
+🗣️ 2026-12-20 Sun 4:00 pm Ramana Balachandhran, Rahul Vellal SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm RAMNATH VENKAT BAGAVATH, Dr. JAYANTHI KUMARESH The Mylapore Fine Arts Club, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm Ranjani & Gayatri Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+🗣️ 2026-12-20 Sun 4:00 pm Sangeetha Choodamani' Ranjani & 'Sangeetha Choodamani' Gayatri Krishna Gana Sabha, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm Sangita Kalanidhi Dr.S.Sowmya (Vocal) The Music Academy More Info
+🗣️ 2026-12-20 Sun 4:00 pm Sid Sriram Bharat Kalachar, T Nagar, Chennai More Info
+🗣️ 2026-12-20 Sun 4:30 pm Chandana Bala Kalyan Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
+🗣️ 2026-12-20 Sun 4:30 pm Chandana Balakalyan Arkay Convention Center More Info
+💃🏻 2026-12-20 Sun 4:30 pm Dr. Lakshmi Ramaswami Shri Umadri Mahal More Info
+🗣️ 2026-12-20 Sun 4:30 pm Gayathri Satya The Madras Sanskrit College Auditorium More Info
+🗣️ 2026-12-20 Sun 4:30 pm Ramnath Venkat Bhagavath Mylapore Fine Arts Club Hall - TAG More Info
+🗣️ 2026-12-20 Sun 4:30 pm V Venkatanagarajan, Sivasri Tejasvi Surya Ethiraja Kalyana Nilayam, Chennai More Info
+🗣️ 2026-12-20 Sun 4:30 pm V. Venkatanagarajan. Ethiraj Kalyana Mandapam More Info
+💃🏻 2026-12-20 Sun 5:30 pm Narmadha Janarthan Shri Umadri Mahal More Info
+🗣️ 2026-12-20 Sun 6:00 pm Abhishek Raghuram Narada Gana Sabha, Chennai More Info
+💃🏻 2026-12-20 Sun 6:00 pm Priyadarsini Govind M. S. Subbulakshmi Auditorium, Chennai More Info
+🗣️ 2026-12-20 Sun 6:00 pm Sandeep Narayan Bharata Kalakshetra Foundation, Chennai More Info
+🗣️ 2026-12-20 Sun 6:00 pm Smt. Sreeranjane Kaushik Giri Showroom More Info
+💬 2026-12-20 Sun 6:00 pm Varsha Bhuvaneshwari Sriram Ganesh Mahal More Info
+🗣️ 2026-12-20 Sun 6:15 pm Madurai. T. N. S. Krishna Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel More Info
+🗣️ 2026-12-20 Sun 6:15 pm Nisha P. Rajagopalan RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
+🗣️ 2026-12-20 Sun 6:15 pm Nisha Rajagopalan Rasika Ranjani Sabha, Mylapore, Chennai More Info
+🗣️ 2026-12-20 Sun 6:15 pm Rama Ravi Ragasudha Hall More Info
+🗣️ 2026-12-20 Sun 6:15 pm Shashank Subramanyam Sri Ganapathy Sachchidananda Ashram Hall, Chennai More Info
+More Info
+🗣️ 2026-12-20 Sun 6:30 pm Charumathi Raghuram Arkay Convention Center, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
+🗣️ 2026-12-20 Sun 6:30 pm Charumathi Raghuraman Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
+More Info
+🎶 2026-12-20 Sun 6:30 pm Dr. Jayanthi Kumaresh Mylapore Fine Arts Club Hall - TAG More Info
+🪈 2026-12-20 Sun 6:30 pm J. B. Sruthi Sagar My Bungalow More Info
+🗣️ 2026-12-20 Sun 6:30 pm Kalaimamani Dr. O.S. Arun Chellammal Vidyalaya, Nanganallur More Info
+🗣️ 2026-12-20 Sun 6:30 pm Palghat Dr. R. Ramprasad Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+🗣️ 2026-12-20 Sun 6:30 pm Palghat Ramprasad Vani Mahal, Chennai More Info
+🗣️ 2026-12-20 Sun 6:30 pm Ramakrishnan Murthy Vidya Bharathi Kalyana Mandapam More Info
+🎶 2026-12-20 Sun 6:30 pm Ramana Balachandran Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
+🗣️ 2026-12-20 Sun 6:30 pm Savita Sreeram Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+🗣️ 2026-12-20 Sun 6:30 pm Trichur Brothers Shri Umadri Mahal More Info
+🗣️ 2026-12-20 Sun 6:45 pm Dr. Mrs. R. S. Jayalakshmi The Madras Sanskrit College Auditorium More Info
+🗣️ 2026-12-20 Sun 6:45 pm K. Bharat Sundar Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
+🗣️ 2026-12-20 Sun 6:45 pm N. S. Kamakshi Srikara Anjaneya Raghavendra Sannidhanam More Info
+💃🏻 2026-12-20 Sun 7:00 pm Anitha Guha Krishna Gana Sabha, Chennai More Info
+2026-12-20 Sun 7:00 pm Maadhu Balaji Vani Mahal - Sri P. Obul Reddy Hall More Info
+🗣️ 2026-12-20 Sun 7:00 pm Smt. Sivasri Skandaprasad Ethiraj Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 7:00 pm Vishaka Hari Bharat Kalachar, T Nagar, Chennai More Info
+🗣️ 2026-12-20 Sun 7:00 pm Vishakha Hari YGP Auditorium More Info
+2026-12-20 Sun 7:00 pm Y. Gee. Mahendra Dr. MGR Janaki College More Info
 🗣️ 2026-12-06 Sun 4:30 pm Anmol Shankar Ragasudha Hall More Info
 🗣️ 2026-12-06 Sun 4:30 pm Dr. K. Krishnakumar & Binny Krishnakumar Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-12-06 Sun 4:45 pm Bharat Sundar, Dr S Sowmya Youth Hostel Auditorium, Hamsadwani, Indra Nagar, Chennai More Info
@@ -2625,7 +2617,7 @@ Link
 💃🏻 2026-12-08 Tue 6:00 pm Divya Kasturi PSBB School, KK Nagar More Info
 🗣️ 2026-12-08 Tue 6:15 pm Aathreyee Krishnaa K. Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel More Info
 🗣️ 2026-12-08 Tue 6:30 pm Amritha Murali Indira Ranganathan Trust, 52, CP Ramaswamy Rd, Sriram Colony, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
-🗣️ 2026-12-08 Tue 6:30 pm Amritha Murali Sunaadalahari More Info
+More Info
 🎶 2026-12-08 Tue 6:30 pm Brahmashri Yagnarama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🎶 2026-12-08 Tue 6:30 pm G. Ramanathan Sri Thiagaraja Sangeetha Vidwath Samajam (Regd) More Info
 🗣️ 2026-12-08 Tue 6:45 pm Anahita & Ms. Apoorva Ravindran Sasthri Hall (Srinivasa Sastri Hall - Auditorium) More Info
@@ -2637,7 +2629,7 @@ Link
 🗣️ 2026-12-09 Wed 4:00 pm Adithi Prahlad Banavadi Bharatiya Vidya Bhavan - Mini Hall More Info
 🗣️ 2026-12-09 Wed 4:30 pm Dr. K. Gayathri Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-09 Wed 4:30 pm K S Vishnudev Bharatiya Vidya Bhavan, Chennai More Info
-🗣️ 2026-12-09 Wed 4:30 pm K. S. Vishnudev Bharatiya Vidya Bhavan (Main Auditorium) More Info
+More Info
 🗣️ 2026-12-09 Wed 4:30 pm Kunnakudi M Balamurali Krishna, Kunnakudi M. Balamuralikrishna, Dr.K. Gayatri Narada Gana Sabha, Chennai More Info
 🪈 2026-12-09 Wed 4:45 pm J. A. Jayant Youth Hostel Auditorium More Info
 🗣️ 2026-12-09 Wed 4:45 pm Sandeep Narayan, J A Jayanth Youth Hostel Auditorium, Hamsadwani, Indra Nagar, Chennai More Info
@@ -2648,13 +2640,13 @@ Link
 🗣️ 2026-12-09 Wed 6:15 pm S. Swaminathan Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel More Info
 🗣️ 2026-12-09 Wed 6:30 pm Amritha Murali Arkay Convention Center, Mylapore, Chennai More Info
 🗣️ 2026-12-09 Wed 6:30 pm Amrutha Venkatesh Indira Ranganathan Trust, 52, CP Ramaswamy Rd, Sriram Colony, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
-🗣️ 2026-12-09 Wed 6:30 pm Amrutha Venkatesh Sunaadalahari More Info
+More Info
 🎶 2026-12-09 Wed 6:30 pm Brahmashri Yagnarama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🗣️ 2026-12-09 Wed 6:45 pm Ashwath Narayanan Sasthri Hall (Srinivasa Sastri Hall - Auditorium) More Info
 🗣️ 2026-12-09 Wed 6:45 pm Kunnakudi M. Balamuralikrishna Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-09 Wed 6:45 pm S. Mahathi Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-12-09 Wed 6:45 pm Sandeep Narayan Hamsadhwani, Indira Nagar, Adyar More Info
-🗣️ 2026-12-09 Wed 6:45 pm Sandeep Narayan Youth Hostel Auditorium More Info
+More Info
 🗣️ 2026-12-09 Wed 7:15 pm Abhiram G. Bode Bharatiya Vidya Bhavan - Mini Hall More Info
 💃🏻 2026-12-09 Wed 7:15 pm Thiruveezhimizhalai Kanaka Krishna Prasanth Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 🪈 2026-12-10 Thu 4:30 pm J. A. Jayant Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -2670,7 +2662,7 @@ Link
 🎶 2026-12-10 Thu 6:30 pm Brahmashri Yagnarama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🗣️ 2026-12-10 Thu 6:30 pm Dr. K. Gayathri Sunaadalahari More Info
 🗣️ 2026-12-10 Thu 6:30 pm G. Ravikiran Vani Mahal, Chennai More Info
-🗣️ 2026-12-10 Thu 6:30 pm G. Ravikiran Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-10 Thu 6:30 pm K S Vishnudev Arkay Convention Center, Mylapore, Chennai - 04 More Info
 🗣️ 2026-12-10 Thu 6:30 pm K. Gayathri Indira Ranganathan Trust, 52, CP Ramaswamy Rd, Sriram Colony, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
 🗣️ 2026-12-10 Thu 6:45 pm Dr. R. Ramprasad - Palghat Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -2681,7 +2673,7 @@ Link
 2026-12-11 Fri 9:30 am Brahmashri Yagnarama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🎻 2026-12-11 Fri 10:30 am Akshay Ganesh Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-12-11 Fri 10:30 am Bhargavi Venkatram Asian College of Journalism More Info
-🗣️ 2026-12-11 Fri 10:30 am Bhargavi Venkatram Chamber Music Sadas, 2nd Main Rd, Tharamani, CIT Campus, Tharamani, Chennai, Tamil Nadu 600113, India More Info
+More Info
 🗣️ 2026-12-11 Fri 4:00 pm Jaya Jaya Devi a Sangita Nritya Natakam, Lyrics and Music, Mysore brothers Narada Gana Sabha, Chennai More Info
 🎻 2026-12-11 Fri 4:00 pm Mysore M. Nagaraj Narada Gana Sabha - Main Hall More Info
 💃🏻 2026-12-11 Fri 4:30 pm Bhavajan Kumar M. S. Subbulakshmi Auditorium, Chennai More Info
@@ -2694,17 +2686,17 @@ Link
 🎶 2026-12-11 Fri 5:15 pm Govindapuram Shri Srinathdass Maharaj Sringeri Bharathi Vidyashram More Info
 💃🏻 2026-12-11 Fri 6:15 pm Divya Nayar Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-11 Fri 6:15 pm K S Vishnudev Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-11 Fri 6:15 pm K. S. Vishnudev RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
 🗣️ 2026-12-11 Fri 6:30 pm Sikkil C.Gurucharan Vani Mahal, Chennai More Info
-🗣️ 2026-12-11 Fri 6:30 pm Sikkil. C. Gurucharan Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-11 Fri 6:30 pm Vignesh Ishwar Indira Ranganathan Trust, 52, CP Ramaswamy Rd, Sriram Colony, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
-🗣️ 2026-12-11 Fri 6:30 pm Vignesh Ishwar Sunaadalahari More Info
+More Info
 🎶 2026-12-11 Fri 6:45 pm Dr. Nirmala Rajasekar Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-11 Fri 6:45 pm P. Unnikrishnan Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-12-11 Fri 6:45 pm S. Adithya Narayanan Sasthri Hall (Srinivasa Sastri Hall - Auditorium) More Info
 🗣️ 2026-12-11 Fri 6:45 pm Subhashree Thanikachalam Youth Hostel Auditorium More Info
 🗣️ 2026-12-11 Fri 7:00 pm Amritha Murali M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-11 Fri 7:00 pm Amritha Murali M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 🗣️ 2026-12-11 Fri 7:00 pm Sankari Krishnan Narada Gana Sabha, Chennai More Info
 2026-12-12 Sat 9:00 am Govindapuram Shri Srinathdass Maharaj Sringeri Bharathi Vidyashram More Info
 🗣️ 2026-12-12 Sat 9:00 am Triplican Rajoo Bhagavathar Dr. Leelavathi Center More Info
@@ -2721,7 +2713,7 @@ Link
 🗣️ 2026-12-12 Sat 2:15 pm Dhanush Anantharaman Vani Mahal - Sri P. Obul Reddy Hall More Info
 🗣️ 2026-12-12 Sat 2:20 pm Anugrah Lakshmanan Rasika Ranjani Sabha Mini Hall More Info
 🗣️ 2026-12-12 Sat 2:30 pm Bharat Sundar M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-12 Sat 2:30 pm Bharat Sundar M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 🗣️ 2026-12-12 Sat 2:30 pm Ramnath Venkat Bhagavath Rasika Ranjani Sabha Mini Hall More Info
 🗣️ 2026-12-12 Sat 4:00 pm Anahita & Ms. Apoorva Ravindran RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
 🎶 2026-12-12 Sat 4:00 pm B. Sai Harini Ragasudha Hall More Info
@@ -2738,7 +2730,7 @@ Link
 🎻 2026-12-12 Sat 5:00 pm M. Shrikanth Sasthri Hall (Srinivasa Sastri Hall - Auditorium) More Info
 2026-12-12 Sat 5:00 pm Tiruvarur Vaidyanathan Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-12 Sat 6:00 pm Ramakrishnan Murthy M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-12 Sat 6:00 pm Ramakrishnan Murthy M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 🗣️ 2026-12-12 Sat 6:15 pm C. R. Vaidyanathan Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel More Info
 🗣️ 2026-12-12 Sat 6:15 pm S. Saketharaman RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
 🗣️ 2026-12-12 Sat 6:15 pm Saketharaman Rasika Ranjani Sabha, Mylapore, Chennai More Info
@@ -2749,7 +2741,7 @@ Link
 🗣️ 2026-12-12 Sat 6:30 pm Keerthana Sreeram Kauvery Hospital - Vadapalani More Info
 🗣️ 2026-12-12 Sat 6:30 pm N. Vijay Siva Sunaadalahari More Info
 🗣️ 2026-12-12 Sat 6:30 pm Sandeep Narayan Thyaga Brahma Gana Sabha, Vani Mahal Main Hall, T. Nagar More Info
-🗣️ 2026-12-12 Sat 6:30 pm Sandeep Narayan Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-12 Sat 6:30 pm Vijay Siva Indira Ranganathan Trust, 52, CP Ramaswamy Rd, Sriram Colony, Alwarpet, Chennai, Tamil Nadu 600018, India More Info
 🗣️ 2026-12-12 Sat 6:45 pm Abhishek Raghuram Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-12 Sat 6:45 pm Dr. Pantula Rama Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -2767,13 +2759,13 @@ Link
 🎶 2026-12-13 Sun 10:00 am Raghav Krishna MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
 💃🏻 2026-12-13 Sun 10:00 am T. V. Varadarajan Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-13 Sun 10:30 am Spoorthi Rao Asian College of Journalism More Info
-🗣️ 2026-12-13 Sun 10:30 am Spoorthi Rao Chamber Music Sadas, Asian College of Journalism campusus, 2nd Main Rd, Tharamani, CIT Campus, Tharamani, Chennai, Tamil Nadu 600113, India More Info
+More Info
 🗣️ 2026-12-13 Sun 11:00 am Anirudh. E.R. Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🎶 2026-12-13 Sun 11:30 am Jayalakshmi Sekhar Arkay Convention Center More Info
 🗣️ 2026-12-13 Sun 1:00 pm Anahita & Ms. Apoorva Ravindran Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-13 Sun 1:00 pm Shashank Ganeshan Vani Mahal - Sri P. Obul Reddy Hall More Info
 🗣️ 2026-12-13 Sun 2:30 pm Amrutha Venkatesh M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-13 Sun 2:30 pm Amrutha Venkatesh M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 🗣️ 2026-12-13 Sun 4:00 pm Dr. Malavi Hari Ragasudha Hall More Info
 🗣️ 2026-12-13 Sun 4:00 pm Vishakha Hari Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🎻 2026-12-13 Sun 4:30 pm R. K. Shriramkumar Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
@@ -2782,10 +2774,10 @@ Link
 🗣️ 2026-12-13 Sun 5:00 pm Sriranjani Tapasya Santhanagopalan Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-12-13 Sun 5:00 pm T. R. Govindarajan P.S. Dakshinamurthy Hall More Info
 🗣️ 2026-12-13 Sun 6:00 pm J B Sruthi Sagar M. S. Subbulakshmi Auditorium, Chennai More Info
-🗣️ 2026-12-13 Sun 6:00 pm J.B. Sruthi Sagar M. S. Subbulakshmi Auditorium More Info
+More Info
 🗣️ 2026-12-13 Sun 6:00 pm Sanjay Subrahmanyan Sundareswarar Hall (RR Sabha), Chennai More Info
 🗣️ 2026-12-13 Sun 6:15 pm Sanjay Subrahmanyan Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-13 Sun 6:15 pm Sanjay Subrahmanyan RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
 🗣️ 2026-12-13 Sun 6:15 pm T. V. S. Mahadevan Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel More Info
 🗣️ 2026-12-13 Sun 6:15 pm Vignesh Ishwar Ragasudha Hall More Info
 🗣️ 2026-12-13 Sun 6:30 pm A Kanyakumari & Embar S. Kannan Narada Gana Sabha, Chennai More Info
@@ -2817,13 +2809,13 @@ Link
 🗣️ 2026-12-14 Mon 5:00 pm Vasudha Ravi Bharatiya Vidya Bhavan (Main Auditorium) More Info
 2026-12-14 Mon 6:00 pm Dr. U. Ve. Venkatesh Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-14 Mon 6:15 pm Sikkil C.Gurucharan Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-14 Mon 6:15 pm Sikkil. C. Gurucharan RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
 🎶 2026-12-14 Mon 6:30 pm Brahmasree Govindapuram Ravi Rama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🗣️ 2026-12-14 Mon 6:30 pm Kunnakudi M Balamurali Krishna Tag Centre, Chennai More Info
 🗣️ 2026-12-14 Mon 6:30 pm Lalgudi GJR Krishnan & Vijayalakshmi Narada Gana Sabha - Main Hall More Info
 💃🏻 2026-12-14 Mon 6:30 pm P. Lekha Kauvery Hospital - Vadapalani More Info
 🗣️ 2026-12-14 Mon 6:30 pm Sanjay Subrahmanyan Vani Mahal, Chennai More Info
-🗣️ 2026-12-14 Mon 6:30 pm Sanjay Subrahmanyan Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-14 Mon 6:30 pm Trichur Brothers Bharat Kalachar, T Nagar, Chennai More Info
 🎶 2026-12-14 Mon 6:45 pm Rajhesh Vaidhya Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🎶 2026-12-14 Mon 7:00 pm J. A. Jayant Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -2838,13 +2830,13 @@ Link
 🗣️ 2026-12-15 Tue 3:30 pm G. Ravikiran Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-15 Tue 3:30 pm Saketharaman S, Ravi Kiran G Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-15 Tue 4:00 pm Anugrah Lakshmanan Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-15 Tue 4:00 pm Anugrah Lakshmanan Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🎶 2026-12-15 Tue 4:00 pm Iluppapattu B Vinodh & Thiruthuraipoondi S Poornachandran (Nagaswaram) The Music Academy More Info
 🎶 2026-12-15 Tue 4:00 pm Jayalakshmi Sekhar Bharatiya Vidya Bhavan - Mini Hall More Info
 🗣️ 2026-12-15 Tue 4:00 pm Mambalam S Santhanam, Malladi Suribabu My Bungalow, Teynampet, Chennai More Info
 🎶 2026-12-15 Tue 4:00 pm Mambalam Santhanam My Bungalow More Info
 🗣️ 2026-12-15 Tue 4:00 pm N Vijay Siva Krishna Gana Sabha, T. Nagar More Info
-🗣️ 2026-12-15 Tue 4:00 pm N. Vijay Siva Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 🗣️ 2026-12-15 Tue 4:00 pm Shruthi Shankar Kumar Meenakshi College, Kodambakkam More Info
 🎻 2026-12-15 Tue 4:30 pm Nagai R. Muralidharan Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-15 Tue 4:30 pm Nagai R. Muralidharan, Palghat Ramprasad SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai More Info
@@ -2854,7 +2846,7 @@ Link
 🗣️ 2026-12-15 Tue 6:30 pm Bharat Sundar Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
 🎶 2026-12-15 Tue 6:30 pm Brahmasree Govindapuram Ravi Rama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🗣️ 2026-12-15 Tue 6:30 pm Gayathri Venkataraghavan Vani Mahal, Chennai More Info
-🗣️ 2026-12-15 Tue 6:30 pm Gayathri Venkataraghavan Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-15 Tue 6:30 pm K. Bharat Sundar Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
 🗣️ 2026-12-15 Tue 6:30 pm Malladi Suribabu My Bungalow More Info
 🗣️ 2026-12-15 Tue 6:30 pm S. Saketharaman Narada Gana Sabha - Main Hall More Info
@@ -2862,7 +2854,7 @@ Link
 💃🏻 2026-12-15 Tue 6:30 pm Shobana Chandrakumar YGP Auditorium More Info
 🗣️ 2026-12-15 Tue 6:45 pm Dr. R. Ramprasad - Palghat Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 💃🏻 2026-12-15 Tue 7:00 pm Dr Srinidhi Chidambaram Krishna Gana Sabha, Chennai More Info
-💃🏻 2026-12-15 Tue 7:00 pm Dr. Srinidhi Chidambaram Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 🗣️ 2026-12-15 Tue 7:00 pm Papanasam Ashok Ramani Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🕉️ 2026-12-16 Wed 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🎶 2026-12-16 Wed 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
@@ -2875,37 +2867,37 @@ Link
 🗣️ 2026-12-16 Wed 11:00 am Smt. Vishruthi Girish Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-16 Wed 11:00 am Vishruthi Girish Krishna Gana Sabha Main Hall, Chennai More Info
 🗣️ 2026-12-16 Wed 11:45 am K Radhika (Vocal) The Music Academy More Info
-🗣️ 2026-12-16 Wed 11:45 am K. Radhika Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🗣️ 2026-12-16 Wed 1:00 pm Keerthana Sreeram Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-16 Wed 1:30 pm Maharajapuram S. Ganesh Viswanathan Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-16 Wed 1:30 pm Maharajapuram S.Ganesh Viswanathan (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-16 Wed 3:30 pm Dr. K. Gayathri Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-16 Wed 3:30 pm Unnikrishnan and Uthra, Gayatri K Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-16 Wed 4:00 pm K. P. Nandini My Bungalow More Info
 🎻 2026-12-16 Wed 4:00 pm Lalgudi GJR Krishnan & Vijayalakshmi Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-16 Wed 4:00 pm Padmashree Srinivasan Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-16 Wed 4:00 pm Padmashree Srinivasan Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-16 Wed 4:00 pm Sangeetha Choodamani' Lalgudi GJR Krishnan & 'Sangeetha Choodamani' Lalgudi Vijayalakshmi Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-16 Wed 4:00 pm Sikkil C.Gurucharan, K P Nandini My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-16 Wed 4:00 pm Vasudha Ravi Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-16 Wed 4:00 pm Vasudha Ravi (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-16 Wed 4:15 pm Uma Kumar Tag Auditorium More Info
 🗣️ 2026-12-16 Wed 4:30 pm Prince Rama Varma Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-16 Wed 4:30 pm Ramakrishnan Murthy, Prince Rama Varma SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai More Info
 🗣️ 2026-12-16 Wed 5:00 pm Nisha P. Rajagopalan Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2026-12-16 Wed 6:15 pm Malladi Brothers Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-16 Wed 6:15 pm Malladi Brothers RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
 🎶 2026-12-16 Wed 6:30 pm Brahmasree Govindapuram Ravi Rama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🎶 2026-12-16 Wed 6:30 pm Dr. U. Ve. Venkatesh Arulmighu Ashtalakshmi Temple More Info
 🗣️ 2026-12-16 Wed 6:30 pm K S Vishnudev Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-16 Wed 6:30 pm K. S. Vishnudev Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-16 Wed 6:30 pm Kunnakudi M Balamurali Krishna Vani Mahal, Chennai More Info
 🗣️ 2026-12-16 Wed 6:30 pm Kunnakudi M. Balamuralikrishna Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 🗣️ 2026-12-16 Wed 6:30 pm P. Unnikrishnan Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-16 Wed 6:30 pm Sikkil. C. Gurucharan My Bungalow More Info
 🗣️ 2026-12-16 Wed 6:45 pm Ramakrishnan Murthy Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-16 Wed 6:45 pm Vivek Sadasivam Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-16 Wed 6:45 pm Vivek Sadasivam (Vocal) The Music Academy More Info
+More Info
 💃🏻 2026-12-16 Wed 7:00 pm Dr. Urmila Sathyanarayanan Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 💃🏻 2026-12-16 Wed 7:00 pm Group performance by Nrithodaya the Academy of Performing Arts, Mumbai Bharatiya Vidya Bhavan, Mylapore, Chennai More Info
 💃🏻 2026-12-16 Wed 7:00 pm Nrithyodaya School of Dance Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -2927,19 +2919,19 @@ Link
 🗣️ 2026-12-17 Thu 11:45 am V.Deepika & V. Nandhika (Vocal Duet) The Music Academy More Info
 🗣️ 2026-12-17 Thu 1:00 pm Smt. Archana Smt. Arathi Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-17 Thu 1:30 pm Shruthi S Bhat (Vocal) The Music Academy More Info
-🗣️ 2026-12-17 Thu 1:30 pm Shruthi S. Bhat Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🎶 2026-12-17 Thu 3:30 pm Dr. Nirmala Rajasekar Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-17 Thu 3:30 pm Nirmala Rajasekar, Nisha Rajagopalan, Nisha Rajagopal Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-17 Thu 4:00 pm Abhishek Raghuram Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-17 Thu 4:00 pm Aishwarya Vidhya Raghunath Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-17 Thu 4:00 pm Aishwarya Vidhya Raghunath (Vocal) The Music Academy More Info
+More Info
 2026-12-17 Thu 4:00 pm Dr. Sriram Parasuram Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-17 Thu 4:00 pm Shertallay Dr. K. N. Renganatha Sharma Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2026-12-17 Thu 4:00 pm Sherthalay K.N Renganatha Sharma, Gayathri Venkataraghavan Vidya Bharathi Kalyana Mandapam, Chennai More Info
 🗣️ 2026-12-17 Thu 4:00 pm Smt. Sreeranjane Kaushik Bharatiya Vidya Bhavan - Mini Hall More Info
 💃🏻 2026-12-17 Thu 4:00 pm Suhasini Shankar Shri Umadri Mahal More Info
 🗣️ 2026-12-17 Thu 4:00 pm Swarathmika Srikanth Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-17 Thu 4:00 pm Swarathmika Srikanth Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-17 Thu 4:00 pm Vidya Kalyanaraman My Bungalow More Info
 🗣️ 2026-12-17 Thu 4:00 pm Vidya Kalyanaraman, Rithvik Raja My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-17 Thu 4:30 pm K. S. Vishnudev Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
@@ -2951,11 +2943,11 @@ Link
 🎻 2026-12-17 Thu 6:15 pm Lalgudi GJR Krishnan & Vijayalakshmi RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
 🗣️ 2026-12-17 Thu 6:15 pm Lalgudi Vijayalakshmi, Lalgudi GJR Krishnan Rasika Ranjani Sabha, Mylapore, Chennai More Info
 🗣️ 2026-12-17 Thu 6:30 pm Amrutha Venkatesh Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-17 Thu 6:30 pm Amrutha Venkatesh Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🎶 2026-12-17 Thu 6:30 pm Brahmasree Govindapuram Ravi Rama Sharma Brahmashri Subramania Deekshitar Swamy Home More Info
 🗣️ 2026-12-17 Thu 6:30 pm Gayathri Venkataraghavan Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2026-12-17 Thu 6:30 pm K. Bharat Sundar Vani Mahal, Chennai More Info
-🗣️ 2026-12-17 Thu 6:30 pm K. Bharat Sundar Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-17 Thu 6:30 pm Nisha P. Rajagopalan Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-17 Thu 6:30 pm RajheshVaidhya Meenakshi College, Kodambakkam More Info
 🗣️ 2026-12-17 Thu 6:30 pm Rithvik Raja My Bungalow More Info
@@ -2963,13 +2955,12 @@ Link
 🗣️ 2026-12-17 Thu 6:30 pm U Rajesh and Anil Srinivasan Bharat Kalachar, T Nagar, Chennai More Info
 🎶 2026-12-17 Thu 6:30 pm U. Rajesh YGP Auditorium More Info
 🗣️ 2026-12-17 Thu 6:45 pm Amritha Murali Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-17 Thu 6:45 pm Amritha Murali Music Academy, Chennai More Info
-🗣️ 2026-12-17 Thu 6:45 pm Amritha Murali (Vocal) The Music Academy More Info
+More Info
 🕉️ 2026-12-17 Thu 6:45 pm Dr. Udayalur Kalyanaraman Bhagavathar The Madras Sanskrit College Auditorium More Info
 🗣️ 2026-12-17 Thu 6:45 pm Vignesh Ishwar Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-17 Thu 7:00 pm Dr. Gayathri Girish Bharatiya Vidya Bhavan (Main Auditorium) More Info
 💃🏻 2026-12-17 Thu 7:00 pm G Narendra Krishna Gana Sabha, Chennai More Info
-💃🏻 2026-12-17 Thu 7:00 pm G. Narendra Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 🕉️ 2026-12-18 Fri 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🎶 2026-12-18 Fri 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 💬 2026-12-18 Fri 8:10 am Dr. Sumithra Vasudev Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
@@ -2984,20 +2975,20 @@ Link
 🗣️ 2026-12-18 Fri 10:00 am Vignesh Shankar MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
 🗣️ 2026-12-18 Fri 11:00 am Dhanya Dinesh Rudrapatnam Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-18 Fri 11:45 am S Swaminathan (Vocal) The Music Academy More Info
-🗣️ 2026-12-18 Fri 11:45 am S. Swaminathan Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
 🎶 2026-12-18 Fri 1:00 pm Vishwas Hari Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-18 Fri 1:30 pm Bhavya Hari Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-18 Fri 1:30 pm Bhavya Hari (Vocal) The Music Academy More Info
+More Info
 🎶 2026-12-18 Fri 2:00 pm Padmalatha Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-18 Fri 2:30 pm Adithyanarayanan S and Anirudh Venkatesh M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-18 Fri 2:30 pm Adithyanarayanan S and Anirudh Venkatesh M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 🗣️ 2026-12-18 Fri 3:00 pm Madhuvanthi Badri (Rajagopal) Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-18 Fri 3:30 pm S Mahathi, S Sowmya Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-18 Fri 3:30 pm S. Mahathi Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-18 Fri 4:00 pm D.B. Ashvin My Bungalow More Info
 🎶 2026-12-18 Fri 4:00 pm Dr. B. Vijaya Gopal Mylapore Fine Arts Club Hall - TAG More Info
 🗣️ 2026-12-18 Fri 4:00 pm Dr. Pantula Rama Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-18 Fri 4:00 pm Dr.Pantula Rama (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-18 Fri 4:00 pm Gayathri Venkataraghavan, Dr. B. VIJAYAGOPAL The Mylapore Fine Arts Club, Chennai More Info
 🗣️ 2026-12-18 Fri 4:00 pm Kunnakudi M Balamurali Krishna & Shashank Subramanyam Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-18 Fri 4:00 pm Kunnakudi M. Balamuralikrishna Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
@@ -3005,7 +2996,7 @@ Link
 🗣️ 2026-12-18 Fri 4:00 pm PRINCE RAMA VARMA (Vocal), N. VIJAY SIVA (Vocal) Vidya Bharathi Kalyana Mandapam, Chennai More Info
 🗣️ 2026-12-18 Fri 4:00 pm R K Shriramkumar, D B Ashvin My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-18 Fri 4:00 pm Veena Venkatramani Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🎶 2026-12-18 Fri 4:00 pm Veena Venkatramani Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-18 Fri 4:30 pm Anil Srinivasan & Sikkil C. Gurucharan with Madhan Karky, S. Saketharaman SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai More Info
 🗣️ 2026-12-18 Fri 4:30 pm Dr. Nanditha Ravi The Madras Sanskrit College Auditorium More Info
 🗣️ 2026-12-18 Fri 4:30 pm Jayashree Vaidyanathan, Sandeep Narayan Ethiraj Kalyana Nilayam,Chennai More Info
@@ -3014,7 +3005,7 @@ Link
 🗣️ 2026-12-18 Fri 4:30 pm Smt. Jayashree Vaidyanathan Ethiraj Kalyana Mandapam More Info
 💃🏻 2026-12-18 Fri 6:00 pm Artists of Kalakshetra Foundation Bharata Kalakshetra Foundation, Chennai More Info
 🗣️ 2026-12-18 Fri 6:00 pm Charumathi Raghuraman M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-18 Fri 6:00 pm Charumathi Raghuraman M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 💃🏻 2026-12-18 Fri 6:00 pm Kalakshetra Foundation Bharata Kalakshetra Auditorium More Info
 🎶 2026-12-18 Fri 6:00 pm Nidhi Hariharan Sri Thiagaraja Sangeetha Vidwath Samajam (Regd) More Info
 🗣️ 2026-12-18 Fri 6:15 pm Carnatica Brothers RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
@@ -3027,7 +3018,7 @@ Link
 🎻 2026-12-18 Fri 6:30 pm R. K. Shriramkumar My Bungalow More Info
 🎶 2026-12-18 Fri 6:30 pm Rajhesh Vaidhya Shri Umadri Mahal More Info
 🗣️ 2026-12-18 Fri 6:30 pm Trichur Brothers Vani Mahal, Chennai More Info
-🗣️ 2026-12-18 Fri 6:30 pm Trichur Brothers Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+More Info
 🗣️ 2026-12-18 Fri 6:30 pm U. Ve. Dushyanth Sridhar YGP Auditorium More Info
 🗣️ 2026-12-18 Fri 6:30 pm Uma Kumar Sath Sangam Hall More Info
 🗣️ 2026-12-18 Fri 6:45 pm Anil Srinivasan Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
@@ -3036,7 +3027,7 @@ Link
 🗣️ 2026-12-18 Fri 6:45 pm The Madras Sanskrit College Auditorium More Info
 💃🏻 2026-12-18 Fri 7:00 pm Mavin Koo Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-18 Fri 7:00 pm Sandeep Narayan Indian Fine Arts, Ethiraja Kalyana Mandapam, TTK Road More Info
-🗣️ 2026-12-18 Fri 7:00 pm Sandeep Narayan Ethiraj Kalyana Mandapam More Info
+More Info
 🗣️ 2026-12-19 Sat 6:00 am Malavika Sundar Srikara Anjaneya Raghavendra Sannidhanam More Info
 🕉️ 2026-12-19 Sat 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🎶 2026-12-19 Sat 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
@@ -3044,7 +3035,7 @@ Link
 💬 2026-12-19 Sat 7:15 am U. Ve. Kidambi Narayanan Swami Narada Gana Sabha - Swami Haridhos Giri - Mini Hall More Info
 💬 2026-12-19 Sat 8:10 am Dr. V. Premalatha Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
 💬 2026-12-19 Sat 8:30 am Dr. Radha Bhaskar Vidya Bharathi Kalyana Mandapam, Mylapore More Info
-💬 2026-12-19 Sat 8:30 am Dr. Radha Bhaskar Vidya Bharathi Kalyana Mandapam More Info
+More Info
 🗣️ 2026-12-19 Sat 9:00 am Delhi P. Sunder Rajan Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2026-12-19 Sat 9:00 am Delhi P.Sunderrajan (Vocal) The Music Academy More Info
 🗣️ 2026-12-19 Sat 9:00 am Duddu V Karthika Manaswini, Sai Yuva Bhajana Mandali, Aravindalochana Swamy, P S Aravamudhan Ethiraja Kalyana Nilayam, Alwarpet, Chennai More Info
@@ -3060,7 +3051,7 @@ Link
 🗣️ 2026-12-19 Sat 10:00 am Krishna Vasudevan MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
 🗣️ 2026-12-19 Sat 10:00 am Prithvi Harish Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Hall (2nd Floor) More Info
 🗣️ 2026-12-19 Sat 10:00 am Smruthi Bhaskar Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-19 Sat 10:00 am Smruthi Bhaskar Arkay Convention Center More Info
+More Info
 🕉️ 2026-12-19 Sat 10:00 am Smt. Sivasri Skandaprasad My Bungalow More Info
 💬 2026-12-19 Sat 10:00 am Subhashree Thanikachalam Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 🗣️ 2026-12-19 Sat 10:00 am Suryaprakash R Vidya Bharathi Kalyana Mandapam, Mylapore More Info
@@ -3068,14 +3059,14 @@ Link
 💃🏻 2026-12-19 Sat 10:00 am Y. Gee. Mahendra Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
 🗣️ 2026-12-19 Sat 10:15 am Prithi Narasimhan Mylapore Fine Arts Club Hall - TAG More Info
 🗣️ 2026-12-19 Sat 10:30 am J B Keerthana Asian College of Journalism More Info
-🗣️ 2026-12-19 Sat 10:30 am J B Keerthana Chamber Music Sadas, Asian College of Journalism campusus, 2nd Main Rd, Tharamani, CIT Campus, Tharamani, Chennai, Tamil Nadu 600113, India More Info
+More Info
 🗣️ 2026-12-19 Sat 10:45 am Shashank Ganeshan Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-19 Sat 11:00 am R. Sai Vignesh Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-19 Sat 11:30 am Dharini Veeraraghavan Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Hall (2nd Floor) More Info
 🗣️ 2026-12-19 Sat 11:30 am Gokul Chandramouli Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-19 Sat 11:30 am Gokul Chandramouli Arkay Convention Center More Info
+More Info
 🗣️ 2026-12-19 Sat 11:45 am R. Ratipriya Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-19 Sat 11:45 am R. Ratipriya (Vocal) The Music Academy More Info
+More Info
 🗣️ 2026-12-19 Sat 12:15 pm Aadhya Sreedharan Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-19 Sat 12:15 pm YV. Ritvik Bharatiya Vidya Bhavan - Mini Hall More Info
 🗣️ 2026-12-19 Sat 12:30 pm Sri Sri Sisters Vidya Bharathi Kalyana Mandapam, Mylapore More Info
@@ -3086,25 +3077,25 @@ Link
 🗣️ 2026-12-19 Sat 1:00 pm Smitha sisters Vani Mahal - Sri P. Obul Reddy Hall More Info
 🗣️ 2026-12-19 Sat 1:30 pm Dhanush Anantharaman Arkay Convention Center More Info
 🗣️ 2026-12-19 Sat 1:30 pm Vani Ramamurthi Music Academy Main Hall (T.T.K. Auditorium) More Info
-🗣️ 2026-12-19 Sat 1:30 pm Vani Ramamurthi (Vocal) The Music Academy More Info
+More Info
 🎶 2026-12-19 Sat 2:00 pm Charulatha Chandrasekar Narada Gana Sabha - Swami Haridhos Giri - Mini Hall More Info
 🗣️ 2026-12-19 Sat 2:00 pm Duddu V. Karthika Manasvini Ethiraj Kalyana Mandapam More Info
 🗣️ 2026-12-19 Sat 2:00 pm Malladi Sivananda Yasawi Bharatiya Vidya Bhavan - Mini Hall More Info
 🗣️ 2026-12-19 Sat 2:00 pm Rahul Vellal Vidya Bharathi Kalyana Mandapam, Mylapore More Info
-🗣️ 2026-12-19 Sat 2:00 pm Rahul Vellal Vidya Bharathi Kalyana Mandapam More Info
+More Info
 🗣️ 2026-12-19 Sat 2:15 pm Gayathri Mani Vani Mahal - Sri P. Obul Reddy Hall More Info
 🗣️ 2026-12-19 Sat 2:20 pm Swarathmika Srikanth Rasika Ranjani Sabha Mini Hall More Info
 🗣️ 2026-12-19 Sat 2:30 pm V. Subhashri Rasika Ranjani Sabha Mini Hall More Info
 🗣️ 2026-12-19 Sat 2:30 pm Vignesh Ishwar M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-19 Sat 2:30 pm Vignesh Ishwar M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 🗣️ 2026-12-19 Sat 3:00 pm Akshara Samskriti Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🗣️ 2026-12-19 Sat 3:00 pm Akshara Samskriti Arkay Convention Center More Info
+More Info
 🗣️ 2026-12-19 Sat 3:00 pm Bhagyashree Sivakumar Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 2026-12-19 Sat 3:00 pm Krupaa and Barghav Kamakoti Hall - (Krishna Gana Sabha Mini Hall) More Info
 🗣️ 2026-12-19 Sat 3:30 pm Amritha Murali Narada Gana Sabha - Main Hall More Info
 🗣️ 2026-12-19 Sat 3:30 pm Amritha Murali, Shobana Narada Gana Sabha, Chennai More Info
 🗣️ 2026-12-19 Sat 4:00 pm Aditya Madhavan Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🗣️ 2026-12-19 Sat 4:00 pm Aditya Madhavan Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 🗣️ 2026-12-19 Sat 4:00 pm Anahita & Ms. Apoorva Ravindran My Bungalow More Info
 🗣️ 2026-12-19 Sat 4:00 pm Anahita Apoorva, K Bharat Sundar My Bungalow, Teynampet, Chennai More Info
 🗣️ 2026-12-19 Sat 4:00 pm Born to a genius Palam Silks ,22, Oliver Rd, Kattukoil Garden, Mylapore, Chennai, Tamil Nadu 600004, India More Info
@@ -3116,7 +3107,7 @@ Link
 🗣️ 2026-12-19 Sat 4:00 pm Ranjani Radha Ragasudha Hall More Info
 🗣️ 2026-12-19 Sat 4:00 pm S J JANANIY Vani Mahal, T.nagar, Chennai More Info
 🗣️ 2026-12-19 Sat 4:00 pm S Mahathi Krishna Gana Sabha, Chennai More Info
-🗣️ 2026-12-19 Sat 4:00 pm S. Mahathi Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+More Info
 🎻 2026-12-19 Sat 4:00 pm Shreya Devnath Bharatiya Vidya Bhavan - Mini Hall More Info
 💃🏻 2026-12-19 Sat 4:00 pm Srekala Bharath Image Auditorium, 3, Thandavarayan St, MRC Nagar, Raja Annamalaipuram, Chennai, Tamil Nadu 600028, India More Info
 🗣️ 2026-12-19 Sat 4:00 pm Thiruvarur Girish RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
@@ -3125,7 +3116,7 @@ Link
 🗣️ 2026-12-19 Sat 4:00 pm VIJAYALAKSHMI & CHITRA, Sikkil C. GURUCHARAN, Mambalam Sisters The Mylapore Fine Arts Club, Chennai More Info
 💬 2026-12-19 Sat 4:15 pm Dr. Chitra Madhavan Tamil Virtual Academy More Info
 🎶 2026-12-19 Sat 4:30 pm Balu Masti Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
-🎶 2026-12-19 Sat 4:30 pm Balu Masti Arkay Convention Center More Info
+More Info
 🗣️ 2026-12-19 Sat 4:30 pm Cuddalore Vikram Saiprasad Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🎶 2026-12-19 Sat 4:30 pm Dr. B. Vijaya Gopal Shri Umadri Mahal More Info
 🗣️ 2026-12-19 Sat 4:30 pm SM Vilasini, Ramakrishnan Murthy Ethiraja Kalyana Vilayam, Chennai More Info
@@ -3135,7 +3126,7 @@ Link
 🗣️ 2026-12-19 Sat 4:30 pm Vasudha Ravi The Madras Sanskrit College Auditorium More Info
 💃🏻 2026-12-19 Sat 6:00 pm Artists of Kalakshetra Foundation Bharata Kalakshetra Foundation, Chennai More Info
 🗣️ 2026-12-19 Sat 6:00 pm Ashwath Narayanan M. S. Subbulakshmi Auditorium More Info
-🗣️ 2026-12-19 Sat 6:00 pm Ashwath Narayanan M. S. Subbulakshmi Auditorium, Chennai More Info
+More Info
 💃🏻 2026-12-19 Sat 6:00 pm Kalakshetra Foundation Bharata Kalakshetra Auditorium More Info
 🪈 2026-12-19 Sat 6:00 pm Rajaram Subramaniam Kamakoti Hall - (Krishna Gana Sabha Mini Hall) More Info
 💃🏻 2026-12-19 Sat 6:00 pm Sreelakshmi Govardhan Bharatiya Vidya Bhavan (Main Auditorium) More Info
@@ -3146,11 +3137,10 @@ Link
 🗣️ 2026-12-19 Sat 6:15 pm Gayathri Girish Sri Ganapathy Sachchidananda Ashram Hall, Chennai More Info
 🗣️ 2026-12-19 Sat 6:15 pm Savita Sreeram Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel More Info
 🗣️ 2026-12-19 Sat 6:15 pm Sid Sriram Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 2026-12-19 Sat 6:15 pm Sid Sriram RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
-🗣️ 2026-12-19 Sat 6:15 pm Sid Sriram Rasika Ranjani Sabha, Mylapore, Chennai More Info
+More Info
 🪈 2026-12-19 Sat 6:15 pm Sikkil Mala chandrasekhar Ragasudha Hall More Info
 🗣️ 2026-12-19 Sat 6:30 pm Akkarai Sisters Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
-🎻 2026-12-19 Sat 6:30 pm Akkarai sisters Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+More Info
 💬 2026-12-19 Sat 6:30 pm Anthanallur Brahmmasri Premika Varadha Krishnan Avdesh Illam More Info
 🗣️ 2026-12-19 Sat 6:30 pm Dr. Sudha Raghunathan Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2026-12-19 Sat 6:30 pm K. Bharat Sundar My Bungalow More Info
@@ -3169,6 +3159,7 @@ Link
 🗣️ 2026-12-19 Sat 6:45 pm Madurai T.N.S.Krishna (Vocal) The Music Academy More Info
 🗣️ 2026-12-19 Sat 6:45 pm Madurai TNS Krishna Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 2026-12-19 Sat 6:45 pm Malladi Suribabu The Madras Sanskrit College Auditorium More Info
+More Info
 🗣️ 2026-12-19 Sat 6:45 pm Sarada Karthik Youth Hostel Auditorium More Info
 💃🏻 2026-12-19 Sat 7:00 pm Anita Ratnam Krishna Gana Sabha, Chennai More Info
 🗣️ 2026-12-19 Sat 7:00 pm Dr. Nithyashri Mahadevan Image Auditoriuim More Info
@@ -3180,12 +3171,127 @@ Link
 💃🏻 2026-12-19 Sat 7:00 pm Vaibhav Arekar Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2026-12-19 Sat 7:30 pm Vishruthi Girish Bharatiya Vidya Bhavan, Chennai More Info
 🗣️ 2026-12-19 Sat 7:45 pm Madurai T. N. Seshagopalan Rasika Ranjani Sabha Mini Hall More Info
-Showing 1129 past events.
+🎶 2026-12-20 Sun 6:00 am Dr. S. Karthick Srikara Anjaneya Raghavendra Sannidhanam More Info
+🕉️ 2026-12-20 Sun 7:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+🎶 2026-12-20 Sun 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+💬 2026-12-20 Sun 7:00 am Madhusudhanan Kalaichelvan Sastra University - Chennai Campus More Info
+💬 2026-12-20 Sun 7:15 am U. Ve. Kidambi Narayanan Swami Narada Gana Sabha - Swami Haridhos Giri - Mini Hall More Info
+🗣️ 2026-12-20 Sun 8:00 am Prince Rama Varma & Amrutha Venkatesh Vidya Bharathi Kalyana Mandapam, Mylapore More Info
+💬 2026-12-20 Sun 8:10 am Anuthama Murali Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
+💬 2026-12-20 Sun 8:30 am Prince Rama Varma Vidya Bharathi Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 8:30 am Prince Rama Varma & Amrutha Venkatesh Vidhya Bharathi Kalyana Mandapam, Mylapore, Chennai More Info
+🗣️ 2026-12-20 Sun 9:00 am A. S. Murali Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
+🗣️ 2026-12-20 Sun 9:00 am Aravindalochana Swamy, TELUGU TARANNI MUSIC, Anjana Thirumalai, K C Vidyuth Ethiraja Kalyana Nilayam, Alwarpet, Chennai More Info
+💬 2026-12-20 Sun 9:10 am Dr. Hemalatha. R Music Academy Mini Hall (Kasthuri Srinivasan Hall) More Info
+🗣️ 2026-12-20 Sun 9:15 am Palghat Sisters (Sowmya & Shwetha) Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🎶 2026-12-20 Sun 9:55 am Anushree Iyer More Info
+🗣️ 2026-12-20 Sun 10:00 am Anahita & Apoorva Vidhya Bharathi Kalyana Mandapam, Mylapore, Chennai More Info
+More Info
+🗣️ 2026-12-20 Sun 10:00 am Anahita & Ms. Apoorva Ravindran Vidya Bharathi Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 10:00 am Anushree Iyer MDnD Performance Centre, 1st Floor, Mylapore, Chennai More Info
+🗣️ 2026-12-20 Sun 10:00 am Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Image Auditoriuim More Info
+🗣️ 2026-12-20 Sun 10:00 am Delhi P. Sunder Rajan Ragasudha Hall More Info
+💃🏻 2026-12-20 Sun 10:00 am Maadhu Balaji Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
+💬 2026-12-20 Sun 10:00 am Melatur Baghavatha Mela Natya Natak Rasika Ranjani Sabha Mini Hall More Info
+🗣️ 2026-12-20 Sun 10:00 am R K Shriramkumar My Bungalow, Teynampet, Chennai More Info
+More Info
+🗣️ 2026-12-20 Sun 10:00 am Shashank Ganeshan Arkay Convention Center More Info
+More Info
+🗣️ 2026-12-20 Sun 10:00 am Sri Vittaldas Maharaj Image Auditorium, 3, Thandavarayan St, MRC Nagar, Raja Annamalaipuram, Chennai, Tamil Nadu 600028, India More Info
+💬 2026-12-20 Sun 10:00 am U. Ve. Aravindalochanan Ethiraj Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 10:30 am Ritvik Rao Vaddi YGP Auditorium More Info
+More Info
+🗣️ 2026-12-20 Sun 10:45 am Bhavana & Dharshana Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🗣️ 2026-12-20 Sun 11:00 am V. Deepika and V. Nandika Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+🗣️ 2026-12-20 Sun 11:30 am Shankar Ramani Arkay Convention Centre,OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
+More Info
+🎶 2026-12-20 Sun 11:45 am Charulatha Chandrasekar Music Academy Main Hall (T.T.K. Auditorium) More Info
+🎶 2026-12-20 Sun 11:45 am Charulatha Chandrasekar (Veena) The Music Academy More Info
+🗣️ 2026-12-20 Sun 12:30 pm Dhanush Anantharaman Vidya Bharathi Kalyana Mandapam, Mylapore More Info
+More Info
+🗣️ 2026-12-20 Sun 1:15 pm Aditi Iyer Rasika Ranjani Sabha Mini Hall More Info
+🗣️ 2026-12-20 Sun 1:30 pm Aishwarya Shankar Music Academy Main Hall (T.T.K. Auditorium) More Info
+🗣️ 2026-12-20 Sun 1:30 pm Dr. Aishwarya Shankar (Vocal) The Music Academy More Info
+🗣️ 2026-12-20 Sun 1:30 pm Preethi Sethuraman Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
+🗣️ 2026-12-20 Sun 1:30 pm Preeti Sethuraman Arkay Convention Center More Info
+🗣️ 2026-12-20 Sun 2:00 pm Dr.K. C. Vidyuth Ethiraj Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 2:00 pm Sooryagayathri Vidya Bharathi Kalyana Mandapam, Mylapore More Info
+More Info
+🎶 2026-12-20 Sun 2:20 pm Vishaal R Sapuram Rasika Ranjani Sabha Mini Hall More Info
+🗣️ 2026-12-20 Sun 2:30 pm Archana and Samanvi (Lathangi Sisters) Rasika Ranjani Sabha Mini Hall More Info
+🗣️ 2026-12-20 Sun 2:30 pm Kalyanapuram S Aravind M. S. Subbulakshmi Auditorium More Info
+More Info
+🗣️ 2026-12-20 Sun 3:00 pm Anjana Thirumalai Ethiraj Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 3:00 pm Bhargavi Balasubramaniam Arkay Convention Center More Info
+🗣️ 2026-12-20 Sun 3:00 pm Bhargavi Balasubramaniyam Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
+🎶 2026-12-20 Sun 3:30 pm Ensemble Narada Gana Sabha - Main Hall More Info
+🗣️ 2026-12-20 Sun 3:30 pm N. Guruprasad, G. Chandrasekhara Sharma Narada Gana Sabha, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm Anahita & Apoorva Vani Mahal, T-Nagar, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm Bhavya Hari Sri Ramanujar Millenium Hall, Mylapore, Chennai More Info
+More Info
+🗣️ 2026-12-20 Sun 4:00 pm C. R. Vaidyanathan RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+🗣️ 2026-12-20 Sun 4:00 pm Carnatica Brothers Vidya Bharathi Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 4:00 pm CARNATICA BROTHERS (K.N.Shashikiran & P. Ganesh) (Vocal), RAMAKRISHNAN MURTHY Vidya Bharathi Kalyana Mandapam, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm Dr. Baby Sreeram My Bungalow More Info
+🗣️ 2026-12-20 Sun 4:00 pm Dr. Praveena Thodge Ragasudha Hall More Info
+🗣️ 2026-12-20 Sun 4:00 pm Dr. S. Sowmya Music Academy Main Hall (T.T.K. Auditorium) More Info
+🗣️ 2026-12-20 Sun 4:00 pm J B Sruthi Sagar, Dr. Baby Sreeram My Bungalow, Teynampet, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm Rahul Vellal Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
+🗣️ 2026-12-20 Sun 4:00 pm Ramana Balachandhran, Rahul Vellal SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm RAMNATH VENKAT BAGAVATH, Dr. JAYANTHI KUMARESH The Mylapore Fine Arts Club, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm Ranjani & Gayatri Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+🗣️ 2026-12-20 Sun 4:00 pm Sangeetha Choodamani' Ranjani & 'Sangeetha Choodamani' Gayatri Krishna Gana Sabha, Chennai More Info
+🗣️ 2026-12-20 Sun 4:00 pm Sangita Kalanidhi Dr.S.Sowmya (Vocal) The Music Academy More Info
+🗣️ 2026-12-20 Sun 4:00 pm Sid Sriram Bharat Kalachar, T Nagar, Chennai More Info
+🗣️ 2026-12-20 Sun 4:30 pm Chandana Bala Kalyan Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
+🗣️ 2026-12-20 Sun 4:30 pm Chandana Balakalyan Arkay Convention Center More Info
+💃🏻 2026-12-20 Sun 4:30 pm Dr. Lakshmi Ramaswami Shri Umadri Mahal More Info
+🗣️ 2026-12-20 Sun 4:30 pm Gayathri Satya The Madras Sanskrit College Auditorium More Info
+🗣️ 2026-12-20 Sun 4:30 pm Ramnath Venkat Bhagavath Mylapore Fine Arts Club Hall - TAG More Info
+🗣️ 2026-12-20 Sun 4:30 pm V Venkatanagarajan, Sivasri Tejasvi Surya Ethiraja Kalyana Nilayam, Chennai More Info
+🗣️ 2026-12-20 Sun 4:30 pm V. Venkatanagarajan. Ethiraj Kalyana Mandapam More Info
+💃🏻 2026-12-20 Sun 5:30 pm Narmadha Janarthan Shri Umadri Mahal More Info
+🗣️ 2026-12-20 Sun 6:00 pm Abhishek Raghuram Narada Gana Sabha, Chennai More Info
+💃🏻 2026-12-20 Sun 6:00 pm Priyadarsini Govind M. S. Subbulakshmi Auditorium, Chennai More Info
+🗣️ 2026-12-20 Sun 6:00 pm Sandeep Narayan Bharata Kalakshetra Foundation, Chennai More Info
+🗣️ 2026-12-20 Sun 6:00 pm Smt. Sreeranjane Kaushik Giri Showroom More Info
+💬 2026-12-20 Sun 6:00 pm Varsha Bhuvaneshwari Sriram Ganesh Mahal More Info
+🗣️ 2026-12-20 Sun 6:15 pm Madurai. T. N. S. Krishna Click & Watch - www.paalamtv.com and mudhrabhaskar YouTube channel More Info
+🗣️ 2026-12-20 Sun 6:15 pm Nisha P. Rajagopalan RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall More Info
+More Info
+🗣️ 2026-12-20 Sun 6:15 pm Nisha Rajagopalan Rasika Ranjani Sabha, Mylapore, Chennai More Info
+🗣️ 2026-12-20 Sun 6:15 pm Rama Ravi Ragasudha Hall More Info
+🗣️ 2026-12-20 Sun 6:15 pm Shashank Subramanyam Sri Ganapathy Sachchidananda Ashram Hall, Chennai More Info
+More Info
+🗣️ 2026-12-20 Sun 6:30 pm Charumathi Raghuram Arkay Convention Center, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
+🗣️ 2026-12-20 Sun 6:30 pm Charumathi Raghuraman Arkay Convention Centre, OMS Lakshanan, 146, 3rd floor, Royapettah High Rd, Luz, Mylapore, Chennai, Tamil Nadu 600004, India More Info
+More Info
+🎶 2026-12-20 Sun 6:30 pm Dr. Jayanthi Kumaresh Mylapore Fine Arts Club Hall - TAG More Info
+🪈 2026-12-20 Sun 6:30 pm J. B. Sruthi Sagar My Bungalow More Info
+🗣️ 2026-12-20 Sun 6:30 pm Kalaimamani Dr. O.S. Arun Chellammal Vidyalaya, Nanganallur More Info
+🗣️ 2026-12-20 Sun 6:30 pm Palghat Dr. R. Ramprasad Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+🗣️ 2026-12-20 Sun 6:30 pm Palghat Ramprasad Vani Mahal, Chennai More Info
+🗣️ 2026-12-20 Sun 6:30 pm Ramakrishnan Murthy Vidya Bharathi Kalyana Mandapam More Info
+🎶 2026-12-20 Sun 6:30 pm Ramana Balachandran Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium More Info
+🗣️ 2026-12-20 Sun 6:30 pm Savita Sreeram Sri Ramanujar Millenium Hall (above HDFC Bank) More Info
+🗣️ 2026-12-20 Sun 6:30 pm Trichur Brothers Shri Umadri Mahal More Info
+🗣️ 2026-12-20 Sun 6:45 pm Dr. Mrs. R. S. Jayalakshmi The Madras Sanskrit College Auditorium More Info
+🗣️ 2026-12-20 Sun 6:45 pm K. Bharat Sundar Music Academy Main Hall (T.T.K. Auditorium) More Info
+More Info
+🗣️ 2026-12-20 Sun 6:45 pm N. S. Kamakshi Srikara Anjaneya Raghavendra Sannidhanam More Info
+💃🏻 2026-12-20 Sun 7:00 pm Anitha Guha Krishna Gana Sabha, Chennai More Info
+2026-12-20 Sun 7:00 pm Maadhu Balaji Vani Mahal - Sri P. Obul Reddy Hall More Info
+🗣️ 2026-12-20 Sun 7:00 pm Smt. Sivasri Skandaprasad Ethiraj Kalyana Mandapam More Info
+🗣️ 2026-12-20 Sun 7:00 pm Vishaka Hari Bharat Kalachar, T Nagar, Chennai More Info
+🗣️ 2026-12-20 Sun 7:00 pm Vishakha Hari YGP Auditorium More Info
+2026-12-20 Sun 7:00 pm Y. Gee. Mahendra Dr. MGR Janaki College More Info
+Showing 1159 past events.
 Top artists this season:
-Sandeep Narayan 30Ramakrishnan Murthy 27Amritha Murali 22Brahmasri Vittaldas Jayakrishna Deekshithar Mahara 21Sikkil. C. Gurucharan 18Dr. U. Ve. Venkatesh 18Gayathri Venkataraghavan 17Ashwath Narayanan 17Sid Sriram 17K. Bharat Sundar 16Sanjay Subrahmanyan 16Trichur Brothers 16
+Brahmasri Vittaldas Jayakrishna Deekshithar Mahara 21Ramakrishnan Murthy 20Dr. U. Ve. Venkatesh 18Amritha Murali 17Sandeep Narayan 17Kunnakudi M. Balamuralikrishna 15Sikkil C.Gurucharan 15K. Bharat Sundar 15Ashwath Narayanan 15Ramana Balachandran 14Trichur Brothers 14Vignesh Ishwar 14
 Top locations this season:
-Music Academy Main Hall (T.T.K. Auditorium) 115Krishna Gana Sabha (Dr.Nalli GanaVihar) 95Bharatiya Vidya Bhavan (Main Auditorium) 89The Music Academy 85Arkay Convention Center 79Ragasudha Hall 73Narada Gana Sabha - Main Hall 70Sri Ganapathi Sachchidananda Ashram Hall (A/c) 67Narada Gana Sabha, Chennai 62Krishna Gana Sabha, Chennai 57RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall 55Ethiraj Kalyana Mandapam 46
+Bharatiya Vidya Bhavan (Main Auditorium) 88Music Academy Main Hall (T.T.K. Auditorium) 86Krishna Gana Sabha (Dr.Nalli GanaVihar) 84Ragasudha Hall 72Arkay Convention Center 70Narada Gana Sabha, Chennai 62Narada Gana Sabha - Main Hall 60Sri Ganapathi Sachchidananda Ashram Hall (A/c) 57Krishna Gana Sabha, Chennai 57The Music Academy 45Ethiraj Kalyana Mandapam 45RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall 43
 Top dates this season:
-2026-12-19 Sat 1442026-12-20 Sun 1152026-12-24 Thu 992026-12-26 Sat 982026-12-21 Mon 932026-12-25 Fri 932026-12-22 Tue 902026-12-23 Wed 902026-12-29 Tue 902026-12-27 Sun 892026-12-31 Thu 842026-12-30 Wed 79
-Viewing 1412 Past 1129 Total 2541
+2026-12-19 Sat 1272026-12-20 Sun 1012026-12-26 Sat 892026-12-24 Thu 882026-12-25 Fri 862026-12-23 Wed 842026-12-21 Mon 832026-12-22 Tue 812026-12-27 Sun 782026-12-29 Tue 772026-12-31 Thu 732026-12-30 Wed 72
+Viewing 1164 Past 1159 Total 2323
 Types

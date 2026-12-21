@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2420
-# fetched 2026-12-20T20:39Z
+# fetched 2026-12-21T19:31Z
 Select Language
 English
 Tamil
@@ -20,17 +20,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-8 days shown
-20 December 2026
-Sunday
-Carnatic Vocal | Sandeep Narayan | Kalakshetra Foundation
-Bharata Kalakshetra Foundation, Chennai
-6:00 PM
-21 December 2026
-Monday
-Bharatanatyam Dance by Meenakshi Sreenivasan | Kalakshetra Foundation
-Bharata Kalakshetra Foundation, Chennai
-6:00 PM
+6 days shown
 22 December 2026
 Tuesday
 Meenakshi Vijayam | Artists of Kalakshetra Foundation | Kalakshetra Foundation

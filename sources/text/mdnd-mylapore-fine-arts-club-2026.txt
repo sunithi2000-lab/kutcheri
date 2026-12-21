@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2293
-# fetched 2026-12-20T20:39Z
+# fetched 2026-12-21T19:31Z
 Select Language
 English
 Tamil
@@ -22,12 +22,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-17 days shown
-20 December 2026
-Sunday
-RAMNATH VENKAT BAGAVATH - Vocal | 4 :00 PM | Dr. JAYANTHI KUMARESH - Veena | 6:30 PM | Mylapore Fine Arts Club
-The Mylapore Fine Arts Club, Chennai
-4:00 PM
+16 days shown
 21 December 2026
 Monday
 Dr. BRINDA MANICKAVASAGAN - Vocal | 4 :00 PM | NAGAI MURALIDHARAN & Dr. BADRINARAYANAN - Violin | 6:30 PM | Mylapore Fine Arts Club

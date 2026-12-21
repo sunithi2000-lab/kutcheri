@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2302
-# fetched 2026-12-20T20:39Z
+# fetched 2026-12-21T19:31Z
 Select Language
 English
 Tamil
@@ -15,12 +15,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-29 days shown
-20 December 2026
-Sunday
-Carnatic Vocal by Palghat R Ramprasad | Sri Thyaga Brahma Gana Sabha
-Vani Mahal, Chennai
-6:30 PM
+28 days shown
 21 December 2026
 Monday
 Carnatic Vocal by S. Saketharaman | Sri Thyaga Brahma Gana Sabha

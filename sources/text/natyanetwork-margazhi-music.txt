@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi?day=all&type=music
-# fetched 2026-12-20T19:31Z
+# fetched 2026-12-21T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -51,13 +51,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 972 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 1035 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
-190
+191
 Music
-721
+769
 Everything
-972
+1035
 Sabhas
 Artists
 Add your programme
@@ -127,10 +127,10 @@ All sabhas
 The Music Academy
 Sri Krishna Gana Sabha
 Bharat Kalachar
-Mylapore Fine Arts Club (Regd)
-Narada Gana Sabha
-Kartik Fine Arts
 Sri Parthasarathy Swami Sabha
+Mylapore Fine Arts Club (Regd)
+Kartik Fine Arts
+Narada Gana Sabha
 Charsur Arts Foundation
 Swaminathan
 Nada Sudha
@@ -182,7 +182,7 @@ Luz (2)
 Main Hall (1)
 Mandaveli-R.A. Puram (2)
 Mini Hall (5)
-Mylapore (290)
+Mylapore (353)
 Nanganallur (1)
 Royapettah (1)
 T-Nagar (1)
@@ -235,6 +235,7 @@ Akkarai Sisters - S.Subhalakshmi & S. Sornalatha
 Akkarai Sisters - Vocal
 Akkarai Sisters Subhalakshmi & Sornalatha
 Akshara Ramachandran
+Akshara Samskriti
 Akshay Padmanabhan
 Ambika Buch & Jyotsna Buch
 Amrita Murali
@@ -264,6 +265,7 @@ Aparajitha (Nandhini Suresh)
 Aravind Soundararajan
 Archana & Aarathi
 Archana and Samani
+Archana and Samanvi
 Archana Mahesh
 Archana Rao
 Arjun & Anish Neervannan
@@ -285,9 +287,11 @@ Bala Devi Chandrashekar
 Bala Kala Vaibhavam by Bala Kala Bharthy Awardees
 Baladevi Chandrasekaran
 Bangalore Brothers
+Barghav Hariharan and Krupaa Lakshmi
 Bhajan Clubbing
 Bhajan Reloaded
 Bhakthi in Cinema - Saindhavi and Haricharan
+Bhakti - from the mundane to the Supreme - Nandini Ramani
 Bharadhiyum Bharadhamum Students of Smt Latha Aravindan, Premalaya Natiyaniketan
 Bharadwaj Subramaniam
 Bharat Sundar
@@ -296,6 +300,7 @@ Bharatanatyam
 Bharath Sundar - Vocal
 Bharath Sundar and Team
 Bharathi Tirumagan and Yuva Kala Bharathi
+Bhargavi Balasubramanian
 Bhargavi Venkatram
 Bhargavi Venkatram - Vocal
 Bhavajan Kumar
@@ -317,9 +322,11 @@ Charumathi Raghuraman
 Charumathi Raghuraman - Violin
 Chennayil 31st Year Celbrations - Spoorthi Rao- Tribute to the Female Trinity
 Chinmaya Sisters - Vocal
+Chitravina N. Ravikiran & Dr. N.J. Nandini.
 Chocolate Krishna
 Christopher Gurusamy
 Classical Expressions
+Closing Remarks - Dr. Ananda Shankar Jayant
 Cotah Sisters
 Crazy Creations (Maadhu Balaji & team)
 Crazy Creations presents Madhil Mel Maadhu
@@ -330,7 +337,10 @@ D.B. Ashvin
 Deepthi Suresh
 Delhi P.Sunderrajan
 Delhi V. Muthukumar
+Dhanush Anantharaman
 Dhanya Dinesh Rudrapatnam
+Dhanya Rudrapatna
+disciples of Padma S Raghavan, Shree Padmam Academy of Fine Arts
 Divyanjali School Of Dance
 Dr B Balasubrahmaniyan
 Dr Gayathri Girish
@@ -369,14 +379,17 @@ Dr. Jayanthi Kumaresh - Veena
 Dr. Jayanthi Kumaresh & R. Kumaresh
 Dr. K. Gayatri
 Dr. K.Gayatri
+Dr. Methil Devika
 DR. N.J. Nandini
 Dr. N.Jayakrishnan Unni
 Dr. Narthaki Nataraj
 Dr. Neena Prasad
 Dr. Nithyashree Mahadevan - Vocal
 Dr. Nithyasree Mahadevan
+Dr. Pantula Rama
 Dr. Pantula Rama - Vocal
 Dr. Preetha Sampath
+Dr. Radha Bhaskar
 Dr. Renganatha Sharma
 Dr. S. Divyasena
 Dr. Sheela Unnikrishnan - Bharatanatyam
@@ -384,6 +397,7 @@ Dr. Sriram Parasuram
 Dr. Subha Ganesan - Vocal
 Dr. Sudha Ragunathan
 Dr. Sweta Ravisankar from Portland, OR, Usa
+Dr. T.S. Satyavathi
 Dr. V Subashri
 Dr. Vyshnavie Sainath
 Dr.K. Gayatri
@@ -392,12 +406,14 @@ Dr.N.J. Nandini
 Dr.Pantula Rama
 Dummies Drama Presents "Filter Coffe"
 Dummies Drama presents Kaanal Nero
+Dushyant Sridhar
 Dushyanth Sridhar
 E R Anirudh - Online watch
 E R Anirudh for Anandha Margazhi
 Embar Kannan & L Ramakrishnan
 ER Anirudh
 Faculty & Students of Kalakshetra
+Flowing with it Mahati Kannan
 Flute J A Jayant
 G Narendra
 G Ramanathan
@@ -423,15 +439,18 @@ Guru Rhadha
 H. Sooryanarayanan
 Harinie Jeevitha
 Harish Sivaramakrishnan
+Haveli Sangeet, Bhakti and Bharatanatyam - Geeta Chandran
 Hemalatha Mani
 Heramb & Hemanth
 Iluppapattu B Vinodh & Thiruthuraipoondi S Poornachandran
 Inaugral Day Sunaadalahari 2026
+Inauguration & Keynote Address - Dr Sandhya Purecha.
 Indira Kadambi
 Injikudi E M Subramaniam
 Isai Payanam – Classical meets Film – Dr. Charulatha Mani
 J B Sruthi Sagar
 J B Sruthi Sagar - Flute
+J.A. Jayant
 J.A. Jayanth and Mylai Karthikeyan
 J.A.Jayant
 J.B.Keerthana
@@ -456,6 +475,7 @@ K Radhika
 K S Vishnudev
 K S Vishnudev - Vocal
 K. Bharat Sundar
+K. Bharat Sundar.
 K. R. Manasvini
 K.Bharat Sundar
 K.S. Vishnudev
@@ -463,6 +483,7 @@ K.S.Vishnudev
 Kaavya Ravi Shankar
 Kalakshetra Foundation
 Kalakshetra Foundation presents ‘Rukmini Kalyanam’
+Kalyanapuram Aravind Soundararajan
 Kalyanapuram S Aravind
 Kalyanapuram S Aravind - Vocal
 Kalyanapuram S Arvind
@@ -475,11 +496,14 @@ Karthik Raju - USA
 Kasi Ayşola
 Kathadi Ramamurthy
 Kavitha Ramu
+Keynote Address - Dr Padma Subrahmanyam
+Kiranavali Vidyasankar
 Kiranmayee Madupu
 Kolkata Padmavathi Saranathan
 Kripas Centre for Fine Arts presents Munna oru kaalaththula
 Krishna Vasudevan for Anandha Margazhi
 Krithika Bharadhwaj
+Krtajnata - Gratitude to Guru Ramaa Bharadwaj
 Kruthi Bhat
 Kruthi Vittal
 Kruthi Vittal - Vocal
@@ -527,6 +551,7 @@ Malladi Brothers - Sreeramaprasad & Dr. Ravikumar
 Malladi Brothers - Sri Ramaprasad and Ravikumar
 Malladi Brothers - Vocal
 Malladi Brothers (Shriramkumar & Ravikumar)
+Malladi Brothers Sreeramprasad and Ravikumar
 Malladi Brothers Sriram Prasad & Ravikumar
 Malladi Suribabu
 Malladi Trio
@@ -562,13 +587,16 @@ N Vijay Siva
 N. Vijay Siva
 Nachikethan Vivek Srinivasan for Anandha Margazhi
 Nada Gurukulam Presents Sakthi Prabhavam
+Nadopasana - Accessing Transcendence Through Music
 Nagai Muralidharan & Dr. Badrinarayanan - Violin
 Nagai R. Muralidharan
+Nagai R. Muralidharan, Delhi P. Sunder Rajan & Neyveli R. Santhanagopalan
 Nandagovindam Bhajans
 Nandhini Karthik
 Nandhini Subbulakshmi
 Nandhini Suresh & Party
 Narthaki Nataraj
+Nation First - Lt Gen Arun
 Natya Kala Conference
 New Year with Sanjay Subrahmanyan
 Neyveli R. Santhanagopalan
@@ -614,6 +642,7 @@ Parshwanath Upadhye
 Pathangi Brothers- Dathre S Pathangi, Dhruv S Pathangi
 Patra Pravesa Daruvus in Kuchipudi Natyam
 Pavitra Bhatt
+Performing Bhakti - Meera Sreenarayanan
 Prabhavathi Suresh
 Pragnya Thamire
 Prarthana Sai Narasimhan
@@ -624,12 +653,14 @@ Praveen Kumar
 Praveen Kumar & Ensemble presents “Tyagaraja Hruth Sadana”
 Prince Rama Varma
 Prince Rama Varma - Vocal
+Prince Rama Varma & Amrutha Venkatesh
 Pritam Das
 Priya Krishnamurthy
 Priya Murle
 Priyadarshini Govind
 Priyadarsini Govind
 Priyadarsini Govind - Bharatanatyam
+Puja Unni with Nitara Nair
 R K Shriramkumar
 R Lakshmipriya
 R Parthasarathy
@@ -642,16 +673,20 @@ R. Ratipriya
 R. Suryaprakash - Vocal
 R.Ashwath Narayanan
 R.K. Shriramkumar & V.V.S.Murari
+R.K. Shriramkumar.
+R.P. Shravan
 R.P.Shravan
 R.Sai Vignesh
 Raga & Rhythm
 Raghav Krishna for Anandha Margazhi
+Rahul Vellal
 Rajesh Vaidya (Veenai)
 Rajesh Vaidya Veenai and Flute Jayanth
 Rajhesh Vaidhya
 Rajhesh Vaidhya & U Rajesh
 Rajhesh Vaidya
 Rakshita Ramesh
+Rama Ravi, Dr. B. Balasubramanian & Dr. Nanditha Ravi, with R.K. Shriramkumar.
 Rama Vaidyanathan
 Ramakrishnan Murthy
 Ramakrishnan Murthy - Vocal
@@ -690,6 +725,10 @@ S Mahathi
 S Roshini
 S Srivathsan
 S Swaminathan
+S. Adityanarayanan
+S. Aishwarya and S. Soundarya
+S. J. Jananiy
+S. Mahadevan
 S. Mahathi
 S. Saketharaman
 S. Saketharaman - Vocal
@@ -698,6 +737,7 @@ S.Adithyanarayanan
 S.M. Vilasini - Vocal
 S.Mahathi
 S.Ve. Shekher
+Sai Vignesh
 Sai Vignesh & Kavya Muralidharan
 Saikripa Prasanna & Jayanthi Subramaniam
 Saila Sudha Dance Academy presents Azhagan Murugan
@@ -791,6 +831,7 @@ Sooraj Subramaniam
 Soorya Gayathri
 Soorya Gayathri - Vocal
 Soorya Gayatri - Vocal
+Sooryagayathri
 Sowmya
 Spb Charan
 Spoorthi Rao
@@ -800,6 +841,7 @@ Srekala Bharat and Thejas presents Moksha Margam
 Srekala Bharath & Thejas present Moksha Margam
 Sri Sai Nrithyalaya presents Hari Hara Nandhan
 Sri Saraswathy Gana Nilayam presents PPadhumaigal Sollum Kadhaigal
+Sri Sri Sisters – Sriya Srinivas and Sreeja Srinivas
 Sri. V Sriram
 Sridevi Nrithyalaya presents Kanda Guru Kavasam
 Srikala Bharath
@@ -824,6 +866,7 @@ Sudha Ragunathan and Party
 Sumesh Narayanan
 Sumitra Vasudev and Team
 Sunil Gargyan
+Sunil R. Gargyan
 Supraja & Pooja
 Surya Gayatri and Party
 Swarathmika Srikanth
@@ -845,10 +888,12 @@ Two Voices - One Soul - A Tribute to Rafi and Kishore
 U Rajesh (Mandolin) and Anil Srinivasan
 U Ve. Dushyanth Sridhar
 U. Rajesh (Mandolin), Anil Srinivasan (Piano)
+U. Ve. Dushyanth Sridhar Swamigal
 U.P. Raju & Nagamani
 U.Ve. Dushyant Sridhar and R.P. Shravan
 U.Ve. Dushyanth Sridhar
 UAA presents PN-2 Varadu Kutty
+Ujjwala - Annamacharya’s Shringara Bhakti
 Uma Anand & Hema Rajagopalan
 Unnikrishnan & Uthra
 Unnikrishnan and Uthara
@@ -859,6 +904,7 @@ V Krupaa Lakshmi
 V Venkatanagarajan - Vocal
 V. Balagurunathan
 V.Deepika & V. Nandhika
+V.K. Manimaran
 V.Venkatanagarajan
 Vaibhav Arekar
 Vaibhav Mahesh (Shree Rama Nama Vaibhavam)
@@ -905,6 +951,7 @@ Vishnudev K S
 Vishruthi Girish
 Vishruthii Girish
 Vishwas Hari
+Viswas Hari
 Vittal Ramamurthy
 Vittal Rangan
 Vivek Moozhikulam
@@ -930,7 +977,7 @@ Search
 Next up
 Free entry only
 7:00 am
-in 5 h 46 min
+in 5 h 47 min
 Namasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj
 Sri Krishna Gana Sabha · T. Nagar · Free
 Want a website of your own?
@@ -1054,17 +1101,17 @@ Sat
 Jan 23
 Sun
 Jan 24
-All music 721
-Vocal 385
-Instrumental 104
-Harikatha & Namasankeerthanam 39
+All music 769
+Vocal 417
+Instrumental 106
+Harikatha & Namasankeerthanam 40
 Lec-dems & talks 2
 Light & Fusion 8
 Concert (type not listed) 61
 Students' music performance 2
 Devotional music 2
 The whole season
-721 CONCERTS FOUND
+769 CONCERTS FOUND
 Free
 Ticketed
 SUN 15 NOV
@@ -2220,6 +2267,14 @@ KB
 THU 17 DEC
 10:00 am
 Music
+Sunil R. Gargyan
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+SG
+THU 17 DEC
+10:00 am
+Music
 Nachikethan Vivek Srinivasan for Anandha Margazhi
 VOCAL
 INDIAN STAGE
@@ -2242,6 +2297,14 @@ with Violin · Mridangam
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 THU 17 DEC
+12:30 pm
+Music
+Padmashree Srinivasan
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+PS
+THU 17 DEC
 1:00 pm
 Music
 Archana & Aarathi
@@ -2257,6 +2320,14 @@ VOCAL
 with Violin · Mridangam · Ghatam
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
+THU 17 DEC
+2:00 pm
+Music
+Vivek Moozhikulam
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+VM
 THU 17 DEC
 3:30 pm
 Music
@@ -2468,6 +2539,14 @@ with Violin · Mridangam
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 FRI 18 DEC
+12:30 pm
+Music
+R. Lakshmipriya
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+L
+FRI 18 DEC
 1:00 pm
 Music
 Vishwas Hari
@@ -2483,6 +2562,14 @@ VOCAL
 with Violin · Mridangam · Kanjira
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
+FRI 18 DEC
+2:00 pm
+Music
+Abilash Giriprasad
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+AG
 FRI 18 DEC
 2:30 pm
 Music
@@ -2737,6 +2824,14 @@ The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 R
 SAT 19 DEC
+12:30 pm
+Music
+Carnatic Vocal Duet Concert
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+CV
+SAT 19 DEC
 1:00 pm
 Music
 Ananya Ashok
@@ -2759,6 +2854,14 @@ Chennayil 31st Year Celbrations - Spoorthi Rao- Tribute to the Female Trinity
 Tamil Cultural Academy
 Image Auditorium, Raja Annamalaipuram, Mandaveli-R.A. Puram
 Ticketed
+SAT 19 DEC
+2:00 pm
+Music
+Rahul Vellal
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+RV
 SAT 19 DEC
 2:30 pm
 Music
@@ -3053,6 +3156,14 @@ with Mridangam · Kanjira
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 SUN 20 DEC
+12:30 pm
+Music
+Dhanush Anantharaman
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+DA
+SUN 20 DEC
 1:30 pm
 Music
 Dr. Aishwarya Shankar
@@ -3060,6 +3171,14 @@ VOCAL
 with Violin · Mridangam · Ghatam
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
+SUN 20 DEC
+2:00 pm
+Music
+Sooryagayathri
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+S
 SUN 20 DEC
 2:30 pm
 Music
@@ -3305,6 +3424,14 @@ Music Academy, TTK Auditorium, MylaporeFree
 MON 21 DEC
 10:00 am
 Music
+V.K. Manimaran
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+M
+MON 21 DEC
+10:00 am
+Music
 Vijayanti Pappu for Anandha Margazhi
 INSTRUMENTAL
 INDIAN STAGE
@@ -3358,6 +3485,14 @@ with Violin · Mridangam · Ghatam
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 KP
+MON 21 DEC
+2:00 pm
+Music
+S. Adityanarayanan
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+A
 MON 21 DEC
 2:30 pm
 Music
@@ -3581,6 +3716,14 @@ JK
 TUE 22 DEC
 10:00 am
 Music
+G. Ravikiran
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+R
+TUE 22 DEC
+10:00 am
+Music
 Tejasvi Subramanya for Anandha Margazhi
 VOCAL
 INDIAN STAGE
@@ -3604,6 +3747,14 @@ The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 S
 TUE 22 DEC
+12:30 pm
+Music
+Abhishek Ravishankar
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+AR
+TUE 22 DEC
 1:00 pm
 Music
 Bhargavi Venkatram
@@ -3619,6 +3770,14 @@ VOCAL
 with Violin · Mridangam · Kanjira
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
+TUE 22 DEC
+2:00 pm
+Music
+Bhargavi Balasubramanian
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+BB
 TUE 22 DEC
 2:00 pm
 Music
@@ -3823,6 +3982,13 @@ Music Academy, TTK Auditorium, MylaporeFree
 WED 23 DEC
 10:00 am
 Music
+Nirmala Rajasekar
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+WED 23 DEC
+10:00 am
+Music
 Charulatha Chandrasekar for Anandha Margazhi
 INSTRUMENTAL
 INDIAN STAGE
@@ -3846,6 +4012,14 @@ The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 SS
 WED 23 DEC
+12:30 pm
+Music
+Dhanya Rudrapatna
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+DR
+WED 23 DEC
 1:00 pm
 Music
 Anirudh Venkatesh
@@ -3861,6 +4035,14 @@ VOCAL
 with Violin · Mridangam · Ghatam
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
+WED 23 DEC
+2:00 pm
+Music
+Spoorthi Rao
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+SR
 WED 23 DEC
 2:30 pm
 Music
@@ -4043,6 +4225,14 @@ INSTRUMENTAL
 The Indian Fine Arts Society
 Ethiraja Kalyana Nilayam, Chennai
 Ticketed
+WED 23 DEC
+7:00 pm
+Music
+Mazhalai Bhakti
+Kartik Fine Arts
+Bharatiya Vidya Bhavan Main Hall, Mylapore
+Ticketed
+MB
 THU 24 DEC
 7:00 am
 Music
@@ -4060,12 +4250,55 @@ Indian Carnatic vocalist
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 THU 24 DEC
+9:20 am
+Music
+Performing Bhakti - Meera Sreenarayanan
+Kartik Fine Arts
+Bharatiya Vidya Bhavan, MylaporeFree
+PB
+THU 24 DEC
+9:40 am
+Music
+Ujjwala - Annamacharya’s Shringara Bhakti
+Kartik Fine Arts
+Bharatiya Vidya Bhavan, MylaporeFree
+UA
+THU 24 DEC
+10:00 am
+Music
+Krtajnata - Gratitude to Guru Ramaa Bharadwaj
+Kartik Fine Arts
+Bharatiya Vidya Bhavan, MylaporeFree
+KG
+THU 24 DEC
+10:00 am
+Music
+Harikatha
+HARIKATHA & NAMASANKEERTHANAM
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+H
+THU 24 DEC
 10:00 am
 Music
 Madhavi & Vaishnavi Sitaraman (Delhi Sisters) for Anandha Margazhi
 INSTRUMENTAL
 INDIAN STAGE
 MDnD Performance Centre, MylaporeFree
+THU 24 DEC
+10:20 am
+Music
+Nation First - Lt Gen Arun
+Kartik Fine Arts
+Bharatiya Vidya Bhavan, MylaporeFree
+NF
+THU 24 DEC
+10:40 am
+Music
+Keynote Address - Dr Padma Subrahmanyam
+Kartik Fine Arts
+Bharatiya Vidya Bhavan, MylaporeFree
+KA
 THU 24 DEC
 11:00 am
 Music
@@ -4075,6 +4308,13 @@ with Violin · Mridangam
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. NagarFree
 THU 24 DEC
+11:20 am
+Music
+Bhakti - from the mundane to the Supreme - Nandini Ramani
+Kartik Fine Arts
+Bharatiya Vidya Bhavan, MylaporeFree
+BF
+THU 24 DEC
 11:45 am
 Music
 Deepthi Suresh
@@ -4082,6 +4322,35 @@ VOCAL
 with Violin · Mridangam
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
+THU 24 DEC
+12:00 pm
+Music
+When Bhakti travels outside Bharat
+Kartik Fine Arts
+Bharatiya Vidya Bhavan, MylaporeFree
+WB
+THU 24 DEC
+12:20 pm
+Music
+Nadopasana - Accessing Transcendence Through Music
+Kartik Fine Arts
+Bharatiya Vidya Bhavan, MylaporeFree
+NA
+THU 24 DEC
+12:30 pm
+Music
+Carnatic Vocal Duet
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+CV
+THU 24 DEC
+12:40 pm
+Music
+Silent Currents - Heart Sutra
+Kartik Fine Arts
+Bharatiya Vidya Bhavan, MylaporeFree
+SC
 THU 24 DEC
 1:00 pm
 Music
@@ -4092,6 +4361,20 @@ Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. NagarFree
 SD
 THU 24 DEC
+1:00 pm
+Music
+Flowing with it Mahati Kannan
+Kartik Fine Arts
+Bharatiya Vidya Bhavan, MylaporeFree
+FW
+THU 24 DEC
+1:20 pm
+Music
+Bhakti - The Foundation of Performing Arts
+Kartik Fine Arts
+Bharatiya Vidya Bhavan, MylaporeFree
+BT
+THU 24 DEC
 1:30 pm
 Music
 Dr. N.Jayakrishnan Unni
@@ -4100,6 +4383,21 @@ with Violin · Mridangam · Moharsing
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 JU
+THU 24 DEC
+1:40 pm
+Music
+Closing Remarks - Dr. Ananda Shankar Jayant
+Kartik Fine Arts
+Bharatiya Vidya Bhavan, MylaporeFree
+CR
+THU 24 DEC
+2:00 pm
+Music
+Carnatic Vocal Duet
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+CV
 THU 24 DEC
 2:20 pm
 Music
@@ -4199,6 +4497,14 @@ VOCAL
 The Indian Fine Arts Society
 Ethiraja Kalyana Nilayam, Chennai
 Ticketed
+THU 24 DEC
+4:30 pm
+Music
+Vivek Sadasivam
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+VS
 THU 24 DEC
 6:15 pm
 Music
@@ -4323,6 +4629,14 @@ The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 MK
 FRI 25 DEC
+12:30 pm
+Music
+Swarathmika Srikanth
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+SS
+FRI 25 DEC
 1:30 pm
 Music
 Kruthi Bhat
@@ -4338,6 +4652,14 @@ VOCAL
 Bharat Kalachar
 Sri YGP Auditorium, T. NagarFree
 MY
+FRI 25 DEC
+2:00 pm
+Music
+R.P. Shravan
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+S
 FRI 25 DEC
 2:15 pm
 Music
@@ -4559,6 +4881,14 @@ AR
 SAT 26 DEC
 10:00 am
 Music
+Kalyanapuram Aravind Soundararajan
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+KA
+SAT 26 DEC
+10:00 am
+Music
 Aditya Ravidas for Anandha Margazhi
 VOCAL
 INDIAN STAGE
@@ -4580,6 +4910,14 @@ VOCAL
 with Violin · Mridangam
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
+SAT 26 DEC
+12:30 pm
+Music
+S. Mahadevan
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+M
 SAT 26 DEC
 1:30 pm
 Music
@@ -4784,6 +5122,14 @@ Ticketed
 SAT 26 DEC
 7:00 pm
 Music
+S. J. Jananiy
+VOCAL
+Kartik Fine Arts
+Bharatiya Vidya Bhavan (Main Hall), MylaporeFree
+J
+SAT 26 DEC
+7:00 pm
+Music
 Sid Sriram - Vocal
 VOCAL
 The Indian Fine Arts Society
@@ -4822,6 +5168,14 @@ My Bungalow, Teynampet
 Ticketed
 MK
 SUN 27 DEC
+10:00 am
+Music
+J.A. Jayant
+INSTRUMENTAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+J
+SUN 27 DEC
 10:30 am
 Music
 H. Sooryanarayanan
@@ -4836,6 +5190,14 @@ VOCAL
 with Violin · Mridangam
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
+SUN 27 DEC
+12:30 pm
+Music
+Anirudh Subramanian
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+AS
 SUN 27 DEC
 1:30 pm
 Music
@@ -4857,6 +5219,14 @@ Music
 Carnatic IPL T-20
 MDnD
 MDnD Performance Centre, MylaporeFree
+SUN 27 DEC
+2:00 pm
+Music
+Carnatic Vocal Duet
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+CV
 SUN 27 DEC
 3:30 pm
 Music
@@ -5062,6 +5432,14 @@ The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 V
 MON 28 DEC
+10:00 am
+Music
+Kruthi Bhat
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+KB
+MON 28 DEC
 11:45 am
 Music
 C.S. Keshava Chandra
@@ -5070,6 +5448,14 @@ with Violin · Mridangam · Ghatam
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 KC
+MON 28 DEC
+12:30 pm
+Music
+Carnatic Veena by Charulatha Chandrasekhar & Mandolin
+INSTRUMENTAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+CV
 MON 28 DEC
 1:30 pm
 Music
@@ -5092,6 +5478,14 @@ Music
 Carnatic IPL T-20
 MDnD
 MDnD Performance Centre, MylaporeFree
+MON 28 DEC
+2:00 pm
+Music
+Aditya Madhavan
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+AM
 MON 28 DEC
 3:30 pm
 Music
@@ -5265,6 +5659,14 @@ with Violin · Mridangam · Moharsing
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 TUE 29 DEC
+10:00 am
+Music
+Rithvik Raja
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+RR
+TUE 29 DEC
 10:30 am
 Music
 (Madison) Sanjay Suresh
@@ -5289,6 +5691,14 @@ with Violin · Mridangam
 The Music Academy
 Music Academy, TTK Auditorium, MylaporeFree
 S
+TUE 29 DEC
+12:30 pm
+Music
+Akshara Samskriti
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+AS
 TUE 29 DEC
 1:00 pm
 Music
@@ -5320,6 +5730,14 @@ Music
 Carnatic IPL T-20
 MDnD
 MDnD Performance Centre, MylaporeFree
+TUE 29 DEC
+2:00 pm
+Music
+Sai Vignesh
+VOCAL
+Sri Parthasarathy Swami Sabha
+Vidya Bharathi Kalyana Mandapam, MylaporeFree
+SV
 TUE 29 DEC
 3:30 pm
 Music

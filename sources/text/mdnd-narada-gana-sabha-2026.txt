@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400
-# fetched 2026-12-20T20:39Z
+# fetched 2026-12-21T19:31Z
 Select Language
 English
 Tamil
@@ -25,15 +25,7 @@ Daily Passes & Concerts
 Each day shows the Day Pass first, followed by individual concert passes.
 Filter & search artists
 ▼
-13 days shown
-20 December 2026
-Sunday
-Ghatam Ensemble | Narada Gana Sabha
-Narada Gana Sabha, Chennai
-3:30 PM
-Carnatic Vocal by Abhishek Raghuram | Narada Gana Sabha
-Narada Gana Sabha, Chennai
-6:00 PM
+12 days shown
 21 December 2026
 Monday
 Carnatic Vocal by Vignesh Ishwar | Narada Gana Sabha

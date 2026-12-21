@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=30992
-# fetched 2026-12-20T20:39Z
+# fetched 2026-12-21T19:31Z
 Select Language
 English
 Tamil
@@ -25,15 +25,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-3 days shown
-20 December 2026
-Sunday
-10 AM TOM Mediaas presents Mounam Sangadam by YG Madhuvanthi and S Sureshvar | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
-SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM, Thiruvanmiyur, Chennai
-10:00 AM
-4.00 PM Carnatic Vocal Concert by Rahul Vellal | 6.30 PM Carnatic Veena Concert by Ramana Balachandhran | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
-SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
-4:00 PM
+2 days shown
 21 December 2026
 Monday
 4.30 PM Carnatic Vocal Concert by Amrutha Venkatesh | 7:00 PM QFR fame Subhashree Thanikachalam | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
