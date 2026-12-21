@@ -20376,6 +20376,32 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "as-2026-12-20-1000-rakshamaha",
+  "date": "2026-12-20",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Raksha Mahalingam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Raksha Mahalingam",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026\", Sun 20 Dec, 10 am, vocal, Bhavan Mini Hall (PAC Ramasamy Hall), as \"Raksha Mahalinkam\" (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). Accompanists not printed; free (\"non-ticketed and open to all\", Mylapore Times).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-20-1000-anushreeiy",
   "date": "2026-12-20",
   "start": "10:00",
@@ -20653,6 +20679,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "as-2026-12-20-1130-sreshwar",
+  "date": "2026-12-20",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "S.R. Eshwar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S.R. Eshwar",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026\", Sun 20 Dec, 11.30 am, vocal, Bhavan Mini Hall (PAC Ramasamy Hall) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). Accompanists not printed; free (\"non-ticketed and open to all\", Mylapore Times).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "md-2026-12-20-1130",
@@ -21936,6 +21988,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-20-1700-drsnithyas",
+  "date": "2026-12-20",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. S. Nithyashree",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Dr. S. Nithyashree",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026 – Strings Recital\", Sun 20 Dec, 5 pm, Bhavan Mini Hall (PAC Ramasamy Hall) – instrument not printed (she plays the veena) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). Accompanists not printed; free (\"non-ticketed and open to all\", Mylapore Times).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-20-1800-sandeepnar",
   "date": "2026-12-20",
   "start": "18:00",
@@ -22161,6 +22239,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with R.K. Shriramkumar, K. Arun Prakash. No category printed (vocal duet assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "as-2026-12-20-1830-abilashgir",
+  "date": "2026-12-20",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Abilash Giriprasad",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Abilash Giriprasad",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav – 2026\", Sun 20 Dec, 6.30 pm, vocal, Bhavan Mini Hall (PAC Ramasamy Hall) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). Accompanists not printed; free (\"non-ticketed and open to all\", Mylapore Times).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "cg-2026-12-20-1830",
@@ -24151,6 +24255,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-21-1630-nachiketha",
+  "date": "2026-12-21",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Nachikethan Vivek Srinivasan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Nachikethan Vivek Srinivasan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Mahotsav\", Mon 21 Dec, 4.30 pm, vocal, Bhavan Mini Hall (PAC Ramasamy Hall) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). Accompanists not printed; free (\"non-ticketed and open to all\", Mylapore Times).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "cg-2026-12-21-1630",
   "date": "2026-12-21",
   "start": "16:30",
@@ -24320,6 +24450,32 @@
   "source_label": "Organiser's website",
   "note": "From the festival's website; entry not printed.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-21-1800-veenavenka",
+  "date": "2026-12-21",
+  "start": "18:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Veena Venkatramani",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Veena Venkatramani",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Utsav – Veena Recital\", Mon 21 Dec, 6 pm, Bhavan Mini Hall (PAC Ramasamy Hall) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). Accompanists not printed; free (\"non-ticketed and open to all\", Mylapore Times).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "skgk-2026-12-21-1800",
@@ -24945,6 +25101,32 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-21-1930-rajinihari",
+  "date": "2026-12-21",
+  "start": "19:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Rajini Hariharan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Rajini Hariharan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Bhavan's Margazhi Utsav – Vocal Event\", Mon 21 Dec, 7.30 pm, Bhavan Mini Hall (PAC Ramasamy Hall) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). Accompanists not printed; free (\"non-ticketed and open to all\", Mylapore Times).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "tis-2026-12-21-1930",
@@ -35088,6 +35270,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-25-1230-ygsrilatha",
+  "date": "2026-12-25",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Y.G. Srilatha",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Y.G. Srilatha",
+    "instrument": "Veena",
+    "role": "main"
+   },
+   {
+    "name": "Sunaadha Krishna Amai",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Swaminathan Jayaraman",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Veena Concert\", Fri 25 Dec, 12.30 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with Sunaadha Krishna Amai and Swaminath Jayaraman (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed (Shakthi Sangita Sabha's hall is in the same building – not assumed) – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "spss-2026-12-25-1230",
   "date": "2026-12-25",
   "start": "12:30",
@@ -36811,6 +37029,11 @@
     "name": "Shashank Ganeshan",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "Shreelakshmi S. Bhat",
+    "instrument": "Violin",
+    "role": "accompanist"
    }
   ],
   "entry": "Not stated",
@@ -36820,7 +37043,7 @@
   "area": "Adyar",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Printed \"Margazhi Mahotsav – 2026–2027 – Carnatic Vocal Event\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). With Shreelakshmi S. Bhat (instrument not printed). No organiser or ticket line printed – check before going.",
+  "note": "Printed \"Margazhi Mahotsav – 2026–2027 – Carnatic Vocal Event\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). With Shreelakshmi S. Bhat (instrument not printed). No organiser or ticket line printed – check before going. Accompanist added 22 Dec 2026 from chennaievent.com's listing (Youth Hostel Auditorium, 5 pm, with Shreelakshmi S. Bhat – instrument not printed, violin given).",
   "fetched": "2026-10-12"
  },
  {
@@ -37296,6 +37519,32 @@
   "source_label": "RagaFlow listing",
   "note": "Printed \"Iraiisai Amudham by V2S2\" – a themed vocal concert by four singers. Programme from RagaFlow's December Season 2026 listing – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-25-1830-sreeranjan",
+  "date": "2026-12-25",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sreeranjane Kaushik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sreeranjane Kaushik",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Srinivasa Sastri Hall, Luz Church Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Music Season Concert – 2026–2027 – Carnatic Vocal\", Fri 25 Dec, 6.30 pm, Sasthri Hall (Srinivasa Sastri Hall – Auditorium), Mylapore (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser, accompanists or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "sas-2026-12-25-1830",
@@ -40320,6 +40569,37 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's listing (it credits Chennai Fine Arts' schedule banners): \"Free entry\".",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-26-1615-suchitrasr",
+  "date": "2026-12-26",
+  "start": "16:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Suchitra Sridhar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Suchitra Sridhar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Anuthama Murali",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Vocal Concert\", Sat 26 Dec, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, at both 4 pm and 4.15 pm (4.15 pm, as for the other afternoon concerts there, taken – check the time), with Anuthama Murali and Mysore L. Vadiraj (instruments not printed) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ipl-2026-12-26-1620",
@@ -44080,6 +44360,42 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "as-2026-12-27-1615-palghatsis",
+  "date": "2026-12-27",
+  "start": "16:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Palghat Sisters - Sowmya & Shwetha",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Palghat Sisters - Sowmya & Shwetha",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "N.M. Brahmadathan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ajeet Sridhar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Vocal Concert\", Sun 27 Dec, 4.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "ipl-2026-12-27-1620",
   "date": "2026-12-27",
   "start": "16:20",
@@ -44598,16 +44914,26 @@
     "name": "Sankari Krishnan",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "G. Venkatasubramanian",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Palakkad P.S. Maheshkumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
    }
   ],
   "entry": "Free",
   "organisation": "Organiser not stated",
   "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sankari Krishnan\", Sun 27 Dec 2026, 6.15 pm, free (watcher snapshot of 2 Dec 2026, read 3 Dec 2026); organiser, venue and accompanists not printed – check before going.",
+  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sankari Krishnan\", Sun 27 Dec 2026, 6.15 pm, free (watcher snapshot of 2 Dec 2026, read 3 Dec 2026); organiser, venue and accompanists not printed – check before going. Venue and accompanists found 22 Dec 2026 on chennaievent.com's listing: \"Vocal Concert\", Sun 27 Dec, 6.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with G. Venkatasubramanian and Palakkad P.S. Maheshkumar (instruments not printed). Organiser still not printed.",
   "fetched": "2026-10-12"
  },
  {
@@ -47718,6 +48044,37 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "as-2026-12-28-1615-vigneshsan",
+  "date": "2026-12-28",
+  "start": "16:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vignesh Sankaranarayanan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vignesh Sankaranarayanan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "V. Mridula",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Vocal Concert\", Mon 28 Dec, 4.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, as \"Vignesh Shankaranarayanan\", with Mridula V and Trissur K. Sudev (instruments not printed) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "ipl-2026-12-28-1620",
   "date": "2026-12-28",
   "start": "16:20",
@@ -48095,6 +48452,47 @@
   "fetched": "2026-11-21"
  },
  {
+  "id": "as-2026-12-28-1815-mudikondan",
+  "date": "2026-12-28",
+  "start": "18:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Mudikondan S.N. Ramesh & R. Sowmya",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Mudikondan S.N. Ramesh",
+    "instrument": "Veena",
+    "role": "main"
+   },
+   {
+    "name": "R. Sowmya",
+    "instrument": "Veena",
+    "role": "main"
+   },
+   {
+    "name": "Trichur K.M.S. Mani",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Udupi S. Srikanth",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Veena duet. Printed \"Veena Duet\", Mon 28 Dec, 6.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, \"Mudikondan Ramesh and Sowmya\" with Trichur KMS Mani and Udupi S. Srikanth (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "ch-2026-12-28-1830",
   "date": "2026-12-28",
   "start": "18:30",
@@ -48310,6 +48708,16 @@
     "name": "Shashank Ganeshan",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "Ranjani Parthasarathy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Saketh Prabha",
+    "instrument": "Mridangam",
+    "role": "accompanist"
    }
   ],
   "entry": "Not stated",
@@ -48319,7 +48727,7 @@
   "area": "Chromepet",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Printed \"Music Season Concert – Vocal Event\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). With Ranjani Parthasarathy and Saketh Prabha (instruments not printed). No organiser or ticket line printed – check before going.",
+  "note": "Printed \"Music Season Concert – Vocal Event\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). With Ranjani Parthasarathy and Saketh Prabha (instruments not printed). No organiser or ticket line printed – check before going. Accompanists added 22 Dec 2026 from chennaievent.com's listing (Kumaran Kundram, 6.30 pm, with Ranjani Parthasarathy and Saketh Prabha – instruments not printed, usual ones given).",
   "fetched": "2026-10-12"
  },
  {
@@ -51016,6 +51424,37 @@
   "source_label": "Organiser's website",
   "note": "4 pm confirmed on a re-read of the listing (22 Nov 2026). Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-11-21"
+ },
+ {
+  "id": "as-2026-12-29-1600-maduraipma",
+  "date": "2026-12-29",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Madurai P. Mathushree",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Madurai P. Mathushree",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Gayatri Vibhavari V.",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Vocal Concert\", Tue 29 Dec, 4 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "skgs-2026-12-29-1600",
@@ -54961,7 +55400,43 @@
   "area": "Not stated",
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Mandolin Concert by Saigovind Vijayaraghavan\" (5 pm, free, offline) — one of a series of free concerts at 5 pm and 6.30 pm, 25–30 Dec; organiser, venue and accompanists not printed in the listing.",
+  "note": "Listed on MDnD as \"Carnatic Mandolin Concert by Saigovind Vijayaraghavan\" (5 pm, free, offline) — one of a series of free concerts at 5 pm and 6.30 pm, 25–30 Dec; organiser, venue and accompanists not printed in the listing. Note 22 Dec 2026: chennaievent.com's listing prints a mandolin concert by Sai Govind Vijayaraghavan on Thu 31 Dec, 5.30 pm, at Shakthi Palace AC Kalyana Mandapam, Valasaravakkam (MDnD: Wed 30 Dec, 5 pm, no venue) – possibly the same concert; check the date, time and hall before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-30-1700-aditimareh",
+  "date": "2026-12-30",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Aditi Marehalli",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aditi Marehalli",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Srinidhi Pennathur",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Aashrith Aravind",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Vocal Concert\", Wed 30 Dec, 5 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam (instruments not printed – usual ones given; the same listing has Shashank Ganeshan there at 4 pm) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
   "fetched": "2026-10-12"
  },
  {
@@ -55732,6 +56207,32 @@
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
   "note": "\"Nadha Laya Mahotsavam – 2026 – 2027\" (30 Dec – 3 Jan) at Sri Durga Lakshmi Saraswathi Temple, Madanandapuram, from chennaievent.com's season listing (watcher snapshot 26 Nov 2026; read 27 Nov 2026). Inaugural concert, printed \"Flute Recital\". Listed with V.V. Srinivasarao, R. Ramesh, H. Prasanna (instruments not printed). No organiser or ticket line printed. Organiser and entry found 3 Dec 2026: chennaievent.com's event pages for the series print the organiser \"Jai Sathguru Fine Arts - Regd. Porur\" and \"Free\" (e.g. https://www.chennaievent.com/event-view.php?event_id=NTY5MTM=).",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-30-1900-shruthigan",
+  "date": "2026-12-30",
+  "start": "19:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Shruthi Ganesh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shruthi Ganesh",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Vocal Concert\", Wed 30 Dec, 7 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with N.A. Amogh and Tarun Ravi (instruments not printed) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
   "fetched": "2026-10-12"
  },
  {
@@ -57813,7 +58314,7 @@
   "area": "Valasaravakkam",
   "source_url": "https://mychennaicity.in/chennai-local-events/subhashree-sivaramakrishna-sakthi-sangeetha-sabha-31-december-2026",
   "source_label": "mychennaicity.in listing (accompanist's schedule sheet)",
-  "note": "From violinist Dr. Subhashree Sivaramakrishna's season schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Thu 31 Dec, 4 pm, \"Sakthi Sangeetha Sabha\", \"With Vid. Manasa Subramaniam\" (instrument not printed – vocal assumed). Hall address from the Sabhas list; entry not printed – check before going.",
+  "note": "From violinist Dr. Subhashree Sivaramakrishna's season schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Thu 31 Dec, 4 pm, \"Sakthi Sangeetha Sabha\", \"With Vid. Manasa Subramaniam\" (instrument not printed – vocal assumed). Hall address from the Sabhas list; entry not printed – check before going. Note 22 Dec 2026: chennaievent.com's listing prints this concert at Shakthi Palace AC Kalyana Mandapam, Valasaravakkam (the building that houses the sabha's hall), 4 pm, \"Manasa Subramanian (USA)\" with Subashree Sivaramakrishnan and Saketh Prabha (mridangam).",
   "fetched": "2026-10-12"
  },
  {
@@ -58695,6 +59196,42 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2026-12-31-1900-madhavipra",
+  "date": "2026-12-31",
+  "start": "19:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Madhavi Prakash",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Madhavi Prakash",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Prahlad Saravanapriyan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "G.N. Bhuvan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Vocal Concert\", Thu 31 Dec, 7 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "vvs-2027-01-01-0600",
   "date": "2027-01-01",
   "start": "06:00",
@@ -59534,6 +60071,37 @@
   "source_label": "Organiser's website",
   "note": "Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-11-21"
+ },
+ {
+  "id": "as-2027-01-01-1600-hamzinivyt",
+  "date": "2027-01-01",
+  "start": "16:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Hamzini Vytheeshwaran",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Hamzini Vytheeshwaran",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sameth Sitaram",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Vocal Concert\", Fri 1 Jan, 4 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with Sameth Sitaram and Gomathyshankar R. (instruments not printed) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "skgs-2027-01-01-1600",
@@ -70171,6 +70739,88 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2027-01-23-1615-keerthanas",
+  "date": "2027-01-23",
+  "start": "16:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Keerthana Sreeram",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Keerthana Sreeram",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B. Ananthakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "J. Vaidhyanathan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Karthick",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "Music Season Concerts 2026",
+  "venue": "Srinivasa Sastri Hall, Luz Church Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Music Season Concerts – 2026 – Vocal\", Sat 23 Jan, 4.15 pm, Sasthri Hall (Srinivasa Sastri Hall – Auditorium), Mylapore (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2027-01-23-1830-akkaraisis",
+  "date": "2027-01-23",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Akkarai Sisters - S. Subhalakshmi & S. Sornalatha",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Akkarai Sisters - S. Subhalakshmi & S. Sornalatha",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "Sruti Sarathy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "K. Sai Giridhar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "N. Guruprasad",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "Music Season Concerts 2026",
+  "venue": "Srinivasa Sastri Hall, Luz Church Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Music Season Concerts – 2026 – Vocal Duo\", Sat 23 Jan, 6.30 pm, Sasthri Hall (Srinivasa Sastri Hall – Auditorium), Mylapore (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2027-01-24-1615-spoorthira",
   "date": "2027-01-24",
   "start": "16:15",
@@ -70184,6 +70834,16 @@
     "name": "Spoorthi Rao",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "C.S. Chinmayi",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Kaushik Sridhar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
    }
   ],
   "entry": "Not stated",
@@ -70193,7 +70853,48 @@
   "area": "Mylapore",
   "source_url": "https://mychennaicity.in/chennai-local-events/spoorthi-rao-thumbai-srinivasa-sastri-hall-january-2027",
   "source_label": "mychennaicity.in listing (artist's schedule sheet)",
-  "note": "From Spoorthi Rao's \"Margazhi 2026\" schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Sun 24 Jan, 4.15 pm, Thumbai Centre for Arts, Srinivasa Sastri Hall, Mylapore. Accompanists and entry not printed – check before going.",
+  "note": "From Spoorthi Rao's \"Margazhi 2026\" schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Sun 24 Jan, 4.15 pm, Thumbai Centre for Arts, Srinivasa Sastri Hall, Mylapore. Accompanists and entry not printed – check before going. Details updated 22 Dec 2026 from chennaievent.com's listing (\"December Music Season – 2026 – Vocal Concert\", Sun 24 Jan, 4.15 pm, Sasthri Hall): with C.S. Chinmayi and Kaushik Sridhar (instruments not printed – usual ones given).",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2027-01-24-1830-sidsriram",
+  "date": "2027-01-24",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sid Sriram",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sid Sriram",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "S. Varadarajan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Neyveli B. Venkatesh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "V. Anirudh Athreya",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "December Music Season 2026",
+  "venue": "Srinivasa Sastri Hall, Luz Church Road, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"December Music Season – 2026 – Vocal Concert\", Sun 24 Jan, 6.30 pm, Sasthri Hall (Srinivasa Sastri Hall – Auditorium), Mylapore (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser printed – the same series title is printed for Spoorthi Rao's 4.15 pm concert that day, which her schedule sheet credits to Thumbai Centre for Arts (not assumed here). No ticket line printed – check before going.",
   "fetched": "2026-10-12"
  }
 ]
