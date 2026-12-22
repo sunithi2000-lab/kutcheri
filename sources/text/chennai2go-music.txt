@@ -1,5 +1,5 @@
 # https://chennai2go.in/events/music
-# fetched 2026-12-21T19:31Z
+# fetched 2026-12-21T23:45Z
 Skip to content
 City2Go app
 Free on Google Play
@@ -12,7 +12,7 @@ Categories
 Music
 MUSIC
 Live Music, Concerts & Kutcheris in Chennai
-37 events coming up across Chennai: mostly music (37). 2 are free.
+38 events coming up across Chennai: mostly music (38). 2 are free.
 Follow
 All upcoming
 Today
@@ -109,17 +109,22 @@ Saturday
 30 January
 TCS Ruhaniyat - Chennai
 6:00 PM · Bharata Kalakshetra, Thiruvanmiyur
+Sunday
+14 February
+V-(we) Day Special Love Duets
+4:00 PM · Sri Krishna Gana Sabha Main Hall, T. Nagar
+₹300
 Saturday
 20 February
 BLUNT ft. Onkar
 6:00 PM · Venue To Be Announced: Chennai
+Hosting something in Chennai?
+List your event free, or get it featured on the site.
+Submit an event
 Saturday
 27 February
 Sounds of Harris Jayaraj Live in Concert
 7:00 PM · YMCA Nandanam
-Hosting something in Chennai?
-List your event free, or get it featured on the site.
-Submit an event
 Saturday
 13 March
 Sunburn Arena Ft. Martin Garrix
@@ -132,6 +137,9 @@ Shreya Ghoshal - The Unstoppable India Tour
 Shreya Ghoshal – The Unstoppable India Tour, Chennai
 6:00 PM · YMCA College of Physical Education, Nandanam
 ₹1,300
+Know before the weekend
+One email every Thursday with the best of Chennai.
+Get the list
 Sunday
 28 March
 Candlelight: Tribute to Arijit Singh
@@ -143,9 +151,6 @@ Candlelight: Tribute to A.R. Rahman
 Candlelight: Tribute to A.R. Rahman at Museum Theatre
 8:00 PM · Museum Theatre, Egmore
 ₹545+
-Know before the weekend
-One email every Thursday with the best of Chennai.
-Get the list
 Still running
 Started earlier and on for a while yet · 8
 M
@@ -226,14 +231,14 @@ Kids
 Dance
 All categories
 WHERE
-Nandanam
 Adyar
+Nandanam
 Guindy
 Nandambakkam
 T. Nagar
 Vadapalani & Kodambakkam
 East Coast Road (ECR)
-Alwarpet
+Anna Nagar
 All areas
 Venues
 CHENNAI2GO
