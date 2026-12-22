@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=30992
-# fetched 2026-12-21T23:45Z
+# fetched 2026-12-22T19:31Z
 Select Language
 English
 Tamil
@@ -25,12 +25,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-2 days shown
-21 December 2026
-Monday
-4.30 PM Carnatic Vocal Concert by Amrutha Venkatesh | 7:00 PM QFR fame Subhashree Thanikachalam | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
-SRI SANKARA VIDHYASHRAMAM MAT. HR.SEC.SCHOOL AUDITORIUM Thiruvanmiyur, Chennai
-4:30 PM
+1 day shown
 22 December 2026
 Tuesday
 4.30 PM Carnatic Vocal Concert by Papanasam Ashok Ramani | 6.45 PM Carnatic Vocal Concert by K. Bharat Sundar | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA

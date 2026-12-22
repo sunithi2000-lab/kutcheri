@@ -1,5 +1,5 @@
 # https://season.mylaporetimes.com/sabha-schedule/
-# fetched 2026-12-21T23:45Z
+# fetched 2026-12-22T19:31Z
 Sabha Schedule
 Sl.No Sabha
 1. Arangam 360 @ SRM HALL

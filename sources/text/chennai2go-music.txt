@@ -1,5 +1,5 @@
 # https://chennai2go.in/events/music
-# fetched 2026-12-21T23:45Z
+# fetched 2026-12-22T19:31Z
 Skip to content
 City2Go app
 Free on Google Play
@@ -19,8 +19,8 @@ Today
 Tomorrow
 This Weekend
 This Week
-Thursday
-24 December
+Tomorrow
+Thursday 24 December
 Shri Kanchi Mahaswamy Sangeetha Samarpanam 2026
 5:00 PM · Asthiga Samajam, Teynampet
 Runs until Sun 27 Dec
@@ -235,8 +235,8 @@ Adyar
 Nandanam
 Guindy
 Nandambakkam
-T. Nagar
 Vadapalani & Kodambakkam
+T. Nagar
 East Coast Road (ECR)
 Anna Nagar
 All areas

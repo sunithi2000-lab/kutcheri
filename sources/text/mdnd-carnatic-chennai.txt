@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-21T23:45Z
+# fetched 2026-12-22T19:31Z
 Select Language
 English
 Tamil
@@ -10,108 +10,6 @@ Malayalam
 Select Location
 0
 Filter
-Carnatic Vocal Concert by V.K. Manimaran
-Mon, 21st Dec 2026 | 10:00 AM
-Free | Offline
-Carnatic Vocal Concert by Sakthi Muralidharan
-Mon, 21st Dec 2026 | 10:00 AM
-Free | Offline
-Carnatic Vocal Concert by Gowri Salem
-Mon, 21st Dec 2026 | 10:00 AM
-Free | Offline
-Carnatic Vocal Concert by Uma Ranganathan
-Mon, 21st Dec 2026 | 11:30 AM
-Free | Offline
-Carnatic Veena Concert by Veena Venkatramani
-Mon, 21st Dec 2026 | 12:30 PM
-Free | Offline
-Carnatic Vocal Concert by Vidyut Prasad
-Mon, 21st Dec 2026 | 1:30 PM
-Free | Offline
-Carnatic Vocal Concert by S. Adityanarayanan
-Mon, 21st Dec 2026 | 2:00 PM
-Free | Offline
-Carnatic Vocal Concert by Padmashree Srinivasan
-Mon, 21st Dec 2026 | 2:30 PM
-Free | Offline
-A Carnatic Shot - Raga Saga by Ashwath Narayanan
-Mon, 21st Dec 2026 | 2:30 PM
-Ticketed | Offline
-Carnatic Vocal Concert by Madhuri Kaushik
-Mon, 21st Dec 2026 | 3:00 PM
-Free | Offline
-Carnatic Vocal by Vignesh Ishwar | Narada Gana Sabha
-Mon, 21st Dec 2026 | 3:30 PM
-Ticketed | Offline
-4.00 PM | Kalyanapuram S Aravind | 6.30 PM | Vishnudev K S | Charsur Arts Foundation
-Mon, 21st Dec 2026 | 4:00 PM
-Ticketed | Offline
-4.00 PM ASHOK RAMANI (Vocal) | 6.30 PM TRICHUR BROTHERS (Srikrishna Mohan & Ramkumar Mohan) (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Mon, 21st Dec 2026 | 4:00 PM
-Ticketed | Offline
-Carnatic Vocal by Vishruthi Girish | Anujan Broadcasts and Sri Dayaa Trust
-Mon, 21st Dec 2026 | 4:00 PM
-Ticketed | Offline
-Dr. BRINDA MANICKAVASAGAN - Vocal | 4 :00 PM | NAGAI MURALIDHARAN & Dr. BADRINARAYANAN - Violin | 6:30 PM | Mylapore Fine Arts Club
-Mon, 21st Dec 2026 | 4:00 PM
-Ticketed | Offline
-Carnatic Vocal Concert by Shruthi Shankar Kumar
-Mon, 21st Dec 2026 | 4:00 PM
-Free | Offline
-Carnatic Vocal Concert by Vivek Sadasivam
-Mon, 21st Dec 2026 | 4:00 PM
-Free | Offline
-Carnatic Vocal concert by D B Ashvin
-Mon, 21st Dec 2026 | 4:30 PM
-Free | Offline
-4.30 PM Carnatic Vocal Concert by Amrutha Venkatesh | 7:00 PM QFR fame Subhashree Thanikachalam | CARNATICA AND SRI PARTHASARATHY SWAMI SABHA
-Mon, 21st Dec 2026 | 4:30 PM
-Ticketed | Offline
-Carnatic Veena Concert by Veena Venkatramani
-Mon, 21st Dec 2026 | 6:00 PM
-Free | Offline
-MADURAI T N S KRISHNA - Carnatic Vocal | Nada Sudha
-Mon, 21st Dec 2026 | 6:15 PM
-Ticketed | Offline
-GANESH & KUMARESH - Violin | Brahma Gana Sabha
-Mon, 21st Dec 2026 | 6:15 PM
-Ticketed | Offline
-Carnatic Vocal by Kunnakudi Balamuralikrishna | Narada Gana Sabha
-Mon, 21st Dec 2026 | 6:30 PM
-Ticketed | Offline
-Sudha Ragunathan | Carnatic Vocal | Bharat Kalachar
-Mon, 21st Dec 2026 | 6:30 PM
-Ticketed | Offline
-Carnatic Flute by J B Sruthi Sagar | Anujan Broadcasts and Sri Dayaa Trust
-Mon, 21st Dec 2026 | 6:30 PM
-Ticketed | Offline
-Carnatic Vocal by S. Saketharaman | Sri Thyaga Brahma Gana Sabha
-Mon, 21st Dec 2026 | 6:30 PM
-Ticketed | Offline
-Carnatic Vocal Concert by Sikkil Gurucharan
-Mon, 21st Dec 2026 | 6:30 PM
-Ticketed | Offline
-Carnatic Vocal Concert by Chitravina N Ravikiran
-Mon, 21st Dec 2026 | 6:30 PM
-Free | Offline
-Carnatic Veena Concert by Shri Ramana Balachandran
-Mon, 21st Dec 2026 | 6:30 PM
-Free | Offline
-Carnatic Panel Discussion by K. Gayatri
-Mon, 21st Dec 2026 | 8:00 AM
-Free | Offline
-LecDem by Amritha Murali
-Mon, 21st Dec 2026 | 8:05 AM
-Free | Offline
-Carnatic LecDem by Kiranavali Vidyasankar
-Mon, 21st Dec 2026 | 8:30 AM
-Free | Offline
-Carnatic Vocal Concert by Sankari Krishnan
-Mon, 21st Dec 2026 | 9:00 AM
-Free | Offline
-Carnatic Vocal Concert by Gowri Salem - Online watch | LIVE Streaming
-Mon, 21st Dec 2026 | 9:55 AM
-Free | Online
 Carnatic Vocal Concert by G. Ravikiran
 Tue, 22nd Dec 2026 | 10:00 AM
 Free | Offline
@@ -193,6 +91,9 @@ Free | Offline
 Carnatic Flute Concert by J A Jayanth
 Tue, 22nd Dec 2026 | 6:30 PM
 Free | Offline
+Carnatic Flute Concert by J A Jayant
+Tue, 22nd Dec 2026 | 6:30 PM
+Free | Offline
 Carnatic Vocal Concert by Sid Sriram
 Tue, 22nd Dec 2026 | 7:15 PM
 Free | Offline
@@ -265,12 +166,18 @@ Free | Offline
 Carnatic Vocal Concert by KS Vishnudev
 Wed, 23rd Dec 2026 | 5:15 PM
 Free | Offline
-MAHARAJAPURAM S.GANESH VISWANATHAN - Carnatic Vocal | Nada Sudha
-Wed, 23rd Dec 2026 | 6:15 PM
-Ticketed | Offline
 BHARATH SUNDAR - Vocal | Brahma Gana Sabha
 Wed, 23rd Dec 2026 | 6:15 PM
 Ticketed | Offline
+MAHARAJAPURAM S.GANESH VISWANATHAN - Carnatic Vocal | Nada Sudha
+Wed, 23rd Dec 2026 | 6:15 PM
+Ticketed | Offline
+Carnatic Vocal Concert by T N S Krishna
+Wed, 23rd Dec 2026 | 6:30 PM
+Free | Offline
+Carnatic Vocal Concert by S Venkateswaran
+Wed, 23rd Dec 2026 | 6:30 PM
+Free | Offline
 Carnatic Vocal by Sikkil C Gurucharan | Narada Gana Sabha
 Wed, 23rd Dec 2026 | 6:30 PM
 Ticketed | Offline
@@ -281,9 +188,6 @@ Carnatic Veena Concert by Rajhesh Vaidhya | Tamil Isai Sangam
 Wed, 23rd Dec 2026 | 6:30 PM
 Ticketed | Offline
 Carnatic Vocal Concert by Kunnakudi M. Balamuralikrishna
-Wed, 23rd Dec 2026 | 6:30 PM
-Free | Offline
-Carnatic Vocal Concert by T N S Krishna
 Wed, 23rd Dec 2026 | 6:30 PM
 Free | Offline
 Carnatic Vocal Concert by Vivek Sadasivam
@@ -357,6 +261,9 @@ Thu, 24th Dec 2026 | 4:30 PM
 Free | Offline
 Carnatic Vocal Concert by Ashwath Narayanan
 Thu, 24th Dec 2026 | 6:00 AM
+Free | Offline
+Carnatic Vocal Concert by Gayatri Satya
+Thu, 24th Dec 2026 | 6:30 PM
 Free | Offline
 Carnatic Vocal by Ramakrishnan Murthy | Narada Gana Sabha
 Thu, 24th Dec 2026 | 6:30 PM
@@ -460,6 +367,9 @@ Ticketed | Offline
 Carnatic Vocal Concert by Ashwath Narayanan
 Fri, 25th Dec 2026 | 6:30 PM
 Free | Offline
+Carnatic Vocal Concert by Ashwath Narayanan
+Fri, 25th Dec 2026 | 6:30 PM
+Free | Offline
 Carnatic LecDem by Malladi Brothers Sreeramprasad and Ravikumar
 Fri, 25th Dec 2026 | 8:30 AM
 Free | Offline
@@ -553,12 +463,12 @@ Free | Offline
 Carnatic Vocal Concert by OS Arun
 Sat, 26th Dec 2026 | 6:30 PM
 Free | Offline
-Carnatic Vocal Concert by KS Vishnudev
-Sat, 26th Dec 2026 | 6:45 PM
-Free | Offline
 Carnatic Vocal Concert by Ramakrishnan Murthy
 Sat, 26th Dec 2026 | 6:45 PM
 Ticketed | Offline
+Carnatic Vocal Concert by KS Vishnudev
+Sat, 26th Dec 2026 | 6:45 PM
+Free | Offline
 Carnatic Vocal Concert by S. J. Jananiy
 Sat, 26th Dec 2026 | 7:00 PM
 Free | Offline
@@ -652,13 +562,16 @@ Ticketed | Offline
 Carnatic Veena Concert by Rajhesh Vaidhya
 Sun, 27th Dec 2026 | 6:30 PM
 Free | Offline
-Carnatic LecDem by Kunnakudi M. Balamuralikrishna
-Sun, 27th Dec 2026 | 8:30 AM
+Carnatic Vocal Concert by Mahathi
+Sun, 27th Dec 2026 | 6:30 PM
 Free | Offline
 Carnatic LecDem by Kunnakudi M. Balamuralikrishna
 Sun, 27th Dec 2026 | 8:30 AM
 Free | Offline
 Carnatic Vocal by Akshara Balaji, Abilash Giriprasad, Ritvik Y.V.
+Sun, 27th Dec 2026 | 8:30 AM
+Free | Offline
+Carnatic LecDem by Kunnakudi M. Balamuralikrishna
 Sun, 27th Dec 2026 | 8:30 AM
 Free | Offline
 Carnatic Vocal Concert by Kruthi Bhat
@@ -721,6 +634,9 @@ Free | Offline
 Carnatic Vocal by Malladi Brothers | Sri Thyaga Brahma Gana Sabha
 Mon, 28th Dec 2026 | 6:30 PM
 Ticketed | Offline
+Carnatic Vocal Concert by Chinmaya Sisters Uma and Radhika
+Mon, 28th Dec 2026 | 6:30 PM
+Free | Offline
 Carnatic Vocal Concert by Kunnakudi M. Balamuralikrishna
 Mon, 28th Dec 2026 | 6:45 PM
 Ticketed | Offline
@@ -811,6 +727,9 @@ Ticketed | Offline
 Carnatic Vocal by Akkarai Sisters | Sri Thyaga Brahma Gana Sabha
 Tue, 29th Dec 2026 | 6:30 PM
 Ticketed | Offline
+Carnatic Flute Concert by J B Sruti Sagar
+Tue, 29th Dec 2026 | 6:30 PM
+Free | Offline
 Carnatic Veena Concert by Rajhesh Vaidhya
 Tue, 29th Dec 2026 | 8:00 PM
 Free | Offline
@@ -883,6 +802,9 @@ Ticketed | Offline
 Carnatic Vocal Concert by Sikkil Gurucharan
 Wed, 30th Dec 2026 | 6:30 PM
 Free | Offline
+Madhura Veena by Kannan Balakrishnan
+Wed, 30th Dec 2026 | 6:30 PM
+Free | Offline
 Carnatic Vocal Concert by KS Vishnudev
 Wed, 30th Dec 2026 | 6:45 PM
 Ticketed | Offline
@@ -944,6 +866,9 @@ Carnatic Vocal Concert by Sikkil Gurucharan
 Thu, 31st Dec 2026 | 6:30 PM
 Free | Offline
 Carnatic Vocal Concert by J B Keerthana
+Thu, 31st Dec 2026 | 6:30 PM
+Free | Offline
+Carnatic Vocal Concert by Vijay Siva
 Thu, 31st Dec 2026 | 6:30 PM
 Free | Offline
 Ganesh & Kumaresh | Violin Duet | Bharat Kalachar

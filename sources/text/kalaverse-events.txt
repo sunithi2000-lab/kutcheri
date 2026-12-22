@@ -1,5 +1,5 @@
 # https://kalaverse.com/events
-# fetched 2026-12-21T23:45Z
+# fetched 2026-12-22T19:31Z
 Toggle menu
 K
 ·
@@ -11,11 +11,6 @@ Sign in
 EVENTS · BAY AREA
 Find your next experience
 Date
-Classical Music
-Classical Dance
-Devotional
-Folk
-Theatre
 Filter
 0 events
 Cards
@@ -66,6 +61,7 @@ Hubballi
 Hyderabad
 Jaipur
 Kakinada
+Kanchipuram
 Karur
 Kasaragod
 Kochi
@@ -77,6 +73,7 @@ Kollur
 Kota
 Kottayam
 Koyilandy
+Kozhikode
 Lakshmangarh
 Lonavala
 Madurai
@@ -86,6 +83,7 @@ Mangaluru
 Mattannur
 Mavelikkara
 Mayiladuthurai
+Miraj
 Moodbidri
 Mumbai
 Mysuru

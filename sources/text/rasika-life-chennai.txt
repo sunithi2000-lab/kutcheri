@@ -1,27 +1,27 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-21T23:45Z
+# fetched 2026-12-22T19:31Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(229)
-, 229 concerts
+(217)
+, 217 concerts
 Today
-(12)
-, 12 concerts
+(14)
+, 14 concerts
 This weekend
 (35)
 , 35 concerts
 This week
-(96)
-, 96 concerts
+(84)
+, 84 concerts
 All cities
 Chennai
-(229)
-, 229 concerts
+(217)
+, 217 concerts
 Bengaluru
-(32)
-, 32 concerts
+(31)
+, 31 concerts
 Mylapore
 (3)
 , 3 concerts
@@ -29,68 +29,6 @@ Free only
 (off)
 List
 WhatsApp text
-Tue, 22 Dec(12)
-, 12 events
-9:00 am IST
-Veena Duet: J.T. Jeyaraaj Krishnan & Jaysri Jeyaraaj Krishnan (Veena Duet)
-The Music Academy
-J.T. Jeyaraaj Krishnan (veena duet), Jaysri Jeyaraaj Krishnan (veena duet)
-Ticketed
-11:45 am IST
-Vocal: S. Srivathsan (Vocal)
-The Music Academy
-S. Srivathsan (vocal)
-Ticketed
-1:30 pm IST
-Vocal: J.B.Keerthana (Vocal)
-The Music Academy
-J.B.Keerthana (vocal)
-Ticketed
-2:30 pm IST
-A Carnatic Shot - Soundscapes by Sayee Rakshith and Chandrasekara Sharma
-Beachville Coffee Roasters
-Sayee Rakshith (violin), G.Chandrasekara Sharma (ghatam), Sayee Rakshith- Violin
-Ticketed
-4:00 pm IST
-4.00 PM AMRITHA MURALI (Vocal) | 6.30 PM RAMANA BALACHANDHRAN (Veena) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam
-Amritha Murali (vocal), Ramana Balachandhran
-Ticketed
-4:00 pm IST
-Carnatic Vocal Concert by Sandeep Narayan
-Krishna Gana Sabha
-Sandeep Narayan (vocal), HN Bhaskar (violin), Umayalpuram K. Sivaraman (mridangam), B Shree Sundar Kumar (kanjira)
-Ticketed
-4:00 pm IST
-Flute: Shashank Subramanyam (Flute)
-The Music Academy
-Shashank Subramanyam (flute)
-Ticketed
-4:00 pm IST
-4.00 PM | S Adithyanarayanan | 6.30 PM | Sriranjani Tapasya Santhanagopalan | Charsur Arts Foundation
-My Bungalow
-Adithyanarayanan Shankar, Sriranjani Tapasya Santhanagopalan
-Ticketed
-6:30 pm IST
-Priyadarshini Govind | Bharatanatyam | Bharat Kalachar
-Bharat Kalachar
-Priyadarsini Govind (bharatanatyam)
-Ticketed
-6:30 pm IST
-Carnatic Vocal by Palghat Ramprasad | Narada Gana Sabha
-Narada Gana Sabha
-Palghat R Ramprasad (vocal)
-Ticketed
-6:45 pm IST
-Vocal: Malladi Brothers - Sreeramaprasad & Dr. Ravikumar (Vocal)
-The Music Academy
-Malladi Brothers - Sreeramaprasad (vocal), Ravikumar (vocal)
-Ticketed
-7:15 pm IST
-Carnatic Vocal Concert by Sid Sriram
-Kamarajar Arangam
-Sid Sriram (vocal)
-Free
 Wed, 23 Dec(14)
 , 14 events
 9:00 am IST
@@ -1294,8 +1232,7 @@ Mon, Dec
 no concerts
 22
 Tue, Dec
-12
-concerts
+no concerts
 23
 Wed, Dec
 14
