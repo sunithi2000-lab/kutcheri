@@ -572,7 +572,11 @@
    {"slug": "ragaflow-sri-nandalala-religious-trust", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/sri-nandalala-religious-trust", "follow_pdfs": false},
    {"slug": "ragaflow-gayatri-fine-arts", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/gayatri-fine-arts", "follow_pdfs": false},
    {"slug": "ragaflow-anujan-broadcasts", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/anujan-broadcasts", "follow_pdfs": false},
-   {"slug": "ragaflow-live4you", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/live4you", "follow_pdfs": false}
+   {"slug": "ragaflow-live4you", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/live4you", "follow_pdfs": false},
+   {"slug": "bhavanschennai-margazhi-2026-part2-schedule", "kind": "sabha", "url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf", "follow_pdfs": true},
+   {"slug": "ragaflow-bharatiya-vidya-bhavan", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/bharatiya-vidya-bhavan", "follow_pdfs": false},
+   {"slug": "ragaflow-maarga", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/maarga", "follow_pdfs": false},
+   {"slug": "ragaflow-vani-mahal", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/vani-mahal", "follow_pdfs": false}
  ],
  "_blocked_note": "BookMyShow, District, Bandsintown and chennaidecemberseason.com refuse automated visits (403/429); the research job checks them by web search instead."
 }

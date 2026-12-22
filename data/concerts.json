@@ -25433,6 +25433,32 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "as-2026-12-22-1000-ashyamprak",
+  "date": "2026-12-22",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "A. Shyam Prakash",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "A. Shyam Prakash",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Tue 22 Dec, 10 am, \"A. Shyam Prakash\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "bgsm-2026-12-22-1000",
   "date": "2026-12-22",
   "start": "10:00",
@@ -25705,6 +25731,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "as-2026-12-22-1130-kamaladeep",
+  "date": "2026-12-22",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Kamala Deepthi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kamala Deepthi",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Tue 22 Dec, 11.30 am, \"Kamala Deepthi\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "md-2026-12-22-1130",
@@ -26940,6 +26992,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-22-1630-smvilasini",
+  "date": "2026-12-22",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "S.M. Vilasini",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S.M. Vilasini",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Tue 22 Dec, 4.30 pm, \"S.M. Vilasini\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "cg-2026-12-22-1630",
   "date": "2026-12-22",
   "start": "16:30",
@@ -27206,6 +27284,32 @@
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
   "note": "Printed \"Jyothi Indra Yuva Utsavam – 2026 – Carnatic Concert – Vocal Event\", Tue 22 Dec, 5.30 pm, with Sudarshan Prasanna (USA) and Arnav Sudharshan (instruments not printed) (watcher snapshot of 9 Dec 2026, read 10 Dec 2026). No organiser printed (the Jyothi Indira Margazhi Yuvautsav is run by Lalitha Jewellery – not assumed); area as given for the hall in the Sabhas list. No ticket line printed.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-22-1800-niranjanas",
+  "date": "2026-12-22",
+  "start": "18:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Niranjana Srinivasan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Niranjana Srinivasan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Tue 22 Dec, 6 pm, \"Niranjana Srinivasan\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
   "fetched": "2026-10-12"
  },
  {
@@ -27891,6 +27995,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2026-12-22-1930-sangeethas",
+  "date": "2026-12-22",
+  "start": "19:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sangeetha Swaminathan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sangeetha Swaminathan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Tue 22 Dec, 7.30 pm, \"Sangeetha Swaminathan\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "yadasrs-2026-12-22-2000",
   "date": "2026-12-22",
   "start": "20:00",
@@ -28146,6 +28276,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Printed \"Sruthi Sagar (Flute)\". Listed with Kamalakiran Vinjamuri, R. Sankaranarayanan, Sunil Kumar. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed. Details updated 7 Dec 2026 from RagaFlow's listing (accompanists).",
   "fetched": "2026-12-01"
+ },
+ {
+  "id": "as-2026-12-23-1000-poornimaar",
+  "date": "2026-12-23",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Poornima Arvind",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Poornima Arvind",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Wed 23 Dec, 10 am, \"Poornima Arvind\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "bgsm-2026-12-23-1000",
@@ -28445,6 +28601,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "as-2026-12-23-1130-villianurg",
+  "date": "2026-12-23",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Villianur G. Lalitha",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Villianur G. Lalitha",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Wed 23 Dec, 11.30 am, \"Villianur G. Lalitha\" (veena) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "md-2026-12-23-1130",
@@ -29705,6 +29887,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-23-1630-vigneshsha",
+  "date": "2026-12-23",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vignesh Shankar",
+  "main_instrument": "Guitar",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Vignesh Shankar",
+    "instrument": "Guitar",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Wed 23 Dec, 4.30 pm, \"Vignesh Shankar\" (guitar) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "md-2026-12-23-1630",
   "date": "2026-12-23",
   "start": "16:30",
@@ -29935,6 +30143,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "as-2026-12-23-1800-rajeshwari",
+  "date": "2026-12-23",
+  "start": "18:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Rajeshwari Sankar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Rajeshwari Sankar",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Wed 23 Dec, 6 pm, \"Rajeshwari Sankar\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "skgk-2026-12-23-1800",
@@ -30613,6 +30847,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2026-12-23-1930-gramanatha",
+  "date": "2026-12-23",
+  "start": "19:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "G. Ramanathan",
+  "main_instrument": "Saxophone",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "G. Ramanathan",
+    "instrument": "Saxophone",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Wed 23 Dec, 7.30 pm, \"G. Ramanathan\" (saxophone) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "vvs-2026-12-24-0600",
   "date": "2026-12-24",
   "start": "06:00",
@@ -30749,6 +31009,42 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/gayatri-fine-arts",
   "source_label": "RagaFlow listing",
   "note": "Changed 21 Dec 2026: RagaFlow's listing of the festival (it credits The Hindu, 1 Dec) now prints B. Priyadarshini (veena) in this slot, earlier listed as Srikar Satish (flute), who now appears on 28 Dec at 3 pm – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-24-0900-atchayahar",
+  "date": "2026-12-24",
+  "start": "09:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Atchaya Harini",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Atchaya Harini",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Prahlad Saravanapriyan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Abhinav Arvind",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Thu 24 Dec, 9 am, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); the last co-artist's instrument not printed (mridangam given) – check before going.",
   "fetched": "2026-10-12"
  },
  {
@@ -30946,6 +31242,32 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Listed with Vittal Rangan, Patri Satishkumar. Narada Gana Sabha's Isai Natya Nataka Vizha 2026 (sabha's schedule PDF on season.mylaporetimes.com). The PDF text does not keep its table columns: slot taken from the order of the day's concerts – check the time and hall before going. Entry not printed. Details updated 7 Dec 2026 from RagaFlow's listing (accompanists).",
   "fetched": "2026-12-01"
+ },
+ {
+  "id": "as-2026-12-24-1000-dhanushana",
+  "date": "2026-12-24",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Dhanush Anantharaman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dhanush Anantharaman",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Thu 24 Dec, 10 am, \"Dhanush Anantharaman\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "gfa-2026-12-24-1000",
@@ -31232,6 +31554,42 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "as-2026-12-24-1030-akshayk",
+  "date": "2026-12-24",
+  "start": "10:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Akshay K.",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Akshay K.",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Pranavi Guruprasanna",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Karthikeya Adhinarayana Sarma",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Thu 24 Dec, 10.30 am, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); co-artists printed without instruments (violin and mridangam given, in the listing's order) – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "nsb-2026-12-24-1045",
   "date": "2026-12-24",
   "start": "10:45",
@@ -31376,6 +31734,32 @@
   "source_label": "Organiser's schedule"
  },
  {
+  "id": "as-2026-12-24-1130-vsubashri",
+  "date": "2026-12-24",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "V. Subashri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "V. Subashri",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Thu 24 Dec, 11.30 am, \"V. Subashri\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "md-2026-12-24-1130",
   "date": "2026-12-24",
   "start": "11:30",
@@ -31498,6 +31882,42 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going. Details updated 21 Dec 2026 from RagaFlow's listing of the festival (it credits The Hindu, 1 Dec) (accompanists).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-24-1200-srisrisist",
+  "date": "2026-12-24",
+  "start": "12:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sri Sri Sisters",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Sri Sri Sisters",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "Vennela Pantula",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Aadhi Ramkumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Thu 24 Dec, 12 pm, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); co-artists printed without instruments (violin and mridangam given, in the listing's order) – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ngsdmini-2026-12-24-1200",
@@ -32031,6 +32451,37 @@
   "note": ""
  },
  {
+  "id": "as-2026-12-24-1345-smithakris",
+  "date": "2026-12-24",
+  "start": "13:45",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Smitha Krishnan",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Smitha Krishnan",
+    "instrument": "Violin",
+    "role": "main"
+   },
+   {
+    "name": "Ashwath Karunakaran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Thu 24 Dec, 1.45 pm, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); the last co-artist's instrument not printed (mridangam given) – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "gfa-2026-12-24-1400",
   "date": "2026-12-24",
   "start": "14:00",
@@ -32524,6 +32975,42 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going. Details updated 21 Dec 2026 from RagaFlow's listing of the festival (it credits The Hindu, 1 Dec) (accompanists).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-24-1500-gowrisalem",
+  "date": "2026-12-24",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Gowri Salem",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Gowri Salem",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Narthana Kanagasabai",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "A.P. Mahizhan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Thu 24 Dec, 3 pm, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); co-artists printed without instruments (violin and mridangam given, in the listing's order) – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "md-2026-12-24-1500",
@@ -33196,6 +33683,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-24-1630-vyadushree",
+  "date": "2026-12-24",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "V. Yadushree",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "V. Yadushree",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Haritha Narayanan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Aishwarya Hariharan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Thu 24 Dec, 4.30 pm, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); the last co-artist's instrument not printed (mridangam given) – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "md-2026-12-24-1630",
   "date": "2026-12-24",
   "start": "16:30",
@@ -33487,6 +34010,42 @@
   "source_url": "https://www.yathraemagazine.com/jayalakshmi-sekhar-veena-concerts-margazhi-2026-six-chennai-december-season-performances/",
   "source_label": "Yathra e-magazine article",
   "note": "Printed \"24 Dec, 5:30 pm – Ramapriya & Sundara Sangeetham, Mandaveli\" (venue or organiser – not clear). From Yathra e-magazine's article \"Jayalakshmi Sekhar veena concerts Margazhi 2026: six Chennai December season performances\" (24 Nov 2026), which prints date, time and venue only (no weekday, accompanists or tickets) – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-24-1745-eranirudh",
+  "date": "2026-12-24",
+  "start": "17:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "E.R. Anirudh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "E.R. Anirudh",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B. Bhargava",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Prahalaad Vijay Varahaswami",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Thu 24 Dec, 5.45 pm, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); co-artists printed without instruments (violin and mridangam given, in the listing's order) – check before going.",
   "fetched": "2026-10-12"
  },
  {
@@ -34228,6 +34787,42 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2026-12-24-1930-krishnaram",
+  "date": "2026-12-24",
+  "start": "19:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Krishna Ramarathnam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Krishna Ramarathnam",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "M. Shrikanth",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Puttur T. Nikshith",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Thu 24 Dec, 7.30 pm, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); the violinist printed without an instrument – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "vvs-2026-12-25-0600",
   "date": "2026-12-25",
   "start": "06:00",
@@ -34321,6 +34916,37 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "as-2026-12-25-0800-vigneshsha",
+  "date": "2026-12-25",
+  "start": "08:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Vignesh Shankar",
+  "main_instrument": "Guitar",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Vignesh Shankar",
+    "instrument": "Guitar",
+    "role": "main"
+   },
+   {
+    "name": "Anuraag",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Fri 25 Dec, 8 am, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); the last co-artist's instrument not printed (mridangam given) – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "bgshtag-2026-12-25-0900",
   "date": "2026-12-25",
   "start": "09:00",
@@ -34391,6 +35017,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "as-2026-12-25-0900-madhavipra",
+  "date": "2026-12-25",
+  "start": "09:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Madhavi Prakash",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Madhavi Prakash",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Aparna Thyagarajan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Harith Venkatachalam",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Fri 25 Dec, 9 am, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); co-artists printed without instruments (violin and mridangam given, in the listing's order) – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-25-0900-vidarshana",
@@ -34633,6 +35295,32 @@
   "source_label": "RagaFlow listing",
   "note": "Listed with Yella Venkateshwara Rao (instruments not printed). Artists as in the sabha's schedule PDF; time and hall from RagaFlow's listing. Entry not printed.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-25-1000-vaishnavir",
+  "date": "2026-12-25",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Vaishnavi Ramadas",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vaishnavi Ramadas",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Fri 25 Dec, 10 am, \"Vaishnavi Ramadas\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "pmf-2026-12-25-1000",
@@ -34950,6 +35638,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-25-1030-kanepallib",
+  "date": "2026-12-25",
+  "start": "10:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Kanepalli Brothers",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Kanepalli Brothers",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "Swasinya Jayaraman",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Jagannathan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Fri 25 Dec, 10.30 am, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); co-artists printed without instruments (violin and mridangam given, in the listing's order) – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "nsb-2026-12-25-1045",
   "date": "2026-12-25",
   "start": "10:45",
@@ -35048,6 +35772,32 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "as-2026-12-25-1130-sowmyasubr",
+  "date": "2026-12-25",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Sowmya Subramanian",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sowmya Subramanian",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Fri 25 Dec, 11.30 am, \"Sowmya Subramanian\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "sciran-2026-12-25-1145",
   "date": "2026-12-25",
   "start": "11:45",
@@ -35144,6 +35894,42 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going. Details updated 21 Dec 2026 from RagaFlow's listing of the festival (it credits The Hindu, 1 Dec) (accompanists).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-25-1200-deepthisur",
+  "date": "2026-12-25",
+  "start": "12:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Deepthi Suresh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Deepthi Suresh",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Bhairavi Raman",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Nanthesh Sivarajah",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Fri 25 Dec, 12 pm, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); co-artists printed without instruments (violin and mridangam given, in the listing's order) – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ngsdmini-2026-12-25-1200",
@@ -35628,6 +36414,42 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's listing (it credits Chennai Fine Arts' schedule banners): \"Free entry\".",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-25-1330-saradakart",
+  "date": "2026-12-25",
+  "start": "13:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sarada Karthik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sarada Karthik",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Vikram Iyer",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Chandrasekar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Fri 25 Dec, 1.30 pm, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); the last co-artist's instrument not printed (mridangam given) – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ma-2026-12-25-1330",
@@ -36248,6 +37070,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-25-1500-arunmahade",
+  "date": "2026-12-25",
+  "start": "15:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Arun Mahadevan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Arun Mahadevan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Shiva Ramamurthi",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Ganamurthy",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Fri 25 Dec, 3 pm, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); the last co-artist's instrument not printed (mridangam given) – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "skgk-2026-12-25-1500",
   "date": "2026-12-25",
   "start": "15:00",
@@ -36815,6 +37673,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-25-1630-harikishan",
+  "date": "2026-12-25",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Hari Kishan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Hari Kishan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Indalur Shyam Raghav",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "G.N. Bhuvan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Fri 25 Dec, 4.30 pm, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); co-artists printed without instruments (violin and mridangam given, in the listing's order) – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "spmsc-2026-12-25-1630",
   "date": "2026-12-25",
   "start": "16:30",
@@ -37111,6 +38005,42 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/ttvv",
   "source_label": "RagaFlow listing",
   "note": "From RagaFlow's listing of TTVV Trust's programme (read 12 Dec 2026). Entry not printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-25-1745-vivekmoozh",
+  "date": "2026-12-25",
+  "start": "17:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vivek Moozhikulam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vivek Moozhikulam",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Vignesh Thyagarajan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sannath Parameswaran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Fri 25 Dec, 5.45 pm, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); the last co-artist's instrument not printed (mridangam given) – check before going.",
   "fetched": "2026-10-12"
  },
  {
@@ -38059,6 +38989,42 @@
   "source_url": "https://ragarasa.in/events/r-suryaprakash-carnatic-music-concert-schedule-2026-27",
   "source_label": "Ragarasa listing",
   "note": "Printed \"TTVV Trust @ Tattvaloka\", Fri 25 Dec, 7 pm. From ragarasa.in's \"R. Suryaprakash – Carnatic music concert schedule 2026–27\" page (read 30 Nov 2026); the page marks it \"Free\" but also says tickets are priced per day, so entry is not stated here. Accompanists not listed. Time changed 12 Dec 2026 from 7 pm to 7.15 pm and accompanists added from RagaFlow's listing of TTVV Trust's programme (13th Annual Margazhi Music & Dance Mela; ragarasa.in printed 7 pm) – check the time.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-25-1930-nskamakshi",
+  "date": "2026-12-25",
+  "start": "19:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "N.S. Kamakshi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "N.S. Kamakshi",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Anayampatti G. Venkatasubramaniam",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Nochur Nagaraj",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026, Fri 25 Dec, 7.30 pm, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); the violinist printed without an instrument – check before going.",
   "fetched": "2026-10-12"
  },
  {
@@ -45845,6 +46811,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-28-1000-srbhargavi",
+  "date": "2026-12-28",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "S.R. Bhargavi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S.R. Bhargavi",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Mon 28 Dec, 10 am, \"S.R. Bhargavi\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "bgsm-2026-12-28-1000",
   "date": "2026-12-28",
   "start": "10:00",
@@ -46224,6 +47216,32 @@
   "source_label": "Organiser's website",
   "note": "Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-28-1130-harishvenk",
+  "date": "2026-12-28",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Harish Venkataraman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Harish Venkataraman",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Mon 28 Dec, 11.30 am, \"Harish Venkataraman\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "sciham-2026-12-28-1145",
@@ -49396,6 +50414,32 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "as-2026-12-29-1000-deepikanan",
+  "date": "2026-12-29",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Deepika Nandika",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Deepika Nandika",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Tue 29 Dec, 10 am, \"Deepika Nandika\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "bgsm-2026-12-29-1000",
   "date": "2026-12-29",
   "start": "10:00",
@@ -49796,6 +50840,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "as-2026-12-29-1130-aaryasuri",
+  "date": "2026-12-29",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Aarya Suri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aarya Suri",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Tue 29 Dec, 11.30 am, \"Aarya Suri\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "sciham-2026-12-29-1145",
@@ -53473,6 +54543,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-30-1130-pranathi",
+  "date": "2026-12-30",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Pranathi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Pranathi",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Wed 30 Dec, 11.30 am, \"Pranathi\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "ma-2026-12-30-1145",
   "date": "2026-12-30",
   "start": "11:45",
@@ -55265,6 +56361,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-30-1630-samanvitha",
+  "date": "2026-12-30",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Samanvitha",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Samanvitha",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Wed 30 Dec, 4.30 pm, \"Samanvitha\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "tis-2026-12-30-1645",
   "date": "2026-12-30",
   "start": "16:45",
@@ -55533,14 +56655,14 @@
     "role": "main"
    }
   ],
-  "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Bharatiya Vidya Bhavan, Mylapore",
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
   "area": "Mylapore",
-  "source_url": "https://www.yathraemagazine.com/jayalakshmi-sekhar-veena-concerts-margazhi-2026-six-chennai-december-season-performances/",
-  "source_label": "Yathra e-magazine article",
-  "note": "Printed \"30 Dec, 6:00 pm – BVB Mylapore\"; organiser not named. From Yathra e-magazine's article \"Jayalakshmi Sekhar veena concerts Margazhi 2026: six Chennai December season performances\" (24 Nov 2026), which prints date, time and venue only (no weekday, accompanists or tickets) – check before going.",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed \"30 Dec, 6:00 pm – BVB Mylapore\"; organiser not named. From Yathra e-magazine's article \"Jayalakshmi Sekhar veena concerts Margazhi 2026: six Chennai December season performances\" (24 Nov 2026), which prints date, time and venue only (no weekday, accompanists or tickets) – check before going. Organiser found 23 Dec 2026: Bhavan's Margazhi Mahotsav 2026, second part – the Kendra's schedule PDF (dated by RagaFlow's listing) prints Jayalakshmi Sekhar, veena, Wed 30 Dec, 6 pm, PAC Hall (2nd floor), free, all are welcome.",
   "fetched": "2026-10-12"
  },
  {
@@ -56236,6 +57358,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2026-12-30-1930-jayamangal",
+  "date": "2026-12-30",
+  "start": "19:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Jayamangala Krishnamani",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Jayamangala Krishnamani",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Wed 30 Dec, 7.30 pm, \"Jayamangala Krishnamani\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-31-0700-sreeranjan",
   "date": "2026-12-31",
   "start": "07:00",
@@ -56915,6 +58063,32 @@
   "note": "",
   "fetched": "2026-10-16",
   "source_label": "Organiser's schedule"
+ },
+ {
+  "id": "as-2026-12-31-1130-rishabhkau",
+  "date": "2026-12-31",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Rishabh Kaushik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Rishabh Kaushik",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Thu 31 Dec, 11.30 am, \"Rishabh Kaushik\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "md-2026-12-31-1130",
@@ -58529,6 +59703,32 @@
   "note": "Details updated 8 Dec 2026 from Bharat Kalachar's own page (accompanists)."
  },
  {
+  "id": "as-2026-12-31-1630-hemalatham",
+  "date": "2026-12-31",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Hemalatha Mani",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Hemalatha Mani",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Thu 31 Dec, 4.30 pm, \"Hemalatha Mani\" (veena) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "md-2026-12-31-1630",
   "date": "2026-12-31",
   "start": "16:30",
@@ -58701,6 +59901,32 @@
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
   "note": "\"Nadha Laya Mahotsavam – 2026 – 2027\" (30 Dec – 3 Jan) at Sri Durga Lakshmi Saraswathi Temple, Madanandapuram, from chennaievent.com's season listing (watcher snapshot 26 Nov 2026; read 27 Nov 2026). Printed \"Vocal Event\". Listed with B.V. Raghavendra Rao, Kallidaikurichi S. Sivakumar, Madipakkam A. Murali (instruments not printed). No organiser or ticket line printed. Organiser and entry found 3 Dec 2026: chennaievent.com's event pages for the series print the organiser \"Jai Sathguru Fine Arts - Regd. Porur\" and \"Free\" (e.g. https://www.chennaievent.com/event-view.php?event_id=NTY5MTM=).",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-31-1800-shreyadevn",
+  "date": "2026-12-31",
+  "start": "18:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Shreya Devnath",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Shreya Devnath",
+    "instrument": "Violin",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Thu 31 Dec, 6 pm, \"Shreya Devnath\" (violin) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
   "fetched": "2026-10-12"
  },
  {
@@ -59232,6 +60458,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2026-12-31-1930-monalibala",
+  "date": "2026-12-31",
+  "start": "19:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Monali Bala",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Monali Bala",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Thu 31 Dec, 7.30 pm, \"Monali Bala\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "vvs-2027-01-01-0600",
   "date": "2027-01-01",
   "start": "06:00",
@@ -59545,6 +60797,32 @@
   "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
   "note": "Details updated 8 Dec 2026 from Bharat Kalachar's own page (accompanists)."
+ },
+ {
+  "id": "as-2027-01-01-1130-viswashari",
+  "date": "2027-01-01",
+  "start": "11:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Viswas Hari",
+  "main_instrument": "Mandolin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Viswas Hari",
+    "instrument": "Mandolin",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Fri 1 Jan, 11.30 am, \"Viswas Hari\" (mandolin) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "kfa-2027-01-01-1130",
@@ -60223,6 +61501,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2027-01-01-1700-dhanyadine",
+  "date": "2027-01-01",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dhanya Dinesh Rudrapatnam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dhanya Dinesh Rudrapatnam",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Fri 1 Jan, 5 pm, \"Dhanya Dinesh Rudrapatnam\" (vocal) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "bk-2027-01-01-1730-giridharan",
   "date": "2027-01-01",
   "start": "17:30",
@@ -60360,6 +61664,32 @@
   "source_label": "Organiser's website",
   "note": "Listed as a \"Double Mridangam Concert\", with Rishabh Ranganathan, Sherthalai Ananthakrishnan, Akshay Anantapadmanabhan. Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-11-21"
+ },
+ {
+  "id": "as-2027-01-01-1830-jayapradha",
+  "date": "2027-01-01",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Jayapradha",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Jayapradha",
+    "instrument": "Flute",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Bharatiya Vidya Bhavan, Chennai Kendra",
+  "festival": "Bhavan's Margazhi Mahotsav 2026 (second part)",
+  "venue": "Bharatiya Vidya Bhavan Mini Hall – PAC Ramasamy Hall (2nd floor), East Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.bhavanschennai.org/assets/images/event/15122026_BHAVANS_Margazhi_Cultural_2027_Programme_Schedule.pdf",
+  "source_label": "Organiser's schedule (PDF)",
+  "note": "Printed Fri 1 Jan, 6.30 pm, \"Jayapradha\" (flute) in Bhavan's Margazhi Mahotsav 2026, second edition, PAC Hall (2nd floor), \"Free, all are welcome\" – date from RagaFlow's listing of the Kendra's part-2 schedule PDF (read 23 Dec 2026), time and artist as in the PDF. Accompanists not printed.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "kfa-2027-01-01-1830",

@@ -109,3 +109,12 @@ _append("Bharatiya Vidya Bhavan, Chennai Kendra", "Note 21 Dec 2026: Mylapore Ti
 _append("Bharatiya Vidya Bhavan, Chennai Kendra", "Note 22 Dec 2026: chennaievent.com is back online; seven concerts of the second part on 20–21 Dec (Bhavan Mini Hall, PAC Ramasamy Hall) added, entry Free per Mylapore Times; the listing (watcher run of 20 Dec) shows no second-part concerts after 21 Dec yet.")
 _append("Shakthi Sangita Sabha", "Note 22 Dec 2026: the sabha's hall is on the 2nd floor of Shakthi Palace, Anbu Nagar (sabha's website); chennaievent.com prints the 31 Dec concert and about a dozen other concerts (25 Dec – 1 Jan) at \"Shakthi Palace AC Kalyana Mandapam\" without an organiser – those are listed without one.")
 _append("Thumbai Centre for Arts", "Note 22 Dec 2026: chennaievent.com prints Spoorthi Rao's 24 Jan concert (now with accompanists) as \"December Music Season – 2026\" at Sasthri Hall, with Sid Sriram at 6.30 pm the same day under the same title and two 23 Jan concerts (Keerthana Sreeram, Akkarai Sisters) as \"Music Season Concerts – 2026\" – no organiser printed, so those three are listed without one.")
+
+# 2026-12-23: Maarga (new – Grand Annual Music Festival 2026 on RagaFlow), Bharatiya Vidya Bhavan (second part 22 Dec – 1 Jan from the Kendra's own PDF, dated by RagaFlow).
+ORGS += [
+    ("Maarga", FEST, PUB, "Abhiramapuram", "Shri Sundara Panduranga Mandir, Dr. Ranga Road, Abhiramapuram",
+     "Grand Annual Music Festival 2026 · 24–25 Dec 2026",
+     "Seventeen free concerts (\"ALL ARE WELCOME\"), 8 or 9 am to 7.30 pm on 24 and 25 Dec, at the Shri Sundara Panduranga Mandir, Abhiramapuram, from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026). Instruments are printed only for some co-artists.",
+     "https://ragaflow.com/season/2026/organizer/maarga"),
+]
+_append("Bharatiya Vidya Bhavan, Chennai Kendra", "Note 23 Dec 2026: the Kendra's own part-2 schedule PDF (bhavanschennai.org, \"Margazhi Cultural 2027 Programme Schedule\": 13 Dec – 1 Jan, PAC Hall, 2nd floor, no concerts on 26–27 Dec) is now dated on RagaFlow's listing: 28 concerts from 22 Dec to 1 Jan added (free, all are welcome; accompanists not printed) and Jayalakshmi Sekhar's 30 Dec veena concert, listed earlier without an organiser, is now under the Kendra. A 1 Jan 10 am Thevaram recital is not listed here.")
