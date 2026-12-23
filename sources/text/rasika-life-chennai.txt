@@ -1,27 +1,27 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-22T22:19Z
+# fetched 2026-12-23T19:31Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(217)
-, 217 concerts
+(203)
+, 203 concerts
 Today
-(14)
-, 14 concerts
+(15)
+, 15 concerts
 This weekend
 (35)
 , 35 concerts
 This week
-(84)
-, 84 concerts
+(70)
+, 70 concerts
 All cities
 Chennai
-(217)
-, 217 concerts
+(203)
+, 203 concerts
 Bengaluru
-(31)
-, 31 concerts
+(30)
+, 30 concerts
 Mylapore
 (3)
 , 3 concerts
@@ -29,78 +29,6 @@ Free only
 (off)
 List
 WhatsApp text
-Wed, 23 Dec(14)
-, 14 events
-9:00 am IST
-Vocal: Delhi V. Muthukumar (Vocal)
-The Music Academy
-Delhi V. Muthukumar (vocal)
-Ticketed
-11:45 am IST
-Vocal: Shruthi Shankar Kumar (Vocal)
-The Music Academy
-Shruthi Shankar Kumar (vocal)
-Ticketed
-1:30 pm IST
-Vocal: S.Adithyanarayanan (Vocal)
-The Music Academy
-Adithyanarayanan Shankar (vocal)
-Ticketed
-2:30 pm IST
-A Carnatic Shot - Echo Chamber by Sumesh Narayanan
-Beachville Coffee Roasters
-Sumesh Narayanan (percussion)
-Ticketed
-3:30 pm IST
-Carnatic Vocal by Gayathri Venkatraghavan | Narada Gana Sabha
-Narada Gana Sabha
-Gayathri Venkataraghavan (vocal)
-Ticketed
-4:00 pm IST
-Vocal: Abhishek Raghuram (Vocal)
-The Music Academy
-Abhishek Raghuram (vocal)
-Ticketed
-4:00 pm IST
-Carnatic Violin Trio Concert by A Kanyakumari, Embar Kannan & L Ramakrishnan
-Krishna Gana Sabha
-A. Kanyakumari (violin), Embar S Kannan (violin), L Ramakrishnan (violin), Patri Satish Kumar (mridangam) and 1 more
-Ticketed
-4:00 pm IST
-4.00 PM | Kruthi Vittal | 6.30 PM | K Gayatri | Charsur Arts Foundation
-My Bungalow
-Kruthi Vittal, Kruthi Bhat
-Ticketed
-4:00 pm IST
-4.00 PM NISHA RAJAGOPALAN (Vocal) | 6.30 PM P. UNNIKRISHNAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam
-Nisha Rajagopalan (vocal)
-Ticketed
-4:30 pm IST
-Carnatic Vocal Concert by Vishaka Hari
-Kamarajar Arangam
-Vishakha Hari (harikatha)
-Free
-6:30 pm IST
-Carnatic Vocal by Sikkil C Gurucharan | Narada Gana Sabha
-Narada Gana Sabha
-Sikkil Gurucharan (vocal)
-Ticketed
-6:45 pm IST
-Violin Duet: Sangita Kalanidhi Lalgudi G.J.R.Krishnan & Sangita Kalanidhi Lalgudi Vijayalakshmi (Violin Duet)
-The Music Academy
-Sangita Kalanidhi Lalgudi G.J.R.Krishnan (violin duet), Sangita Kalanidhi Lalgudi Vijayalakshmi (violin duet)
-Ticketed
-7:00 pm IST
-Bharatanatyam Duet by Shijith Nambiar & Parvathy Menon
-Krishna Gana Sabha
-Shijith Nambiar (bharatanatyam), Parvathy Menon (bharatanatyam)
-Ticketed
-7:15 pm IST
-Carnatic Vocal Concert by Sudha Ragunathan
-Kamarajar Arangam
-Sudha Ragunathan (vocal)
-Free
 Thu, 24 Dec(15)
 , 15 events
 9:00 am IST
@@ -1235,8 +1163,7 @@ Tue, Dec
 no concerts
 23
 Wed, Dec
-14
-concerts
+no concerts
 24
 Thu, Dec
 15

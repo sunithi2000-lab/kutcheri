@@ -1,7 +1,7 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-22T22:19Z
+# fetched 2026-12-23T19:31Z
 Today's Visitors
-15479
+25405
 Upcoming Program Venues Name & Address
 «
 PREVIOUS
@@ -11,6 +11,11 @@ NEXT
 Anandam (A free home for Senior Citizen)
 Anna Main Road, Gangai Nagar,
 Kallikuppam, Ambattur, 7358562849, 044 2686 0366
+December 2026 Events Count
+1
+APL Global School Campus (Janaki Ammal Auditorium)
+Anand Nagar Main Road
+Thoraipakkam, 9787574158/8610649198
 December 2026 Events Count
 1
 Arkay Convention Center
@@ -216,6 +221,11 @@ New No 45 Old No 16, Musiri Subramanian Road/ Oliver Road, LANDMARK: Next Isabel
 Mylapore, 044 2499 7755, 044 2499 7755
 December 2026 Events Count
 41
+Nandalala (NGGS)
+Sri Ranga Vilasam No:8
+Dr. Ranga Road, 9840911998
+December 2026 Events Count
+2
 Narada Gana Sabha - Main Hall
 #314, TTK Road
 Alwarpet, 044 2499 3201
@@ -285,7 +295,7 @@ Sasthri Hall (Srinivasa Sastri Hall - Auditorium)
 Luz Church Rd, Kapali Thottam, Near Mylapore Club Auditorium (044) 24460767, (044) 24997608 Luz Church Road,
 Mylapore, 044 24997608, 044 24460767 or 044 24997608
 December 2026 Events Count
-20
+25
 Sastra University - Chennai Campus
 Vadapalani (Behind AVM Theatre)
 Vadapalani, 04362 350001 ext 9
@@ -336,6 +346,11 @@ Sri Ramanujar Millenium Hall (above HDFC Bank)
 Mylapore
 December 2026 Events Count
 36
+Sri Sairam Hall
+14, 24th Street, Thillai Ganga Nagar
+Nanganallur
+December 2026 Events Count
+1
 Sri Sankara Vidyashramam Mat. Hr. Sec.School Auditorium
 No:1, Kamaraj Nagar , 6th East Street
 Thiruvanmiyur, 044 2448 8672
@@ -355,7 +370,7 @@ Srikara Anjaneya Raghavendra Sannidhanam
 No:8 Salai Street, (Near R.R. Sabha)
 Girija Garden, Mylapore, 9841054106/9677216295
 December 2026 Events Count
-10
+11
 Sringeri Bharathi Vidyashram
 Number 20, Venkatanarayana Road Parthasarathi Puram
 T. Nagar, 04424348964 , 04424348964
@@ -381,6 +396,11 @@ Bus Terminus, n54, Burkit Rd
 Parthasarathy Puram, 044 2434 2551
 December 2026 Events Count
 1
+Tag Auditorium (Ramakrishna Mission Higher Secondary School)
+No 54, Burkit Road Entrance: School Gate Dandapani St - Burkit Road
+T. Nagar, 09840619255, 044-24346716/044 - 2644 2823
+December 2026 Events Count
+1
 TAG Center (Alwarpet)
 TT Krishnamachari Rd, CIT Colony
 Alwarpet , 044 24672741 / 9444320292, 044 49856663
@@ -395,7 +415,7 @@ Tattvaloka Sri Abhinava Vidyatirtha Memorial Hall
 76, Eldams Rd
 Teynampet, 24328124/25/26
 December 2026 Events Count
-2
+3
 The Kalyan Nagar Association Hall
 29, T.M. Soundarajan Salai - West Circular Road, Mandavelipakkam
 Mandaveli, 044 2495 2997

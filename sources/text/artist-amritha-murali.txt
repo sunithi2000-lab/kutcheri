@@ -1,27 +1,17 @@
 # https://amrithamurali.com/concerts.html
-# fetched 2026-12-22T22:19Z
+# fetched 2026-12-23T19:31Z
 Skip to content
 Concerts
 Chennai
 NEXT
-Tuesday 22 December
-4:00 pm
-Shri Parthasarathy Swami Sabha
+Thursday 24 December
+6:15 pm
+Charsur
 View all upcoming ↓
 Margazhi Season
 December 2026 – January 2027
 View Schedule
 Upcoming concerts
-CHENNAI
-22
-December
-Ticketed
-Shri Parthasarathy Swami Sabha
-Tuesday · 4:00 pm
-Violin: L Ramakrishnan
-Mridangam: NC Bharadwaj
-Ghatam: N Guruprasad
-Add to Calendar
 CHENNAI
 24
 December
@@ -104,6 +94,13 @@ Kanjira: Anirudh Athreya
 Add to Calendar
 Recently
 CHENNAI
+22
+December
+Shri Parthasarathy Swami Sabha
+Violin: L Ramakrishnan
+Mridangam: NC Bharadwaj
+Ghatam: N Guruprasad
+CHENNAI
 21
 December
 The Music Academy
@@ -150,9 +147,4 @@ Sunaadalahari
 Violin: RK Shriramkumar
 Mridangam: NC Bharadwaj
 Ghatam: N Guruprasad
-CHENNAI
-7
-December
-Sri Vidyatirtha Foundation
-Sringeri Pravachana Mandapam, RA Puram
 © 2026 Amritha Murali

@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2420
-# fetched 2026-12-22T22:19Z
+# fetched 2026-12-23T19:31Z
 Select Language
 English
 Tamil
@@ -20,12 +20,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-6 days shown
-22 December 2026
-Tuesday
-Meenakshi Vijayam | Artists of Kalakshetra Foundation | Kalakshetra Foundation
-Bharata Kalakshetra Foundation, Chennai
-6:00 PM
+5 days shown
 23 December 2026
 Wednesday
 Koorma Avatharam | Artists of Kalakshetra Foundation | Kalakshetra Foundation

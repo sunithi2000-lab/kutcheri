@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304
-# fetched 2026-12-22T22:19Z
+# fetched 2026-12-23T19:31Z
 Select Language
 English
 Tamil
@@ -23,12 +23,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-16 days shown
-22 December 2026
-Tuesday
-4.00 PM AMRITHA MURALI (Vocal) | 6.30 PM RAMANA BALACHANDHRAN (Veena) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam, Chennai
-4:00 PM
+15 days shown
 23 December 2026
 Wednesday
 4.00 PM NISHA RAJAGOPALAN (Vocal) | 6.30 PM P. UNNIKRISHNAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA

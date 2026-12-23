@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2293
-# fetched 2026-12-22T22:19Z
+# fetched 2026-12-23T19:31Z
 Select Language
 English
 Tamil
@@ -22,12 +22,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-15 days shown
-22 December 2026
-Tuesday
-CARNATICA BROTHERS - Vocal | 4 :00 PM | Smt. VISAKA HARI - Upanyasam | 6:30 PM | Mylapore Fine Arts Club
-The Mylapore Fine Arts Club, Chennai
-4:00 PM
+14 days shown
 23 December 2026
 Wednesday
 ISAI PAYANAM – Classical meets Film – Dr. CHARULATHA MANI | 4 :00 PM | MALLADI BROTHERS - Vocal | 6:30 PM | Mylapore Fine Arts Club
