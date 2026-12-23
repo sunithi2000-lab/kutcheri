@@ -118,3 +118,6 @@ ORGS += [
      "https://ragaflow.com/season/2026/organizer/maarga"),
 ]
 _append("Bharatiya Vidya Bhavan, Chennai Kendra", "Note 23 Dec 2026: the Kendra's own part-2 schedule PDF (bhavanschennai.org, \"Margazhi Cultural 2027 Programme Schedule\": 13 Dec – 1 Jan, PAC Hall, 2nd floor, no concerts on 26–27 Dec) is now dated on RagaFlow's listing: 28 concerts from 22 Dec to 1 Jan added (free, all are welcome; accompanists not printed) and Jayalakshmi Sekhar's 30 Dec veena concert, listed earlier without an organiser, is now under the Kendra. A 1 Jan 10 am Thevaram recital is not listed here.")
+
+# 2026-12-24: Shakthi Sangita Sabha – three more Shakthi Palace evenings on chennaievent.com printed without an organiser.
+_append("Shakthi Sangita Sabha", "Note 24 Dec 2026: chennaievent.com (watcher run of 22 Dec) prints three more \"Vocal Concert\" evenings at Shakthi Palace AC Kalyana Mandapam without an organiser – 23 Dec 6.15 pm Dr. Gayathri Girish, 24 Dec 4.15 pm Padmashree Srinivasan (theme G.N. Balasubramanian) and 6.15 pm Gokul Chandramouli – listed without one.")

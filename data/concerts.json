@@ -30305,6 +30305,47 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "as-2026-12-23-1815-drgayathri",
+  "date": "2026-12-23",
+  "start": "18:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. Gayathri Girish",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. Gayathri Girish",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B. Ananthakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Melakaveri K. Balaji",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "N. Guruprasad",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Vocal Concert\", Wed 23 Dec, 6.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with B. Ananthakrishnan, Melakaveri K. Balaji and N. Guruprasad (instruments not printed – usual ones given) (watcher snapshot of 22 Dec 2026, read 24 Dec 2026). No organiser or ticket line printed (Shakthi Sangita Sabha's hall is in the same building – not assumed).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "abst-2026-12-23-1830",
   "date": "2026-12-23",
   "start": "18:30",
@@ -33683,6 +33724,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-24-1615-padmashree",
+  "date": "2026-12-24",
+  "start": "16:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Padmashree Srinivasan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Padmashree Srinivasan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "M. Vijay",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sannath Parameswaran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Vocal Concert – Theme G.N. Balasubramanian\", Thu 24 Dec, 4.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with M. Vijay and Sannath Parameswaran (instruments not printed – usual ones given) (watcher snapshot of 22 Dec 2026, read 24 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-24-1630-vyadushree",
   "date": "2026-12-24",
   "start": "16:30",
@@ -34140,6 +34217,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "\"Arudra\" special concert. Listed with V.S. Gokul, Poongulam Subramanian. No category printed (vocal assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "as-2026-12-24-1815-gokulchand",
+  "date": "2026-12-24",
+  "start": "18:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Gokul Chandramouli",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Gokul Chandramouli",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Shiva Ramamurthy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ajay Gopi",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
+  "source_label": "chennaievent.com listing",
+  "note": "Printed \"Vocal Concert\", Thu 24 Dec, 6.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with Shiva Ramamurthy and Ajay Gopi (instruments not printed – violin and mridangam given) (watcher snapshot of 22 Dec 2026, read 24 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "abst-2026-12-24-1830",
