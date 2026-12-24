@@ -1,9 +1,19 @@
 # https://www.nithyasree.com/
-# fetched 2026-12-24T19:31Z
-Looking for a domain?
-Sav.com has some of the best prices. Learn more
-This website is coming soon! Build your website for free on Sav.com
-Domains on Sav come with free Privacy Protection, DNS, SSL, and More.
+# fetched 2026-12-24T22:07Z
+News
+Entertainment
+Weather
+Sports
+Finance
+Lifestyle
+Health
+Travel
+Sign-up
+LOGIN
+User Name *
+Password *
+Sign-up Forgot Password?
+Login
 Top Stories
 Adrian Solmere
 Russia and Ukraine exchange 1,000 prisoners in opening stage of swap
@@ -23,7 +33,6 @@ Adrian Solmere
 Venezuela begins releasing prisoners after presidential pardons
 Nolan Veycroft
 Nvidia reportedly pauses shipments of some AI chips to China
-ADVERTISEMENT
 Breaking News
 Nolan Veycroft
 Sainsbury’s investigates cyber incident affecting food pre-orders
@@ -68,7 +77,6 @@ Callen Ordelis
 US producer prices edge lower as goods prices fall
 Callen Ordelis
 Brisbane and Perth lead Australia’s housing downturn
-ADVERTISEMENT
 Quick Links
 News
 Entertainment
@@ -81,6 +89,11 @@ About Us
 Terms and conditions
 Privacy Policy
 Copyright © 2026 ParkLogic Pty Ltd | All Rights Reserved
-Privacy Preferences
-We and our partners share information on your use of this website to help improve your experience. For more information, or to opt out click the Do Not Sell My Information button below.
-Consent Do Not Sell My Information
+×
+Sign Up
+Name *
+Email Address *
+Password *
+Confirm your Password *
+I confirm that I have read and agree to the Terms of Service and Privacy Policy.
+Submit
