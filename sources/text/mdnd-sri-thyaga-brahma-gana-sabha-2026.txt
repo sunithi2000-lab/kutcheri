@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2302
-# fetched 2026-12-23T22:04Z
+# fetched 2026-12-24T19:31Z
 Select Language
 English
 Tamil
@@ -15,12 +15,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-26 days shown
-23 December 2026
-Wednesday
-Harikatha on THIRUMURAIYIL THIRUMAL by Vid. Dushyanth Sridhar | Sri Thyaga Brahma Gana Sabha
-Vani Mahal, Chennai
-6:30 PM
+25 days shown
 24 December 2026
 Thursday
 Carnatic Vocal by K.S.Vishnudev | Sri Thyaga Brahma Gana Sabha

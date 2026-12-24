@@ -1,13 +1,9 @@
 # https://www.jayanthikumaresh.com/schedule/
-# fetched 2026-12-23T22:04Z
+# fetched 2026-12-24T19:31Z
 JAYANTHI KUMARESH
 JK
 SCHEDULE
 UPCOMING SCHEDULE
-Date / Time : Dec 24, 2026 / 8:10 am
-Venue :
-LecDem - Pathbreakers and Parampara - Music Academy, Chennai
-December Music Conference
 Date / Time : Dec 26, 2026 / 4:00 pm
 Venue :
 Veena Concert - Music Academy, Margazhi music festival, 2026, Chennai
@@ -29,6 +25,10 @@ Venue :
 Collaboration with Pianist Anil Srinivasan, Kalakshetra, Chennai
 Margazhi music festival, 2026
 PAST SCHEDULE
+Date / Time : Dec 24, 2026 / 8:10 am
+Venue :
+LecDem - Pathbreakers and Parampara - Music Academy, Chennai
+December Music Conference
 Date / Time : Dec 20, 2026 / 6:30 pm
 Venue :
 Veena Concert - Mylapore Fine Arts, Chennai
@@ -65,10 +65,6 @@ Date / Time : Nov 14, 2026 / 8:00 pm
 Venue :
 Jayanthi Kumaresh Academy of Veena
 Online
-Date / Time : Oct 31, 2026 / 11:55 pm
-Venue :
-The Barbican Center, London
-Darbar Festival
 PHOTO CREDIT: VINAY DUTTA, USHA KRIS & BALU MASTI
 © 2024 JAYANTHI KUMARESH | ALL RIGHTS ARE RESERVED
 SUBSCRIBE TO OUR

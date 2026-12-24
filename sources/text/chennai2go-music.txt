@@ -1,5 +1,5 @@
 # https://chennai2go.in/events/music
-# fetched 2026-12-23T19:31Z
+# fetched 2026-12-24T19:31Z
 Skip to content
 City2Go app
 Free on Google Play
@@ -12,7 +12,7 @@ Categories
 Music
 MUSIC
 Live Music, Concerts & Kutcheris in Chennai
-40 events coming up across Chennai: mostly music (40). 2 are free.
+39 events coming up across Chennai: mostly music (39). 2 are free.
 Follow
 All upcoming
 Today
@@ -20,21 +20,6 @@ Tomorrow
 This Weekend
 This Week
 Today
-Thursday 24 December
-Shri Kanchi Mahaswamy Sangeetha Samarpanam 2026
-5:00 PM · Asthiga Samajam, Teynampet
-Runs until Sun 27 Dec
-BT Studio – Like It's Christmas
-6:00 PM · The Beach Terrace – Bay | Bar | Kitchen, East Coast Road (ECR)
-₹500
-PARTNER
-OddFounder
-FOR FOUNDERS · SUNDAYS, 1 PM · CHENNAI
-Six founders.
-No pitching.
-A supper club for founders and business owners, over Sunday lunch in Chennai. Stages and sectors are mixed, and nobody pitches.
-See how it works
-Tomorrow
 Friday 25 December
 Margazhiyil Makkalisai Season 07 2026
 2:00 PM · Pachaiyappa's College, Chetpet & Kilpauk
@@ -45,8 +30,15 @@ Live Karaoke by Mic Mates
 The Christmas Ball Featuring the Blue Birds
 8:45 PM · Bay 146, Cathedral Road & Gopalapuram
 ₹250
-Saturday
-26 December
+PARTNER
+OddFounder
+FOR FOUNDERS · SUNDAYS, 1 PM · CHENNAI
+Six founders.
+No pitching.
+A supper club for founders and business owners, over Sunday lunch in Chennai. Stages and sectors are mixed, and nobody pitches.
+See how it works
+Tomorrow
+Saturday 26 December
 Issai Sangamam Live Music Concert
 6:30 AM · Avadi
 Chennai Drum Fest 2026
@@ -57,17 +49,21 @@ Runs until Sun 27 Dec
 Jamming Night - Chennai
 8:00 PM · Kreate by Kraft, Nandanam
 ₹299+
-Hosting something in Chennai?
-List your event free, or get it featured on the site.
-Submit an event
 Sunday
 27 December
 Malladi Brothers Classical Concert
 4:30 PM · Bharat Kalachar, T. Nagar
 Malladi Brothers Present Classical Concert
 4:30 PM · Bharat Kalachar, T. Nagar
+Hosting something in Chennai?
+List your event free, or get it featured on the site.
+Submit an event
 Thursday
 31 December
+Technical Hitch - Live in Chennai (GENESIS 2027)
+5:00 PM · Chennai, East Coast Road (ECR)
+Runs until Sun 31 Jan
+₹1,499+
 Technical Hitch Live in Chennai — New Year Celebration
 5:00 PM · VGP Golden Beach Resort, East Coast Road (ECR)
 ₹1,499+
@@ -75,10 +71,6 @@ New Year 2027 Phoenix Mall: Sensation Vol X
 7:00 PM · Phoenix Marketcity, Velachery
 Runs until Fri 1 Jan
 ₹94+
-Technical Hitch - Live in Chennai (GENESIS 2027)
-Chennai
-Runs until Sun 31 Jan
-₹1,499+
 Sunday
 3 January
 Sikkil Gurucharan's Tribute to Ilayaraja 50
@@ -87,9 +79,6 @@ Music Journey
 6:05 PM · Kamarajar Arangam, Teynampet
 Ramana Balachandran Veenai Performance
 7:00 PM · Bharat Kalachar, T. Nagar
-Know before the weekend
-One email every Thursday with the best of Chennai.
-Get the list
 Saturday
 9 January
 Ghibran's Divine Live
@@ -97,6 +86,9 @@ Ghibran's Divine Live
 ₹999+
 Ghibran Divine Live – A Devotional Musical Experience
 6:00 PM · YMCA, Royapettah
+Know before the weekend
+One email every Thursday with the best of Chennai.
+Get the list
 Sunday
 10 January
 Mahathi Kannan Presents Ramaya Thubhyam Namaha
@@ -105,13 +97,13 @@ Saturday
 16 January
 Cuddalore SJ Jananiy Band Presents Eternal Fusion
 4:30 PM · Bharat Kalachar, T. Nagar
-Get the best of Chennai in your inbox
-One email every Thursday with the weekend's top picks. Free, no spam.
-Subscribe
 Saturday
 30 January
 TCS Ruhaniyat - Chennai
 6:00 PM · Bharata Kalakshetra, Thiruvanmiyur
+Get the best of Chennai in your inbox
+One email every Thursday with the weekend's top picks. Free, no spam.
+Subscribe
 Sunday
 14 February
 V-(we) Day Special Love Duets
@@ -121,13 +113,13 @@ Saturday
 20 February
 BLUNT ft. Onkar
 6:00 PM · Venue To Be Announced: Chennai
-Hosting something in Chennai?
-List your event free, or get it featured on the site.
-Submit an event
 Saturday
 27 February
 Sounds of Harris Jayaraj Live in Concert
 7:00 PM · YMCA Nandanam
+Hosting something in Chennai?
+List your event free, or get it featured on the site.
+Submit an event
 Saturday
 13 March
 Sunburn Arena Ft. Martin Garrix
@@ -140,9 +132,6 @@ Shreya Ghoshal - The Unstoppable India Tour
 Shreya Ghoshal – The Unstoppable India Tour, Chennai
 6:00 PM · YMCA College of Physical Education, Nandanam
 ₹1,300
-Know before the weekend
-One email every Thursday with the best of Chennai.
-Get the list
 Sunday
 28 March
 Candlelight: Tribute to Arijit Singh
@@ -154,8 +143,11 @@ Candlelight: Tribute to A.R. Rahman
 Candlelight: Tribute to A.R. Rahman at Museum Theatre
 8:00 PM · Museum Theatre, Egmore
 ₹545+
+Know before the weekend
+One email every Thursday with the best of Chennai.
+Get the list
 Still running
-Started earlier and on for a while yet · 9
+Started earlier and on for a while yet · 10
 M
 Chennai December Music Season 2026–2027
 Various sabha halls across Chennai
@@ -190,7 +182,7 @@ M
 Music Academy 100th Annual Concerts & 20th Annual Dance Festival
 Music Academy, Alwarpet
 Runs until Sat 9 Jan
-1 more still running
+2 more still running
 Your plan
 Tap + on a few things and they line up here, day by day, with any clashes flagged.
 Open my plan

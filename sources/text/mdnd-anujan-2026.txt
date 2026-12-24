@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=44564
-# fetched 2026-12-23T22:04Z
+# fetched 2026-12-24T19:31Z
 Select Language
 English
 Tamil
@@ -18,15 +18,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-9 days shown
-23 December 2026
-Wednesday
-Carnatic Vocal by R Lakshmipriya | Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore, Chennai
-4:00 PM
-Carnatic Flute by Mysuru Chandankumar | Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore, Chennai
-6:30 PM
+8 days shown
 24 December 2026
 Thursday
 Carnatic Vocal by Venkatanagarajan | Anujan Broadcasts and Sri Dayaa Trust
