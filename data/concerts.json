@@ -38564,6 +38564,37 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-25-1830-mudikondan",
+  "date": "2026-12-25",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Mudikondan S.N. Ramesh & Sowmiya Ramesh",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Mudikondan S.N. Ramesh",
+    "instrument": "Veena",
+    "role": "main"
+   },
+   {
+    "name": "Sowmiya Ramesh",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Nalina Nadha Sabha",
+  "festival": "—",
+  "venue": "Aura Central Banquet Hall, Kilpauk",
+  "area": "Kilpauk",
+  "source_url": "https://karnatikbuzz.com/",
+  "source_label": "karnatikbuzz.com listing",
+  "note": "Veena duet. Printed \"6:30 PM · Mudikondan S. N. Ramesh & Sowmiya Ramesh · Veena · Nalina Nadha Sabha · Aura Central Banquet Hall, Kilpauk\" for Fri 25 Dec 2026 on karnatikbuzz.com's season listing (read 26 Dec 2026), after the sabha's 4.30 pm inauguration. Festival title cut off (\"December Cultural …\"); accompanists and entry not printed. The sabha's later concerts were not visible – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-25-1830-sreeranjan",
   "date": "2026-12-25",
   "start": "18:30",

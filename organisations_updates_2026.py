@@ -121,3 +121,11 @@ _append("Bharatiya Vidya Bhavan, Chennai Kendra", "Note 23 Dec 2026: the Kendra'
 
 # 2026-12-24: Shakthi Sangita Sabha – three more Shakthi Palace evenings on chennaievent.com printed without an organiser.
 _append("Shakthi Sangita Sabha", "Note 24 Dec 2026: chennaievent.com (watcher run of 22 Dec) prints three more \"Vocal Concert\" evenings at Shakthi Palace AC Kalyana Mandapam without an organiser – 23 Dec 6.15 pm Dr. Gayathri Girish, 24 Dec 4.15 pm Padmashree Srinivasan (theme G.N. Balasubramanian) and 6.15 pm Gokul Chandramouli – listed without one.")
+
+# 2026-12-26: Nalina Nadha Sabha (new – a Kilpauk sabha on karnatikbuzz.com's season listing).
+ORGS += [
+    ("Nalina Nadha Sabha", OTHER, PUB, "Kilpauk", "Aura Central Banquet Hall, Kilpauk",
+     "December festival (\"December Cultural …\") · from 25 Dec 2026 (found so far)",
+     "Kilpauk sabha. karnatikbuzz.com's \"Chennai Music Season 2026-27\" listing (read 26 Dec 2026 through search-result text – the page loads its list by JavaScript) prints its 25 Dec programme at Aura Central Banquet Hall, Kilpauk: 4.30 pm inauguration (not listed here) and 6.30 pm veena duet by Mudikondan S.N. Ramesh and Sowmiya Ramesh (listed). Festival title cut off (\"December Cultural …\"); later dates, accompanists and entry not seen – check before going.",
+     "https://karnatikbuzz.com/"),
+]
