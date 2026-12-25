@@ -1,5 +1,5 @@
 # https://allevents.in/chennai/festival
-# fetched 2026-12-25T19:31Z
+# fetched 2026-12-25T22:04Z
 Open Menu
 Chennai
 Change City
@@ -32,7 +32,7 @@ Read more
 Sat, 26 Dec • 06:30 PM
 Maragazhi Utsavam 2026
 Sri Ramanujar Millennium Hall: Chennai
-7+ Interested
+4+ Interested
 Sat, 26 Dec, 2026 - 04:30 PM
 SOORYA GAYATHRI presents DEVOTIONAL SONGS
 Bharat Kalachar: Chennai
@@ -40,14 +40,14 @@ Bharat Kalachar: Chennai
 Sun, 27 Dec, 2026 - 04:30 PM
 MALLADI BROTHERS present CLASSICAL CONCERT
 Bharat Kalachar: Chennai
-Sat, 26 Dec • 06:00 PM
-Chennai Drum Fest 2026
-Sir Mutha Venkatasubba Rao Concert Hall: Chennai
-95+ Interested
 Sun, 17 Jan, 2027 - 04:00 PM
 SID SRIRAM - CLASSICAL CONCERT
 Kamarajar Arangam: Chennai
 7+ Interested
+Sat, 26 Dec • 06:00 PM
+Chennai Drum Fest 2026
+Sir Mutha Venkatasubba Rao Concert Hall: Chennai
+94+ Interested
 Sun, 03 Jan, 2027 - 04:30 PM
 SIKKIL GURUCHARAN's TRIBUTE to ILAYARAJA 50
 Bharat Kalachar: Chennai
@@ -94,12 +94,6 @@ Jan 1 - 31
 Custom Date
 Pick Range
 Trending Events in Chennai
-Sat, 09 Jan, 2027 - 05:00 AM
-National Youth Day Marathon 2027
-Chennai
-8+ Interested
-|
-INR 1k
 Sun, 27 Dec, 2026 - 06:30 AM
 Super Kids Fun Run 2026 by Kalam Sports Academy
 Chennai
@@ -116,14 +110,6 @@ Chennai
 17+ Interested
 |
 INR 799
-Sun, 10 Jan, 2027 - 09:00 AM
-State Level Kids & Junior Badminton Tournament
-Chennai
-INR 800
-Thu, 31 Dec, 2026 - 06:00 PM
-New year Eve 2027
-Chennai
-INR 599
 Sun, 27 Dec, 2026 - 10:00 AM
 State Level Inter-School Yoga Championship
 Chennai
@@ -138,6 +124,22 @@ Wed, 30 Dec, 2026 - 06:00 PM
 STARTUP WRAP 2026 | INVITE ONLY - 40 SEATS ONLY
 Chennai
 Free
+Sat, 26 Dec, 2026 - 05:30 PM
+Social Meet with Strangers | Chennai – Local Chapter Hub
+Chennai
+7+ Interested
+|
+INR 299
+Sun, 24 Jan, 2027 - 09:00 AM
+State Level Inter School Athletic Championship 2027
+Chennai
+13+ Interested
+|
+INR 500
+Sun, 10 Jan, 2027 - 09:00 AM
+State Level Kids & Junior Badminton Tournament
+Chennai
+INR 800
 Upcoming Festivals in Chennai
 Date Event Venue
 27 Dec 2026 Margazhi Utsavam 2026 Sri Ramanujar Millennium Hall: Chennai
@@ -160,8 +162,8 @@ Here are the top Festivals in Chennai:
 Maragazhi Utsavam 2026 is happening on Sat 26 Dec 2026 from 6:30 PM onwards at Sri Ramanujar Millennium Hall: Chennai
 SOORYA GAYATHRI presents DEVOTIONAL SONGS is happening on Sat 26 Dec 2026 from 4:30 PM onwards at Bharat Kalachar: Chennai
 MALLADI BROTHERS present CLASSICAL CONCERT is happening on Sun 27 Dec 2026 from 4:30 PM onwards at Bharat Kalachar: Chennai
-Chennai Drum Fest 2026 is happening on Sat 26 Dec 2026 from 6:00 PM onwards at Sir Mutha Venkatasubba Rao Concert Hall: Chennai
 SID SRIRAM - CLASSICAL CONCERT is happening on Sun 17 Jan 2027 from 4:00 PM onwards at Kamarajar Arangam: Chennai
+Chennai Drum Fest 2026 is happening on Sat 26 Dec 2026 from 6:00 PM onwards at Sir Mutha Venkatasubba Rao Concert Hall: Chennai
 SIKKIL GURUCHARAN's TRIBUTE to ILAYARAJA 50 is happening on Sun 03 Jan 2027 from 4:30 PM onwards at Bharat Kalachar: Chennai
 Hara Hara Nandhan | Classical Dance | Margazhi Mahotsav is happening on Mon 28 Dec 2026 from 7:00 PM onwards at Bharat Kalachar, Chennai
 PADMINI KRISHNAMURTHY'S PADUMAIGAL SOLLUM KADAIGAL is happening on Sat 26 Dec 2026 from 7:15 PM onwards at Bharat Kalachar: Chennai
@@ -186,14 +188,14 @@ Music Events In Chennai
 Performances Events In Chennai
 Dance Events In Chennai
 Art Events In Chennai
-Performing-arts Events In Chennai
+Fine-arts Events In Chennai
 Explore Events In Nearby Cities
 Festivals in Kanchipuram
 Events in Chengalpattu
 Events in Kalpakkam
 Events in Kanchipuram
 Trending Searches
-Christmas Events In Chennai New Year Events In Chennai Mumbai Events Ahmedabad Events Lucknow Events Vadodara Events Udaipur Events Anirudh Saturday Tamil Night The Grand Eve (31st Party) HariBol Run A Wizarding Christmas at Kitabi Angan: Dragon’s Lair Book Club Auto De Luxe - The Runway Edition | Ahmedabad Limitless 2027 - New Year Party - Open Air The Sikkim Heritage Run Innovation Day 2027 @ IITH CHRISTMAS EVE: THE CINEMA RAVE Unboxed Game Fest 2027
+Christmas Events In Chennai New Year Events In Chennai Vadodara Events Chennai Events Pimpri Chinchwad Events Bangalore Events Pune Events BHARATNEXT - MSME MEGA MEET MMM) 250+ MSME in 1 Room MUMBAI 29.12.2026 12th Edition VAPI HALF MARATHON Auto De Luxe - The Runway Edition | Ahmedabad Innovation Day 2027 @ IITH Hindustan Marathon -12th Edition- Surat LitFest 2027 Dastaan e Ghazal NEW YEAR'S EVE 2027@LEMON TREE WHITEFIELD Anirudh Saturday Tamil Night A Wizarding Christmas at Kitabi Angan: Dragon’s Lair Book Club
 Host Events
 Publish Your Events
 Promote Your Events
@@ -220,7 +222,7 @@ Blog
 #StayHappening
 Go-to place to discover events for more than 20M people globally.
 Upcoming Events In Chennai
-Fear and Anger Trap - Meditation Montessori Puzzle Club Claymas Tree Dreamy Glass Flower Tiny Camping World New Year Family Bash Marlen Mahal Chetpet Ecopark
+CHENNAI BUSINESS CONCLAVE Founders Connect - Third Edition Claymas Tree Vision Boarding Lanterns at Midnight Resin Vision Board
 About
 Careers
 Support
