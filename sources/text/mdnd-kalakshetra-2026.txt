@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2420
-# fetched 2026-12-24T22:07Z
+# fetched 2026-12-25T19:31Z
 Select Language
 English
 Tamil
@@ -20,12 +20,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-4 days shown
-24 December 2026
-Thursday
-Dancing Tales -Panchathantra - Ananda Shankar Jayanth - 6 PM | Agre Pashyami - Anithaguha & Ensemble - 7.45 PM | Kalakshetra Foundation
-Bharata Kalakshetra Foundation, Chennai
-6:00 PM
+3 days shown
 25 December 2026
 Friday
 Choodamani Pradhanam | Artists of Kalakshetra Foundation | Kalakshetra Foundation

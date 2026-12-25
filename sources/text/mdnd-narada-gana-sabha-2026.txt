@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400
-# fetched 2026-12-24T22:07Z
+# fetched 2026-12-25T19:31Z
 Select Language
 English
 Tamil
@@ -25,15 +25,7 @@ Daily Passes & Concerts
 Each day shows the Day Pass first, followed by individual concert passes.
 Filter & search artists
 ▼
-8 days shown
-24 December 2026
-Thursday
-Carnatic Violin by Charumathi Raghuraman | Narada Gana Sabha
-Narada Gana Sabha, Chennai
-3:30 PM
-Carnatic Vocal by Ramakrishnan Murthy | Narada Gana Sabha
-Narada Gana Sabha, Chennai
-6:30 PM
+7 days shown
 26 December 2026
 Saturday
 Carnatic Violin by Akkarai Sisters | Narada Gana Sabha

@@ -1,5 +1,5 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-24T22:07Z
+# fetched 2026-12-25T19:31Z
 LOGIN
 Subscribe
 Upcoming Program Venues Name & Address
@@ -22,7 +22,7 @@ Arkay Convention Center
 No 146/3 OMS Lakshana, Royapettah High Road, Corner Landmark:Near Luz,
 Mylapore, 9381007317 , 044-2466 1130, 044-6642 1453
 December 2026 Events Count
-107
+116
 Arulmighu Ashtalakshmi Temple
 1, Mahalakshmi Kovil Street, Kalakshetra Colony
 Besant Nagar
@@ -101,6 +101,11 @@ Dr. MGR Janaki College
 Raja Annamalai Puram, 98841 90454, 044 2493 7382
 December 2026 Events Count
 2
+Dr. N. Ramani Memorial Hall
+No:14 (old no:34) , East Park Road
+Shenoy Nagar
+December 2026 Events Count
+1
 ER RajaniKanth Old Age Home
 Ranganathan Nagar
 Near Bharat Engineering College, Selaiyur,
@@ -170,7 +175,7 @@ Kamarajar Arangam Hall
 No 492, Near E 3 Police Station, Anna Salai
 Teynampet, 9790770149, 044-24349040
 December 2026 Events Count
-4
+5
 Kanthimathi Kalyanamandapam
 No 11 Old 28, Near Bharati Raja Hospital, 2nd Street B Narasimma Road,
 North Boag Road, 2nd Street, 08147803804, 08147803804
@@ -231,11 +236,6 @@ New No 45 Old No 16, Musiri Subramanian Road/ Oliver Road, LANDMARK: Next Isabel
 Mylapore, 044 2499 7755, 044 2499 7755
 December 2026 Events Count
 41
-Naada Sudha
-Near Baby Nagar
-Velacherry, 94444 65536, 98410 70390
-December 2026 Events Count
-1
 Nandalala (NGGS)
 Sri Ranga Vilasam No:8
 Dr. Ranga Road, 9840911998
@@ -260,7 +260,7 @@ P.S. Dakshinamurthy Hall
 No 215 P S Higher Secondary School Complex, R K Mutt Road, Opposite Ramakrishna Mutt
 Mylapore , 044-2461 4696
 December 2026 Events Count
-2
+3
 Peyazhwar Sannadhi
 Peyzhwar Street
 (Near Sri Parthasarathy Temple), Triplicane
@@ -315,12 +315,12 @@ Sasthri Hall (Srinivasa Sastri Hall - Auditorium)
 Luz Church Rd, Kapali Thottam, Near Mylapore Club Auditorium (044) 24460767, (044) 24997608 Luz Church Road,
 Mylapore, 044 24997608, 044 24460767 or 044 24997608
 December 2026 Events Count
-25
+31
 Sastra University - Chennai Campus
 Vadapalani (Behind AVM Theatre)
 Vadapalani, 04362 350001 ext 9
 December 2026 Events Count
-25
+26
 Sath Sangam Hall
 Sath Sangam Street, Venkatapuram
 Near: Karur Vysya Bank, Ambattur, 9444087452
@@ -350,7 +350,7 @@ Sri Ganapathi Sachchidananda Ashram Hall (A/c)
 Sachchidananda Nagar Main Road (Taramani Link Road), Seshadripuram, Baby Nagar,
 Velachery, 98410 70390
 December 2026 Events Count
-39
+42
 Sri Kanchi Mahaperiyava Aalayam
 New No. 4, Old No. 23,
 Pichupillai Street, Mylapore, 8610214138
@@ -360,7 +360,7 @@ Sri Krishna Saras Hall
 No 6, 124-c, PS Sivaswamy Salai, Kattukoil Garden, Next to: HH Chandrasekharendra Saraswathi Maha Swami Guru Paduka Mandapam No.6, 124-C,
 Mylapore , 98410 33516, 98410 33516
 December 2026 Events Count
-9
+10
 Sri Ramanujar Millenium Hall (above HDFC Bank)
 5-A D Silva Road
 Mylapore
@@ -385,12 +385,12 @@ Sri Vedantha Desikar Devasthanam
 4 Kesavar Perumal Sannathi Street
 Mylapore, , 044 24953799/43863747
 December 2026 Events Count
-1
+2
 Srikara Anjaneya Raghavendra Sannidhanam
 No:8 Salai Street, (Near R.R. Sabha)
 Girija Garden, Mylapore, 9841054106/9677216295
 December 2026 Events Count
-13
+17
 Sringeri Bharathi Vidyashram
 Number 20, Venkatanarayana Road Parthasarathi Puram
 T. Nagar, 04424348964 , 04424348964
@@ -415,7 +415,7 @@ Tag Auditorium
 Bus Terminus, n54, Burkit Rd
 Parthasarathy Puram, 044 2434 2551
 December 2026 Events Count
-1
+2
 Tag Auditorium (Ramakrishna Mission Higher Secondary School)
 No 54, Burkit Road Entrance: School Gate Dandapani St - Burkit Road
 T. Nagar, 09840619255, 044-24346716/044 - 2644 2823

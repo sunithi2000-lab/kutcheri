@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=44564
-# fetched 2026-12-24T22:07Z
+# fetched 2026-12-25T19:31Z
 Select Language
 English
 Tamil
@@ -18,15 +18,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-8 days shown
-24 December 2026
-Thursday
-Carnatic Vocal by Venkatanagarajan | Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore, Chennai
-4:00 PM
-Nadaswaram Concert by Mylai Karthikeyan | Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore, Chennai
-6:30 PM
+7 days shown
 25 December 2026
 Friday
 Carnatic Vocal by Dr. V Subashri | Anujan Broadcasts and Sri Dayaa Trust

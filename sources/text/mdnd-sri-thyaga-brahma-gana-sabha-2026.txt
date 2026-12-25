@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2302
-# fetched 2026-12-24T22:07Z
+# fetched 2026-12-25T19:31Z
 Select Language
 English
 Tamil
@@ -15,12 +15,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-25 days shown
-24 December 2026
-Thursday
-Carnatic Vocal by K.S.Vishnudev | Sri Thyaga Brahma Gana Sabha
-Vani Mahal, Chennai
-6:30 PM
+24 days shown
 25 December 2026
 Friday
 Carnatic Veena and Mandolin by Rajhesh Vaidhya & U Rajesh | Sri Thyaga Brahma Gana Sabha
