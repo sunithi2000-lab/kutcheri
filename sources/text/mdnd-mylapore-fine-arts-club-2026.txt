@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2293
-# fetched 2026-12-25T22:04Z
+# fetched 2026-12-26T19:31Z
 Select Language
 English
 Tamil
@@ -22,12 +22,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-12 days shown
-25 December 2026
-Friday
-S.M. VILASINI - Vocal | 4 :00 PM | BHARAT SUNDAR - Vocal | 6:30 PM | Mylapore Fine Arts Club
-The Mylapore Fine Arts Club, Chennai
-4:00 PM
+11 days shown
 26 December 2026
 Saturday
 RITHVIK RAJA - Vocal | 4 :00 PM | Dr. PANTULA RAMA - Vocal | 6:30 PM | Mylapore Fine Arts Club

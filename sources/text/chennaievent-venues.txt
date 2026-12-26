@@ -1,5 +1,5 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-25T22:04Z
+# fetched 2026-12-26T19:31Z
 LOGIN
 Subscribe
 Upcoming Program Venues Name & Address
@@ -22,7 +22,7 @@ Arkay Convention Center
 No 146/3 OMS Lakshana, Royapettah High Road, Corner Landmark:Near Luz,
 Mylapore, 9381007317 , 044-2466 1130, 044-6642 1453
 December 2026 Events Count
-116
+115
 Arulmighu Ashtalakshmi Temple
 1, Mahalakshmi Kovil Street, Kalakshetra Colony
 Besant Nagar
@@ -156,6 +156,11 @@ No 3, Thandavarayan Street
 MRC Nagar , Raja Annamalai Puram, 044-2495 5603
 December 2026 Events Count
 2
+Indira Ranganathan Trust
+52, C. P. Ramasamy Road
+Alwarpet, 93445 35941, 93445 35941
+December 2026 Events Count
+1
 Jyothi Indira Thirumana Mandapam
 Valasaravakkam
 -, 6551342155
@@ -175,7 +180,7 @@ Kamarajar Arangam Hall
 No 492, Near E 3 Police Station, Anna Salai
 Teynampet, 9790770149, 044-24349040
 December 2026 Events Count
-5
+13
 Kanthimathi Kalyanamandapam
 No 11 Old 28, Near Bharati Raja Hospital, 2nd Street B Narasimma Road,
 North Boag Road, 2nd Street, 08147803804, 08147803804
@@ -350,7 +355,7 @@ Sri Ganapathi Sachchidananda Ashram Hall (A/c)
 Sachchidananda Nagar Main Road (Taramani Link Road), Seshadripuram, Baby Nagar,
 Velachery, 98410 70390
 December 2026 Events Count
-42
+44
 Sri Kanchi Mahaperiyava Aalayam
 New No. 4, Old No. 23,
 Pichupillai Street, Mylapore, 8610214138

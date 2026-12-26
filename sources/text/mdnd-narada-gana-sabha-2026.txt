@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400
-# fetched 2026-12-25T22:04Z
+# fetched 2026-12-26T19:31Z
 Select Language
 English
 Tamil
@@ -31,9 +31,6 @@ Saturday
 Carnatic Violin by Akkarai Sisters | Narada Gana Sabha
 Narada Gana Sabha, Chennai
 3:30 PM
-Carnatic Vocal by Trichur Brothers | Narada Gana Sabha
-Narada Gana Sabha, Chennai
-6:30 PM
 27 December 2026
 Sunday
 The Madras Players presents SLAVES | Narada Gana Sabha
@@ -42,9 +39,6 @@ Narada Gana Sabha, Chennai
 Laya Chathura - Kanjira Quartet | Narada Gana Sabha
 Narada Gana Sabha, Chennai
 3:30 PM
-Carnatic Vocal by Sandeep Narayan | Narada Gana Sabha
-Narada Gana Sabha, Chennai
-6:00 PM
 28 December 2026
 Monday
 Carnatic Vocal by Ashwath Narayanan | Narada Gana Sabha
