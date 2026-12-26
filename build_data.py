@@ -582,7 +582,8 @@ lineup_halls("raw_vvs_foundation_2026.txt", "VVS Foundation & SaMaa Arts", "Ekaa
 
 # Artists' own websites / listings: concerts not in any organiser schedule
 # 2026-12-10: raw_artist_sites_more_2026.txt holds later one-off finds in the same format (so the large file need not be rewritten for a few lines)
-ARTIST_SITES = "\n".join((ROOT / f).read_text() for f in ("raw_artist_sites_2026.txt", "raw_artist_sites_more_2026.txt"))
+# 2026-12-27: raw_artist_sites_more2_2026.txt likewise (same format and parser)
+ARTIST_SITES = "\n".join((ROOT / f).read_text() for f in ("raw_artist_sites_2026.txt", "raw_artist_sites_more_2026.txt", "raw_artist_sites_more2_2026.txt"))
 for line in ARTIST_SITES.splitlines():
     if not line or line.startswith("#"):
         continue
@@ -634,7 +635,9 @@ for line in (ROOT / "raw_accompanists_2026.txt").read_text().splitlines():
         c["note"] = re.sub(r"Organiser not printed on the listing; .*? 12 Jan concerts\)\.\s*", "", c["note"]).replace(CHK, "").replace("  ", " ").strip()
 
 # 2026-12-11: corrections to single rows from raw_overrides_2026.txt (REMOVE a row, or SET fields), matched on date, start, organisation and main artist
-for line in (ROOT / "raw_overrides_2026.txt").read_text().splitlines():
+# 2026-12-27: then raw_overrides_more_2026.txt (same format), applied after raw_overrides_2026.txt
+OVERRIDES = "\n".join((ROOT / f).read_text() for f in ("raw_overrides_2026.txt", "raw_overrides_more_2026.txt"))
+for line in OVERRIDES.splitlines():
     if not line or line.startswith("#"):
         continue
     date, start, org, main, action, changes, add_note = (line.split("|") + [""] * 2)[:7]

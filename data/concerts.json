@@ -30305,47 +30305,6 @@
   "fetched": "2026-11-28"
  },
  {
-  "id": "as-2026-12-23-1815-drgayathri",
-  "date": "2026-12-23",
-  "start": "18:15",
-  "end": "",
-  "slot": "Evening",
-  "main_artist": "Dr. Gayathri Girish",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Dr. Gayathri Girish",
-    "instrument": "Vocal",
-    "role": "main"
-   },
-   {
-    "name": "B. Ananthakrishnan",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "Melakaveri K. Balaji",
-    "instrument": "Mridangam",
-    "role": "accompanist"
-   },
-   {
-    "name": "N. Guruprasad",
-    "instrument": "Ghatam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
-  "area": "Valasaravakkam",
-  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
-  "source_label": "chennaievent.com listing",
-  "note": "Printed \"Vocal Concert\", Wed 23 Dec, 6.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with B. Ananthakrishnan, Melakaveri K. Balaji and N. Guruprasad (instruments not printed – usual ones given) (watcher snapshot of 22 Dec 2026, read 24 Dec 2026). No organiser or ticket line printed (Shakthi Sangita Sabha's hall is in the same building – not assumed).",
-  "fetched": "2026-10-12"
- },
- {
   "id": "abst-2026-12-23-1830",
   "date": "2026-12-23",
   "start": "18:30",
@@ -30610,6 +30569,47 @@
   "fetched": "2026-12-09"
  },
  {
+  "id": "as-2026-12-23-1815-drgayathri",
+  "date": "2026-12-23",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. Gayathri Girish",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Dr. Gayathri Girish",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B. Ananthakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Melakaveri K. Balaji",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "N. Guruprasad",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Shakthi Sangita Sabha",
+  "festival": "8th Annual Margazhi Festival of Music",
+  "venue": "Shakthi Palace (2nd floor), 64-65 Anbu Nagar 10th Street, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/shakthi-sangita-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Printed \"Vocal Concert\", Wed 23 Dec, 6.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with B. Ananthakrishnan, Melakaveri K. Balaji and N. Guruprasad (instruments not printed – usual ones given) (watcher snapshot of 22 Dec 2026, read 24 Dec 2026). No organiser or ticket line printed (Shakthi Sangita Sabha's hall is in the same building – not assumed). Organiser found 27 Dec 2026: Shakthi Sangita Sabha's programme (RagaFlow's listing, read 27 Dec 2026) prints this concert in its 8th Annual Margazhi Festival of Music at Shakthi Palace, 2nd floor, free. Time changed 27 Dec 2026 from 6.15 pm (chennaievent.com) to 6.30 pm as in the sabha's programme.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "spss-2026-12-23-1830",
   "date": "2026-12-23",
   "start": "18:30",
@@ -30659,6 +30659,47 @@
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
   "note": "Listed on MDnD as a Carnatic veena concert by Rajhesh Vaidhya \"– Tamil Isai Sangam\", Wed 23 Dec 2026, 6.30 pm, ticketed (watcher snapshot 28 Nov 2026). Venue not printed; Raja Annamalai Mandram is the Sangam's hall (as printed for its 30 Dec concert on Sanjay Subrahmanyan's site). Accompanists not listed.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-23-1845-smahathi",
+  "date": "2026-12-23",
+  "start": "18:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "S. Mahathi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "S. Mahathi",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "L. Ramakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sumesh Narayanan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "K.V. Gopalakrishnan",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Wed 23 Dec, 6.45 pm, \"Free – All Are Welcome\" (phone 044 2489 1713). Past day – added for the record.",
   "fetched": "2026-10-12"
  },
  {
@@ -33749,14 +33790,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "entry": "Free",
+  "organisation": "Shakthi Sangita Sabha",
+  "festival": "8th Annual Margazhi Festival of Music",
+  "venue": "Shakthi Palace (2nd floor), 64-65 Anbu Nagar 10th Street, Valasaravakkam",
   "area": "Valasaravakkam",
-  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
-  "source_label": "chennaievent.com listing",
-  "note": "Printed \"Vocal Concert – Theme G.N. Balasubramanian\", Thu 24 Dec, 4.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with M. Vijay and Sannath Parameswaran (instruments not printed – usual ones given) (watcher snapshot of 22 Dec 2026, read 24 Dec 2026). No organiser or ticket line printed – check before going.",
+  "source_url": "https://ragaflow.com/season/2026/organizer/shakthi-sangita-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Printed \"Vocal Concert – Theme G.N. Balasubramanian\", Thu 24 Dec, 4.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with M. Vijay and Sannath Parameswaran (instruments not printed – usual ones given) (watcher snapshot of 22 Dec 2026, read 24 Dec 2026). No organiser or ticket line printed – check before going. Organiser found 27 Dec 2026: Shakthi Sangita Sabha's programme (RagaFlow's listing, read 27 Dec 2026) prints this concert in its 8th Annual Margazhi Festival of Music at Shakthi Palace, 2nd floor, free.",
   "fetched": "2026-10-12"
  },
  {
@@ -33820,6 +33861,47 @@
   "source_label": "Organiser's website",
   "note": "Printed \"Kiranavali\". Madhuradhwani's Season Concert Series 2026 at the Arkay Convention Center (Madhuradhwani's concerts page). Accompanists and entry not printed. Details updated 7 Dec 2026 from RagaFlow's listing (entry).",
   "fetched": "2026-12-01"
+ },
+ {
+  "id": "as-2026-12-24-1630-rlakshmipr",
+  "date": "2026-12-24",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "R. Lakshmipriya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "R. Lakshmipriya",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "S. Subhashree",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sriram Srinivasan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "K.R. Sivaramakrishna",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Thu 24 Dec, 4.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713). Past day – added for the record.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "spmsc-2026-12-24-1630",
@@ -34244,14 +34326,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "entry": "Free",
+  "organisation": "Shakthi Sangita Sabha",
+  "festival": "8th Annual Margazhi Festival of Music",
+  "venue": "Shakthi Palace (2nd floor), 64-65 Anbu Nagar 10th Street, Valasaravakkam",
   "area": "Valasaravakkam",
-  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
-  "source_label": "chennaievent.com listing",
-  "note": "Printed \"Vocal Concert\", Thu 24 Dec, 6.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with Shiva Ramamurthy and Ajay Gopi (instruments not printed – violin and mridangam given) (watcher snapshot of 22 Dec 2026, read 24 Dec 2026). No organiser or ticket line printed – check before going.",
+  "source_url": "https://ragaflow.com/season/2026/organizer/shakthi-sangita-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Printed \"Vocal Concert\", Thu 24 Dec, 6.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with Shiva Ramamurthy and Ajay Gopi (instruments not printed – violin and mridangam given) (watcher snapshot of 22 Dec 2026, read 24 Dec 2026). No organiser or ticket line printed – check before going. Organiser found 27 Dec 2026: Shakthi Sangita Sabha's programme (RagaFlow's listing, read 27 Dec 2026) prints this concert in its 8th Annual Margazhi Festival of Music at Shakthi Palace, 2nd floor, free.",
   "fetched": "2026-10-12"
  },
  {
@@ -34490,16 +34572,31 @@
     "name": "Dr. Nithyasree Mahadevan",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "M.A. Krishnaswamy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "I. Sivakumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sukanya Ramgopal",
+    "instrument": "Ghatam",
+    "role": "accompanist"
    }
   ],
   "entry": "Free",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Dr. Nithyasree Mahadevan\" (6.30 pm, free, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed in the listing – check before going.",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Dr. Nithyasree Mahadevan\" (6.30 pm, free, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed in the listing – check before going. Organiser, venue and accompanists found 27 Dec 2026: Rasika Fine Arts' 23rd Annual Music Festival programme (RagaFlow's listing) prints Nithyasree Mahadevan, Thu 24 Dec, 6.30 pm, at J.G. Hindu Vidyalaya, West Mambalam, with M.A. Krishnaswamy (violin), I. Sivakumar (mridangam), Sukanya Ramgopal (ghatam) – free, all are welcome.",
   "fetched": "2026-10-12"
  },
  {
@@ -35576,6 +35673,47 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "as-2026-12-25-1000-karthikraj",
+  "date": "2026-12-25",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Karthik Raju",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Karthik Raju",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Mridula Venkatachalam",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sriram Srinivasan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "G. Ganapathy",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Fri 25 Dec, 10 am, \"Free – All Are Welcome\" (phone 044 2489 1713). Past day – added for the record.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "skgs-2026-12-25-1000",
   "date": "2026-12-25",
   "start": "10:00",
@@ -36167,42 +36305,6 @@
   "source_label": "Organiser's website",
   "note": "Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-12-07"
- },
- {
-  "id": "as-2026-12-25-1230-ygsrilatha",
-  "date": "2026-12-25",
-  "start": "12:30",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Y.G. Srilatha",
-  "main_instrument": "Veena",
-  "concert_type": "Instrumental",
-  "performers": [
-   {
-    "name": "Y.G. Srilatha",
-    "instrument": "Veena",
-    "role": "main"
-   },
-   {
-    "name": "Sunaadha Krishna Amai",
-    "instrument": "Violin",
-    "role": "accompanist"
-   },
-   {
-    "name": "Swaminathan Jayaraman",
-    "instrument": "Ghatam",
-    "role": "accompanist"
-   }
-  ],
-  "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
-  "area": "Valasaravakkam",
-  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
-  "source_label": "chennaievent.com listing",
-  "note": "Printed \"Veena Concert\", Fri 25 Dec, 12.30 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with Sunaadha Krishna Amai and Swaminath Jayaraman (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed (Shakthi Sangita Sabha's hall is in the same building – not assumed) – check before going.",
-  "fetched": "2026-10-12"
  },
  {
   "id": "spss-2026-12-25-1230",
@@ -37786,6 +37888,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-25-1615-ygsrilatha",
+  "date": "2026-12-25",
+  "start": "16:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Y.G. Srilatha Nikshith",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Y.G. Srilatha Nikshith",
+    "instrument": "Veena",
+    "role": "main"
+   },
+   {
+    "name": "Sunaada Krishna Amai",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Swaminathan Jayaraman",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Shakthi Sangita Sabha",
+  "festival": "8th Annual Margazhi Festival of Music",
+  "venue": "Shakthi Palace (2nd floor), 64-65 Anbu Nagar 10th Street, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/shakthi-sangita-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Shakthi Sangita Sabha's programme (8th Annual Margazhi Festival of Music, 23 Dec – 1 Jan, free; read 27 Dec 2026): Fri 25 Dec, 4.15 pm. Changed 27 Dec 2026: the sabha's programme (RagaFlow) prints this veena concert at 4.15 pm (chennaievent.com printed 12.30 pm; old row removed in raw_overrides_2026.txt). Past day – added for the record.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-25-1630-harikishan",
   "date": "2026-12-25",
   "start": "16:30",
@@ -37819,6 +37957,47 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
   "source_label": "RagaFlow listing",
   "note": "Maarga's Grand Annual Music Festival 2026, Fri 25 Dec, 4.30 pm, at Shri Sundara Panduranga Mandir, Abhiramapuram – \"ALL ARE WELCOME\" (free), from RagaFlow's listing of Maarga's Instagram posters (read 23 Dec 2026); co-artists printed without instruments (violin and mridangam given, in the listing's order) – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-25-1630-maharajapu",
+  "date": "2026-12-25",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Maharajapuram S. Ganesh Viswanathan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Maharajapuram S. Ganesh Viswanathan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Nagai Muralidharan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Trichur C. Narendran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "M. Gururaj",
+    "instrument": "Morsing",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Fri 25 Dec, 4.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713). Past day – added for the record.",
   "fetched": "2026-10-12"
  },
  {
@@ -38051,6 +38230,42 @@
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
   "note": "Printed \"Margazhi Mahotsav – 2026–2027 – Carnatic Vocal Event\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). With Shreelakshmi S. Bhat (instrument not printed). No organiser or ticket line printed – check before going. Accompanist added 22 Dec 2026 from chennaievent.com's listing (Youth Hostel Auditorium, 5 pm, with Shreelakshmi S. Bhat – instrument not printed, violin given).",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-25-1700-pradhamani",
+  "date": "2026-12-25",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Pradha Manikantan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Pradha Manikantan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "V. Mridula",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Prahalaad Vijay Varahaswami",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Sunaadalahari",
+  "festival": "Sunaadalahari December season 2026 (part 2)",
+  "venue": "Sunaadalahari garden, Indira Ranganathan Trust, 52 C.P. Ramaswamy Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sunaada-lahari",
+  "source_label": "RagaFlow listing",
+  "note": "\"Masterclass concert\". From RagaFlow's listing of Sunaadalahari's season (it credits the programme PDF, MDnD and Instagram; read 27 Dec 2026): Fri 25 Dec, 5 pm; registration required on linktr.ee/sunaadalahari (price not printed). Past day – added for the record.",
   "fetched": "2026-10-12"
  },
  {
@@ -38351,6 +38566,42 @@
   "source_label": "Organiser's website",
   "note": "Also on the artist's season poster and website (6.30 pm there) and MDnD (6.15 pm); moved here 8 Dec 2026 from the poster row. Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-11-21"
+ },
+ {
+  "id": "as-2026-12-25-1815-tvsmahadev",
+  "date": "2026-12-25",
+  "start": "18:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "T.V.S. Mahadevan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "T.V.S. Mahadevan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "R. Raghul",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Neyveli Skandasubramanian",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Shakthi Sangita Sabha",
+  "festival": "8th Annual Margazhi Festival of Music",
+  "venue": "Shakthi Palace (2nd floor), 64-65 Anbu Nagar 10th Street, Valasaravakkam",
+  "area": "Valasaravakkam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/shakthi-sangita-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Shakthi Sangita Sabha's programme (8th Annual Margazhi Festival of Music, 23 Dec – 1 Jan, free; read 27 Dec 2026): Fri 25 Dec, 6.15 pm. Past day – added for the record.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "abst-2026-12-25-1830",
@@ -38761,6 +39012,52 @@
   "fetched": "2026-11-27"
  },
  {
+  "id": "as-2026-12-25-1830-tiruvarurs",
+  "date": "2026-12-25",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Tiruvarur S. Girish & Weslyan B. Balasubramanian",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Tiruvarur S. Girish",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Weslyan B. Balasubramanian",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "R.K. Shriramkumar",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "K. Arun Prakash",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Venkataramanan",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Not stated",
+  "organisation": "Sunaadalahari",
+  "festival": "Sunaadalahari December season 2026 (part 2)",
+  "venue": "Sunaadalahari garden, Indira Ranganathan Trust, 52 C.P. Ramaswamy Road, Abhiramapuram",
+  "area": "Abhiramapuram",
+  "source_url": "https://ragaflow.com/season/2026/organizer/sunaada-lahari",
+  "source_label": "RagaFlow listing",
+  "note": "Vocal duet – tribute concert for Prof. T. Viswanathan's birth centenary. From RagaFlow's listing of Sunaadalahari's season (it credits the programme PDF, MDnD and Instagram; read 27 Dec 2026): Fri 25 Dec, 6.30 pm; registration required on linktr.ee/sunaadalahari (price not printed). Past day – added for the record.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "tis-2026-12-25-1830",
   "date": "2026-12-25",
   "start": "18:30",
@@ -38990,6 +39287,47 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going. Details updated 21 Dec 2026 from RagaFlow's listing of the festival (it credits The Hindu, 1 Dec) (accompanists).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-25-1900-abhishekra",
+  "date": "2026-12-25",
+  "start": "19:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Abhishek Raghuram",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Abhishek Raghuram",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "L. Ramakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Parupalli Phalgun",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sumukh Karanth",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Fri 25 Dec, 7 pm, \"Free – All Are Welcome\" (phone 044 2489 1713). Past day – added for the record.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "scibvb-2026-12-25-1900",
@@ -39701,6 +40039,42 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Printed \"Vocal\". Listed with L. Ramakrishnan, N. Manoj Siva, Chandrasekara Sharma. Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "as-2026-12-26-1000-vigneshsha",
+  "date": "2026-12-26",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Vignesh Shankar",
+  "main_instrument": "Guitar",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Vignesh Shankar",
+    "instrument": "Guitar",
+    "role": "main"
+   },
+   {
+    "name": "Visswesh Vichu",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sarvesh Shankar",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Sat 26 Dec, 10 am, \"Free – All Are Welcome\" (phone 044 2489 1713). Past day – added for the record.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "scisai-2026-12-26-1000",
@@ -41701,14 +42075,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "entry": "Free",
+  "organisation": "Shakthi Sangita Sabha",
+  "festival": "8th Annual Margazhi Festival of Music",
+  "venue": "Shakthi Palace (2nd floor), 64-65 Anbu Nagar 10th Street, Valasaravakkam",
   "area": "Valasaravakkam",
-  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
-  "source_label": "chennaievent.com listing",
-  "note": "Printed \"Vocal Concert\", Sat 26 Dec, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, at both 4 pm and 4.15 pm (4.15 pm, as for the other afternoon concerts there, taken – check the time), with Anuthama Murali and Mysore L. Vadiraj (instruments not printed) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "source_url": "https://ragaflow.com/season/2026/organizer/shakthi-sangita-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Printed \"Vocal Concert\", Sat 26 Dec, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, at both 4 pm and 4.15 pm (4.15 pm, as for the other afternoon concerts there, taken – check the time), with Anuthama Murali and Mysore L. Vadiraj (instruments not printed) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going. Organiser found 27 Dec 2026: Shakthi Sangita Sabha's programme (RagaFlow's listing, read 27 Dec 2026) prints this concert in its 8th Annual Margazhi Festival of Music at Shakthi Palace, 2nd floor, free.",
   "fetched": "2026-10-12"
  },
  {
@@ -41798,6 +42172,47 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-26-1630-lavanyasun",
+  "date": "2026-12-26",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Lavanya Sundararaman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Lavanya Sundararaman",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Karaikal Venkatasubramanian",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Tirunageswaram T.R.S. Manikandan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Rajaram",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Sat 26 Dec, 4.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713). Past day – added for the record.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "spmsc-2026-12-26-1630",
@@ -42476,6 +42891,42 @@
   "fetched": "2026-11-12"
  },
  {
+  "id": "as-2026-12-26-1830-gayathrive",
+  "date": "2026-12-26",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Gayathri Venkataraghavan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Gayathri Venkataraghavan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Mysore Srikanth",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "N.C. Bharadwaj",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Sat 26 Dec, 6.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713). Past day – added for the record.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "spss-2026-12-26-1830",
   "date": "2026-12-26",
   "start": "18:30",
@@ -42985,6 +43436,32 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits the sabha's website).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-27-0900-palayaseev",
+  "date": "2026-12-27",
+  "start": "09:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Palayaseevaram G. Kalidass",
+  "main_instrument": "Nagaswaram",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Palayaseevaram G. Kalidass",
+    "instrument": "Nagaswaram",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Sun 27 Dec, 9 am, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-27-0900-ameyakarth",
@@ -43585,6 +44062,32 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "as-2026-12-27-1030-aishwaryak",
+  "date": "2026-12-27",
+  "start": "10:30",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Aishwarya Krishnamohan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aishwarya Krishnamohan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Sun 27 Dec, 10.30 am, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Smitha Krishnan and Krithin Vishwesh (instruments not printed).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "gfa-2026-12-27-1040",
   "date": "2026-12-27",
   "start": "10:40",
@@ -43701,6 +44204,32 @@
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
   "note": "Printed \"Music Season Concert – 2026–2027 – Carnatic Vocal\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-27-1145-veenavenka",
+  "date": "2026-12-27",
+  "start": "11:45",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Veena Venkatramani",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Veena Venkatramani",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Sun 27 Dec, 11.45 am, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Trivandrum Hariharan (instruments not printed).",
   "fetched": "2026-10-12"
  },
  {
@@ -44032,6 +44561,32 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going. Details updated 21 Dec 2026 from RagaFlow's listing of the festival (it credits The Hindu, 1 Dec) (accompanists).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-27-1300-umashankar",
+  "date": "2026-12-27",
+  "start": "13:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Uma Shankar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Uma Shankar",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Sun 27 Dec, 1 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Smitha Krishnan and Ajeet Sridhar (instruments not printed).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "stbgs-2026-12-27-1300",
@@ -44523,6 +45078,32 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "as-2026-12-27-1415-delhirsrid",
+  "date": "2026-12-27",
+  "start": "14:15",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Delhi R. Sridhar",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Delhi R. Sridhar",
+    "instrument": "Violin",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Sun 27 Dec, 2.15 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Sannath Parameswaran and Mumbai Swaminathan (instruments not printed).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "stbgs-2026-12-27-1415",
   "date": "2026-12-27",
   "start": "14:15",
@@ -44969,6 +45550,37 @@
   "source_label": "RagaFlow listing",
   "note": "20-minute set. Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-27-1545-rasikasiva",
+  "date": "2026-12-27",
+  "start": "15:45",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Rasika Sivakumar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Rasika Sivakumar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "G. Kailasapathy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Sun 27 Dec, 3.45 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Madurai Sundar (instruments not printed).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "abst-2026-12-27-1600",
@@ -45495,14 +46107,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "entry": "Free",
+  "organisation": "Shakthi Sangita Sabha",
+  "festival": "8th Annual Margazhi Festival of Music",
+  "venue": "Shakthi Palace (2nd floor), 64-65 Anbu Nagar 10th Street, Valasaravakkam",
   "area": "Valasaravakkam",
-  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
-  "source_label": "chennaievent.com listing",
-  "note": "Printed \"Vocal Concert\", Sun 27 Dec, 4.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "source_url": "https://ragaflow.com/season/2026/organizer/shakthi-sangita-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Printed \"Vocal Concert\", Sun 27 Dec, 4.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going. Organiser found 27 Dec 2026: Shakthi Sangita Sabha's programme (RagaFlow's listing, read 27 Dec 2026) prints this concert in its 8th Annual Margazhi Festival of Music at Shakthi Palace, 2nd floor, free.",
   "fetched": "2026-10-12"
  },
  {
@@ -45576,6 +46188,47 @@
   "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
   "note": "Details updated 8 Dec 2026 from Bharat Kalachar's own page (accompanists)."
+ },
+ {
+  "id": "as-2026-12-27-1630-satturagkr",
+  "date": "2026-12-27",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sattur A.G. Krishna Ramarathinam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sattur A.G. Krishna Ramarathinam",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Usha Rajagopalan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sherthalai Ananthakrishnan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Papanasam S. Sethuraman",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Sun 27 Dec, 4.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-27-1630-agagnanasu",
@@ -45831,6 +46484,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-27-1715-shruthisha",
+  "date": "2026-12-27",
+  "start": "17:15",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Shruthi Shankar Kumar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Shruthi Shankar Kumar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Vignesh Thyagarajan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ajay Gopi",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Sun 27 Dec, 5.15 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-27-1715-kruthibhat",
   "date": "2026-12-27",
   "start": "17:15",
@@ -46037,13 +46726,13 @@
    }
   ],
   "entry": "Free",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "organisation": "Shakthi Sangita Sabha",
+  "festival": "8th Annual Margazhi Festival of Music",
+  "venue": "Shakthi Palace (2nd floor), 64-65 Anbu Nagar 10th Street, Valasaravakkam",
   "area": "Valasaravakkam",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sankari Krishnan\", Sun 27 Dec 2026, 6.15 pm, free (watcher snapshot of 2 Dec 2026, read 3 Dec 2026); organiser, venue and accompanists not printed – check before going. Venue and accompanists found 22 Dec 2026 on chennaievent.com's listing: \"Vocal Concert\", Sun 27 Dec, 6.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with G. Venkatasubramanian and Palakkad P.S. Maheshkumar (instruments not printed). Organiser still not printed.",
+  "source_url": "https://ragaflow.com/season/2026/organizer/shakthi-sangita-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sankari Krishnan\", Sun 27 Dec 2026, 6.15 pm, free (watcher snapshot of 2 Dec 2026, read 3 Dec 2026); organiser, venue and accompanists not printed – check before going. Venue and accompanists found 22 Dec 2026 on chennaievent.com's listing: \"Vocal Concert\", Sun 27 Dec, 6.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with G. Venkatasubramanian and Palakkad P.S. Maheshkumar (instruments not printed). Organiser still not printed. Organiser found 27 Dec 2026: Shakthi Sangita Sabha's programme (RagaFlow's listing, read 27 Dec 2026) prints this concert in its 8th Annual Margazhi Festival of Music at Shakthi Palace, 2nd floor, free.",
   "fetched": "2026-10-12"
  },
  {
@@ -46321,6 +47010,47 @@
   "fetched": "2026-11-28"
  },
  {
+  "id": "as-2026-12-27-1830-kbharatsun",
+  "date": "2026-12-27",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "K. Bharat Sundar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "K. Bharat Sundar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Vittal Rangan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "N.C. Bharadwaj",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Chandrasekhara Sharma",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Sun 27 Dec, 6.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "sas-2026-12-27-1830",
   "date": "2026-12-27",
   "start": "18:30",
@@ -46423,6 +47153,47 @@
   "source_label": "RagaFlow listing",
   "note": "Accompanists not listed. Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-27-1845-lalgudigjr",
+  "date": "2026-12-27",
+  "start": "18:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Lalgudi G.J.R. Krishnan & Lalgudi Vijayalakshmi",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Lalgudi G.J.R. Krishnan",
+    "instrument": "Violin",
+    "role": "main"
+   },
+   {
+    "name": "Lalgudi Vijayalakshmi",
+    "instrument": "Violin Duet",
+    "role": "main"
+   },
+   {
+    "name": "R. Akshay Ram",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "B.S. Purushothaman",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Sun 27 Dec, 6.45 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ma-2026-12-27-1845",
@@ -46783,6 +47554,37 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "as-2026-12-28-0900-bbalasubra",
+  "date": "2026-12-28",
+  "start": "09:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "B. Balasubrahmaniyan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "B. Balasubrahmaniyan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "L. Ramakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Mon 28 Dec, 9 am, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Sridhar Chari (instruments not printed).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-28-0900-snigdhades",
@@ -47362,6 +48164,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-28-1100-subhadrasr",
+  "date": "2026-12-28",
+  "start": "11:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Subhadra Sridharan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Subhadra Sridharan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Mon 28 Dec, 11 am, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With B. Bhargava, Uzhavoor P.K. Babu and Mumbai Swaminathan (instruments not printed).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-28-1130-harishvenk",
   "date": "2026-12-28",
   "start": "11:30",
@@ -47628,6 +48456,32 @@
   "source_label": "Organiser's website",
   "note": "Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-28-1230-sruthirame",
+  "date": "2026-12-28",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sruthi Ramesh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sruthi Ramesh",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Mon 28 Dec, 12.30 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With V. Mridula and Sai Keshav Sabesan (instruments not printed).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "spss-2026-12-28-1230",
@@ -48101,6 +48955,37 @@
   "source_label": "RagaFlow listing",
   "note": "20-minute set. Theme printed: \"The Classic Carnatic Couple\". Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-28-1400-umakumar",
+  "date": "2026-12-28",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Uma Kumar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Uma Kumar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Haritha Narayanan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Mon 28 Dec, 2 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Akarsh Kumar and Aishwarya Hariharan (instruments not printed).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ngsdmini-2026-12-28-1400",
@@ -48690,6 +49575,32 @@
   "fetched": "2026-11-30"
  },
  {
+  "id": "as-2026-12-28-1530-kamaladeep",
+  "date": "2026-12-28",
+  "start": "15:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Kamala Deepthi",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kamala Deepthi",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Mon 28 Dec, 3.30 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Sreeranjani Muthusubramanian and Nirmal Narayanan (instruments not printed).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "ngs-2026-12-28-1530",
   "date": "2026-12-28",
   "start": "15:30",
@@ -49226,14 +50137,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "entry": "Free",
+  "organisation": "Shakthi Sangita Sabha",
+  "festival": "8th Annual Margazhi Festival of Music",
+  "venue": "Shakthi Palace (2nd floor), 64-65 Anbu Nagar 10th Street, Valasaravakkam",
   "area": "Valasaravakkam",
-  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
-  "source_label": "chennaievent.com listing",
-  "note": "Printed \"Vocal Concert\", Mon 28 Dec, 4.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, as \"Vignesh Shankaranarayanan\", with Mridula V and Trissur K. Sudev (instruments not printed) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "source_url": "https://ragaflow.com/season/2026/organizer/shakthi-sangita-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Printed \"Vocal Concert\", Mon 28 Dec, 4.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, as \"Vignesh Shankaranarayanan\", with Mridula V and Trissur K. Sudev (instruments not printed) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going. Organiser found 27 Dec 2026: Shakthi Sangita Sabha's programme (RagaFlow's listing, read 27 Dec 2026) prints this concert in its 8th Annual Margazhi Festival of Music at Shakthi Palace, 2nd floor, free.",
   "fetched": "2026-10-12"
  },
  {
@@ -49302,6 +50213,42 @@
   "fetched": "2026-10-12",
   "source_label": "Organiser's schedule",
   "note": "Details updated 8 Dec 2026 from Bharat Kalachar's own page (accompanists)."
+ },
+ {
+  "id": "as-2026-12-28-1630-bharadwajr",
+  "date": "2026-12-28",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Bharadwaj Raman",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Bharadwaj Raman",
+    "instrument": "Veena",
+    "role": "main"
+   },
+   {
+    "name": "K. Ganesh",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Govindarajan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Mon 28 Dec, 4.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ifas-2026-12-28-1630",
@@ -49495,6 +50442,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-28-1700-balumasti",
+  "date": "2026-12-28",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Balu Masti",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Balu Masti",
+    "instrument": "Veena",
+    "role": "main"
+   },
+   {
+    "name": "K.V. Prasad",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sukanya Ramgopal",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Mon 28 Dec, 5 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "rasa-2026-12-28-1700",
   "date": "2026-12-28",
   "start": "17:00",
@@ -49644,14 +50627,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "entry": "Free",
+  "organisation": "Shakthi Sangita Sabha",
+  "festival": "8th Annual Margazhi Festival of Music",
+  "venue": "Shakthi Palace (2nd floor), 64-65 Anbu Nagar 10th Street, Valasaravakkam",
   "area": "Valasaravakkam",
-  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
-  "source_label": "chennaievent.com listing",
-  "note": "Veena duet. Printed \"Veena Duet\", Mon 28 Dec, 6.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, \"Mudikondan Ramesh and Sowmya\" with Trichur KMS Mani and Udupi S. Srikanth (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "source_url": "https://ragaflow.com/season/2026/organizer/shakthi-sangita-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Veena duet. Printed \"Veena Duet\", Mon 28 Dec, 6.15 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, \"Mudikondan Ramesh and Sowmya\" with Trichur KMS Mani and Udupi S. Srikanth (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going. Organiser found 27 Dec 2026: Shakthi Sangita Sabha's programme (RagaFlow's listing, read 27 Dec 2026) prints this concert in its 8th Annual Margazhi Festival of Music at Shakthi Palace, 2nd floor, free.",
   "fetched": "2026-10-12"
  },
  {
@@ -49890,6 +50873,42 @@
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
   "note": "Printed \"Music Season Concert – Vocal Event\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). With Ranjani Parthasarathy and Saketh Prabha (instruments not printed). No organiser or ticket line printed – check before going. Accompanists added 22 Dec 2026 from chennaievent.com's listing (Kumaran Kundram, 6.30 pm, with Ranjani Parthasarathy and Saketh Prabha – instruments not printed, usual ones given).",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-28-1830-akanyakuma",
+  "date": "2026-12-28",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "A. Kanyakumari",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "A. Kanyakumari",
+    "instrument": "Violin",
+    "role": "main"
+   },
+   {
+    "name": "Rajeev Mukundan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Bangalore Praveen",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Mon 28 Dec, 6.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713).",
   "fetched": "2026-10-12"
  },
  {
@@ -50136,6 +51155,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-28-1845-nvijaysiva",
+  "date": "2026-12-28",
+  "start": "18:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "N. Vijay Siva",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "N. Vijay Siva",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "R. Raghul",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Kishore Ramesh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Mon 28 Dec, 6.45 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "ma-2026-12-28-1845",
   "date": "2026-12-28",
   "start": "18:45",
@@ -50340,6 +51395,37 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "as-2026-12-29-0900-savithanam",
+  "date": "2026-12-29",
+  "start": "09:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Savitha Namuduri",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Savitha Namuduri",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sanjay Sharma",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Tue 29 Dec, 9 am, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Mumbai Shankarnarayanan (instruments not printed).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-29-0900-smahanyash",
@@ -50950,6 +52036,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-29-1100-rishabhkau",
+  "date": "2026-12-29",
+  "start": "11:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Rishabh Kaushik",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Rishabh Kaushik",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Tue 29 Dec, 11 am, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Vishnu Sreehari and Varun Shankar (instruments not printed).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "skgs-2026-12-29-1100",
   "date": "2026-12-29",
   "start": "11:00",
@@ -51232,6 +52344,37 @@
   "source_label": "Organiser's website",
   "note": "Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-29-1230-bhargavich",
+  "date": "2026-12-29",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Bhargavi Chandrasekhar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Bhargavi Chandrasekhar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "G. Kailasapathy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Tue 29 Dec, 12.30 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Thyagasamudram Siddhanth (instruments not printed).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "spss-2026-12-29-1230",
@@ -51736,6 +52879,37 @@
   "source_label": "RagaFlow listing",
   "note": "20-minute set. Theme printed: \"Aaa\". Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-29-1400-aparnathya",
+  "date": "2026-12-29",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Aparna Thyagarajan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Aparna Thyagarajan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Haritha Narayanan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Tue 29 Dec, 2 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With A. Rohith (instruments not printed).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ngsdmini-2026-12-29-1400",
@@ -52366,6 +53540,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2026-12-29-1530-vigneshsan",
+  "date": "2026-12-29",
+  "start": "15:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Vignesh Sankaranarayanan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vignesh Sankaranarayanan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Tue 29 Dec, 3.30 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With N.M. Brahmadathan and Calcutta Karthik (instruments not printed).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "ngs-2026-12-29-1530",
   "date": "2026-12-29",
   "start": "15:30",
@@ -52660,14 +53860,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "entry": "Free",
+  "organisation": "Shakthi Sangita Sabha",
+  "festival": "8th Annual Margazhi Festival of Music",
+  "venue": "Shakthi Palace (2nd floor), 64-65 Anbu Nagar 10th Street, Valasaravakkam",
   "area": "Valasaravakkam",
-  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
-  "source_label": "chennaievent.com listing",
-  "note": "Printed \"Vocal Concert\", Tue 29 Dec, 4 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "source_url": "https://ragaflow.com/season/2026/organizer/shakthi-sangita-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Printed \"Vocal Concert\", Tue 29 Dec, 4 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam (instruments not printed – usual ones given) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going. Organiser found 27 Dec 2026: Shakthi Sangita Sabha's programme (RagaFlow's listing, read 27 Dec 2026) prints this concert in its 8th Annual Margazhi Festival of Music at Shakthi Palace, 2nd floor, free.",
   "fetched": "2026-10-12"
  },
  {
@@ -52918,6 +54118,42 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-29-1630-saishwarya",
+  "date": "2026-12-29",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "S. Aishwarya & S. Saundarya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "S. Aishwarya & S. Saundarya",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "Karaikal Venkatasubramanian",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Madurai M.S. Venkatasubramanian",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Tue 29 Dec, 4.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "ifas-2026-12-29-1630",
   "date": "2026-12-29",
   "start": "16:30",
@@ -53101,6 +54337,37 @@
   "source_url": "https://sunithi2000-lab.github.io/kutcheri/sources/posters/ks-vishnudev-2026-27.png",
   "source_label": "Artist's poster (Facebook)",
   "note": "Listed as \"Gayathri Fine Arts\". From the artist's season poster \"KS Vishnudev – Chennai Margazhi 2026–27\" (posted on his Facebook page, 4 Nov 2026; copy kept with the site's sources). Details updated 7 Dec 2026 from MDnD's Chennai Carnatic listing (same date and time, \"Free\") and RagaFlow's listing of the 8th Annual Music Festival (free). Details updated 21 Dec 2026 from RagaFlow's listing of the festival (it credits The Hindu, 1 Dec) (accompanists).",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-29-1700-delhivmuth",
+  "date": "2026-12-29",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Delhi V. Muthukumar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Delhi V. Muthukumar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "S.V. Ramani",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Tue 29 Dec, 5 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Pudukottai R. Ambika Prasath (instruments not printed).",
   "fetched": "2026-10-12"
  },
  {
@@ -53584,6 +54851,47 @@
   "fetched": "2026-11-12"
  },
  {
+  "id": "as-2026-12-29-1830-drbvijayag",
+  "date": "2026-12-29",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Dr. B. Vijayagopal",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Dr. B. Vijayagopal",
+    "instrument": "Flute",
+    "role": "main"
+   },
+   {
+    "name": "B. Ananthakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Salem Srinivasan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Vishnu Kamath",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Tue 29 Dec, 6.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "sas-2026-12-29-1830",
   "date": "2026-12-29",
   "start": "18:30",
@@ -53686,6 +54994,47 @@
   "source_label": "RagaFlow listing",
   "note": "Accompanists not listed. Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-29-1845-tnskrishna",
+  "date": "2026-12-29",
+  "start": "18:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "T.N.S. Krishna",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "T.N.S. Krishna",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "M.R. Gopinath",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sherthalai Ananthakrishnan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Vaikom Gopalakrishnan",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Tue 29 Dec, 6.45 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-29-1845-smahathi",
@@ -53956,6 +55305,37 @@
   "fetched": "2026-12-16"
  },
  {
+  "id": "as-2026-12-30-0800-gokulsrira",
+  "date": "2026-12-30",
+  "start": "08:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Gokul Sriram",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Gokul Sriram",
+    "instrument": "Violin",
+    "role": "main"
+   },
+   {
+    "name": "S. Vignesh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Wed 30 Dec, 8 am, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "bgshtag-2026-12-30-0900",
   "date": "2026-12-30",
   "start": "09:00",
@@ -54062,6 +55442,37 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going. Details updated 21 Dec 2026 from RagaFlow's listing of the festival (it credits The Hindu, 1 Dec) (accompanists).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-30-0900-jbsruthisa",
+  "date": "2026-12-30",
+  "start": "09:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "J.B. Sruthi Sagar",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "J.B. Sruthi Sagar",
+    "instrument": "Flute",
+    "role": "main"
+   },
+   {
+    "name": "Sruti Sarathy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Wed 30 Dec, 9 am, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Sai Sarangan Ravichandra and Sai Nivaeithan Ravichandra (instruments not printed).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-30-0900-vigneshsha",
@@ -54630,6 +56041,37 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-30-1100-sowmyaacha",
+  "date": "2026-12-30",
+  "start": "11:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Sowmya Acharya",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sowmya Acharya",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sanjay Sharma",
+    "instrument": "Violin",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Wed 30 Dec, 11 am, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Nandan Kashyap (instruments not printed).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "skgs-2026-12-30-1100",
   "date": "2026-12-30",
   "start": "11:00",
@@ -54907,6 +56349,32 @@
   "source_label": "Organiser's website",
   "note": "Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-30-1230-vaibhavram",
+  "date": "2026-12-30",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Vaibhav Ramu",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vaibhav Ramu",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Wed 30 Dec, 12.30 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Aakarsh Dilip and Ramsmaran Krishnakumar (instruments not printed).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "spss-2026-12-30-1230",
@@ -55401,6 +56869,32 @@
   "source_label": "RagaFlow listing",
   "note": "20-minute set. Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going.",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-30-1400-srimathira",
+  "date": "2026-12-30",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Srimathi Rangarajan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Srimathi Rangarajan",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Wed 30 Dec, 2 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Aparna Thyagarajan and Harish Venkataraman (instruments not printed).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ngsdmini-2026-12-30-1400",
@@ -55936,6 +57430,37 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
+ },
+ {
+  "id": "as-2026-12-30-1530-rpshravan",
+  "date": "2026-12-30",
+  "start": "15:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "R.P. Shravan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "R.P. Shravan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Gopal Ravindharan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Wed 30 Dec, 3.30 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Amogh Nadadur (instruments not printed).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "ngs-2026-12-30-1530",
@@ -56531,6 +58056,42 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2026-12-30-1630-subhashree",
+  "date": "2026-12-30",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Subhashree Ramachandran",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Subhashree Ramachandran",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Parur M.K. Ananthabalasubramanian",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Athreya",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Wed 30 Dec, 4.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "tis-2026-12-30-1645",
   "date": "2026-12-30",
   "start": "16:45",
@@ -56642,6 +58203,47 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going. Details updated 8 Dec 2026 from Nirmala Rajasekar's website (accompanists).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-30-1700-viveksadas",
+  "date": "2026-12-30",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vivek Sadasivam",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Vivek Sadasivam",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Sruti Sarathy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B.S. Prashanth",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "N. Rajaraman",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Wed 30 Dec, 5 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2026-12-30-1700-saigovindv",
@@ -57210,16 +58812,31 @@
     "name": "Sikkil Gurucharan",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "Sanjay Suresh",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sridhar Chari",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Vellattanjoor Sreejith",
+    "instrument": "Ghatam",
+    "role": "accompanist"
    }
   ],
   "entry": "Free",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sikkil Gurucharan\", Wed 30 Dec 2026, 6.30 pm, free (watcher snapshot read 7 Dec 2026); organiser, venue and accompanists not printed – check before going.",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sikkil Gurucharan\", Wed 30 Dec 2026, 6.30 pm, free (watcher snapshot read 7 Dec 2026); organiser, venue and accompanists not printed – check before going. Organiser, venue and accompanists found 27 Dec 2026: Rasika Fine Arts' 23rd Annual Music Festival programme (RagaFlow's listing) prints Sikkil Gurucharan, Wed 30 Dec, 6.30 pm, at J.G. Hindu Vidyalaya, West Mambalam, with Sanjay Suresh (violin), Sridhar Chari (mridangam), Vellattanjoor Sreejith (ghatam) – free, all are welcome.",
   "fetched": "2026-10-12"
  },
  {
@@ -57329,6 +58946,42 @@
   "source_url": "https://sanjaysub.com/",
   "source_label": "Artist's website",
   "note": "Listed as \"Tamilisai sangam\" at Raja Annamalai Mandram, Chennai 600104; artist's site marks details as awaited. Confirmed 29 Nov 2026 on MDnD's Chennai Carnatic listing (\"– Tamil Isai Sangam\", 6.30 pm, ticketed).",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-30-1845-neyvelirsa",
+  "date": "2026-12-30",
+  "start": "18:45",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Neyveli R. Santhanagopalan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Neyveli R. Santhanagopalan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "M.A. Sundareswaran",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Trichur C. Narendran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Wed 30 Dec, 6.45 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026).",
   "fetched": "2026-10-12"
  },
  {
@@ -57680,6 +59333,42 @@
   "source_url": "https://www.chennaievent.com/event-view.php?event_id=NTY5MTM=",
   "source_label": "chennaievent.com listing",
   "note": "\"Nadha Laya Mahotsavam – 2026 – 2027 – Vocal Event\", organiser \"Jai Sathguru Fine Arts – Regd. Porur\", Thu 31 Dec 2026, 9 am, Free (chennaievent.com event page, read 3 Dec 2026). No accompanists listed.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-31-0900-kumbakonam",
+  "date": "2026-12-31",
+  "start": "09:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Kumbakonam S. Sankararaman",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kumbakonam S. Sankararaman",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B. Sivaraman",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Adambakkam K. Shankar",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Thu 31 Dec, 9 am, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Pudukottai R. Ambika Prasath (instruments not printed).",
   "fetched": "2026-10-12"
  },
  {
@@ -58173,6 +59862,37 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-31-1100-nachiketha",
+  "date": "2026-12-31",
+  "start": "11:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Nachikethan Srinivasan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Nachikethan Srinivasan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Aashrith Aravind",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Thu 31 Dec, 11 am, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). Programme type not printed (Nachikethan Srinivasan sings; with Somanath Dandibhotla, instrument not printed) – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "skgs-2026-12-31-1100",
   "date": "2026-12-31",
   "start": "11:00",
@@ -58429,6 +60149,32 @@
   "source_label": "Organiser's website",
   "note": "Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-31-1230-sarveshjay",
+  "date": "2026-12-31",
+  "start": "12:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Sarvesh Jayaraman",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Sarvesh Jayaraman",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Thu 31 Dec, 12.30 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Vishwa Salem and Varun Shankar (instruments not printed).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "spss-2026-12-31-1230",
@@ -58899,6 +60645,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2026-12-31-1400-anishneerv",
+  "date": "2026-12-31",
+  "start": "14:00",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Anish Neervannan & Arjun Neervannan",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Anish Neervannan & Arjun Neervannan",
+    "instrument": "Violin Duet",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Thu 31 Dec, 2 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026). With Varun Rao and Varun Shankar (instruments not printed).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "ngsdmini-2026-12-31-1400",
   "date": "2026-12-31",
   "start": "14:00",
@@ -59344,6 +61116,42 @@
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
   "note": "Presented by Live4You (MDnD listing: \"Carnatic Vocal Concert by Spoorthi Rao – Live4You\", 3.30 pm). Festival and venue from indian-heritage.org's 2026–27 season page: Live4You \"Jyothirgamaya – Diya Dhvani Season 2\", 29 Dec 2026 – 3 Jan 2027, Museum Theatre, Pantheon Road, Egmore. Details updated 21 Dec 2026 from RagaFlow's listing of Jyothirgamaya 2026 – Diya Dhvani (accompanists).",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-31-1530-padmashree",
+  "date": "2026-12-31",
+  "start": "15:30",
+  "end": "",
+  "slot": "Afternoon",
+  "main_artist": "Padmashree Srinivasan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Padmashree Srinivasan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "G. Kailasapathy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Akshay Venkatesan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Thu 31 Dec, 3.30 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026).",
   "fetched": "2026-10-12"
  },
  {
@@ -59914,6 +61722,47 @@
   "fetched": "2026-12-01"
  },
  {
+  "id": "as-2026-12-31-1630-rganesh",
+  "date": "2026-12-31",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "R. Ganesh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "R. Ganesh",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Madurai S. Balasubramanian",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Madipakkam P. Suresh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Adambakkam K. Shankar",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Thu 31 Dec, 4.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "pmf-2026-12-31-1700",
   "date": "2026-12-31",
   "start": "17:00",
@@ -59994,6 +61843,37 @@
   "source_label": "RagaFlow listing",
   "note": "Programme from RagaFlow's December Season 2026 listing (it credits The Hindu, 1 Dec) – check with the organiser before going. Details updated 21 Dec 2026 from RagaFlow's listing of the festival (it credits The Hindu, 1 Dec) (accompanists).",
   "fetched": "2026-12-07"
+ },
+ {
+  "id": "as-2026-12-31-1700-vigneshthy",
+  "date": "2026-12-31",
+  "start": "17:00",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Vignesh Thyagarajan & Aparna Thyagarajan",
+  "main_instrument": "Violin",
+  "concert_type": "Instrumental duet",
+  "performers": [
+   {
+    "name": "Vignesh Thyagarajan & Aparna Thyagarajan",
+    "instrument": "Violin Duet",
+    "role": "main"
+   },
+   {
+    "name": "V.S. Raghavan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Maarga's Grand Annual Music Festival 2026 (26–31 Dec at TAG Auditorium, T. Nagar), Thu 31 Dec, 5 pm, free – \"all welcome\" – from RagaFlow's listing of Maarga's Instagram posters (read 27 Dec 2026).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "rasa-2026-12-31-1700",
@@ -60219,6 +62099,47 @@
   "fetched": "2026-11-26"
  },
  {
+  "id": "as-2026-12-31-1830-sikkilguru",
+  "date": "2026-12-31",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Sikkil Gurucharan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Sikkil Gurucharan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Vittal Rangan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Umayalpuram K. Sivaraman",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "B.S. Purushothaman",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Maarga",
+  "festival": "Grand Annual Music Festival 2026",
+  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
+  "area": "T. Nagar",
+  "source_url": "https://ragaflow.com/season/2026/organizer/maarga",
+  "source_label": "RagaFlow listing",
+  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sikkil Gurucharan\", Thu 31 Dec 2026, 6.30 pm, free (watcher snapshot read 7 Dec 2026); organiser, venue and accompanists not printed – check before going. Venue found 19 Dec 2026 on events.apps4u.net's Margazhi 2026 season calendar: Thu 31 Dec, 6.30 pm, Tag Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar (organiser not printed). Organiser and accompanists found 27 Dec 2026: Maarga's Grand Annual Music Festival 2026 (RagaFlow's listing of Maarga's Instagram posters) prints Sikkil Gurucharan, Thu 31 Dec, 6.30 pm, at TAG Auditorium, with Vittal Rangan (violin), Umayalpuram K. Sivaraman (mridangam), B.S. Purushothaman (kanjira) – free, all welcome.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2026-12-31-1830-jbkeerthan",
   "date": "2026-12-31",
   "start": "18:30",
@@ -60297,32 +62218,6 @@
   "fetched": "2026-11-12"
  },
  {
-  "id": "as-2026-12-31-1830-sikkilguru",
-  "date": "2026-12-31",
-  "start": "18:30",
-  "end": "",
-  "slot": "Evening",
-  "main_artist": "Sikkil Gurucharan",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Sikkil Gurucharan",
-    "instrument": "Vocal",
-    "role": "main"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "TAG Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar",
-  "area": "T. Nagar",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Sikkil Gurucharan\", Thu 31 Dec 2026, 6.30 pm, free (watcher snapshot read 7 Dec 2026); organiser, venue and accompanists not printed – check before going. Venue found 19 Dec 2026 on events.apps4u.net's Margazhi 2026 season calendar: Thu 31 Dec, 6.30 pm, Tag Auditorium, Sri Ramakrishna Mission School, Burkit Road, T. Nagar (organiser not printed).",
-  "fetched": "2026-10-12"
- },
- {
   "id": "as-2026-12-31-1830-sreeranjan",
   "date": "2026-12-31",
   "start": "18:30",
@@ -60346,6 +62241,52 @@
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
   "note": "Printed \"Music Season Concert – 2026–2027 – Carnatic Vocal\" (watcher snapshot of 8 Dec 2026, read 9 Dec 2026). No organiser or ticket line printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2026-12-31-1830-princerama",
+  "date": "2026-12-31",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Prince Rama Varma",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Prince Rama Varma",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Avaneeswaram S.R. Vinu",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B. Harikumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Karthick",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Payyanur T. Govindaprasad",
+    "instrument": "Morsing",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Thu 31 Dec, 6.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713).",
   "fetched": "2026-10-12"
  },
  {
@@ -60864,6 +62805,47 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "New Year group presentation by the gurukulam (performers not named). Violin Dr Sudha R.S. Iyer, mridangam Guru Raghavendra. No category printed (vocal assumed). Naada Inbam's December Music Festival at Ragasudha Hall, Luz Avenue (schedule PDF on season.mylaporetimes.com): \"All Concerts are free for the public\"; donations welcome.",
   "fetched": "2026-11-28"
+ },
+ {
+  "id": "as-2027-01-01-1000-carnaticab",
+  "date": "2027-01-01",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Carnatica Brothers - K.N. Shashikiran & P. Ganesh",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal duet",
+  "performers": [
+   {
+    "name": "Carnatica Brothers - K.N. Shashikiran & P. Ganesh",
+    "instrument": "Vocal Duet",
+    "role": "main"
+   },
+   {
+    "name": "M.A. Sundareswaran",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ravindra Bharathy",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Santhosh Ravindrabharathi",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Fri 1 Jan, 10 am, \"Free – All Are Welcome\" (phone 044 2489 1713).",
+  "fetched": "2026-10-12"
  },
  {
   "id": "tis-2027-01-01-1000",
@@ -61515,14 +63497,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Shakthi Palace AC Kalyana Mandapam, Anbu Nagar, Valasaravakkam",
+  "entry": "Free",
+  "organisation": "Shakthi Sangita Sabha",
+  "festival": "8th Annual Margazhi Festival of Music",
+  "venue": "Shakthi Palace (2nd floor), 64-65 Anbu Nagar 10th Street, Valasaravakkam",
   "area": "Valasaravakkam",
-  "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
-  "source_label": "chennaievent.com listing",
-  "note": "Printed \"Vocal Concert\", Fri 1 Jan, 4 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with Sameth Sitaram and Gomathyshankar R. (instruments not printed) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going.",
+  "source_url": "https://ragaflow.com/season/2026/organizer/shakthi-sangita-sabha",
+  "source_label": "RagaFlow listing",
+  "note": "Printed \"Vocal Concert\", Fri 1 Jan, 4 pm, Shakthi Palace AC Kalyana Mandapam, Valasaravakkam, with Sameth Sitaram and Gomathyshankar R. (instruments not printed) (watcher snapshot of 20 Dec 2026, read 22 Dec 2026). No organiser or ticket line printed – check before going. Organiser found 27 Dec 2026: Shakthi Sangita Sabha's programme (RagaFlow's listing, read 27 Dec 2026) prints this concert in its 8th Annual Margazhi Festival of Music at Shakthi Palace, 2nd floor, free.",
   "fetched": "2026-10-12"
  },
  {
@@ -61642,6 +63624,37 @@
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
   "note": "\"Nadha Laya Mahotsavam – 2026 – 2027\" (30 Dec – 3 Jan) at Sri Durga Lakshmi Saraswathi Temple, Madanandapuram, from chennaievent.com's season listing (watcher snapshot 26 Nov 2026; read 27 Nov 2026). Printed \"Vocal Event\". Listed with Pappu Gyandev, B. Guru Raghavendra, Nerkunam Dr. S. Sankar (instruments not printed). No organiser or ticket line printed. Organiser and entry found 3 Dec 2026: chennaievent.com's event pages for the series print the organiser \"Jai Sathguru Fine Arts - Regd. Porur\" and \"Free\" (e.g. https://www.chennaievent.com/event-view.php?event_id=NTY5MTM=).",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2027-01-01-1630-rashwin",
+  "date": "2027-01-01",
+  "start": "16:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "R. Ashwin",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "R. Ashwin",
+    "instrument": "Veena",
+    "role": "main"
+   },
+   {
+    "name": "Mumbai Aditya Rajagopal",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Fri 1 Jan, 4.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713).",
   "fetched": "2026-10-12"
  },
  {
@@ -61916,6 +63929,47 @@
   "source_url": "https://mychennaicity.in/chennai-local-events/subhashree-sivaramakrishna-pandurangan-temple-1-january-2027",
   "source_label": "mychennaicity.in listing (accompanist's schedule sheet)",
   "note": "From violinist Dr. Subhashree Sivaramakrishna's season schedule sheet as listed on mychennaicity.in (read 17 Dec 2026): Fri 1 Jan, 6.30 pm, Pandurangan Temple, Adambakkam, \"With Vid. N. Subasri & Vid. N. Jayasri\" (instrument not printed – vocal duet assumed). Organiser and entry not printed – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2027-01-01-1830-kunnakudim",
+  "date": "2027-01-01",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Kunnakudi M. Balamuralikrishna",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Kunnakudi M. Balamuralikrishna",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Anayampatti G. Venkatasubramaniam",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "B. Shree Sundarkumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Krishna",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Rasika Fine Arts",
+  "festival": "23rd Annual Music Festival",
+  "venue": "Jaigopal Garodia Hindu Vidyalaya, Postal Colony 4th Street, West Mambalam",
+  "area": "West Mambalam",
+  "source_url": "https://ragaflow.com/season/2026/organizer/rasika-fine-arts",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Rasika Fine Arts' 23rd Annual Music Festival (it credits the sabha's and J.G. Hindu Vidyalaya's printed programme; read 27 Dec 2026): Fri 1 Jan, 6.30 pm, \"Free – All Are Welcome\" (phone 044 2489 1713).",
   "fetched": "2026-10-12"
  },
  {
@@ -63691,6 +65745,21 @@
     "name": "Paramakudi S. Ravindran",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "V.V. Srinivasa Rao",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Thiruvidaimarudur S. Sankaran",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "A.S. Krishnan",
+    "instrument": "Morsing",
+    "role": "accompanist"
    }
   ],
   "entry": "Ticketed",
@@ -63700,7 +65769,7 @@
   "area": "Madipakkam",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Inaugural concert of Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027 (chennaievent.com, read 21 Nov 2026), with V.V. Srinivasarao, Thiruvidaimarudur S. Sankaran and A.S. Krishnan (instruments not printed). \"Daily tickets Rs 100, available from 15 Dec at the hall.\"",
+  "note": "Inaugural concert of Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027 (chennaievent.com, read 21 Nov 2026), with V.V. Srinivasarao, Thiruvidaimarudur S. Sankaran and A.S. Krishnan (instruments not printed). \"Daily tickets Rs 100, available from 15 Dec at the hall.\" Accompanists added 27 Dec 2026 from RagaFlow's listing of the sabha's 37th festival (via Kalaverse, not confirmed with the organiser).",
   "fetched": "2026-10-12"
  },
  {
@@ -64803,14 +66872,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
+  "entry": "Free",
   "organisation": "Asthika Samajam",
   "festival": "Margazhi Music Festival",
   "venue": "Asthika Samajam (Naimisaranya Mandapam), Venus Colony, Alwarpet",
   "area": "Alwarpet / TTK Road",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.",
+  "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given. Entry updated 27 Dec 2026: Asthika Samajam's programme (RagaFlow's listing) prints the festival as \"Free, all are welcome\".",
   "fetched": "2026-12-08"
  },
  {
@@ -65096,6 +67165,21 @@
     "name": "Suchithra Balasubramanian",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "Karaikal Venkatasubramanian",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "V.S. Raghavan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Madipakkam A. Murali",
+    "instrument": "Ghatam",
+    "role": "accompanist"
    }
   ],
   "entry": "Ticketed",
@@ -65105,7 +67189,7 @@
   "area": "Madipakkam",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027 (chennaievent.com, read 22 Nov 2026), with Karaikal S. Venkatasubramanian, V. Sai Raghavan, Madipakkam A. Murali (instruments not printed). \"Daily tickets Rs 100, available from 15 Dec at the hall.\"",
+  "note": "Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027 (chennaievent.com, read 22 Nov 2026), with Karaikal S. Venkatasubramanian, V. Sai Raghavan, Madipakkam A. Murali (instruments not printed). \"Daily tickets Rs 100, available from 15 Dec at the hall.\" Accompanists added 27 Dec 2026 from RagaFlow's listing of the sabha's 37th festival (via Kalaverse, not confirmed with the organiser).",
   "fetched": "2026-10-12"
  },
  {
@@ -65129,14 +67213,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
+  "entry": "Free",
   "organisation": "Asthika Samajam",
   "festival": "Margazhi Music Festival",
   "venue": "Asthika Samajam (Naimisaranya Mandapam), Venus Colony, Alwarpet",
   "area": "Alwarpet / TTK Road",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Printed \"Archana and Samanvi (Lathangi Sisters)\". Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.",
+  "note": "Printed \"Archana and Samanvi (Lathangi Sisters)\". Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given. Entry updated 27 Dec 2026: Asthika Samajam's programme (RagaFlow's listing) prints the festival as \"Free, all are welcome\".",
   "fetched": "2026-12-08"
  },
  {
@@ -65838,6 +67922,16 @@
     "name": "K. Sivaraman",
     "instrument": "Violin",
     "role": "main"
+   },
+   {
+    "name": "N. Ramakrishnan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "N. Rajaraman",
+    "instrument": "Ghatam",
+    "role": "accompanist"
    }
   ],
   "entry": "Ticketed",
@@ -65847,7 +67941,7 @@
   "area": "Madipakkam",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027 (chennaievent.com, watcher snapshot 24 Nov 2026), Mon 4 Jan, 4 pm, printed as \"Violin Duo (Anushree Iyer is another violin support)\" with K. Sivaraman, N. Ramakrishnan and N. Rajaraman (instruments not printed). \"Daily tickets Rs 100, available from 15 Dec at the hall.\"",
+  "note": "Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027 (chennaievent.com, watcher snapshot 24 Nov 2026), Mon 4 Jan, 4 pm, printed as \"Violin Duo (Anushree Iyer is another violin support)\" with K. Sivaraman, N. Ramakrishnan and N. Rajaraman (instruments not printed). \"Daily tickets Rs 100, available from 15 Dec at the hall.\" Accompanists added 27 Dec 2026 from RagaFlow's listing of the sabha's 37th festival (via Kalaverse, not confirmed with the organiser). Violin duet with Anushree Iyer; RagaFlow marks this concert free.",
   "fetched": "2026-10-12"
  },
  {
@@ -65969,14 +68063,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
+  "entry": "Free",
   "organisation": "Asthika Samajam",
   "festival": "Margazhi Music Festival",
   "venue": "Asthika Samajam (Naimisaranya Mandapam), Venus Colony, Alwarpet",
   "area": "Alwarpet / TTK Road",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.",
+  "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given. Entry updated 27 Dec 2026: Asthika Samajam's programme (RagaFlow's listing) prints the festival as \"Free, all are welcome\".",
   "fetched": "2026-12-08"
  },
  {
@@ -66138,6 +68232,21 @@
     "name": "Dr. N.J. Nandini",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "R. Raghul",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ganapathyraman",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "N. Rajaraman",
+    "instrument": "Ghatam",
+    "role": "accompanist"
    }
   ],
   "entry": "Ticketed",
@@ -66147,7 +68256,7 @@
   "area": "Madipakkam",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027 (chennaievent.com, read 22 Nov 2026), with Raghul Ravichandran, B. Ganapathyraman, N. Rajaraman (instruments not printed). \"Daily tickets Rs 100, available from 15 Dec at the hall.\"",
+  "note": "Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027 (chennaievent.com, read 22 Nov 2026), with Raghul Ravichandran, B. Ganapathyraman, N. Rajaraman (instruments not printed). \"Daily tickets Rs 100, available from 15 Dec at the hall.\" Accompanists added 27 Dec 2026 from RagaFlow's listing of the sabha's 37th festival (via Kalaverse, not confirmed with the organiser).",
   "fetched": "2026-10-12"
  },
  {
@@ -66176,14 +68285,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
+  "entry": "Free",
   "organisation": "Asthika Samajam",
   "festival": "Margazhi Music Festival",
   "venue": "Asthika Samajam (Naimisaranya Mandapam), Venus Colony, Alwarpet",
   "area": "Alwarpet / TTK Road",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.",
+  "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given. Entry updated 27 Dec 2026: Asthika Samajam's programme (RagaFlow's listing) prints the festival as \"Free, all are welcome\".",
   "fetched": "2026-12-08"
  },
  {
@@ -66800,14 +68909,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
+  "entry": "Free",
   "organisation": "Asthika Samajam",
   "festival": "Margazhi Music Festival",
   "venue": "Asthika Samajam (Naimisaranya Mandapam), Venus Colony, Alwarpet",
   "area": "Alwarpet / TTK Road",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.",
+  "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given. Entry updated 27 Dec 2026: Asthika Samajam's programme (RagaFlow's listing) prints the festival as \"Free, all are welcome\".",
   "fetched": "2026-12-08"
  },
  {
@@ -66958,6 +69067,21 @@
     "name": "Vivek Moozhikulam",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "Madurai M. Vijayaganesh",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Aduthurai G. Guruprasadh",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "Papanasam S. Sethuraman",
+    "instrument": "Kanjira",
+    "role": "accompanist"
    }
   ],
   "entry": "Ticketed",
@@ -66967,7 +69091,7 @@
   "area": "Madipakkam",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027 (chennaievent.com, read 22 Nov 2026), with Madurai M. Vijayaganesh, Aduthurai G. Guruprasadh, Papanasam S. Sethuraman (instruments not printed). \"Daily tickets Rs 100, available from 15 Dec at the hall.\"",
+  "note": "Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027 (chennaievent.com, read 22 Nov 2026), with Madurai M. Vijayaganesh, Aduthurai G. Guruprasadh, Papanasam S. Sethuraman (instruments not printed). \"Daily tickets Rs 100, available from 15 Dec at the hall.\" Accompanists added 27 Dec 2026 from RagaFlow's listing of the sabha's 37th festival (via Kalaverse, not confirmed with the organiser).",
   "fetched": "2026-10-12"
  },
  {
@@ -67001,14 +69125,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
+  "entry": "Free",
   "organisation": "Asthika Samajam",
   "festival": "Margazhi Music Festival",
   "venue": "Asthika Samajam (Naimisaranya Mandapam), Venus Colony, Alwarpet",
   "area": "Alwarpet / TTK Road",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Printed \"Violin Duo\". Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.",
+  "note": "Printed \"Violin Duo\". Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given. Entry updated 27 Dec 2026: Asthika Samajam's programme (RagaFlow's listing) prints the festival as \"Free, all are welcome\".",
   "fetched": "2026-12-08"
  },
  {
@@ -67555,6 +69679,16 @@
     "name": "Aadhya Sreedharan",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "Tejas Murali",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ramsmaran Krishnakumar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
    }
   ],
   "entry": "Ticketed (daily tickets Rs 100)",
@@ -67564,7 +69698,7 @@
   "area": "Madipakkam",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027, Wed 6 Jan, 5 pm, with Tejas Murali, Ramsmaran Krishnakumar (instruments not printed) (watcher snapshot of 2 Dec 2026, read 3 Dec 2026). \"Dly Tkts 100/- available from 15th Dec. at Hall\".",
+  "note": "Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027, Wed 6 Jan, 5 pm, with Tejas Murali, Ramsmaran Krishnakumar (instruments not printed) (watcher snapshot of 2 Dec 2026, read 3 Dec 2026). \"Dly Tkts 100/- available from 15th Dec. at Hall\". Accompanists added 27 Dec 2026 from RagaFlow's listing of the sabha's 37th festival (via Kalaverse, not confirmed with the organiser). RagaFlow marks this concert free.",
   "fetched": "2026-10-12"
  },
  {
@@ -67598,14 +69732,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
+  "entry": "Free",
   "organisation": "Asthika Samajam",
   "festival": "Margazhi Music Festival",
   "venue": "Asthika Samajam (Naimisaranya Mandapam), Venus Colony, Alwarpet",
   "area": "Alwarpet / TTK Road",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.",
+  "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given. Entry updated 27 Dec 2026: Asthika Samajam's programme (RagaFlow's listing) prints the festival as \"Free, all are welcome\".",
   "fetched": "2026-12-08"
  },
  {
@@ -67815,14 +69949,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
+  "entry": "Free",
   "organisation": "Asthika Samajam",
   "festival": "Margazhi Music Festival",
   "venue": "Asthika Samajam (Naimisaranya Mandapam), Venus Colony, Alwarpet",
   "area": "Alwarpet / TTK Road",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Name as printed. Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.",
+  "note": "Name as printed. Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given. Entry updated 27 Dec 2026: Asthika Samajam's programme (RagaFlow's listing) prints the festival as \"Free, all are welcome\".",
   "fetched": "2026-12-08"
  },
  {
@@ -68412,14 +70546,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
+  "entry": "Free",
   "organisation": "Asthika Samajam",
   "festival": "Margazhi Music Festival",
   "venue": "Asthika Samajam (Naimisaranya Mandapam), Venus Colony, Alwarpet",
   "area": "Alwarpet / TTK Road",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given.",
+  "note": "Margazhi Music Festival at Asthika Samajam, from chennaievent.com's season listing (read 8 Dec 2026). Organiser not printed separately (the samajam's own hall and festival). Co-artists printed without instruments – their usual ones given. Entry updated 27 Dec 2026: Asthika Samajam's programme (RagaFlow's listing) prints the festival as \"Free, all are welcome\".",
   "fetched": "2026-12-08"
  },
  {
@@ -69003,6 +71137,21 @@
     "name": "Shri Sisters - Madhuvanthi & Sumedha Vijayaganesh",
     "instrument": "Violin Duet",
     "role": "main"
+   },
+   {
+    "name": "G. Kailasapathy",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Ajeet Sridhar",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "G. Ganapathy",
+    "instrument": "Ghatam",
+    "role": "accompanist"
    }
   ],
   "entry": "Ticketed (daily tickets Rs 100)",
@@ -69012,7 +71161,7 @@
   "area": "Madipakkam",
   "source_url": "https://chennaievent.com/index_search.php?q=Kamarajar",
   "source_label": "chennaievent.com listing",
-  "note": "Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027, Fri 8 Jan, 5 pm, with Palghat G. Kailasapathy, Ajeet Sridhar, G. Ganapathy (instruments not printed; no violinist listed – the Shri Sisters play violin, so a violin duet is assumed – check) (watcher snapshot of 2 Dec 2026, read 3 Dec 2026). \"Dly Tkts 100/- available from 15th Dec. at Hall\".",
+  "note": "Sri Sath Sangam's 37th Year Annual Music/Dance Festival 2027, Fri 8 Jan, 5 pm, with Palghat G. Kailasapathy, Ajeet Sridhar, G. Ganapathy (instruments not printed; no violinist listed – the Shri Sisters play violin, so a violin duet is assumed – check) (watcher snapshot of 2 Dec 2026, read 3 Dec 2026). \"Dly Tkts 100/- available from 15th Dec. at Hall\". Accompanists added 27 Dec 2026 from RagaFlow's listing of the sabha's 37th festival (via Kalaverse, not confirmed with the organiser). RagaFlow marks this concert free.",
   "fetched": "2026-10-12"
  },
  {
@@ -69937,6 +72086,47 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2027-01-09-1830-tnskrishna",
+  "date": "2027-01-09",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "T.N.S. Krishna",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "T.N.S. Krishna",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Mysore Srikanth",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Sherthalai Ananthakrishnan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "B.S. Purushothaman",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Asthika Samajam",
+  "festival": "Margazhi Music Festival",
+  "venue": "Asthika Samajam (Naimisaranya Mandapam), 2 Venus Colony 1st Street, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://ragaflow.com/season/2026/organizer/asthika-samajam",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Asthika Samajam's Margazhi Music Festival programme (2–15 Jan 2027, \"Free, all are welcome\"; read 27 Dec 2026): Sat 9 Jan, 6.30 pm.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2027-01-09-1830-spoorthira",
   "date": "2027-01-09",
   "start": "18:30",
@@ -70700,6 +72890,47 @@
   "fetched": "2026-11-21"
  },
  {
+  "id": "as-2027-01-10-1830-palghatrra",
+  "date": "2027-01-10",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Palghat R. Ramprasad",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Palghat R. Ramprasad",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "Thirucherai B. Karthik",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Trivandrum V. Balaji",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Sunil Kumar",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Asthika Samajam",
+  "festival": "Margazhi Music Festival",
+  "venue": "Asthika Samajam (Naimisaranya Mandapam), 2 Venus Colony 1st Street, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://ragaflow.com/season/2026/organizer/asthika-samajam",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Asthika Samajam's Margazhi Music Festival programme (2–15 Jan 2027, \"Free, all are welcome\"; read 27 Dec 2026): Sun 10 Jan, 6.30 pm.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2027-01-10-1830-sikkilguru",
   "date": "2027-01-10",
   "start": "18:30",
@@ -71125,6 +73356,21 @@
     "name": "K.S. Vishnudev",
     "instrument": "Vocal",
     "role": "main"
+   },
+   {
+    "name": "V.V.S. Murari",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Trivandrum V. Balaji",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "V. Anirudh Athreya",
+    "instrument": "Kanjira",
+    "role": "accompanist"
    }
   ],
   "entry": "Free",
@@ -71134,7 +73380,7 @@
   "area": "Alwarpet / TTK Road",
   "source_url": "https://sunithi2000-lab.github.io/kutcheri/sources/posters/ks-vishnudev-2026-27.png",
   "source_label": "Artist's poster (Facebook)",
-  "note": "From the artist's season poster \"KS Vishnudev – Chennai Margazhi 2026–27\" (posted on his Facebook page, 4 Nov 2026; copy kept with the site's sources). Accompanists not listed. Details updated 7 Dec 2026 from MDnD's Chennai Carnatic listing (same date and time, \"Free\").",
+  "note": "From the artist's season poster \"KS Vishnudev – Chennai Margazhi 2026–27\" (posted on his Facebook page, 4 Nov 2026; copy kept with the site's sources). Accompanists not listed. Details updated 7 Dec 2026 from MDnD's Chennai Carnatic listing (same date and time, \"Free\"). Details updated 27 Dec 2026 from RagaFlow's listing of Asthika Samajam's programme (accompanists V.V.S. Murari, violin; Trivandrum V. Balaji, mridangam; V. Anirudh Athreya, kanjira; free, all are welcome).",
   "fetched": "2026-10-12"
  },
  {
@@ -71384,6 +73630,47 @@
   "source_label": "Organiser's website",
   "note": "Violin solo. Also on the artist's season poster and charuraghu.com (tickets via ragarasa.in) and MDnD; moved here 8 Dec 2026 from the poster row. Details updated 8 Dec 2026 from Nada Sudha's own events page (accompanists).",
   "fetched": "2026-11-21"
+ },
+ {
+  "id": "as-2027-01-12-1830-delhipsund",
+  "date": "2027-01-12",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Delhi P. Sunder Rajan",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Delhi P. Sunder Rajan",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "S. Varadarajan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Neyveli Narayanan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "V. Anirudh Athreya",
+    "instrument": "Kanjira",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Asthika Samajam",
+  "festival": "Margazhi Music Festival",
+  "venue": "Asthika Samajam (Naimisaranya Mandapam), 2 Venus Colony 1st Street, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://ragaflow.com/season/2026/organizer/asthika-samajam",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Asthika Samajam's Margazhi Music Festival programme (2–15 Jan 2027, \"Free, all are welcome\"; read 27 Dec 2026): Tue 12 Jan, 6.30 pm.",
+  "fetched": "2026-10-12"
  },
  {
   "id": "as-2027-01-12-1830-rajheshvai",
@@ -71660,6 +73947,42 @@
   "fetched": "2026-11-21"
  },
  {
+  "id": "as-2027-01-13-1830-kbharatsun",
+  "date": "2027-01-13",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "K. Bharat Sundar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "K. Bharat Sundar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "M.S. Ananthakrishnan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "S. Kavichelvan",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Asthika Samajam",
+  "festival": "Margazhi Music Festival",
+  "venue": "Asthika Samajam (Naimisaranya Mandapam), 2 Venus Colony 1st Street, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://ragaflow.com/season/2026/organizer/asthika-samajam",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Asthika Samajam's Margazhi Music Festival programme (2–15 Jan 2027, \"Free, all are welcome\"; read 27 Dec 2026): Wed 13 Jan, 6.30 pm.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2027-01-13-1830-sudharagun",
   "date": "2027-01-13",
   "start": "18:30",
@@ -71851,6 +74174,42 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2027-01-14-1830-jbsruthisa",
+  "date": "2027-01-14",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "J.B. Sruthi Sagar",
+  "main_instrument": "Flute",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "J.B. Sruthi Sagar",
+    "instrument": "Flute",
+    "role": "main"
+   },
+   {
+    "name": "Vittal Rangan",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Delhi Sairam",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Asthika Samajam",
+  "festival": "Margazhi Music Festival",
+  "venue": "Asthika Samajam (Naimisaranya Mandapam), 2 Venus Colony 1st Street, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://ragaflow.com/season/2026/organizer/asthika-samajam",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Asthika Samajam's Margazhi Music Festival programme (2–15 Jan 2027, \"Free, all are welcome\"; read 27 Dec 2026): Thu 14 Jan, 6.30 pm.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "as-2027-01-14-1830-bhavadhaar",
   "date": "2027-01-14",
   "start": "18:30",
@@ -71931,6 +74290,47 @@
   "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
   "source_label": "RagaFlow listing",
   "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going.",
+  "fetched": "2026-10-12"
+ },
+ {
+  "id": "as-2027-01-15-1830-delhivmuth",
+  "date": "2027-01-15",
+  "start": "18:30",
+  "end": "",
+  "slot": "Evening",
+  "main_artist": "Delhi V. Muthukumar",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "Delhi V. Muthukumar",
+    "instrument": "Vocal",
+    "role": "main"
+   },
+   {
+    "name": "B.U. Ganesh Prasad",
+    "instrument": "Violin",
+    "role": "accompanist"
+   },
+   {
+    "name": "Srimushnam Raja Rao",
+    "instrument": "Mridangam",
+    "role": "accompanist"
+   },
+   {
+    "name": "S.V. Ramani",
+    "instrument": "Ghatam",
+    "role": "accompanist"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Asthika Samajam",
+  "festival": "Margazhi Music Festival",
+  "venue": "Asthika Samajam (Naimisaranya Mandapam), 2 Venus Colony 1st Street, Alwarpet",
+  "area": "Alwarpet / TTK Road",
+  "source_url": "https://ragaflow.com/season/2026/organizer/asthika-samajam",
+  "source_label": "RagaFlow listing",
+  "note": "From RagaFlow's listing of Asthika Samajam's Margazhi Music Festival programme (2–15 Jan 2027, \"Free, all are welcome\"; read 27 Dec 2026): Fri 15 Jan, 6.30 pm.",
   "fetched": "2026-10-12"
  },
  {
