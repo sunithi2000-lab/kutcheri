@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi?day=all&type=music
-# fetched 2026-12-26T21:01Z
+# fetched 2026-12-27T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -51,13 +51,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 1036 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 1047 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
-191
+202
 Music
 769
 Everything
-1036
+1047
 Sabhas
 Artists
 Add your programme
@@ -132,11 +132,11 @@ Mylapore Fine Arts Club (Regd)
 Kartik Fine Arts
 Narada Gana Sabha
 Charsur Arts Foundation
+Brahma Gana Sabha
 Swaminathan
 Nada Sudha
 Anujan Broadcasts and Sri Dayaa Trust
 The Indian Fine Arts Society
-Brahma Gana Sabha
 Carnatica
 Abbas Cultural
 M.S. Subbulakshmi Arangam
@@ -182,7 +182,7 @@ Luz (2)
 Main Hall (1)
 Mandaveli-R.A. Puram (2)
 Mini Hall (5)
-Mylapore (353)
+Mylapore (364)
 Nanganallur (1)
 Royapettah (1)
 T-Nagar (1)
@@ -209,6 +209,7 @@ A S Murali
 A. Kanyakumari
 A.S.Murali
 Abhangavalli Natya Ranjani A Devotional Journey of bhakthi through Natya and Marathi Abhangs
+Abhinaya V, Keerthana Subrahmanian & M Lakshmipriya Raja
 Abhirama Bode
 Abhishek Raghuram
 Abhishek Raghuram - Vocal
@@ -238,6 +239,7 @@ Akshara Ramachandran
 Akshara Samskriti
 Akshay Padmanabhan
 Ambika Buch & Jyotsna Buch
+Ambili Menon
 Amrita Murali
 Amritha Murali
 Amritha Murali - Vocal
@@ -437,6 +439,7 @@ Gowri Salem
 Guru Bharadwaaj, Christopher Gurusamy & Dr Apoorva Jayaraman
 Guru Rhadha
 H. Sooryanarayanan
+Hansini Ramachandran, Sriya Prabhu Srinivas & Shirisha Shashank
 Harinie Jeevitha
 Harish Sivaramakrishnan
 Haveli Sangeet, Bhakti and Bharatanatyam - Geeta Chandran
@@ -499,6 +502,7 @@ Kavitha Ramu
 Keynote Address - Dr Padma Subrahmanyam
 Kiranavali Vidyasankar
 Kiranmayee Madupu
+KM Vedha Mrithika, Anushya Hariharan & Manasvini K R
 Kolkata Padmavathi Saranathan
 Kripas Centre for Fine Arts presents Munna oru kaalaththula
 Krishna Vasudevan for Anandha Margazhi
@@ -622,6 +626,7 @@ P S Aravamudhan
 P. Unnikrishnan
 P.S.V. Natyasangham
 P.V. Adithya
+Padma S Raghavan
 Padma Subrahmanyam
 Padmalakshmi S Suresh
 Padmashree Srinivasan
@@ -709,6 +714,7 @@ Rathna Prabha
 Ratikant Mohapatra
 Ravi Kiran G
 Renjith Babu & Vijna Vasudevan
+Reshma Rajesh, Neha Asuri & Saikripa Prasanna - Kripa's Centre For Fine Arts
 Riha Giri
 Rishabh Kaushik
 Rishabh Ranganathan and Viswas Hari
@@ -724,6 +730,7 @@ S Adityanarayanan and Sruti Sarathy
 S Mahathi
 S Roshini
 S Srivathsan
+S Svanica
 S Swaminathan
 S. Adityanarayanan
 S. Aishwarya and S. Soundarya
@@ -770,6 +777,7 @@ Sanjay Subrahmanyan - Vocal
 Sanji Piranthapan
 Sankar Ramani (Usa) - Vocal
 Sankari Krishnan
+Sashwatha V, Chandra Maharajan & Mahalakshmi Ashwin
 Savita Sreeram
 Savita Sreeram - Abhang
 Sayee Rakshith and Chandrasekara Sharma
@@ -796,9 +804,11 @@ Shobhana
 Shreema Upadhyaya
 Shreya Devnath
 Shreya Murthy
+Shriya Venkataraman, Kavya Ramaswamy & Aarthi Narain
 Shruthi Priya Ravi, Sowjanya Suresh, Sathvikaa Shankar, Vaishnavi Srinivasan & Ramya Priya Devarajan with Guru Bharadwaaj
 Shruthi S Bhat
 Shruthi Sagar and Team
+Shruthi Santosh Nadar, Vatsala Narayan & Priya Murle
 Shruthi shankar kumar
 Shruthi Shankar Kumar
 Shruti Gopal
@@ -870,6 +880,7 @@ Sunil Gargyan
 Sunil R. Gargyan
 Supraja & Pooja
 Surya Gayatri and Party
+Suvali Giridaran
 Swarathmika Srikanth
 T V S Mahadevan - Vocal
 T.V. Varadarajen & Team
@@ -978,7 +989,7 @@ Search
 Next up
 Free entry only
 7:00 am
-in 4 h 15 min
+in 5 h 46 min
 Namasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj
 Sri Krishna Gana Sabha · T. Nagar · Free
 Want a website of your own?

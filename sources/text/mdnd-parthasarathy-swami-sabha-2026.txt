@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304
-# fetched 2026-12-26T21:01Z
+# fetched 2026-12-27T19:31Z
 Select Language
 English
 Tamil
@@ -11,24 +11,15 @@ Select Location
 0
 Free
 Ticketed
-Season Tickets
-Season Pass | SRI PARTHASARATHY SWAMI SABHA
-Dec 17, 2026 – Jan 2, 2027
 Multiple Passes
 Select Events and buy at one go
 MULTIPLE TICKETS | SRI PARTHASARATHY SWAMI SABHA
 Dec 17, 2026 – Jan 1, 2027
-❖
 Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-12 days shown
-26 December 2026
-Saturday
-4.00 PM VIGNESH ISHWAR (Vocal) | 6.30 PM MALLADI BROTHERS (Shriramkumar & Ravikumar) (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam, Chennai
-4:00 PM
+11 days shown
 27 December 2026
 Sunday
 4.00 PM DR. N.J. NANDINI (Vocal) | 6.30 PM SID SRIRAM (Vocal) | SRI PARTHASARATHY SWAMI SABHA

@@ -1,24 +1,17 @@
 # https://amrithamurali.com/concerts.html
-# fetched 2026-12-26T21:01Z
+# fetched 2026-12-27T19:31Z
 Skip to content
 Concerts
 Chennai
 NEXT
-Saturday 26 December
-4:20 pm
-Carnatica and MDnD
+Sunday 27 December
+6:15 pm
+Mudhra (Webcast)
 View all upcoming ↓
 Margazhi Season
 December 2026 – January 2027
 View Schedule
 Upcoming concerts
-CHENNAI
-26
-December
-Carnatica and MDnD
-Saturday · 4:20 pm
-Nadaswaram: Mylai M Karthikeyan
-Add to Calendar
 CHENNAI
 27
 December
@@ -84,6 +77,11 @@ Kanjira: Anirudh Athreya
 Add to Calendar
 Recently
 CHENNAI
+26
+December
+Carnatica and MDnD
+Nadaswaram: Mylai M Karthikeyan
+CHENNAI
 24
 December
 Charsur
@@ -130,11 +128,4 @@ Soulfest (Asian College of Journalism)
 Violin: RK Shriramkumar
 Mridangam: KV Prasad
 Ghatam: N Guruprasad
-CHENNAI
-9
-December
-Madhuradhwani
-Violin: Dr R Hemalatha
-Mridangam: N Manoj Siva
-Kanjira: BS Purushotham
 © 2026 Amritha Murali

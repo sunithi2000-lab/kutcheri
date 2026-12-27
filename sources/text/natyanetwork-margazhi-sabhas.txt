@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi/sabhas
-# fetched 2026-12-26T21:01Z
+# fetched 2026-12-27T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -97,6 +97,9 @@ Chennai · 48 programmes
 CA
 Charsur Arts Foundation
 Teynampet · 40 programmes
+BG
+Brahma Gana Sabha
+Mylapore · 39 programmes
 S
 Swaminathan
 Chennai · 38 programmes
@@ -109,9 +112,6 @@ Mylapore · 33 programmes
 TI
 The Indian Fine Arts Society
 Alwarpet · 29 programmes
-BG
-Brahma Gana Sabha
-Mylapore · 28 programmes
 C
 Carnatica
 Thiruvanmiyur · 28 programmes

@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2420
-# fetched 2026-12-26T21:01Z
+# fetched 2026-12-27T19:31Z
 Select Language
 English
 Tamil
@@ -20,12 +20,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-2 days shown
-26 December 2026
-Saturday
-Maha Pattabhishekam | Artists of Kalakshetra Foundation | Kalakshetra Foundation
-Bharata Kalakshetra Foundation, Chennai
-6:00 PM
+1 day shown
 27 December 2026
 Sunday
 Ranjani - Gayatri | Carnatic Vocal | Kalakshetra Foundation
