@@ -1,5 +1,5 @@
 # https://chennai2go.in/events/music
-# fetched 2026-12-27T19:31Z
+# fetched 2026-12-27T21:32Z
 Skip to content
 City2Go app
 Free on Google Play
@@ -12,7 +12,7 @@ Categories
 Music
 MUSIC
 Live Music, Concerts & Kutcheris in Chennai
-33 events coming up across Chennai: mostly music (33). 1 is free.
+36 events coming up across Chennai: mostly music (36). 2 are free.
 Follow
 All upcoming
 Today
@@ -40,6 +40,10 @@ Sensation NYE 2027
 7:00 PM · Phoenix Marketcity, Velachery
 Runs until Fri 1 Jan
 ₹94+
+M
+Madhuradhwani December Music Season Concert
+Arkay Convention Centre, Royapettah
+Free
 PARTNER
 OddFounder
 FOR FOUNDERS · SUNDAYS, 1 PM · CHENNAI
@@ -51,6 +55,14 @@ Friday
 1 January
 Live Karaoke by Mic Mates
 7:30 PM · The Godown Bar
+Saturday
+2 January
+Copper Chimney Velachery Live Music
+7:00 PM · Copper Chimney, Velachery
+Runs until Sun 3 Jan
+Hosting something in Chennai?
+List your event free, or get it featured on the site.
+Submit an event
 Sunday
 3 January
 BG's Original (Independent Artist)
@@ -62,9 +74,11 @@ Music Journey
 6:05 PM · Kamarajar Arangam, Teynampet
 Ramana Balachandran Veenai Performance
 7:00 PM · Bharat Kalachar, T. Nagar
-Hosting something in Chennai?
-List your event free, or get it featured on the site.
-Submit an event
+Friday
+8 January
+Saarang 2027: EDM x Indie Night
+6:00 PM · Open Air Theater, Guindy
+₹1,099+
 Saturday
 9 January
 Ghibran's Divine Live
@@ -72,6 +86,9 @@ Ghibran's Divine Live
 ₹999+
 Ghibran Divine Live – A Devotional Musical Experience
 6:00 PM · YMCA, Royapettah
+Know before the weekend
+One email every Thursday with the best of Chennai.
+Get the list
 Sunday
 10 January
 Mahathi Kannan Presents Ramaya Thubhyam Namaha
@@ -80,14 +97,14 @@ Saturday
 16 January
 Cuddalore SJ Jananiy Band Presents Eternal Fusion
 4:30 PM · Bharat Kalachar, T. Nagar
-Know before the weekend
-One email every Thursday with the best of Chennai.
-Get the list
 Sunday
 24 January
 Rishiraj Kulkarni: Just. Be. India Tour
 7:00 PM · Aura Studios, T. Nagar
 ₹600
+Get the best of Chennai in your inbox
+One email every Thursday with the weekend's top picks. Free, no spam.
+Subscribe
 Monday
 25 January
 Rishiraj Kulkarni: Just. Be. India Tour
@@ -97,14 +114,14 @@ Saturday
 30 January
 TCS Ruhaniyat - Chennai
 6:00 PM · Bharata Kalakshetra, Thiruvanmiyur
-Get the best of Chennai in your inbox
-One email every Thursday with the weekend's top picks. Free, no spam.
-Subscribe
 Sunday
 14 February
 V-(we) Day Special Love Duets
 4:00 PM · Sri Krishna Gana Sabha Main Hall, T. Nagar
 ₹300
+Hosting something in Chennai?
+List your event free, or get it featured on the site.
+Submit an event
 Saturday
 20 February
 BLUNT ft. Onkar
@@ -113,13 +130,13 @@ Saturday
 27 February
 Sounds of Harris Jayaraj Live in Concert
 7:00 PM · YMCA Nandanam
-Hosting something in Chennai?
-List your event free, or get it featured on the site.
-Submit an event
 Saturday
 13 March
 Sunburn Arena Ft. Martin Garrix
 4:00 PM · Four Points by Sheraton Chennai OMR, OMR (IT Corridor)
+Know before the weekend
+One email every Thursday with the best of Chennai.
+Get the list
 Saturday
 20 March
 Shreya Ghoshal - The Unstoppable India Tour
@@ -139,9 +156,6 @@ Candlelight: Tribute to A.R. Rahman
 Candlelight: Tribute to A.R. Rahman at Museum Theatre
 8:00 PM · Museum Theatre, Egmore
 ₹545+
-Know before the weekend
-One email every Thursday with the best of Chennai.
-Get the list
 Still running
 Started earlier and on for a while yet · 7
 M
@@ -224,7 +238,7 @@ East Coast Road (ECR)
 Anna Nagar
 Alwarpet
 Besant Nagar
-Teynampet
+Chetpet & Kilpauk
 All areas
 Venues
 CHENNAI2GO
