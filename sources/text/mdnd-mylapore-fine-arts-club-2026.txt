@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2293
-# fetched 2026-12-27T21:32Z
+# fetched 2026-12-28T19:31Z
 Select Language
 English
 Tamil
@@ -22,12 +22,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-10 days shown
-27 December 2026
-Sunday
-JAYASHREE VAIDYANATHAN - Vocal | 4 :00 PM | Palakkad Dr. R. RAMAPRASAD - Vocal | 6:30 PM | Mylapore Fine Arts Club
-The Mylapore Fine Arts Club, Chennai
-4:00 PM
+9 days shown
 28 December 2026
 Monday
 R. SURYAPRAKASH - Vocal | 4 :00 PM | AMRITHA MURALI - Vocal | 6:30 PM | Mylapore Fine Arts Club

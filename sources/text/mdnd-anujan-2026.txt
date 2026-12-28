@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=44564
-# fetched 2026-12-27T21:32Z
+# fetched 2026-12-28T19:31Z
 Select Language
 English
 Tamil
@@ -18,18 +18,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-5 days shown
-27 December 2026
-Sunday
-Maadhu Balaji and Team presents Chocolate Krishna | Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore, Chennai
-10:00 AM
-Carnatic Vocal by Sai Vignesh | Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore, Chennai
-4:00 PM
-Carnatic Vocal by Vivek Sadasivam | Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore, Chennai
-6:30 PM
+4 days shown
 28 December 2026
 Monday
 Carnatic Vocal by Prarthana Sai Narasimhan | Anujan Broadcasts and Sri Dayaa Trust

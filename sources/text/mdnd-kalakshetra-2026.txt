@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2420
-# fetched 2026-12-27T21:32Z
+# fetched 2026-12-28T19:31Z
 Select Language
 English
 Tamil
@@ -16,13 +16,4 @@ Instructions:
 4. Kindly make sure you are in simple Indian attire/ long trousers/formal wear.
 More
 Ticketed
-Individual Tickets
-Events are grouped by date.
-Filter & search events
-▼
-1 day shown
-27 December 2026
-Sunday
-Ranjani - Gayatri | Carnatic Vocal | Kalakshetra Foundation
-Bharata Kalakshetra Foundation, Chennai
-6:00 PM
+No events to show right now.
