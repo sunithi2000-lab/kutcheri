@@ -1,27 +1,17 @@
 # https://amrithamurali.com/concerts.html
-# fetched 2026-12-28T19:31Z
+# fetched 2026-12-29T01:13Z
 Skip to content
 Concerts
 Chennai
 NEXT
-Monday 28 December
-6:30 pm
-Mylapore Fine Arts Club
+Wednesday 30 December
+6:15 pm
+Naada Inbam
 View all upcoming ↓
 Margazhi Season
 December 2026 – January 2027
 View Schedule
 Upcoming concerts
-CHENNAI
-28
-December
-Ticketed
-Mylapore Fine Arts Club
-Monday · 6:30 pm
-Violin: RK Shriramkumar
-Mridangam: K Arun Prakash
-Ghatam: N Guruprasad
-Add to Calendar
 CHENNAI
 30
 December
@@ -67,6 +57,13 @@ Kanjira: Anirudh Athreya
 Add to Calendar
 Recently
 CHENNAI
+28
+December
+Mylapore Fine Arts Club
+Violin: RK Shriramkumar
+Mridangam: K Arun Prakash
+Ghatam: N Guruprasad
+CHENNAI
 27
 December
 Mudhra (Webcast)
@@ -110,12 +107,4 @@ The Music Academy
 Violin: RK Shriramkumar
 Mridangam: N Manoj Siva
 Kanjira: KV Gopalakrishnan
-CHENNAI
-14
-December
-Krishna Gana Sabha
-With Dr K Gayatri
-Violin: Kamalakiran Vinjamuri
-Mridangam: Delhi Sairam
-Mridangam: Sumesh Narayanan
 © 2026 Amritha Murali

@@ -1,5 +1,5 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-28T19:31Z
+# fetched 2026-12-29T01:13Z
 LOGIN
 Subscribe
 Upcoming Program Venues Name & Address
@@ -325,7 +325,7 @@ Ranjani Hall
 15th St, Nanganallur Co-op Society Colony
 Nanganallur, 097102 59729
 December 2026 Events Count
-5
+16
 Rasika Ranjani Sabha Main Hall
 No 30/1, Sundareswarar Street, Mylapore, Near Sivaswamy School
 Mylapore, 9884190454, 044 - 24641767

@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304
-# fetched 2026-12-28T19:31Z
+# fetched 2026-12-29T01:13Z
 Select Language
 English
 Tamil
@@ -19,12 +19,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-10 days shown
-28 December 2026
-Monday
-4.00 PM SRIRANJANI TAPASYA SANTHANAGOPALAN (Vocal) | 6.30 PM S. SAKETHARAMAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam, Chennai
-4:00 PM
+9 days shown
 29 December 2026
 Tuesday
 4.00 PM AMRUTHA VENKATESH (Vocal) | 6.30 PM SANDEEP NARAYAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA

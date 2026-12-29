@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400
-# fetched 2026-12-28T19:31Z
+# fetched 2026-12-29T01:13Z
 Select Language
 English
 Tamil
@@ -24,15 +24,7 @@ Daily Passes & Concerts
 Each day shows the Day Pass first, followed by individual concert passes.
 Filter & search artists
 ▼
-5 days shown
-28 December 2026
-Monday
-Carnatic Vocal by Ashwath Narayanan | Narada Gana Sabha
-Narada Gana Sabha, Chennai
-3:30 PM
-Carnatic Vocal by Bharat Sundar | Narada Gana Sabha
-Narada Gana Sabha, Chennai
-6:30 PM
+4 days shown
 29 December 2026
 Tuesday
 Carnatic Vocal by Malladi Trio | Narada Gana Sabha
