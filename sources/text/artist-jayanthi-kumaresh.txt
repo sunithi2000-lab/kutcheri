@@ -1,13 +1,9 @@
 # https://www.jayanthikumaresh.com/schedule/
-# fetched 2026-12-29T01:13Z
+# fetched 2026-12-29T19:31Z
 JAYANTHI KUMARESH
 JK
 SCHEDULE
 UPCOMING SCHEDULE
-Date / Time : Dec 29, 2026 / 6:30 pm
-Venue :
-Veena Concert - Margazhi music festival, 2026, Charsur, Chennai
-Charsur Foundation
 Date / Time : Jan 01, 2027 / 5:00 pm
 Venue :
 Award - Sangeetha Kalanidhi, The Music Academy, Chennai
@@ -21,6 +17,10 @@ Venue :
 Collaboration with Pianist Anil Srinivasan, Kalakshetra, Chennai
 Margazhi music festival, 2026
 PAST SCHEDULE
+Date / Time : Dec 29, 2026 / 6:30 pm
+Venue :
+Veena Concert - Margazhi music festival, 2026, Charsur, Chennai
+Charsur Foundation
 Date / Time : Dec 26, 2026 / 4:00 pm
 Venue :
 Veena Concert - Music Academy, Margazhi music festival, 2026, Chennai
@@ -57,10 +57,6 @@ Date / Time : Nov 25, 2026 / 6:45 pm
 Venue :
 Veena Concert - Visakha Music Academy, Kalabharathi Auditorium, Vishakapatnam
 Visakha Music Academy
-Date / Time : Nov 21, 2026 / 6:00 pm
-Venue :
-Bangalore International Centre
-Veena Concert
 PHOTO CREDIT: VINAY DUTTA, USHA KRIS & BALU MASTI
 © 2024 JAYANTHI KUMARESH | ALL RIGHTS ARE RESERVED
 SUBSCRIBE TO OUR
