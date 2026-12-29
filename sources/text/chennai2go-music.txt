@@ -1,5 +1,5 @@
 # https://chennai2go.in/events/music
-# fetched 2026-12-29T19:31Z
+# fetched 2026-12-29T22:48Z
 Skip to content
 City2Go app
 Free on Google Play
@@ -12,7 +12,7 @@ Categories
 Music
 MUSIC
 Live Music, Concerts & Kutcheris in Chennai
-37 events coming up across Chennai: mostly music (37). 2 are free.
+40 events coming up across Chennai: mostly music (40). 3 are free.
 Follow
 All upcoming
 Today
@@ -42,6 +42,10 @@ Runs until Fri 1 Jan
 ₹94+
 M
 Madhuradhwani December Music Season Concert
+Arkay Convention Centre, Royapettah
+Free
+M
+Madhuradhwani December Music Season Concerts
 Arkay Convention Centre, Royapettah
 Free
 PARTNER
@@ -86,11 +90,17 @@ Ghibran's Divine Live
 ₹999+
 Ghibran Divine Live – A Devotional Musical Experience
 6:00 PM · YMCA, Royapettah
+Saarang 2027: Rock Night
+6:00 PM · Open Air Theater, Guindy
+₹1,349+
 Know before the weekend
 One email every Thursday with the best of Chennai.
 Get the list
 Sunday
 10 January
+Saarang 2027: Pop Night
+6:00 PM · Open Air Theatre, Guindy
+₹1,249+
 Mahathi Kannan Presents Ramaya Thubhyam Namaha
 7:15 PM · Bharat Kalachar, T. Nagar
 Saturday
@@ -241,8 +251,8 @@ T. Nagar
 East Coast Road (ECR)
 Anna Nagar
 Alwarpet
+OMR (IT Corridor)
 Besant Nagar
-Chetpet & Kilpauk
 All areas
 Venues
 CHENNAI2GO
