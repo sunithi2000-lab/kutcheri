@@ -41,3 +41,11 @@
 2027-01-05|18:45|Sat Sangam Sabha|Vivek Moozhikulam|SET|accompanists=Madurai M. Vijayaganesh (Violin), Aduthurai G. Guruprasadh (Mridangam), Papanasam S. Sethuraman (Kanjira)|Accompanists added 27 Dec 2026 from RagaFlow's listing of the sabha's 37th festival (via Kalaverse, not confirmed with the organiser).
 2027-01-06|17:00|Sat Sangam Sabha|Aadhya Sreedharan|SET|accompanists=Tejas Murali (Violin), Ramsmaran Krishnakumar (Mridangam)|Accompanists added 27 Dec 2026 from RagaFlow's listing of the sabha's 37th festival (via Kalaverse, not confirmed with the organiser). RagaFlow marks this concert free.
 2027-01-08|17:00|Sat Sangam Sabha|Shri Sisters - Madhuvanthi & Sumedha Vijayaganesh|SET|accompanists=G. Kailasapathy (Violin), Ajeet Sridhar (Mridangam), G. Ganapathy (Ghatam)|Accompanists added 27 Dec 2026 from RagaFlow's listing of the sabha's 37th festival (via Kalaverse, not confirmed with the organiser). RagaFlow marks this concert free.
+# 2026-12-30: Kruthi Vittal – organiser found (Mylapore Times 26 Dec: VVS/SaMaa dawn concerts at Velliswarar Temple, 26 Dec – 10 Jan); venues from events.apps4u.net;
+#   two rows removed as not in Chennai (apps4u venues "Madurai Sadguru Samajam", "Shanmukhananda Sangeetha Sabha").
+2027-01-05|07:00|Organiser not stated|Kruthi Vittal|SET|organisation=VVS Foundation & SaMaa Arts;festival=Dawn concerts at Sri Velleeswarar Temple;venue=Sri Velleeswarar Temple, South Mada Street, Mylapore;entry=Free|Organiser found 30 Dec 2026 (Mylapore Times, 26 Dec: VVS Foundation & Sa Maa Arts' dawn concerts here, 26 Dec – 10 Jan, open to all).
+2026-12-30|17:00|Organiser not stated|Sai Govind Vijayaraghavan|SET|venue=Chromepet Cultural Academy, Chromepet;area=Chromepet|Venue added 30 Dec 2026 from events.apps4u.net.
+2026-12-30|18:30|Organiser not stated|Saravanapriyan Sriraman & Prahlad Saravanapriyan|SET|venue=Chromepet Cultural Academy, Chromepet;area=Chromepet|Venue added 30 Dec 2026 from events.apps4u.net.
+2027-01-16|16:00|Organiser not stated|Vishruthi Girish|SET|venue=Ragasudha Hall, 85/2 Luz Avenue, Mylapore;area=Mylapore|Venue added 30 Dec 2026 from events.apps4u.net.
+2027-01-07|18:30|Organiser not stated|Ramakrishnan Murthy|REMOVE||
+2027-01-09|15:30|Organiser not stated|Anahita & Apoorva|REMOVE||

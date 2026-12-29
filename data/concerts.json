@@ -58264,11 +58264,11 @@
   "entry": "Free",
   "organisation": "Organiser not stated",
   "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
+  "venue": "Chromepet Cultural Academy, Chromepet",
+  "area": "Chromepet",
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Mandolin Concert by Saigovind Vijayaraghavan\" (5 pm, free, offline) — one of a series of free concerts at 5 pm and 6.30 pm, 25–30 Dec; organiser, venue and accompanists not printed in the listing. Note 22 Dec 2026: chennaievent.com's listing prints a mandolin concert by Sai Govind Vijayaraghavan on Thu 31 Dec, 5.30 pm, at Shakthi Palace AC Kalyana Mandapam, Valasaravakkam (MDnD: Wed 30 Dec, 5 pm, no venue) – possibly the same concert; check the date, time and hall before going.",
+  "note": "Listed on MDnD as \"Carnatic Mandolin Concert by Saigovind Vijayaraghavan\" (5 pm, free, offline) — one of a series of free concerts at 5 pm and 6.30 pm, 25–30 Dec; organiser, venue and accompanists not printed in the listing. Note 22 Dec 2026: chennaievent.com's listing prints a mandolin concert by Sai Govind Vijayaraghavan on Thu 31 Dec, 5.30 pm, at Shakthi Palace AC Kalyana Mandapam, Valasaravakkam (MDnD: Wed 30 Dec, 5 pm, no venue) – possibly the same concert; check the date, time and hall before going. Venue added 30 Dec 2026 from events.apps4u.net.",
   "fetched": "2026-10-12"
  },
  {
@@ -58791,11 +58791,11 @@
   "entry": "Free",
   "organisation": "Organiser not stated",
   "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
+  "venue": "Chromepet Cultural Academy, Chromepet",
+  "area": "Chromepet",
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Violin Concert by Saravanapriyan Sriraman & Prahlad Saravanapriyan\" (6.30 pm, free, offline) — one of a series of free concerts at 5 pm and 6.30 pm, 25–30 Dec; organiser, venue and accompanists not printed in the listing.",
+  "note": "Listed on MDnD as \"Carnatic Violin Concert by Saravanapriyan Sriraman & Prahlad Saravanapriyan\" (6.30 pm, free, offline) — one of a series of free concerts at 5 pm and 6.30 pm, 25–30 Dec; organiser, venue and accompanists not printed in the listing. Venue added 30 Dec 2026 from events.apps4u.net.",
   "fetched": "2026-10-12"
  },
  {
@@ -64168,6 +64168,32 @@
   "fetched": "2026-10-12"
  },
  {
+  "id": "as-2027-01-02-0700-rajheshvai",
+  "date": "2027-01-02",
+  "start": "07:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "Rajhesh Vaidhya",
+  "main_instrument": "Veena",
+  "concert_type": "Instrumental",
+  "performers": [
+   {
+    "name": "Rajhesh Vaidhya",
+    "instrument": "Veena",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "VVS Foundation & SaMaa Arts",
+  "festival": "Dawn concerts at Sri Velleeswarar Temple",
+  "venue": "Sri Velleeswarar Temple, South Mada Street, Mylapore",
+  "area": "Mylapore",
+  "source_url": "https://www.mylaporetimes.com/2026/12/concerts-at-dawn-at-sri-velliswarar-temple-senior-artistes-perform/",
+  "source_label": "Mylapore Times",
+  "note": "VVS Foundation & Sa Maa Arts' dawn concerts, 26 Dec – 10 Jan, 6.30–8.30 am, open to all (Mylapore Times, 26 Dec; names Rajesh Vaidya). Date/time from MDnD (Sat 2 Jan, 7 am, free).",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "pmf-2027-01-02-0800",
   "date": "2027-01-02",
   "start": "08:00",
@@ -68388,14 +68414,14 @@
     "role": "accompanist"
    }
   ],
-  "entry": "Not stated",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Velleeswarar Temple, Mylapore",
+  "entry": "Free",
+  "organisation": "VVS Foundation & SaMaa Arts",
+  "festival": "Dawn concerts at Sri Velleeswarar Temple",
+  "venue": "Sri Velleeswarar Temple, South Mada Street, Mylapore",
   "area": "Mylapore",
   "source_url": "https://akshayrammridangam.com/upcoming-events/",
   "source_label": "Accompanist's website",
-  "note": "Printed \"Vellishwarar Temple, Mylapore\". From mridangist R. Akshay Ram's concert list (read 7 Dec 2026). Other accompanists and entry not printed.",
+  "note": "Printed \"Vellishwarar Temple, Mylapore\". From mridangist R. Akshay Ram's concert list (read 7 Dec 2026). Other accompanists and entry not printed. Organiser found 30 Dec 2026 (Mylapore Times, 26 Dec: VVS Foundation & Sa Maa Arts' dawn concerts here, 26 Dec – 10 Jan, open to all).",
   "fetched": "2026-10-12"
  },
  {
@@ -70557,32 +70583,6 @@
   "fetched": "2026-12-08"
  },
  {
-  "id": "as-2027-01-07-1830-ramakrishn",
-  "date": "2027-01-07",
-  "start": "18:30",
-  "end": "",
-  "slot": "Evening",
-  "main_artist": "Ramakrishnan Murthy",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Ramakrishnan Murthy",
-    "instrument": "Vocal",
-    "role": "main"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Ramakrishnan Murthy\", Thu 7 Jan 2027, 6.30 pm, free (watcher snapshot read 7 Dec 2026); organiser, venue and accompanists not printed – check before going.",
-  "fetched": "2026-10-12"
- },
- {
   "id": "sas-2027-01-07-1830",
   "date": "2027-01-07",
   "start": "18:30",
@@ -71520,6 +71520,32 @@
   "fetched": "2026-12-07"
  },
  {
+  "id": "as-2027-01-09-1000-osarun",
+  "date": "2027-01-09",
+  "start": "10:00",
+  "end": "",
+  "slot": "Morning",
+  "main_artist": "O.S. Arun",
+  "main_instrument": "Vocal",
+  "concert_type": "Vocal",
+  "performers": [
+   {
+    "name": "O.S. Arun",
+    "instrument": "Vocal",
+    "role": "main"
+   }
+  ],
+  "entry": "Free",
+  "organisation": "Organiser not stated",
+  "festival": "—",
+  "venue": "Bharathi Vidyalaya School, Sholinganallur–Medavakkam High Road, Perumbakkam",
+  "area": "Perumbakkam",
+  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
+  "source_label": "MDnD listing",
+  "note": "MDnD: Sat 9 Jan, 10 am, free; venue from events.apps4u.net.",
+  "fetched": "2026-10-12"
+ },
+ {
   "id": "bk-2027-01-09-1030-cotahsiste",
   "date": "2027-01-09",
   "start": "10:30",
@@ -71888,32 +71914,6 @@
   "source_label": "Organiser's schedule (PDF)",
   "note": "Paddhathi Music Fest 2026–27, presented by Carnatica and Sri Parthasarathy Swami Sabha in association with Sri Vedantha Desikar Devasthanam (schedule PDF on season.mylaporetimes.com): \"Admission is free.\"",
   "fetched": "2026-11-30"
- },
- {
-  "id": "as-2027-01-09-1530-anahitaapo",
-  "date": "2027-01-09",
-  "start": "15:30",
-  "end": "",
-  "slot": "Afternoon",
-  "main_artist": "Anahita & Apoorva",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal duet",
-  "performers": [
-   {
-    "name": "Anahita & Apoorva",
-    "instrument": "Vocal Duet",
-    "role": "main"
-   }
-  ],
-  "entry": "Free",
-  "organisation": "Organiser not stated",
-  "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
-  "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
-  "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Anahita & Apoorva\" (free, offline; watcher snapshot 26 Nov 2026, read 27 Nov 2026); organiser, venue and accompanists not printed in the listing – check before going.",
-  "fetched": "2026-10-12"
  },
  {
   "id": "nsu-2027-01-09-1600",
@@ -74450,11 +74450,11 @@
   "entry": "Free",
   "organisation": "Organiser not stated",
   "festival": "—",
-  "venue": "Not stated",
-  "area": "Not stated",
+  "venue": "Ragasudha Hall, 85/2 Luz Avenue, Mylapore",
+  "area": "Mylapore",
   "source_url": "https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic",
   "source_label": "MDnD listing",
-  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Vishruthi Girish\" (4 pm, free, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed in the listing – check before going.",
+  "note": "Listed on MDnD as \"Carnatic Vocal Concert by Vishruthi Girish\" (4 pm, free, offline; watcher snapshot 28 Nov 2026, read 29 Nov 2026); organiser, venue and accompanists not printed in the listing – check before going. Venue added 30 Dec 2026 from events.apps4u.net.",
   "fetched": "2026-10-12"
  },
  {
