@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2293
-# fetched 2026-12-29T22:48Z
+# fetched 2026-12-30T19:31Z
 Select Language
 English
 Tamil
@@ -22,15 +22,10 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-8 days shown
-29 December 2026
-Tuesday
-Chinmaya Sisters - Vocal | 4 :00 PM | S. SAKETHARAMAN - Vocal | 6:30 PM | Mylapore Fine Arts Club
-The Mylapore Fine Arts Club, Chennai
-4:00 PM
+7 days shown
 30 December 2026
 Wednesday
-Maharajapuram GANESH VISWANATHAN - Vocal | 4 :00 PM | Dr. NITHYASHREE MAHADEVAN - Vocal | 6:30 PM | Mylapore Fine Arts Club
+Maharajapuram GANESH VISWANATHAN - Vocal | 4 :00 PM | VIDYA KALYANARAMAN - Vocal | 6:30 PM | Mylapore Fine Arts Club
 The Mylapore Fine Arts Club, Chennai
 4:00 PM
 31 December 2026

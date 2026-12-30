@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi?day=all&type=music
-# fetched 2026-12-29T22:48Z
+# fetched 2026-12-30T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -51,13 +51,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 1048 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 1049 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 202
 Music
-769
+770
 Everything
-1048
+1049
 Sabhas
 Artists
 Add your programme
@@ -155,10 +155,10 @@ MDnD
 Gems of Margazhi - From the House of Meenu Subbiah
 Kutcheri Labs by Voxguru
 Tamil Isai Sangam
+Sri Thyaga Brahma Gana Sabha
 Minnaminni (Mélange Fest)
 Paadarivom Padipparivom
 Tamil Cultural Academy
-Sri Thyaga Brahma Gana Sabha
 Anusham Arts Academy
 Pāri Washington
 Chennaiyil Tiruvaiyaaru
@@ -172,7 +172,7 @@ All areas
 Alwarpet (70)
 Ambattur (1)
 Bengaluru (1)
-Chennai (225)
+Chennai (226)
 Chennai - 600004 (2)
 Chennai -42 (11)
 ECR (6)
@@ -733,6 +733,7 @@ S Roshini
 S Srivathsan
 S Svanica
 S Swaminathan
+S V Shekher and Troupe
 S. Adityanarayanan
 S. Aishwarya and S. Soundarya
 S. J. Jananiy
@@ -990,17 +991,9 @@ Search
 Next up
 Free entry only
 7:00 am
-in 2 h 28 min
-Namasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj
+in 5 h 46 min
+Harinamasankeerthanam - Dhivya namam & Deepa Pradakshanam by Vittaldas Jayakrishna Deekshithar Maharaj
 Sri Krishna Gana Sabha · T. Nagar · Free
-9:00 am
-in 4 h 28 min
-Salem Dr. Gayathri Venkatesan
-The Music Academy · Mylapore · Free
-10:30 am
-in 5 h 58 min
-Kalyanapuram S Arvind
-Bharat Kalachar · T. Nagar · Free
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -1122,7 +1115,7 @@ Sat
 Jan 23
 Sun
 Jan 24
-All music 769
+All music 770
 Vocal 417
 Instrumental 106
 Harikatha & Namasankeerthanam 40
@@ -1132,7 +1125,7 @@ Concert (type not listed) 61
 Students' music performance 2
 Devotional music 2
 The whole season
-769 CONCERTS FOUND
+770 CONCERTS FOUND
 Free
 Ticketed
 SUN 15 NOV
@@ -7243,6 +7236,13 @@ Music
 AGRE PASHYAMI
 Mylapore Fine Arts Club (Regd)
 Chennai
+Ticketed
+SUN 17 JAN
+10:00 am
+Music
+Kathula Poo
+Sri Thyaga Brahma Gana Sabha
+Vani Mahal, Chennai
 Ticketed
 SUN 17 JAN
 10:30 am

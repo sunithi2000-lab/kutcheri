@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi/sabhas
-# fetched 2026-12-29T22:48Z
+# fetched 2026-12-30T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -164,6 +164,9 @@ Chennai · 3 programmes
 TI
 Tamil Isai Sangam
 Chennai · 3 programmes
+TB
+Sri Thyaga Brahma Gana Sabha
+T-Nagar · 3 programmes
 MM
 Minnaminni (Mélange Fest)
 Alwarpet · 2 programmes
@@ -173,9 +176,6 @@ Chennai - 600004 · 2 programmes
 TC
 Tamil Cultural Academy
 Mandaveli-R.A. Puram · 2 programmes
-TB
-Sri Thyaga Brahma Gana Sabha
-T-Nagar · 2 programmes
 AA
 Anusham Arts Academy
 T. Nagar · 2 programmes

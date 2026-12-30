@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2302
-# fetched 2026-12-29T22:48Z
+# fetched 2026-12-30T19:31Z
 Select Language
 English
 Tamil
@@ -15,12 +15,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-20 days shown
-29 December 2026
-Tuesday
-Carnatic Vocal by Akkarai Sisters | Sri Thyaga Brahma Gana Sabha
-Vani Mahal, Chennai
-6:30 PM
+19 days shown
 30 December 2026
 Wednesday
 Sangeetha Upanyasam on EPPADI PAADINARO by Vishaka Hari | Sri Thyaga Brahma Gana Sabha
@@ -118,4 +113,4 @@ Vani Mahal, Chennai
 Sunday
 Kathula Poo by S V Shekher and Troupe | Sri Thyaga Brahma Gana Sabha
 Vani Mahal, Chennai
-6:30 PM
+10:00 AM

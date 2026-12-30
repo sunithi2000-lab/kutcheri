@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304
-# fetched 2026-12-29T22:48Z
+# fetched 2026-12-30T19:31Z
 Select Language
 English
 Tamil
@@ -9,7 +9,6 @@ Kannada
 Malayalam
 Select Location
 0
-Free
 Ticketed
 Multiple Passes
 Select Events and buy at one go
@@ -19,12 +18,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-9 days shown
-29 December 2026
-Tuesday
-4.00 PM AMRUTHA VENKATESH (Vocal) | 6.30 PM SANDEEP NARAYAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam, Chennai
-4:00 PM
+8 days shown
 30 December 2026
 Wednesday
 4.00 PM Dr. K. GAYATRI (Vocal) | 6.30 PM K. BHARAT SUNDAR (Vocal) | SRI PARTHASARATHY SWAMI SABHA

@@ -1,5 +1,5 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-29T22:48Z
+# fetched 2026-12-30T19:31Z
 LOGIN
 Subscribe
 Upcoming Program Venues Name & Address
@@ -41,12 +41,12 @@ Avichi College of Arts & Science
 Arcot Road
 Chennai
 December 2026 Events Count
-1
+2
 Bapalal Bhavan
 No 15, 1st Seaward Road, Valmiki Nagar
 Thiruvanmiyur , 93810 63155, 044-24571714
 December 2026 Events Count
-4
+6
 BeachVille Cofee Roasters,
 99, St Marys Rd, Subbaraya Avenue, Vidhya Thirtha Nagar,
 Alwarpet,
@@ -81,7 +81,7 @@ Bharthiya Vidya Bhavan Mini Hall - PAC Ramasamy Hall (2nd Floor)
 East Mada St
 Mylapore
 December 2026 Events Count
-45
+49
 Brahmashri Subramania Deekshitar Swamy Home
 4/11, Venkateshwara street, Radhanagaram,
 Chromepet,, 9444060535, 44 22653535
@@ -105,12 +105,12 @@ Dakshinamurthy Hall - P.S.High School
 No 215 P S Higher Secondary School Complex, R K Mutt Road, Opposite Ramakrishna Mutt
 Mylapore , 044-2461 4696
 December 2026 Events Count
-21
+26
 Desiga Vidya Bhavanam
 27, Venkatesa Agraharam Road (Diagonally opp. to Sai Baba Temple)
 Mylapore, 99406 18269 94440 18269, 044 2461 0042
 December 2026 Events Count
-30
+36
 Dr. Leelavathi Center
 No:1, Norton 2nd Street
 Mandaveli,
@@ -265,7 +265,7 @@ Mylapore Fine Arts Club Hall - TAG
 New No 45 Old No 16, Musiri Subramanian Road/ Oliver Road, LANDMARK: Next Isabels Hospital
 Mylapore, 044 2499 7755, 044 2499 7755
 December 2026 Events Count
-51
+55
 Nandalala (NGGS)
 Sri Ranga Vilasam No:8
 Dr. Ranga Road, 9840911998
@@ -275,12 +275,12 @@ Narada Gana Sabha - Main Hall
 #314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-66
+68
 Narada Gana Sabha - Swami Haridhos Giri - Mini Hall
 314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-56
+58
 NDFC - Tagore Film Centre
 Music College Road, State Bank of India Colony,,
 Raja Annamalai Puram,, 24622939
@@ -310,12 +310,12 @@ Rajah Annamalai Mandram
 No 5, Rajah Annamalai Mandram, Esplanade Road, Opp to Tiruvalluvar Bus Terminus
 BROADWAY, 044 2534 1958
 December 2026 Events Count
-2
+4
 Rajalakshmi Kalyanamandapam
 No: 205, 1, Velachery Main Rd, Dhandeeswaram, Velachery,
 Velachery, 044 4862 5585
 December 2026 Events Count
-6
+9
 RamaRau Kala Mantap (Near Vidhyodaya School)
 111, Habibullah Road
 T. Nagar, 09840619255, 044-28343252, 28251229,2483 48
@@ -335,7 +335,7 @@ Rasika Ranjani Sabha Main Hall
 No 30/1, Sundareswarar Street, Mylapore, Near Sivaswamy School
 Mylapore, 9884190454, 044 - 24641767
 December 2026 Events Count
-50
+51
 Rasika Ranjani Sabha Mini Hall - 2
 No.30/1, Sundareswarar Street Near Lady Sivaswamy School
 Mylapore, 86103 57987, 044 2464 1767
@@ -360,7 +360,7 @@ Sastra University - Chennai Campus
 Vadapalani (Behind AVM Theatre)
 Vadapalani, 04362 350001 ext 9
 December 2026 Events Count
-27
+28
 Sath Sangam Hall
 Sath Sangam Street, Venkatapuram
 Near: Karur Vysya Bank, Ambattur, 9444087452
@@ -370,7 +370,7 @@ Shakthi Palace AC Kalyana Mandapam
 Mini Hall & Auditorium Anbu Nagar 10th Street Valasaravakkam Chennai 600087
 Valasaravakkam, +91 9445525825, 044 4768 2825
 December 2026 Events Count
-21
+20
 Shri Umadri Mahal
 99, Rajiv Gandhi Salai, Old Mahabalipuram Rd
 Sholinganallur, 098410 24446
@@ -405,7 +405,7 @@ Sri Krishna Saras Hall
 No 6, 124-c, PS Sivaswamy Salai, Kattukoil Garden, Next to: HH Chandrasekharendra Saraswathi Maha Swami Guru Paduka Mandapam No.6, 124-C,
 Mylapore , 98410 33516, 98410 33516
 December 2026 Events Count
-16
+24
 Sri Ramanujar Millenium Hall (above HDFC Bank)
 5-A D Silva Road
 Mylapore
@@ -445,7 +445,7 @@ Sringeri Jagadguru Pravachana Mandiram
 New no:23 (old no:9) Jeth Nagar, (opp to Mandavelli MRTS), Sringeri Mutt Road
 Raja Annamalai Puram, **, 044-24957074
 December 2026 Events Count
-12
+13
 Sriram Ganesh Mahal
 Dr. Rajendra Prasad Road, Raghava Nagar
 Hasthinapuram
@@ -480,7 +480,7 @@ Tattvaloka Sri Abhinava Vidyatirtha Memorial Hall
 76, Eldams Rd
 Teynampet, 24328124/25/26
 December 2026 Events Count
-7
+8
 The Kalyan Nagar Association Hall
 29, T.M. Soundarajan Salai - West Circular Road, Mandavelipakkam
 Mandaveli, 044 2495 2997
@@ -490,7 +490,12 @@ The Madras Sanskrit College Auditorium
 84 Royapettah High Road (R.H.Road)
 Mylapore, 044 2498 0421
 December 2026 Events Count
-24
+23
+Thecos - Thiruvalluvar Transport Corporation Employees Co-operative Credit Society Limited
+1735, Second Floor, 8th Main Rd, Bharathi Nagar, Anna Nagar West,
+Anna Nagar, Chennai, Tamil Nadu 600040., 89258 89409, 89258 89409
+December 2026 Events Count
+1
 TN. Rajarathinam Muthamiz Peravai Hall
 Adyar Bridge, Anna Sathya Nagar
 Raja Annamalai Puram , 094440 19728
@@ -505,7 +510,7 @@ Vani Mahal - Sri P. Obul Reddy Hall
 103, Gopathi Narayanaswami Chetty Rd, Parthasarathi Puram
 T. Nagar, 09840619255, 09840619255
 December 2026 Events Count
-40
+42
 Vidya Bharathi Kalyana Mandapam
 55, Bheema Sena Garden St, Rangaiah Garden
 Mylapore, 044 2499 1248
@@ -519,7 +524,7 @@ YGP Auditorium
 17, Tirumalai Pillai Road, Satyamurthy Nagar
 T. Nagar, 09840619255, (91)-(44) 28173596,044 - 28223
 December 2026 Events Count
-40
+39
 Youth Hostel Auditorium
 2nd Avenue
 Indira Nagar, 044 2442 0233
