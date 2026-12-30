@@ -1,5 +1,5 @@
 # https://allevents.in/chennai/festival
-# fetched 2026-12-30T19:31Z
+# fetched 2026-12-30T22:53Z
 Open Menu
 Chennai
 Change City
@@ -99,28 +99,30 @@ Jan 1 - 31
 Custom Date
 Pick Range
 Trending Events in Chennai
-Sat, 09 Jan, 2027 - 05:00 AM
-National Youth Day Marathon 2027
+Sun, 24 Jan, 2027 - 09:00 AM
+State Level Inter School Athletic Championship 2027
 Chennai
-9+ Interested
+18+ Interested
 |
-INR 1k
+INR 500
 Sun, 10 Jan, 2027 - 09:00 AM
 State Level Kids & Junior Badminton Tournament
 Chennai
 5+ Interested
 |
 INR 800
-Thu, 31 Dec, 2026 - 06:00 PM
-New year Eve 2027
-Chennai
-INR 599
 Sat, 02 Jan, 2027 - 04:00 PM
 Pickleball Social 🌟
 Chennai
-11+ Interested
+12+ Interested
 |
 INR 599
+Thu, 31 Dec, 2026 - 06:00 PM
+Startup NYE
+Chennai
+9+ Interested
+|
+Free
 Sat, 30 Jan, 2027 - 08:30 AM
 State Level Kids & Junior Athletic Championship
 Chennai
@@ -129,24 +131,22 @@ Sat, 02 Jan, 2027 - 05:30 PM
 Vanga Palglam – A Fun Stranger Game Meetup | Chennai
 Chennai
 INR 350
-Sun, 24 Jan, 2027 - 09:00 AM
-State Level Inter School Athletic Championship 2027
+Sun, 24 Jan, 2027 - 06:00 AM
+Kalam Sports Academy Rainbow Kidzathon 2026
 Chennai
-18+ Interested
+8+ Interested
 |
-INR 500
-Sun, 24 Jan, 2027 - 10:00 AM
-Republic Day Celebration Drawing Competition
+INR 549
+Sun, 31 Jan, 2027 - 08:30 AM
+NAMMA CHENNAI JUNIORTHON 5TH EDTION
 Chennai
-6+ Interested
+12+ Interested
 |
-INR 300
-Wed, 20 Jan, 2027 - 10:00 AM
-CHENNAI BUSINESS CONCLAVE
+INR 599
+Fri, 08 Jan, 2027 - 06:30 PM
+Founders Connect - Third Edition
 Chennai
-10+ Interested
-|
-Free
+INR 499
 Upcoming Festivals in Chennai
 Date Event Venue
 16 Jan 2027 Pokkiri Pongal - Thalapathy Kacheri Rajah Annamalai Mandram: Chennai
@@ -194,7 +194,7 @@ Events in Chengalpattu
 Events in Kalpakkam
 Events in Kanchipuram
 Trending Searches
-New Year Events In Chennai Mumbai Events Vadodara Events Gandhinagar Events Bangalore Events Chennai Events Limitless 2027 - New Year Party - Open Air Crystal ball.. New year eve dance in goa on 31st dec NEW YEAR'S EVE: THE LAST TOAST –Arvo Gandhinagar | Dec 31, 2026 New Year Bhajan Clubbing Auto De Luxe - The Runway Edition | Ahmedabad Gujarat Celebrity Premiere League Ahmedabad HariBol Run New Year Party LAS VEGAS 2027 12th Edition VAPI HALF MARATHON Malang 2k26 - A Night To Remember
+New Year Events In Chennai Bangalore Events Vadodara Events Bhubaneswar Events Chennai Events Udaipur Events New Year Bhajan Clubbing Auto De Luxe - The Runway Edition | Ahmedabad Malang 2k26 - A Night To Remember Raj Gadhvi at Hungrito Food Fest 9.0 The Grand Eve (31st Party) 12'OH'1 by Chef Fatso COMEDY KAND 2.0 Limitless 2027 - New Year Party - Open Air Countdown Healing Drum Circle with Rujul Vora Innovation Day 2027 @ IITH
 Host Events
 Publish Your Events
 Promote Your Events
@@ -221,7 +221,7 @@ Blog
 #StayHappening
 Go-to place to discover events for more than 20M people globally.
 Upcoming Events In Chennai
-Couple Pottery Terracota Pottery Workshop ENCHANTED NYE 2027 - BIGGEST TAMIL NEW YEAR EVE Gourmet Gala Dinner - 601 Dot Mandala Art SAARANG 2027: EDM x INDIE NIGHT
+PAN INDIA NEW YEAR PARTY 2027 The Final Wave NYE 2027, MGM Palm Beach Resorts DIY Butterfly Lamp Gourmet Gala Dinner - 601 Kollyverse January 3
 About
 Careers
 Support
