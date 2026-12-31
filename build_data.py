@@ -661,6 +661,12 @@ for line in OVERRIDES.splitlines():
     if add_note:
         c["note"] = (c["note"] + " " + add_note).strip()
 
+# 2027-01-01: SASTRA Satsangh's own site: "All our events are free & non-ticketed" – entry Free where its programme printed none
+for c in concerts:
+    if c["organisation"] == "SASTRA Satsangh" and c["entry"] == "Not stated":
+        c["entry"] = "Free"
+        c["note"] = (c["note"] + " Entry: the satsangh's own site says \"All our events are free & non-ticketed\" (read 1 Jan 2027).").strip()
+
 # 2026-11-19 (owner's decision): the website shows December and January only. November rows stay in the raw files
 # (for the record) but are left out of the published data.
 SEASON_START, SEASON_END = "2026-12-01", "2027-01-31"

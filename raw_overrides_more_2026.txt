@@ -49,3 +49,5 @@
 2027-01-16|16:00|Organiser not stated|Vishruthi Girish|SET|venue=Ragasudha Hall, 85/2 Luz Avenue, Mylapore;area=Mylapore|Venue added 30 Dec 2026 from events.apps4u.net.
 2027-01-07|18:30|Organiser not stated|Ramakrishnan Murthy|REMOVE||
 2027-01-09|15:30|Organiser not stated|Anahita & Apoorva|REMOVE||
+# 2027-01-01: organiser found – Kauvery Hospital's programme on RagaFlow (read 1 Jan 2027): "Kauvery Margazhi Isai Thiruvizha", Kauvery Hospital Alwarpet.
+2027-01-04|17:30|Organiser not stated|Spoorthi Rao|SET|organisation=Kauvery Hospital, Vadapalani;festival=Kauvery Margazhi Isai Thiruvizha;venue=Kauvery Hospital Alwarpet – 7th Floor Auditorium, A Block;area=Alwarpet / TTK Road;entry=Free;start=17:00;source_url=https://ragaflow.com/season/2026/organizer/kauvery-hospital;source_label=RagaFlow listing|Organiser found 1 Jan 2027 (Kauvery Hospital's programme on RagaFlow): Mon 4 Jan, 5 pm (her sheet: 5.30 pm), 7th floor auditorium, A Block, Kauvery Hospital Alwarpet; free, register on 044 4000 6000.
