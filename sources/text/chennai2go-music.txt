@@ -1,5 +1,5 @@
 # https://chennai2go.in/events/music
-# fetched 2026-12-31T19:31Z
+# fetched 2026-12-31T22:47Z
 Skip to content
 City2Go app
 Free on Google Play
@@ -12,7 +12,7 @@ Categories
 Music
 MUSIC
 Live Music, Concerts & Kutcheris in Chennai
-34 events coming up across Chennai: mostly music (34). 1 is free.
+35 events coming up across Chennai: mostly music (35). 1 is free.
 Follow
 All upcoming
 Today
@@ -32,6 +32,9 @@ A supper club for founders and business owners, over Sunday lunch in Chennai. St
 See how it works
 Tomorrow
 Saturday 2 January
+M
+Bedazzle Your Music
+2:00 PM · Gourmet Pulp
 Copper Chimney Velachery Live Music
 7:00 PM · Copper Chimney, Velachery
 Runs until Sun 3 Jan
@@ -219,12 +222,12 @@ All categories
 WHERE
 Guindy
 Nandambakkam
-East Coast Road (ECR)
+Nandanam
 T. Nagar
+East Coast Road (ECR)
 Anna Nagar
 Alwarpet
 Teynampet
-Chetpet & Kilpauk
 All areas
 Venues
 CHENNAI2GO
