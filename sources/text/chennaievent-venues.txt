@@ -1,5 +1,5 @@
 # https://www.chennaievent.com/venues.php?v=1796324681
-# fetched 2026-12-30T22:53Z
+# fetched 2026-12-31T19:31Z
 LOGIN
 Subscribe
 Upcoming Program Venues Name & Address
@@ -41,12 +41,12 @@ Avichi College of Arts & Science
 Arcot Road
 Chennai
 December 2026 Events Count
-2
+3
 Bapalal Bhavan
 No 15, 1st Seaward Road, Valmiki Nagar
 Thiruvanmiyur , 93810 63155, 044-24571714
 December 2026 Events Count
-6
+8
 BeachVille Cofee Roasters,
 99, St Marys Rd, Subbaraya Avenue, Vidhya Thirtha Nagar,
 Alwarpet,
@@ -66,7 +66,7 @@ Bharatiya Vidya Bhavan (Main Auditorium)
 East Mada Street, Near Radha Silk Emporium
 Mylapore , 2464 0811
 December 2026 Events Count
-60
+62
 Bharatiya Vidya Bhavan - Mini Hall
 East Mada Street, next to Radha silks
 Mylapore
@@ -180,7 +180,7 @@ Indira Ranganathan Trust
 52, C. P. Ramasamy Road
 Alwarpet, 93445 35941, 93445 35941
 December 2026 Events Count
-1
+2
 Jyothi Indira Thirumana Mandapam
 Valasaravakkam
 -, 6551342155
@@ -275,12 +275,12 @@ Narada Gana Sabha - Main Hall
 #314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-68
+69
 Narada Gana Sabha - Swami Haridhos Giri - Mini Hall
 314, TTK Road
 Alwarpet, 044 2499 3201
 December 2026 Events Count
-58
+60
 NDFC - Tagore Film Centre
 Music College Road, State Bank of India Colony,,
 Raja Annamalai Puram,, 24622939
@@ -305,17 +305,17 @@ Ragasudha Hall
 85/ Near Nageshwararao Park, 3/2, Luz Ave, Bhaskarapuram
 Mylapore, 044 2499 2672 , 044 2499 2672
 December 2026 Events Count
-90
+91
 Rajah Annamalai Mandram
 No 5, Rajah Annamalai Mandram, Esplanade Road, Opp to Tiruvalluvar Bus Terminus
 BROADWAY, 044 2534 1958
 December 2026 Events Count
-4
+5
 Rajalakshmi Kalyanamandapam
 No: 205, 1, Velachery Main Rd, Dhandeeswaram, Velachery,
 Velachery, 044 4862 5585
 December 2026 Events Count
-9
+10
 RamaRau Kala Mantap (Near Vidhyodaya School)
 111, Habibullah Road
 T. Nagar, 09840619255, 044-28343252, 28251229,2483 48
@@ -400,7 +400,7 @@ Sri Kanchi Mahaperiyava Aalayam
 New No. 4, Old No. 23,
 Pichupillai Street, Mylapore, 8610214138
 December 2026 Events Count
-3
+4
 Sri Krishna Saras Hall
 No 6, 124-c, PS Sivaswamy Salai, Kattukoil Garden, Next to: HH Chandrasekharendra Saraswathi Maha Swami Guru Paduka Mandapam No.6, 124-C,
 Mylapore , 98410 33516, 98410 33516
@@ -505,7 +505,7 @@ Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditor
 103, Gopathi Narayanaswami Chetty Rd, Parthasarathi Puram
 T. Nagar, 044 2815 2166
 December 2026 Events Count
-42
+43
 Vani Mahal - Sri P. Obul Reddy Hall
 103, Gopathi Narayanaswami Chetty Rd, Parthasarathi Puram
 T. Nagar, 09840619255, 09840619255

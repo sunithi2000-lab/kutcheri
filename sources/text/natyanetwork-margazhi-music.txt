@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi?day=all&type=music
-# fetched 2026-12-30T19:31Z
+# fetched 2026-12-31T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -51,13 +51,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 1049 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 1050 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 202
 Music
-770
+771
 Everything
-1049
+1050
 Sabhas
 Artists
 Add your programme
@@ -187,7 +187,7 @@ Nanganallur (1)
 Royapettah (1)
 T-Nagar (1)
 T. Nagar (228)
-Teynampet (42)
+Teynampet (43)
 Tharamani (18)
 Thiruvanmiyur (19)
 Triplicane (1)
@@ -206,6 +206,7 @@ All artists
 5 :45 PM
 50 students of Guru Krishnakumari Narendran
 A S Murali
+A S Murali - Vocal
 A. Kanyakumari
 A.S.Murali
 Abhangavalli Natya Ranjani A Devotional Journey of bhakthi through Natya and Marathi Abhangs
@@ -990,9 +991,29 @@ Dance
 Search
 Next up
 Free entry only
-7:00 am
-in 5 h 46 min
-Harinamasankeerthanam - Dhivya namam & Deepa Pradakshanam by Vittaldas Jayakrishna Deekshithar Maharaj
+8:00 am
+in 6 h 45 min
+Devotional Music
+The Music Academy · Mylapore · Free
+9:00 am
+in 7 h 45 min
+Harinamasankeerthanam - Radha Kalyanam by Vittaldas Jayakrishna Deekshithar Maharaj
+Sri Krishna Gana Sabha · T. Nagar · Free
+9:15 am
+in 8 h
+Mysore M.Nagaraj & Dr. Mysore Manjunath
+The Music Academy · Mylapore
+9:30 am
+in 8 h 15 min
+New Year with Sanjay Subrahmanyan
+Brahma Gana Sabha · Mylapore
+10:30 am
+in 9 h 15 min
+Ganesh Kumaresh
+Bharat Kalachar · T. Nagar
+1:00 pm
+in 11 h 45 min
+Aditya Narayanan
 Sri Krishna Gana Sabha · T. Nagar · Free
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
@@ -1115,8 +1136,8 @@ Sat
 Jan 23
 Sun
 Jan 24
-All music 770
-Vocal 417
+All music 771
+Vocal 418
 Instrumental 106
 Harikatha & Namasankeerthanam 40
 Lec-dems & talks 2
@@ -1125,7 +1146,7 @@ Concert (type not listed) 61
 Students' music performance 2
 Devotional music 2
 The whole season
-770 CONCERTS FOUND
+771 CONCERTS FOUND
 Free
 Ticketed
 SUN 15 NOV
@@ -6584,6 +6605,14 @@ Carnatic Flute by J A Jayanth and Veena by
 INSTRUMENTAL
 Swaminathan
 Vani Mahal, Chennai
+Ticketed
+FRI 1 JAN
+6:30 pm
+Music
+A S Murali - Vocal
+VOCAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
 Ticketed
 FRI 1 JAN
 7:00 pm

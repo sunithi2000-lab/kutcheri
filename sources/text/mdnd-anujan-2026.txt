@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=44564
-# fetched 2026-12-30T22:53Z
+# fetched 2026-12-31T19:31Z
 Select Language
 English
 Tamil
@@ -18,15 +18,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-2 days shown
-30 December 2026
-Wednesday
-Carnatic Vocal by Weslyan B Balasubramanian and Tiruvarur Girish | Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore, Chennai
-4:00 PM
-Carnatic Vocal by Malladi Brothers | Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore, Chennai
-6:30 PM
+1 day shown
 31 December 2026
 Thursday
 Carnatic Vocal by Abhirama Bode | Anujan Broadcasts and Sri Dayaa Trust

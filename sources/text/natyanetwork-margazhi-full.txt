@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi
-# fetched 2026-12-30T19:31Z
+# fetched 2026-12-31T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -47,13 +47,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 1049 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 1050 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 202
 Music
-770
+771
 Everything
-1049
+1050
 Sabhas
 Artists
 Add your programme
@@ -183,7 +183,7 @@ Nanganallur (1)
 Royapettah (1)
 T-Nagar (1)
 T. Nagar (228)
-Teynampet (42)
+Teynampet (43)
 Tharamani (18)
 Thiruvanmiyur (19)
 Triplicane (1)
@@ -202,6 +202,7 @@ All artists
 5 :45 PM
 50 students of Guru Krishnakumari Narendran
 A S Murali
+A S Murali - Vocal
 A. Kanyakumari
 A.S.Murali
 Abhangavalli Natya Ranjani A Devotional Journey of bhakthi through Natya and Marathi Abhangs
@@ -986,10 +987,30 @@ Dance
 Search
 Next up
 Free entry only
-7:00 am
-in 5 h 43 min
-Harinamasankeerthanam - Dhivya namam & Deepa Pradakshanam by Vittaldas Jayakrishna Deekshithar Maharaj
+8:00 am
+in 6 h 42 min
+Devotional Music
+The Music Academy · Mylapore · Free
+8:30 am
+in 7 h 12 min
+Academic Sessions — closing Open House
+The Music Academy · Mylapore · Free
+9:00 am
+in 7 h 42 min
+Harinamasankeerthanam - Radha Kalyanam by Vittaldas Jayakrishna Deekshithar Maharaj
 Sri Krishna Gana Sabha · T. Nagar · Free
+9:15 am
+in 7 h 57 min
+Mysore M.Nagaraj & Dr. Mysore Manjunath
+The Music Academy · Mylapore
+9:30 am
+in 8 h 12 min
+New Year with Sanjay Subrahmanyan
+Brahma Gana Sabha · Mylapore
+10:30 am
+in 9 h 12 min
+Ganesh Kumaresh
+Bharat Kalachar · T. Nagar
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -1111,17 +1132,10 @@ Sat
 Jan 23
 Sun
 Jan 24
-Thursday, 31 December
-38 CONCERTS FOUND
+Friday, 1 January
+31 CONCERTS FOUND
 Free
 Ticketed
-7:00 am
-Music
-Harinamasankeerthanam - Dhivya namam & Deepa Pradakshanam by Vittaldas Jayakrishna Deekshithar Maharaj
-HARIKATHA & NAMASANKEERTHANAM
-Sri Krishna Gana Sabha
-Dr. Nalli Gana Vihar, T. NagarFree
-HD
 8:00 am
 Music
 Devotional Music
@@ -1131,140 +1145,96 @@ Music Academy, MylaporeFree
 DM
 8:30 am
 Other
-The Vina from a Music Student’s Perspective
-LECTURE DEMONSTRATION
+Academic Sessions — closing Open House
+OPEN HOUSE
 The Music Academy
 Music Academy, MylaporeFree
-TV
+AS
 9:00 am
 Music
-D.B. Ashvin
-VOCAL
-with Violin · Mridangam · Moharsing
-The Music Academy
-Music Academy, TTK Auditorium, MylaporeFree
-A
-9:00 am
-Dance
-Kaavya Ravi Shankar
-BHARATANATYAM · GROUP
-Disciple of Meenakshi Ganesan
-Neelakantan Fine Arts
-Sri Ganapathy Sachchidananda Hall, VelacheryFree
-9:30 am
-Other
-Musicality of the Vina
-LECTURE DEMONSTRATION
-The Music Academy
-Music Academy, MylaporeFree
-MO
-10:30 am
-Music
-Bharathi Tirumagan and Yuva Kala Bharathi
+Harinamasankeerthanam - Radha Kalyanam by Vittaldas Jayakrishna Deekshithar Maharaj
 HARIKATHA & NAMASANKEERTHANAM
-Bharat Kalachar
-Sri YGP Auditorium, T. NagarFree
-BT
-11:00 am
-Music
-RP Shravan
-VOCALS
-with Violin · Mridangam
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. NagarFree
-RS
-11:45 am
+HR
+9:15 am
 Music
-Sidharth Prakash
-VOCAL
-with Violin · Mridangam
+Mysore M.Nagaraj & Dr. Mysore Manjunath
+VIOLIN DUET
+with Mridangam · Ghatam
 The Music Academy
-Music Academy, TTK Auditorium, MylaporeFree
-SP
+Music Academy, TTK Auditorium, Mylapore
+MN
+9:30 am
+Music
+New Year with Sanjay Subrahmanyan
+Brahma Gana Sabha
+Rasika Ranjani Sabha, Mylapore
+Ticketed
+10:30 am
+Music
+Ganesh Kumaresh
+VIOLIN DUET
+Bharat Kalachar
+Sri YGP Auditorium, T. Nagar
+Ticketed
 1:00 pm
 Music
-Aishwarya Shankar
+Aditya Narayanan
 VOCALS
 with Violin · Mridangam · Ghatam
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. NagarFree
-1:30 pm
-Music
-Anirudh Venkatesh
-VOCAL
-with Violin · Mridangam · Moharsing
-The Music Academy
-Music Academy, TTK Auditorium, MylaporeFree
 2:00 pm
 Music
-Bharadwaj Subramaniam
+Adiitya Sridhar (Memphis Murali Raghavan)
 VOCAL
 Bharat Kalachar
 Sri YGP Auditorium, T. NagarFree
-2:15 pm
-Music
-Vishruthi Girish
-VOCAL
-Sri Thyaga Brahma Gana Sabha
-Vani Mahal, T-NagarFree
-VG
+AS
 3:30 pm
 Music
-Sivasri Skandaprasad
+Vishaka Hari
 CONCERT (TYPE NOT LISTED)
+Popular Carnatic musician
 Narada Gana Sabha
 Narada Gana Sabha, TTK Road, Alwarpet
 Ticketed
-SS
-3:30 pm
+3:45 pm
 Music
-Spoorthi Rao
-VOCAL
-Live4You
-Museum Theatre, Egmore
-Ticketed
+Thiruvaimur T.R.B. Arulmozhi Karthikeyan
+NAGASWARAM
+with Nagaswaram · Thavil
+The Music Academy
+Music Academy, TTK Auditorium, Mylapore
+TA
 4:00 pm
 Music
-Sriram V
-CONCERT (TYPE NOT LISTED)
-Charsur Arts Foundation
-My Bungalow, Teynampet
-Ticketed
-S
+Vaibhav Mahesh (Shree Rama Nama Vaibhavam)
+HARIKATHA & NAMASANKEERTHANAM
+Bharat Kalachar
+Sri YGP Auditorium, T. NagarFree
+VM
 4:00 pm
 Music
-Charumathi Raghuraman
-VIOLIN
-with Flute · Veena · Mridangam
+Palghat Dr R Ramprasad
+VOCALS
+with Violin · Mridangam · Kanjira
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. Nagar
 Ticketed
+PR
 4:00 pm
 Music
-Neyveli R. Santhanagopalan
+Dr. Gayathri Girish
 VOCAL
+Carnatic vocalist
 Sri Parthasarathy Swami Sabha
 Vidya Bharathi Kalyana Mandapam, Mylapore
 Ticketed
 4:00 pm
 Music
-Akkarai Sisters - S.Subhalakshmi & S. Sornalatha
-VIOLIN DUET
-with Mridangam · Ghatam
-The Music Academy
-Music Academy, TTK Auditorium, Mylapore
-Ticketed
-AS
-4:00 pm
-Music
-Abhirama Bode
-VOCAL
-Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore
-Ticketed
-4:00 pm
-Music
-Kruthi Vittal - Vocal
+R. Ashwathnarayanan - Vocal
 VOCAL
 Mylapore Fine Arts Club (Regd)
 Chennai
@@ -1277,114 +1247,112 @@ Chennai
 Ticketed
 4:00 pm
 Music
-Papanasam Ashok Ramani - Vocal
+Akkarai Sisters - Vocal
 VOCAL
 Mylapore Fine Arts Club (Regd)
 Chennai
 Ticketed
-4:30 pm
-Music
-Kunnakudi M Balamuralikrishna
-VOCAL
-Bharat Kalachar
-Sri YGP Auditorium, T. Nagar
-Ticketed
+5:00 pm
+Other
+Sadas
+CEREMONY & AWARDS
+The Music Academy
+Music Academy, TTK Auditorium, Mylapore
+5:00 pm
+Dance
+Bharatanatyam
+Brahma Gana Sabha
+Rasika Ranjani Sabha, MylaporeFree
+B
 5:30 pm
 Music
-Krishnanjali Academy presents ‘Sri Vignarajam bhaje’
+Giridharan
+VOCAL
+Bharat Kalachar
+Sri YGP Auditorium, T. NagarFree
+G
+5:30 pm
+Dance
+Bharatanatyam
 Kartik Fine Arts
 Bharatiya Vidya Bhavan, Mylapore
 Ticketed
+5:50 pm
+Dance
+Sneha Jayakumar
+BHARATANATYAM · SOLO
+Disciple of Dr. Smt. Kaveri Ramesh
+Anusham Arts Academy
+Karnataka sangha school auditorium, T. NagarFree
+SJ
 6:15 pm
 Music
-Winds and Strings - Rajhesh Vaidhya and J A Jayanth
+Sikkil Gurucharan - Vocal
+VOCAL
 Nada Sudha
 Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
 Ticketed
-6:15 pm
-Music
-Sandeep Narayan - Vocal
-VOCAL
-Brahma Gana Sabha
-Rasika Ranjani Sabha, Mylapore
-Ticketed
 6:30 pm
 Music
-A S Murali
+Padma Subrahmanyam
 CONCERT (TYPE NOT LISTED)
-Charsur Arts Foundation
-My Bungalow, Teynampet
-Ticketed
-6:30 pm
-Music
-Pandit Venkatesh Kumar
-HINDUSTANI VOCAL
-Hindustani vocalist
-Live4You
-Museum Theatre, Egmore
-Ticketed
-6:30 pm
-Music
-Sriranjani Santhanagopalan
-CONCERT (TYPE NOT LISTED)
-Indian singer
+Indian dancer
 Narada Gana Sabha
 Narada Gana Sabha, TTK Road, Alwarpet
 Ticketed
 6:30 pm
 Music
-O.S.Arun
+Dr. Nithyasree Mahadevan
 VOCAL
+Indian carnatic vocalist
 Sri Parthasarathy Swami Sabha
 Vidya Bharathi Kalyana Mandapam, Mylapore
 Ticketed
 6:30 pm
 Music
-Gayathri Venkataraghavan
-VOCAL
-Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore
-Ticketed
-6:30 pm
-Music
-Abhishek Raghuram
-VOCAL
+Carnatic Flute by J A Jayanth and Veena by
+INSTRUMENTAL
 Swaminathan
 Vani Mahal, Chennai
 Ticketed
-6:45 pm
+6:30 pm
 Music
-Kalyanapuram S.Aravind
+A S Murali - Vocal
 VOCAL
-with Violin · Mridangam · Kanjira
-The Music Academy
-Music Academy, TTK Auditorium, Mylapore
+Charsur Arts Foundation
+My Bungalow, Teynampet
 Ticketed
 7:00 pm
 Dance
-Arushi Mudgal
-ODISSI · SOLO
+Parshwanath Upadhye
+BHARATANATYAM · SOLO
+Indian dancer
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. Nagar
 Ticketed
 7:00 pm
-Dance
-‘‘Soora Samharam’' - A dance musical by Late. Ranganayaki Jayaraman, Choreography
+Music
+Chocolate Krishna
+Crazy Creations
+Vani Mahal, Mini Hall
+Ticketed
+7:00 pm
+Music
+‘Sri Maha Ganapathi'
 Kartik Fine Arts
 Bharatiya Vidya Bhavan, Mylapore
 Ticketed
+7:00 pm
+Music
+Athirstakaran
+Roshini Fine Arts
+Dr.MGR Janki College Auditorium A/C. Adyar, Chennai
+Ticketed
 7:15 pm
-Dance
-Sheela Unnikrishnan
-BHARATANATYAM · SOLO
+Other
+Tom Medias - Perumale
+DRAMA
 Bharat Kalachar
 Sri YGP Auditorium, T. Nagar
-Ticketed
-10:00 pm
-Music
-Harinamasankeerthanam by Vittaldas Jayakrishna Deekshithar Maharaj
-HARIKATHA & NAMASANKEERTHANAM
-Sri Krishna Gana Sabha
-Dr. Nalli Gana Vihar, T. NagarFree
-HB
+TM
 Ask about events

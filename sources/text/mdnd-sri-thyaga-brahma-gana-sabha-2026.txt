@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2302
-# fetched 2026-12-30T22:53Z
+# fetched 2026-12-31T19:31Z
 Select Language
 English
 Tamil
@@ -15,12 +15,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-19 days shown
-30 December 2026
-Wednesday
-Sangeetha Upanyasam on EPPADI PAADINARO by Vishaka Hari | Sri Thyaga Brahma Gana Sabha
-Vani Mahal, Chennai
-6:30 PM
+18 days shown
 31 December 2026
 Thursday
 Carnatic Vocal by Abhishek Raghuram | Sri Thyaga Brahma Gana Sabha
