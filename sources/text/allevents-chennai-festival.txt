@@ -1,5 +1,5 @@
 # https://allevents.in/chennai/festival
-# fetched 2027-01-01T19:31Z
+# fetched 2027-01-01T22:50Z
 Open Menu
 Chennai
 Change City
@@ -103,26 +103,10 @@ Feb 1 - 28
 Custom Date
 Pick Range
 Trending Events in Chennai
-Sat, 09 Jan, 2027 - 05:00 AM
-National Youth Day Marathon 2027
-Chennai
-9+ Interested
-|
-INR 1k
-Sat, 06 Feb, 2027 - 08:30 AM
-Dental Show 2027 – Chennai
-Chennai
-Free
 Sat, 02 Jan • 07:00 PM + 2 More
 MAGIC SHOW
 Chennai
 INR 299
-Sun, 10 Jan, 2027 - 09:00 AM
-State Level Kids & Junior Badminton Tournament
-Chennai
-5+ Interested
-|
-INR 800
 Sun, 24 Jan, 2027 - 09:00 AM
 State Level Inter School Athletic Championship 2027
 Chennai
@@ -132,28 +116,48 @@ INR 500
 Sat, 02 Jan, 2027 - 04:00 PM
 Pickleball Social 🌟
 Chennai
-12+ Interested
+14+ Interested
 |
 INR 599
-Sun, 24 Jan, 2027 - 10:00 AM
-Republic Day Celebration Drawing Competition
+Sun, 10 Jan, 2027 - 09:00 AM
+State Level Kids & Junior Badminton Tournament
 Chennai
 6+ Interested
 |
-INR 300
+INR 800
 Sun, 10 Jan, 2027 - 12:30 PM
 Manifest: a House of T open mic
 Chennai
+13+ Interested
+|
 INR 250
-Sat, 30 Jan, 2027 - 08:30 AM
-State Level Kids & Junior Athletic Championship
+Sun, 24 Jan, 2027 - 06:00 AM
+Kalam Sports Academy Rainbow Kidzathon 2026
 Chennai
-INR 500
+10+ Interested
+|
+INR 549
+Sat, 02 Jan, 2027 - 05:30 PM
+Vanga Palglam – A Fun Stranger Game Meetup | Chennai
+Chennai
+INR 350
+Sun, 31 Jan, 2027 - 08:30 AM
+NAMMA CHENNAI JUNIORTHON 5TH EDTION
+Chennai
+12+ Interested
+|
+INR 599
+Sun, 31 Jan, 2027 - 08:00 AM
+Chennai Vesti-Dhoti Walkathon
+Chennai
+7+ Interested
+|
+INR 199
 Upcoming Festivals in Chennai
 Date Event Venue
+14 Jan 2027 NITHYASREE MAHADEVAN & ANIL SRINIVASAN Kamarajar Arangam: Chennai
 17 Jan 2027 NANDAGOVINDAM BHAJANS Kamarajar Arangam: Chennai
 13 Mar 2027 Sunburn Arena Ft. Martin Garrix - Chennai Four Points by Sheraton Mahabalipuram Resort, Chennai
-30 Jan 2027 TCS Ruhaniyat - Chennai Bharata Kalakshetra: Chennai
 31 Jan 2027 Chennai Vesti-Dhoti Walkathon Vedanta Academy CBSE School Chennai
 FAQs
 What are the Festivals happening in Chennai This Weekend January 1-3 2027?
@@ -187,10 +191,10 @@ Count me in!
 Explore More In Chennai
 Classical-music Events In Chennai
 Music Events In Chennai
-Art Events In Chennai
 Performances Events In Chennai
 Dance Events In Chennai
 Concerts Events In Chennai
+Performing-arts Events In Chennai
 Explore Events In Nearby Cities
 Festivals in Kanchipuram
 Events in Sriperumbudur
@@ -198,7 +202,7 @@ Events in Chengalpattu
 Events in Kalpakkam
 Events in Kanchipuram
 Trending Searches
-Ahmedabad Events Pune Events Pimpri Chinchwad Events Lucknow Events Chennai Events Rustomjee presents SoundRise at the Park | Cooperage Garden 9:30am INDIA REPUBLIC HALF MARATHON COMEDY KAND 2.0 Milonmela 27 Unboxed Game Fest 2027 SPARK : Industry Fire & Safety Conclave (IFSY) Jan Run 2027 LLDC Winter Festival 2027 KivoIndia Half Marathon - Run for Cancer Free India IELTS Workshop in Ahmedabad: 2 Days, Target 9 Band
+Chennai Events Hyderabad Events Pune Events Lucknow Events Gurugram Events IELTS Workshop in Ahmedabad: 2 Days, Target 9 Band Saturday Bollywood Movie Night Shabad Parikrama by Iktara LLDC Winter Festival 2027 12th Edition VAPI HALF MARATHON Surat LitFest 2027 Pickleball Social 🌟 KivoIndia Half Marathon - Run for Cancer Free India The Grand Eve (31st Party) Unboxed Game Fest 2027
 Host Events
 Publish Your Events
 Promote Your Events
@@ -225,7 +229,7 @@ Blog
 #StayHappening
 Go-to place to discover events for more than 20M people globally.
 Upcoming Events In Chennai
-Clay Creations Nature Art Making Clay Sculpting An Evening of Ghazals RAGASYAM PARAMA RAGASYAM Vihangam - Dreams taking wing
+Jharokha Art Marriage Made in Saloon Lippan Art Workshop Boho texture painting Pongal Celebration 2027 PILLAYAY PUDIGAA..
 About
 Careers
 Support
