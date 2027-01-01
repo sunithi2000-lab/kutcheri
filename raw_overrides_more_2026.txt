@@ -51,3 +51,5 @@
 2027-01-09|15:30|Organiser not stated|Anahita & Apoorva|REMOVE||
 # 2027-01-01: organiser found – Kauvery Hospital's programme on RagaFlow (read 1 Jan 2027): "Kauvery Margazhi Isai Thiruvizha", Kauvery Hospital Alwarpet.
 2027-01-04|17:30|Organiser not stated|Spoorthi Rao|SET|organisation=Kauvery Hospital, Vadapalani;festival=Kauvery Margazhi Isai Thiruvizha;venue=Kauvery Hospital Alwarpet – 7th Floor Auditorium, A Block;area=Alwarpet / TTK Road;entry=Free;start=17:00;source_url=https://ragaflow.com/season/2026/organizer/kauvery-hospital;source_label=RagaFlow listing|Organiser found 1 Jan 2027 (Kauvery Hospital's programme on RagaFlow): Mon 4 Jan, 5 pm (her sheet: 5.30 pm), 7th floor auditorium, A Block, Kauvery Hospital Alwarpet; free, register on 044 4000 6000.
+# 2027-01-02: Abbas Cultural's Kalai Vizha (RagaFlow, allevents, NatyaNetwork, read 2 Jan 2027) now bills Mahesh Kale (Hindustani) at 7 pm on 11 Jan – Sudha Ragunathan row removed.
+2027-01-11|19:00|Abbas Cultural|Sudha Ragunathan|REMOVE||

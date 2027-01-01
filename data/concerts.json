@@ -73410,32 +73410,6 @@
   "fetched": "2026-12-09"
  },
  {
-  "id": "as-2027-01-11-1900-sudharagun",
-  "date": "2027-01-11",
-  "start": "19:00",
-  "end": "",
-  "slot": "Evening",
-  "main_artist": "Sudha Ragunathan",
-  "main_instrument": "Vocal",
-  "concert_type": "Vocal",
-  "performers": [
-   {
-    "name": "Sudha Ragunathan",
-    "instrument": "Vocal",
-    "role": "main"
-   }
-  ],
-  "entry": "Ticketed",
-  "organisation": "Abbas Cultural",
-  "festival": "35th Kalai Vizha 2027",
-  "venue": "Kamarajar Arangam, 492 Anna Salai, Teynampet",
-  "area": "Teynampet",
-  "source_url": "https://ragaflow.com/season/2026/organizer/kalai-vizha",
-  "source_label": "RagaFlow listing",
-  "note": "From RagaFlow's listing of Abbas Cultural's Kalai Vizha 2027 (read 12 Dec 2026): 2 pm shows free, 4 and 7 pm ticketed (BookMyShow, MDnD). Printed as a vocal concert; the festival also has film and devotional shows – check before going.",
-  "fetched": "2026-10-12"
- },
- {
   "id": "vvs-2027-01-12-0600",
   "date": "2027-01-12",
   "start": "06:00",
