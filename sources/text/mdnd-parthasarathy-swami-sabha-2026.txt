@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304
-# fetched 2026-12-31T22:47Z
+# fetched 2027-01-01T19:31Z
 Select Language
 English
 Tamil
@@ -18,12 +18,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-7 days shown
-31 December 2026
-Thursday
-4.00 PM Neyveli R. SANTHANAGOPALAN (Vocal) | 6.30 PM O.S.ARUN (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam, Chennai
-4:00 PM
+6 days shown
 1 January 2027
 Friday
 4.00 PM Dr. GAYATHRI GIRISH (Vocal) | 6.30 PM Dr. NITHYASREE MAHADEVAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA

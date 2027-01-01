@@ -1,13 +1,9 @@
 # https://www.jayanthikumaresh.com/schedule/
-# fetched 2026-12-31T22:47Z
+# fetched 2027-01-01T19:31Z
 JAYANTHI KUMARESH
 JK
 SCHEDULE
 UPCOMING SCHEDULE
-Date / Time : Jan 01, 2027 / 5:00 pm
-Venue :
-Award - Sangeetha Kalanidhi, The Music Academy, Chennai
-The Music Academy SADAS
 Date / Time : Jan 02, 2027 / 6:30 pm
 Venue :
 Strings Attached - Margazhi music festival, 2026, Vani Mahal, Chennai
@@ -17,6 +13,10 @@ Venue :
 Collaboration with Pianist Anil Srinivasan, Kalakshetra, Chennai
 Margazhi music festival, 2026
 PAST SCHEDULE
+Date / Time : Jan 01, 2027 / 5:00 pm
+Venue :
+Award - Sangeetha Kalanidhi, The Music Academy, Chennai
+The Music Academy SADAS
 Date / Time : Dec 29, 2026 / 6:30 pm
 Venue :
 Veena Concert - Margazhi music festival, 2026, Charsur, Chennai
@@ -53,10 +53,6 @@ Date / Time : Nov 29, 2026 / 10:00 am
 Venue :
 Music Academy, Chennai
 IQ Quiz
-Date / Time : Nov 25, 2026 / 6:45 pm
-Venue :
-Veena Concert - Visakha Music Academy, Kalabharathi Auditorium, Vishakapatnam
-Visakha Music Academy
 PHOTO CREDIT: VINAY DUTTA, USHA KRIS & BALU MASTI
 © 2024 JAYANTHI KUMARESH | ALL RIGHTS ARE RESERVED
 SUBSCRIBE TO OUR

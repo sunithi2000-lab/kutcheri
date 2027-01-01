@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2302
-# fetched 2026-12-31T22:47Z
+# fetched 2027-01-01T19:31Z
 Select Language
 English
 Tamil
@@ -9,18 +9,12 @@ Kannada
 Malayalam
 Select Location
 0
-Free
 Ticketed
 Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-18 days shown
-31 December 2026
-Thursday
-Carnatic Vocal by Abhishek Raghuram | Sri Thyaga Brahma Gana Sabha
-Vani Mahal, Chennai
-6:30 PM
+17 days shown
 1 January 2027
 Friday
 Carnatic Veena by Nirmala Rajasekhar and Carnatic Flute by J A Jayanth | Sri Thyaga Brahma Gana Sabha

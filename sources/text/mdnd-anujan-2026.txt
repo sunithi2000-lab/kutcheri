@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=44564
-# fetched 2026-12-31T22:47Z
+# fetched 2027-01-01T19:31Z
 Select Language
 English
 Tamil
@@ -10,20 +10,4 @@ Malayalam
 Select Location
 0
 Ticketed
-Season Tickets
-Season Pass | Anujan Broadcasts and Sri Dayaa Trust
-Dec 15, 2026 – Dec 31, 2026
-❖
-Individual Tickets
-Events are grouped by date.
-Filter & search events
-▼
-1 day shown
-31 December 2026
-Thursday
-Carnatic Vocal by Abhirama Bode | Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore, Chennai
-4:00 PM
-Carnatic Vocal by Gayathri Venkataraghavan | Anujan Broadcasts and Sri Dayaa Trust
-Sri Ramanujar Millenium Hall, Mylapore, Chennai
-6:30 PM
+No events to show right now.

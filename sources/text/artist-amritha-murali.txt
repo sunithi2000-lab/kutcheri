@@ -1,26 +1,17 @@
 # https://amrithamurali.com/concerts.html
-# fetched 2026-12-31T22:47Z
+# fetched 2027-01-01T19:31Z
 Skip to content
 Concerts
 Chennai
 NEXT
-Thursday 31 December
-5:00 pm
-Gayatri Fine Arts
+Saturday 2 January
+6:30 pm
+Astika Samajam, Venus Colony
 View all upcoming ↓
 Margazhi Season
 December 2026 – January 2027
 View Schedule
 Upcoming concerts
-CHENNAI
-31
-December
-Gayatri Fine Arts
-Thursday · 5:00 pm
-Violin: Charulatha Ramanujam
-Mridangam: B Sivaraman
-Ghatam: Trivandrum Rajagopal
-Add to Calendar
 CHENNAI
 2
 January
@@ -48,6 +39,13 @@ Mridangam: K Arun Prakash
 Kanjira: Anirudh Athreya
 Add to Calendar
 Recently
+CHENNAI
+31
+December
+Gayatri Fine Arts
+Violin: Charulatha Ramanujam
+Mridangam: B Sivaraman
+Ghatam: Trivandrum Rajagopal
 CHENNAI
 30
 December
@@ -91,11 +89,4 @@ CHENNAI
 21
 December
 The Music Academy
-CHENNAI
-19
-December
-Narada Gana Sabha
-Violin: M Rajeev
-Mridangam: N Manoj Siva
-Kanjira: Anirudh Athreya
-© 2026 Amritha Murali
+© 2027 Amritha Murali

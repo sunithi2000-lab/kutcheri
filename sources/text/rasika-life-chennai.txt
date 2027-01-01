@@ -1,30 +1,30 @@
 # https://rasika.life/events/chennai
-# fetched 2026-12-31T22:47Z
+# fetched 2027-01-01T19:31Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(99)
-, 99 concerts
+(87)
+, 87 concerts
 Today
-(12)
-, 12 concerts
+(11)
+, 11 concerts
 This weekend
 (20)
 , 20 concerts
 This week
-(32)
-, 32 concerts
+(20)
+, 20 concerts
 All cities
 Chennai
-(99)
-, 99 concerts
+(87)
+, 87 concerts
 Bengaluru
-(42)
-, 42 concerts
-Mylapore
-(2)
-, 2 concerts
+(39)
+, 39 concerts
+San Jose
+(23)
+, 23 concerts
 Doddakallasandra
 (1)
 , 1 concert
@@ -35,68 +35,6 @@ Free only
 (off)
 List
 WhatsApp text
-Fri, 1 Jan(12)
-, 12 events
-9:15 am IST
-Violin Duet: Mysore M.Nagaraj & Dr. Mysore Manjunath (Violin Duet)
-The Music Academy
-Mysore M. Nagaraj (violin duet), Mysore Manjunath (violin duet)
-Ticketed
-9:30 am IST
-Vocal: Sanjay Subrahmanyan
-Sundareswarar Hall (RR Sabha)
-Sanjay Subrahmanyan
-Ticketed
-10:30 am IST
-Ganesh & Kumaresh | Violin Duet | Bharat Kalachar
-Bharat Kalachar
-R. Ganesh (violin), Kumaresh (violin)
-Ticketed
-2:00 pm IST
-Carnatic Vocal Concert by Adiitya Sridhar
-YGP Auditorium
-Adiitya Sridhar (vocal)
-Free
-3:30 pm IST
-Musical Discourse by Vishaka Hari | Narada Gana Sabha
-Narada Gana Sabha
-Vishakha Hari
-Ticketed
-3:45 pm IST
-Nagaswaram: Thiruvaimur T.R.B. Arulmozhi Karthikeyan (Nagaswaram)
-The Music Academy
-Thiruvaimur T.R.B. Arulmozhi Karthikeyan (nagaswaram)
-Ticketed
-4:00 pm IST
-Carnatic Vocal Concert by Palghat Dr R Ramprasad
-Krishna Gana Sabha
-Palghat Dr R Ramprasad (vocal), HN Bhaskar (violin), Neyveli R. Narayanan (mridangam), K V Gopalakrishnan (kanjira)
-Ticketed
-4:00 pm IST
-4.00 PM Dr. GAYATHRI GIRISH (Vocal) | 6.30 PM Dr. NITHYASREE MAHADEVAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam
-Gayathri Girish (vocal), Nithyasree Mahadevan
-Ticketed
-6:30 pm IST
-Bharatanrityam by Padma Subrahmanyam | Narada Gana Sabha
-Narada Gana Sabha
-Padma Subramanyam (dance)
-Ticketed
-6:45 pm IST
-Bharathanatyam and Chitra Nrithyam by Vaikarai Sanghamithran
-Nandalala Cultural Centre
-Vaikarai Sanghamithran (dancer)
-Free
-7:00 pm IST
-Bharatanatyam by Parshwanath Upadhye
-Krishna Gana Sabha
-Parshwanath Upadhye (dance)
-Ticketed
-7:00 pm IST
-Dance Drama: Janani Jagath Karani by Sridevi Nrithyalaya
-Ethiraja Kalyana Nilayam
-Sridevi Nrithyalaya (dance ensemble)
-Ticketed
 Sat, 2 Jan(11)
 , 11 events
 6:00 am IST
@@ -567,8 +505,7 @@ January 2027
 Mo Tu We Th Fr Sa Su
 1
 Fri, Jan
-12
-concerts
+no concerts
 2
 Sat, Jan
 11
@@ -699,4 +636,4 @@ Community
 Donate
 Rasika Classes (for teachers)
 For sabhas
-© 2026 Rasika.life. All rights reserved.
+© 2027 Rasika.life. All rights reserved.

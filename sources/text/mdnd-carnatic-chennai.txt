@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2026-12-31T22:47Z
+# fetched 2027-01-01T19:31Z
 Select Language
 English
 Tamil
@@ -10,69 +10,6 @@ Malayalam
 Select Location
 0
 Filter
-Carnatic Vocal Concert by Vishruthi Girish
-Thu, 31st Dec 2026 | 2:15 PM
-Free | Offline
-Carnatic Vocal Concert by Spoorthi Rao | Live4You
-Thu, 31st Dec 2026 | 3:30 PM
-Ticketed | Offline
-Violin-Flute-Veena-Mridangam Quartet Concert
-Thu, 31st Dec 2026 | 4:00 PM
-Ticketed | Offline
-4.00 PM | Carnatic Vocal by Malladi Brothers | 6.30 PM | Carnatic Veena by Jayanthi Kumaresh | Charsur Arts Foundation
-Thu, 31st Dec 2026 | 4:00 PM
-Ticketed | Offline
-4.00 PM Neyveli R. SANTHANAGOPALAN (Vocal) | 6.30 PM O.S.ARUN (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Thu, 31st Dec 2026 | 4:00 PM
-Ticketed | Offline
-Carnatic Vocal by Abhirama Bode | Anujan Broadcasts and Sri Dayaa Trust
-Thu, 31st Dec 2026 | 4:00 PM
-Ticketed | Offline
-KRUTHI VITTAL - Vocal | 4 :00 PM | Papanasam ASHOK RAMANI - Vocal | 6:30 PM | Mylapore Fine Arts Club
-Thu, 31st Dec 2026 | 4:00 PM
-Ticketed | Offline
-Carnatic Violin Concert by Akkarai Sisters
-Thu, 31st Dec 2026 | 4:00 PM
-Ticketed | Offline
-Carnatic Vocal Concert by Shruthi Shankar Kumar
-Thu, 31st Dec 2026 | 4:00 PM
-Free | Offline
-Kunnakudi M.Balamurali Krishna | Carnatic Vocal | Bharat Kalachar
-Thu, 31st Dec 2026 | 4:30 PM
-Ticketed | Offline
-Carnatic Vocal Concert by Amritha Murali
-Thu, 31st Dec 2026 | 5:00 PM
-Free | Offline
-Winds and Strings - Rajhesh Vaidhya and J A Jayanth | Nada Sudha
-Thu, 31st Dec 2026 | 6:15 PM
-Ticketed | Offline
-Sandeep Narayan - Vocal | Brahma Gana Sabha
-Thu, 31st Dec 2026 | 6:15 PM
-Ticketed | Offline
-Stage Seating | Sandeep Narayan - Vocal | Brahma Gana Sabha
-Thu, 31st Dec 2026 | 6:15 PM
-Ticketed | Offline
-Carnatic Vocal by Sriranjani Santhanagopalan | Narada Gana Sabha
-Thu, 31st Dec 2026 | 6:30 PM
-Ticketed | Offline
-Carnatic Vocal by Gayathri Venkataraghavan | Anujan Broadcasts and Sri Dayaa Trust
-Thu, 31st Dec 2026 | 6:30 PM
-Ticketed | Offline
-Carnatic Vocal by Abhishek Raghuram | Sri Thyaga Brahma Gana Sabha
-Thu, 31st Dec 2026 | 6:30 PM
-Ticketed | Offline
-Carnatic Vocal Concert by Sankari Krishnan
-Thu, 31st Dec 2026 | 6:30 PM
-Free | Offline
-Carnatic Vocal Concert by Sikkil Gurucharan
-Thu, 31st Dec 2026 | 6:30 PM
-Free | Offline
-Carnatic Vocal Concert by J B Keerthana
-Thu, 31st Dec 2026 | 6:30 PM
-Free | Offline
-Carnatic Vocal Concert by Vijay Siva
-Thu, 31st Dec 2026 | 6:30 PM
-Free | Offline
 Ganesh & Kumaresh | Violin Duet | Bharat Kalachar
 Fri, 1st Jan 2027 | 10:30 AM
 Ticketed | Offline
@@ -124,6 +61,9 @@ Ticketed | Offline
 4.00 PM U RAJESH (Mandolin) and Anil Srinivasan (Piano) | 6.30 PM Kunnakudi M Balamuralikrishna (Vocal) | SRI PARTHASARATHY SWAMI SABHA
 Sat, 2nd Jan 2027 | 4:00 PM
 Ticketed | Offline
+4 PM J.P. Chiranjeevi and J.P. Muthukumar - Nadaswaram | 6.15 PM Vivek Sadasivam | Charsur Arts Foundation
+Sat, 2nd Jan 2027 | 4:00 PM
+Ticketed | Offline
 Carnatic Vocal Concert by R Suryaprakash
 Sat, 2nd Jan 2027 | 4:30 PM
 Free | Offline
@@ -163,6 +103,9 @@ Ticketed | Offline
 Carnatic Vocal Concert by Shruthi Shankar Kumar
 Sun, 3rd Jan 2027 | 4:00 PM
 Free | Offline
+4 PM Gokul Chandramouli - Vocal | 6.15 PM Swarathmika Srikant | Charsur Arts Foundation
+Sun, 3rd Jan 2027 | 4:00 PM
+Ticketed | Offline
 Sikkil Gurucharan | Carnatic Vocal | Bharat Kalachar
 Sun, 3rd Jan 2027 | 4:30 PM
 Ticketed | Offline

@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi/sabhas
-# fetched 2026-12-31T22:47Z
+# fetched 2027-01-01T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -88,6 +88,9 @@ Luz · 90 programmes
 MF
 Mylapore Fine Arts Club (Regd)
 Chennai · 67 programmes
+BG
+Brahma Gana Sabha
+Mylapore · 62 programmes
 KF
 Kartik Fine Arts
 Main Hall · 60 programmes
@@ -96,10 +99,7 @@ Narada Gana Sabha
 Chennai · 48 programmes
 CA
 Charsur Arts Foundation
-Teynampet · 41 programmes
-BG
-Brahma Gana Sabha
-Mylapore · 39 programmes
+Teynampet · 45 programmes
 S
 Swaminathan
 Chennai · 38 programmes

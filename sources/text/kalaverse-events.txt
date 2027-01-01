@@ -1,5 +1,5 @@
 # https://kalaverse.com/events
-# fetched 2026-12-31T22:47Z
+# fetched 2027-01-01T19:31Z
 Toggle menu
 K
 ·
@@ -90,6 +90,7 @@ Lakshmangarh
 Lonavala
 Madurai
 Malappuram
+Mamallapuram
 Mananthavady
 Mandi
 Mangaluru

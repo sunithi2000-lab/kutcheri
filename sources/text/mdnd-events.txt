@@ -1,5 +1,5 @@
 # https://www.mdnd.in/
-# fetched 2026-12-31T22:47Z
+# fetched 2027-01-01T19:31Z
 Select Language
 English
 Tamil
@@ -27,7 +27,7 @@ Contact Us
 |
 About Us
 MDnD Access App
-Copyright © 2026 MDnD Entertainment Private Limited
+Copyright © 2027 MDnD Entertainment Private Limited
 Select Country
 Choose country to see available cities
 Algeria
