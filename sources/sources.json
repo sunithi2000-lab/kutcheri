@@ -581,7 +581,8 @@
    {"slug": "ragaflow-shakthi-sangita-sabha", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/shakthi-sangita-sabha", "follow_pdfs": false},
    {"slug": "ragaflow-asthika-samajam", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/asthika-samajam", "follow_pdfs": false},
    {"slug": "ragaflow-sathsanga-sabha", "kind": "aggregator", "url": "https://ragaflow.com/season/2026/organizer/sathsanga-sabha", "follow_pdfs": false},
-   {"slug": "mylapore-festival-2027", "kind": "news", "url": "https://mylaporefestival.in/2027/", "follow_pdfs": true}
+   {"slug": "mylapore-festival-2027", "kind": "news", "url": "https://mylaporefestival.in/2027/", "follow_pdfs": true},
+   {"slug": "classicalbot-map", "kind": "aggregator", "url": "https://classicalbot.com/map", "follow_pdfs": false, "wait_ms": 10000}
  ],
  "_blocked_note": "BookMyShow, District, Bandsintown and chennaidecemberseason.com refuse automated visits (403/429); the research job checks them by web search instead."
 }
