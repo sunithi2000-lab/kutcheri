@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2293
-# fetched 2027-01-01T22:50Z
+# fetched 2027-01-02T19:31Z
 Select Language
 English
 Tamil
@@ -22,12 +22,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-5 days shown
-1 January 2027
-Friday
-R. ASHWATHNARAYANAN - Vocal | 4 :00 PM | AKKARAI SISTERS - Vocal | 6:30 PM | Mylapore Fine Arts Club
-The Mylapore Fine Arts Club, Chennai
-4:00 PM
+4 days shown
 2 January 2027
 Saturday
 Stage Creations Presents Kathadi Ramamurthy in YAATHIRAI - Drama | 4 :00 PM | Mother Creations Presents JAGATHGURU - Drama | 6:30 PM | Mylapore Fine Arts Club

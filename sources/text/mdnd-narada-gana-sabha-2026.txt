@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2400
-# fetched 2027-01-01T22:50Z
+# fetched 2027-01-02T19:31Z
 Select Language
 English
 Tamil
@@ -10,26 +10,4 @@ Malayalam
 Select Location
 0
 Ticketed
-Season Passes
-All Season Pass | Narada Gana Sabha
-Dec 13, 2026 – Jan 1, 2027
-Core Season Pass | Narada Gana Sabha
-Dec 20, 2026 – Jan 1, 2027
-Multiple Passes
-Select Events and buy at one go
-Multiple Tickets | Narada Gana Sabha
-Dec 13, 2026 – Jan 1, 2027
-❖
-Daily Passes & Concerts
-Each day shows the Day Pass first, followed by individual concert passes.
-Filter & search artists
-▼
-1 day shown
-1 January 2027
-Friday
-Musical Discourse by Vishaka Hari | Narada Gana Sabha
-Narada Gana Sabha, Chennai
-3:30 PM
-Bharatanrityam by Padma Subrahmanyam | Narada Gana Sabha
-Narada Gana Sabha, Chennai
-6:30 PM
+No events to show right now.

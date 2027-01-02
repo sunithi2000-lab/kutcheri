@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2304
-# fetched 2027-01-01T22:50Z
+# fetched 2027-01-02T19:31Z
 Select Language
 English
 Tamil
@@ -10,20 +10,11 @@ Malayalam
 Select Location
 0
 Ticketed
-Multiple Passes
-Select Events and buy at one go
-MULTIPLE TICKETS | SRI PARTHASARATHY SWAMI SABHA
-Dec 17, 2026 – Jan 1, 2027
 Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-6 days shown
-1 January 2027
-Friday
-4.00 PM Dr. GAYATHRI GIRISH (Vocal) | 6.30 PM Dr. NITHYASREE MAHADEVAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam, Chennai
-4:00 PM
+5 days shown
 2 January 2027
 Saturday
 4.00 PM U RAJESH (Mandolin) and Anil Srinivasan (Piano) | 6.30 PM Kunnakudi M Balamuralikrishna (Vocal) | SRI PARTHASARATHY SWAMI SABHA

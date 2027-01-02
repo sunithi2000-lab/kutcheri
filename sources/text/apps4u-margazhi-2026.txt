@@ -1,5 +1,5 @@
 # https://events.apps4u.net/
-# fetched 2027-01-01T22:50Z
+# fetched 2027-01-02T19:31Z
 Margazhi in Chennai
 A collection of events happening in Chennai during Margazhi music season, every year.
 2026
@@ -12,81 +12,128 @@ Time
 Artists
 Location
 Link
-💃🏻 1 Jan 2027 9:00 am Vaishnavi Srinivasan Ethiraj Kalyana Mandapam More Info
-🎻 1 Jan 2027 9:15 am Mysore M. Nagaraj Music Academy Main Hall (T.T.K. Auditorium) More Info
 🎻 1 Jan 2027 9:15 am Mysore M.Nagaraj & Dr. Mysore Manjunath (Violin Duet) The Music Academy More Info
-🗣️ 1 Jan 2027 9:30 am Sanjay Subrahmanyan Sundareswarar Hall (RR Sabha), Chennai More Info
-More Info
-🗣️ 1 Jan 2027 10:00 am Uma Kumar Sri Durga Lakshmi Saraswathi Temple More Info
-🗣️ 1 Jan 2027 10:30 am Ganesh & Kumaresh Bharat Kalachar, T Nagar, Chennai More Info
-🗣️ 1 Jan 2027 12:00 pm Sriranjani Haran Sri Durga Lakshmi Saraswathi Temple More Info
-🗣️ 1 Jan 2027 2:00 pm Adiitya Sridhar YGP Auditorium, T nagar More Info
-🗣️ 1 Jan 2027 2:00 pm Vaishnavi Venkat Sri Durga Lakshmi Saraswathi Temple More Info
-🗣️ 1 Jan 2027 2:30 pm C. Ramakrishna Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
-🗣️ 1 Jan 2027 3:00 pm Bhuvanaja Iyengar Sri Durga Lakshmi Saraswathi Temple More Info
-🎶 1 Jan 2027 3:30 pm Vishakha Hari Narada Gana Sabha - Main Hall More Info
 🎶 1 Jan 2027 3:45 pm Thiruvaimur T.R.B. Arulmozhi Karthikeyan (Nagaswaram) The Music Academy More Info
-🗣️ 1 Jan 2027 4:00 pm Dr. Gayathri Girish Vidya Bharathi Kalyana Mandapam More Info
-🗣️ 1 Jan 2027 4:00 pm Dr. NITHYASREE MAHADEVAN, Dr. GAYATHRI GIRISH Vidya Bharathi Kalyana Mandapam, Chennai More Info
-🗣️ 1 Jan 2027 4:00 pm Krishna Ramarathinam Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
-🗣️ 1 Jan 2027 4:00 pm Palghat Dr R Ramprasad Krishna Gana Sabha, Chennai More Info
-🗣️ 1 Jan 2027 4:00 pm S. Subhalakshmi & S. Sornalatha, R. ASHWATHNARAYANAN, Ashwath Narayanan, AKKARAI SISTERS The Mylapore Fine Arts Club, Chennai More Info
-🗣️ 1 Jan 2027 4:30 pm R. P. Shravan Sri Durga Lakshmi Saraswathi Temple More Info
-💃🏻 1 Jan 2027 5:00 pm Sriya Prabhu Srinivas, Hansini Ramachandran, Shirisha Shashank Rasika Ranjani Sabha, Mylapore, Chennai More Info
-🗣️ 1 Jan 2027 5:30 pm Giridharan YGP Auditorium, T nagar More Info
-🕉️ 1 Jan 2027 6:00 pm Kadayanallur K. S. Rajagopal Das Bhagavathar Sri Durga Lakshmi Saraswathi Temple More Info
-🗣️ 1 Jan 2027 6:15 pm Sikkil C.Gurucharan Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
-More Info
-🗣️ 1 Jan 2027 6:30 pm Dr. Nithyashri Mahadevan Vidya Bharathi Kalyana Mandapam More Info
-💃🏻 1 Jan 2027 6:30 pm Dr. Padma Subrahmanyam Narada Gana Sabha - Main Hall More Info
-🗣️ 1 Jan 2027 6:30 pm Nirmala Rajasekar, J A Jayanth Vani Mahal, Chennai More Info
-💃🏻 1 Jan 2027 6:30 pm Padma Subrahmanyam Narada Gana Sabha, Chennai More Info
-💃🏻 1 Jan 2027 7:00 pm 50 students of Guru Krishnakumari Narendran, Aishwarya Ananth Karthik Bharatiya Vidya Bhavan, Mylapore, Chennai More Info
-💃🏻 1 Jan 2027 7:00 pm Parshwanath Upadhye Krishna Gana Sabha, Chennai More Info
-💃🏻 1 Jan 2027 7:00 pm Students - Sridevi Nrithyalaya Ethiraj Kalyana Mandapam More Info
 🗣️ 2 Jan 2027 6:00 am Sandeep Narayan Ekaantha Sangeetha Seva, Samaa Arts, VVS Foundation, Sri Srikara Anjaneya Raghavendra Swamy Sannidhanam More Info
+More Info
+🎶 2 Jan 2027 6:30 am Vignesh Shankar Kamakshi Amman Udanurai Velleeswarar Thirukoil - Mylapore More Info
+💬 2 Jan 2027 7:00 am Dr. Sudha Seshayyan Sastra University - Chennai Campus More Info
+💬 2 Jan 2027 7:00 am Dr. U. Ve. Venkatesh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
 🗣️ 2 Jan 2027 7:00 am RajheshVaidhya Valleeshwarar Temple, Mylapore More Info
+💬 2 Jan 2027 7:15 am U. Ve. Kidambi Narayanan Swami Narada Gana Sabha - Swami Haridhos Giri - Mini Hall More Info
+🎶 2 Jan 2027 7:20 am Rajhesh Vaidhya Kamakshi Amman Udanurai Velleeswarar Thirukoil - Mylapore More Info
+🗣️ 2 Jan 2027 8:00 am Abhishek Ravishankar Sri Kanchi Mahaperiyava Aalayam More Info
+🎻 2 Jan 2027 9:30 am Sivateja Mallajosyula Sasthri Hall (Srinivasa Sastri Hall - Auditorium) More Info
+🗣️ 2 Jan 2027 9:45 am Rishabh Kushik Museum Theatre More Info
+🗣️ 2 Jan 2027 10:00 am Delhi P. Sunder Rajan Vidya Bharathi Kalyana Mandapam More Info
+🗣️ 2 Jan 2027 10:00 am Rasika Sivakumar Bharatiya Vidya Bhavan - Mini Hall More Info
+🗣️ 2 Jan 2027 10:00 am Rithvik Raja Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 2 Jan 2027 10:15 am Aathreyee Krishnaa K. Sri Durga Lakshmi Saraswathi Temple More Info
+🗣️ 2 Jan 2027 10:30 am Rama Ravi Ragasudha Hall More Info
+🎶 2 Jan 2027 10:30 am Rishabh Ranganathan YGP Auditorium More Info
 🗣️ 2 Jan 2027 10:30 am Rishabh Ranganathan & Viswas Hari YGP Auditorium, T nagar More Info
+🗣️ 2 Jan 2027 10:30 am Subhadra Sridharan Desiga Vidya Bhavanam More Info
+🎻 2 Jan 2027 10:35 am V. Mridulla Sasthri Hall (Srinivasa Sastri Hall - Auditorium) More Info
+🗣️ 2 Jan 2027 10:45 am Sri Sri Sisters - Sriya & Sreeja Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+💃🏻 2 Jan 2027 11:15 am Akila Rao Museum Theatre More Info
+🗣️ 2 Jan 2027 11:15 am G. Ravikiran Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+🗣️ 2 Jan 2027 11:30 am Madurai Shri Sisters, Dr Chithra Madhavan, Anugraha Lakshmanan, Vidya Kalyanaraman, Mahanya Shree, Arvind Balaji Arkay Convention Center, Mylapore, Chennai - 04 More Info
 🗣️ 2 Jan 2027 11:30 am Shrihari Bhat Sri Durga Lakshmi Saraswathi Temple More Info
+🗣️ 2 Jan 2027 11:30 am Taarun Ganesh Bharatiya Vidya Bhavan - Mini Hall More Info
+🗣️ 2 Jan 2027 12:15 pm Manasa Subramanian (USA) Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+💃🏻 2 Jan 2027 12:15 pm Meenakshi Ganesan Museum Theatre More Info
+🗣️ 2 Jan 2027 12:30 pm Prithvi Harish Vidya Bharathi Kalyana Mandapam More Info
+🗣️ 2 Jan 2027 2:00 pm Keerthana Sreeram Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2 Jan 2027 2:00 pm Rasika Sivakumar YGP Auditorium, T nagar More Info
+More Info
+🗣️ 2 Jan 2027 2:15 pm YV. Ritvik Desiga Vidya Bhavanam More Info
 🎶 2 Jan 2027 2:30 pm Charulatha Chandrasekar Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+More Info
+🗣️ 2 Jan 2027 2:30 pm Uma Ranganathan Bharatiya Vidya Bhavan - Mini Hall More Info
 🗣️ 2 Jan 2027 2:30 pm Vasanth Ranganathan Sri Durga Lakshmi Saraswathi Temple More Info
+🗣️ 2 Jan 2027 3:30 pm Anahita & Ms. Apoorva Ravindran Museum Theatre More Info
 🗣️ 2 Jan 2027 3:30 pm Anahita and Apoorva Egmore Museum Theatre, Chennai More Info
+🗣️ 2 Jan 2027 3:30 pm Vaibav Ramu Desiga Vidya Bhavanam More Info
 🗣️ 2 Jan 2027 3:45 pm Aadhya Sreedharan Sri Durga Lakshmi Saraswathi Temple More Info
+🎻 2 Jan 2027 4:00 pm Akkarai sisters Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
 🗣️ 2 Jan 2027 4:00 pm Akkarai Sisters S Subhalakshmi & S Sornalatha Krishna Gana Sabha, Chennai More Info
+🗣️ 2 Jan 2027 4:00 pm J P Chiranjeevi, J P Muthukumar My Bungalow, Chennai More Info
 🗣️ 2 Jan 2027 4:00 pm Pathangi-Brothers-Dathre-Dhruv Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🗣️ 2 Jan 2027 4:00 pm Ragasudha Balasubramanian Ragasudha Hall More Info
 🗣️ 2 Jan 2027 4:00 pm U Rajesh and Carnatic Piano Concert by Anil Srinivasan, U RAJESH (Mandolin) and Anil Srinivasan (Piano), Kunnakudi M Balamurali Krishna, Kunnakudi M Balamuralikrishna Vidya Bharathi Kalyana Mandapam, Chennai More Info
 🗣️ 2 Jan 2027 4:00 pm U. Rajesh Vidya Bharathi Kalyana Mandapam More Info
+🗣️ 2 Jan 2027 4:15 pm Priya Krishnamurthy Bharatiya Vidya Bhavan - Mini Hall More Info
+🗣️ 2 Jan 2027 4:30 pm Dr. R. Suryaprakash YGP Auditorium More Info
 🗣️ 2 Jan 2027 4:30 pm R Suryaprakash YGP Auditorium, T nagar More Info
+🗣️ 2 Jan 2027 4:30 pm R. P. Shravan Avichi College of Arts & Science More Info
+🗣️ 2 Jan 2027 4:30 pm Samanvitha G. Sasidharan Sringeri Jagadguru Pravachana Mandiram More Info
+🗣️ 2 Jan 2027 4:30 pm Vidya Kalyanaraman Arkay Convention Center, Mylapore, Chennai - 04 More Info
+🗣️ 2 Jan 2027 5:00 pm Arun O. S Bapalal Bhavan More Info
+💃🏻 2 Jan 2027 5:00 pm Dr. Sangeetha Kabilan, Dr. Keerthana Pradeep, Shunmuga Priya GK TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
+2 Jan 2027 5:00 pm Kathadi S. Ramamurthy Mylapore Fine Arts Club Hall - TAG More Info
+🗣️ 2 Jan 2027 5:00 pm Kruthi (Bhat) Vittal Desiga Vidya Bhavanam More Info
 2 Jan 2027 5:00 pm Madurai T. N. Seshagopalan Sri Durga Lakshmi Saraswathi Temple More Info
+💃🏻 2 Jan 2027 5:00 pm Prajna. D. S Dakshinamurthy Hall - P.S.High School More Info
 💃🏻 2 Jan 2027 5:00 pm Shriya Venkataraman, Kavya Ramaswamy, Aarthi Narain Rasika Ranjani Sabha, Mylapore, Chennai More Info
+💃🏻 2 Jan 2027 5:30 pm Dr. Ananda Shankar Jayanth Rasika Ranjani Sabha Main Hall More Info
+🗣️ 2 Jan 2027 5:30 pm Dr. Narayanan Krishnamurthy Thecos - Thiruvalluvar Transport Corporation Employees Co-operative Credit Society Limited More Info
 2 Jan 2027 5:30 pm Papanasam S. Sethuraman Sri Sath Sangam (Ramanujar Hall) More Info
+🗣️ 2 Jan 2027 6:00 pm Anjan Saha Bharatiya Vidya Bhavan (Main Auditorium) More Info
+🗣️ 2 Jan 2027 6:00 pm BhakthaSwaraa Bhajan Mandali Sri Geetha Bhavan More Info
+💃🏻 2 Jan 2027 6:00 pm Dr. Meghna Venkat Narada Gana Sabha - Swami Haridhos Giri - Mini Hall More Info
+🗣️ 2 Jan 2027 6:00 pm Lavanya Sundararaman TN. Rajarathinam Muthamiz Peravai Hall More Info
 🗣️ 2 Jan 2027 6:15 pm Bharat Sundar Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
+🗣️ 2 Jan 2027 6:15 pm Dr. Jyotsna Krishnamurthy Ragasudha Hall More Info
+💃🏻 2 Jan 2027 6:15 pm Dr. Keerthana Pradeep Dakshinamurthy Hall - P.S.High School More Info
+🗣️ 2 Jan 2027 6:15 pm Dr. Prema Rangarajan Sringeri Jagadguru Pravachana Mandiram More Info
 🗣️ 2 Jan 2027 6:15 pm K. Bharat Sundar Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+💃🏻 2 Jan 2027 6:15 pm Kavya Ramaswamy Rasika Ranjani Sabha Mini Hall - 3 More Info
+🗣️ 2 Jan 2027 6:15 pm Vivek Sadasivam My Bungalow More Info
 🗣️ 2 Jan 2027 6:30 pm A. S. Murali Asthika Samajam - (Naimisaranya Mandapam) More Info
 🗣️ 2 Jan 2027 6:30 pm Amritha Murali Astika Samajam, Chennai More Info
+2 Jan 2027 6:30 pm C. V. Chandra Mohan Mylapore Fine Arts Club Hall - TAG More Info
 💬 2 Jan 2027 6:30 pm Dr. Chitra Madhavan Arkay Convention Center More Info
+🎻 2 Jan 2027 6:30 pm Dr. Jayanthi Kumaresh Vani Mahal - Kanchi Jagadguru Sri Chandrasekarendra Saraswathi Mahaswami Auditorium More Info
+🗣️ 2 Jan 2027 6:30 pm Dr. K. Gayathri Avichi College of Arts & Science More Info
+💃🏻 2 Jan 2027 6:30 pm Dr. Sheela Unnikrishnan Narada Gana Sabha - Main Hall More Info
 🗣️ 2 Jan 2027 6:30 pm Jayanthi Kumaresh Vani Mahal, Chennai More Info
 🗣️ 2 Jan 2027 6:30 pm Kalaimamani Dr. O.S. Arun Rasa Bapalal Bhavan, Thiruvanmiyur More Info
 🗣️ 2 Jan 2027 6:30 pm Kunnakudi M. Balamuralikrishna Vidya Bharathi Kalyana Mandapam More Info
 🗣️ 2 Jan 2027 6:30 pm Ranjani & Gayatri Museum Theatre More Info
 🗣️ 2 Jan 2027 6:30 pm Ranjani Gayatri Museum Theatre, Egmore, Chennai More Info
+🗣️ 2 Jan 2027 6:30 pm Sangeetha Swaminathan Bharatiya Vidya Bhavan - Mini Hall More Info
 💃🏻 2 Jan 2027 6:30 pm Students of Sridevi Nrithyalaya Narada Gana Sabha, Chennai More Info
+🗣️ 2 Jan 2027 6:30 pm Trichur Brothers Sastra University - Chennai Campus More Info
 2 Jan 2027 6:45 pm Madurai T. N. Seshagopalan Sri Durga Lakshmi Saraswathi Temple More Info
 🗣️ 2 Jan 2027 6:45 pm Paramakudi S Ravindran Sri Sath Sangam (Ramanujar Hall) More Info
+🎻 2 Jan 2027 6:45 pm Parur M. S. Ananthashree Sasthri Hall (Srinivasa Sastri Hall - Auditorium) More Info
+🎶 2 Jan 2027 6:45 pm Vishwas Hari Srikara Anjaneya Raghavendra Sannidhanam More Info
+🗣️ 2 Jan 2027 7:00 pm Chinmaya Sisters TN. Rajarathinam Muthamiz Peravai Hall More Info
 💃🏻 2 Jan 2027 7:00 pm Dance Drama Krishna Gana Sabha, Chennai More Info
+💃🏻 2 Jan 2027 7:00 pm Kalakshetra Foundation Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+2 Jan 2027 7:00 pm Maadhu Balaji Dr. MGR Janaki College More Info
+🎻 2 Jan 2027 7:00 pm V. V. S. Murari Desiga Vidya Bhavanam More Info
+💃🏻 2 Jan 2027 7:15 pm Dr. Chitra Visweswaran Rasika Ranjani Sabha Main Hall More Info
+💃🏻 2 Jan 2027 7:15 pm Kaberi Sen Bharatiya Vidya Bhavan (Main Auditorium) More Info
+💃🏻 2 Jan 2027 7:15 pm Kavya Muralidharan YGP Auditorium More Info
 💃🏻 2 Jan 2027 7:15 pm Sai Vignesh & Kavya Muralidharan Bharat Kalachar, T Nagar, Chennai More Info
+💃🏻 2 Jan 2027 7:30 pm Aarthi Narain Rasika Ranjani Sabha Mini Hall - 3 More Info
+💃🏻 2 Jan 2027 7:30 pm Dr. Sangeetha Kabilan Dakshinamurthy Hall - P.S.High School More Info
+💃🏻 2 Jan 2027 7:30 pm Isabel Joshy Narada Gana Sabha - Swami Haridhos Giri - Mini Hall More Info
+🗣️ 3 Jan 2027 6:00 am J.B. Sruthi Sagar Raghavendra Swamy Temple, Mylapore, Chennai More Info
 🎶 3 Jan 2027 8:30 am A. V. Manikantan Sri Durga Lakshmi Saraswathi Temple More Info
+🗣️ 3 Jan 2027 10:00 am Pattabhirama Pandit, Sreeranjane Kaushik, S Sathya Narayanan, Vaishnavi Muddam, Kamala Deepthi, Taarun Ganesh Arkay Convention Center, Mylapore, Chennai - 04 More Info
 🗣️ 3 Jan 2027 10:30 am Vignesh Shankar, Shishir Kumar YGP Auditorium, T nagar More Info
 🗣️ 3 Jan 2027 11:30 am Smt. Sreeranjane Kaushik Arkay Convention Center More Info
 🗣️ 3 Jan 2027 2:00 pm Vishruthii Girish YGP Auditorium, T nagar More Info
 🗣️ 3 Jan 2027 2:30 pm Smitha sisters Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 3 Jan 2027 3:30 pm Anirudh Subramaniam Egmore Museum Theatre, Chennai More Info
+🗣️ 3 Jan 2027 4:00 pm Gokul Chandramouli, Swarathmika Srikant My Bungalow, Chennai More Info
 🗣️ 3 Jan 2027 4:00 pm NJ Nandhini Krishna Gana Sabha, Chennai More Info
 🗣️ 3 Jan 2027 4:00 pm Shashank Ganeshan Sri Sath Sangam (Ramanujar Hall) More Info
 🗣️ 3 Jan 2027 4:00 pm Shruthi Shankar Kumar Ragasudha Hall Mylapore,Chennai More Info
 🗣️ 3 Jan 2027 4:30 pm Sikkil Gurucharan Bharat Kalachar, T Nagar, Chennai More Info
+💃🏻 3 Jan 2027 5:00 pm Chitravina N Ravikiran & Dr.S Divyasena, Lavanya anand & Sadhana Vishvesh, Aparna Krishnamurthy TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 3 Jan 2027 5:00 pm Dr Nivedita Viswanathan, Ramya S Kapadia, S Svanica Rasika Ranjani Sabha, Mylapore, Chennai More Info
 🗣️ 3 Jan 2027 5:00 pm S J JANANIY Panigraha, Chennai More Info
 🗣️ 3 Jan 2027 5:30 pm Aditi Subramanian Asthika Samajam - (Naimisaranya Mandapam) More Info
@@ -97,6 +144,7 @@ More Info
 🗣️ 3 Jan 2027 6:15 pm Ranjani Gayatri Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
 🗣️ 3 Jan 2027 6:15 pm Smt. Sreeranjane Kaushik Nandalala (NGGS) More Info
 🗣️ 3 Jan 2027 6:30 pm Abhishek Raghuram and S Shashank Narada Gana Sabha, Chennai More Info
+🗣️ 3 Jan 2027 6:30 pm Memories that bloom Arkay Convention Center, Mylapore, Chennai - 04 More Info
 💬 3 Jan 2027 6:30 pm Neyveli R. Santhanagopalan Arkay Convention Center More Info
 🗣️ 3 Jan 2027 6:30 pm Sandeep Narayan Museum Theatre, Egmore, Chennai More Info
 More Info
@@ -107,14 +155,18 @@ More Info
 💃🏻 3 Jan 2027 7:00 pm Students of Guru Rhadha Krishna Gana Sabha, Chennai More Info
 💃🏻 3 Jan 2027 7:45 pm Kalakshetra Foundation The Music Academy, TTK Road More Info
 More Info
+🗣️ 4 Jan 2027 6:00 am Bhargavi Balasubramaniam Raghavendra Swamy Temple, Mylapore, Chennai More Info
 💃🏻 4 Jan 2027 9:30 am Bhavya Ramachandran Music Academy Main Hall (T.T.K. Auditorium) More Info
 💃🏻 4 Jan 2027 9:30 am Vaishnavi Vitthal Dhore The Music Academy, TTK Road More Info
+🗣️ 4 Jan 2027 10:00 am Nachikethan Vivek Srinivasan, Srinidhi Pennathur, Jayashree Arvind, Rishabh Rajesh, Srikrupa S Arkay Convention Center, Mylapore, Chennai - 04 More Info
 💃🏻 4 Jan 2027 11:00 am Christopher Gurusamy The Music Academy, TTK Road More Info
 More Info
 💃🏻 4 Jan 2027 12:30 pm Aishwarya Balasubramanian The Music Academy, TTK Road More Info
 More Info
 🎻 4 Jan 2027 4:00 pm K. Sivaraman Sri Sath Sangam (Ramanujar Hall) More Info
 🗣️ 4 Jan 2027 4:00 pm Shruthi S. Bhat Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🗣️ 4 Jan 2027 4:00 pm Smruthi Bhaskar, Swetha Balasubramanian My Bungalow, Chennai More Info
+💃🏻 4 Jan 2027 5:00 pm Deepa Raghavan & Nrityakaveri ensemble presents ‘Mano Mohana’, Aditi Shreedhkar, Aparna Prakash, Bhavana SR & Bhoomika SR, Srividya Sripathi TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 4 Jan 2027 5:00 pm Latasana Devi & Odissi by Swapnokalpa Dasgupta, Srekala Bharath & Thejas, Suvali Giridaran Rasika Ranjani Sabha, Mylapore, Chennai More Info
 💃🏻 4 Jan 2027 5:30 pm Disciple of Sikkil Vasantha Kumari, Sanji Piranthapan, Nivrithi Mahesh YGP Auditorium, Chennai More Info
 🗣️ 4 Jan 2027 5:30 pm Rasika Murali Asthika Samajam - (Naimisaranya Mandapam) More Info
@@ -122,6 +174,7 @@ More Info
 More Info
 🗣️ 4 Jan 2027 6:15 pm T V S Mahadevan Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
 More Info
+🗣️ 4 Jan 2027 6:30 pm Ravi Rajagopal Arkay Convention Center, Mylapore, Chennai - 04 More Info
 💬 4 Jan 2027 6:30 pm Ravi Rajagopalan Arkay Convention Center More Info
 💃🏻 4 Jan 2027 6:30 pm Students of Sri Saraswathy Gana Nilayam Narada Gana Sabha, Chennai More Info
 💃🏻 4 Jan 2027 6:30 pm Students of Sridevi Nrithyalaya Vani Mahal, Chennai More Info
@@ -129,14 +182,17 @@ More Info
 🗣️ 4 Jan 2027 7:00 pm Pooja & Supraja Suresh Asthika Samajam - (Naimisaranya Mandapam) More Info
 💃🏻 4 Jan 2027 7:45 pm Ratikant Mohapatra The Music Academy, TTK Road More Info
 💃🏻 4 Jan 2027 7:45 pm Ratikanth Mahopatra Music Academy Main Hall (T.T.K. Auditorium) More Info
+🗣️ 5 Jan 2027 6:00 am Jayashree Vaidyanathan Raghavendra Swamy Temple, Mylapore, Chennai More Info
 💃🏻 5 Jan 2027 9:30 am Lekha Prasad The Music Academy, TTK Road More Info
 More Info
+🗣️ 5 Jan 2027 10:00 am Pathangi Brothers (Dathre & Dhruv), Preethi & Mahathi, Ashok Subramaniam, Sriranjani Haran, Mahati Sudhagar Arkay Convention Center, Mylapore, Chennai - 04 More Info
 💃🏻 5 Jan 2027 11:00 am Pritam Das The Music Academy, TTK Road More Info
 More Info
 💃🏻 5 Jan 2027 12:30 pm Lakshmi Parthasarathy Athreya The Music Academy, TTK Road More Info
 More Info
 🗣️ 5 Jan 2027 2:30 pm Lavanya Rupakula Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 5 Jan 2027 4:00 pm Dr. R. Lakshmipriya Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+💃🏻 5 Jan 2027 5:00 pm Dr. Janaki Rangarajan, Oviya Meiyappan, Bhavya M.V TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 5 Jan 2027 5:00 pm Mahalakshmi Ashwin, Chandra Maharajan, Sashwatha V Rasika Ranjani Sabha, Mylapore, Chennai More Info
 🗣️ 5 Jan 2027 5:30 pm Lavanya V. Sudarshan Asthika Samajam - (Naimisaranya Mandapam) More Info
 💃🏻 5 Jan 2027 5:30 pm M V N Murthy & Disciples of Siva Foundation, Disciple of Gayathri Chandrasekaran, Sanjana Chandrasekaran YGP Auditorium, T nagar More Info
@@ -144,7 +200,9 @@ More Info
 More Info
 🗣️ 5 Jan 2027 6:15 pm Carnatica Brothers Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
 More Info
-💬 5 Jan 2027 6:30 pm Dr. Sriram Parasuram Arkay Convention Center More Info
+🎶 5 Jan 2027 6:15 pm Dr. B Vijayagopal My Bungalow, Chennai More Info
+🗣️ 5 Jan 2027 6:30 pm Dr Sriram Parasuram Arkay Convention Center, Mylapore, Chennai - 04 More Info
+More Info
 🗣️ 5 Jan 2027 6:30 pm Harish Sivaramakrishnan Narada Gana Sabha, Chennai More Info
 🗣️ 5 Jan 2027 6:30 pm Kalaimamani Dr. O.S. Arun Desiga Vidya Bhavanam, Venkatesa Agraharam Road, Mylapore More Info
 🗣️ 5 Jan 2027 6:30 pm Sankari Krishnan Sastra satsangh, Chennai More Info
@@ -153,15 +211,19 @@ More Info
 🎻 5 Jan 2027 7:00 pm Dr. Usha Rajagopalan Asthika Samajam - (Naimisaranya Mandapam) More Info
 💃🏻 5 Jan 2027 7:45 pm Shivamohanam - Mosalikanti's School of Kuchipudi The Music Academy, TTK Road More Info
 💃🏻 5 Jan 2027 7:45 pm Shivamohanam Kuchipudi Artiste Music Academy Main Hall (T.T.K. Auditorium) More Info
+🗣️ 6 Jan 2027 6:00 am Anahita & Apoorva Raghavendra Swamy Temple, Mylapore, Chennai More Info
 💃🏻 6 Jan 2027 9:30 am Bhavya Kumaran The Music Academy, TTK Road More Info
 More Info
+🗣️ 6 Jan 2027 10:00 am Gyandev Pappu & Saketh Pantulu, Suryaprakash R, S R Eshwar, V Lavanya Arkay Convention Center, Mylapore, Chennai - 04 More Info
 💃🏻 6 Jan 2027 11:00 am Shweta Prachande The Music Academy, TTK Road More Info
 More Info
 💃🏻 6 Jan 2027 12:30 pm Bhavajan Kumar The Music Academy, TTK Road More Info
 More Info
 🗣️ 6 Jan 2027 2:30 pm Ranjani Radha Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 6 Jan 2027 4:00 pm Mohan Santhanam Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🗣️ 6 Jan 2027 4:00 pm Veena Venkatramani, Spoorthi Rao My Bungalow, Chennai More Info
 🗣️ 6 Jan 2027 5:00 pm Aadhya Sreedharan Sri Sath Sangam (Ramanujar Hall) More Info
+💃🏻 6 Jan 2027 5:00 pm Dr Preetha Sampath, Chitra Ramaswamy, Taniya Panda TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 6 Jan 2027 5:00 pm Shruthi Santosh Nadar,, Vatsala Narayan, Priya Murle Rasika Ranjani Sabha, Mylapore, Chennai More Info
 🗣️ 6 Jan 2027 5:00 pm Shruthi Shankar Kumar Venus Colony, Alwarpet More Info
 💃🏻 6 Jan 2027 5:30 pm Disciple of Gayathri Chandrasekar, Maitri Vittal Prasad, Riha Giri YGP Auditorium, T nagar More Info
@@ -175,14 +237,18 @@ More Info
 🗣️ 6 Jan 2027 7:00 pm Rithu Asthika Samajam - (Naimisaranya Mandapam) More Info
 💃🏻 6 Jan 2027 7:45 pm Anitha Guha's Bharathanjali The Music Academy, TTK Road More Info
 💃🏻 6 Jan 2027 7:45 pm Students - Anitha Guhas Bharathanjali. Music Academy Main Hall (T.T.K. Auditorium) More Info
+🗣️ 7 Jan 2027 6:00 am V.K. Manimaran Raghavendra Swamy Temple, Mylapore, Chennai More Info
 💃🏻 7 Jan 2027 9:30 am P. V. Adithya Music Academy Main Hall (T.T.K. Auditorium) More Info
 More Info
+🗣️ 7 Jan 2027 10:00 am Delhi Sunder Rajan, Krithika Natarajan, Ashwat Subbaraman, Mathan and party Arkay Convention Center, Mylapore, Chennai - 04 More Info
 💃🏻 7 Jan 2027 11:00 am K. R. Manasvini The Music Academy, TTK Road More Info
 More Info
 💃🏻 7 Jan 2027 12:30 pm B.K.Shafeekudeen & Shabana The Music Academy, TTK Road More Info
 💃🏻 7 Jan 2027 12:30 pm Shafeekudeen & Shabana Music Academy Main Hall (T.T.K. Auditorium) More Info
 🗣️ 7 Jan 2027 2:30 pm Shreya Ravikumar Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🗣️ 7 Jan 2027 4:00 pm S Srivathsan, Charulatha Chandrasekar My Bungalow, Chennai More Info
 💃🏻 7 Jan 2027 5:00 pm Saikripa Prasanna, Reshma Rajesh, Neha Asuri Rasika Ranjani Sabha, Mylapore, Chennai More Info
+💃🏻 7 Jan 2027 5:00 pm Students of Sri Bhavani Natyalaya, Subashri Sasidharan, Sruti Srinidhi TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 7 Jan 2027 5:30 pm Aishwarya Valli Kakulapati & Harini N S, Disciple of Prabhavathy Satheeshkumar, Disciples of Madurai Muralidharan, S Roshini YGP Auditorium, T nagar More Info
 💃🏻 7 Jan 2027 6:00 pm Dr. Neena Prasad Music Academy Main Hall (T.T.K. Auditorium) More Info
 💃🏻 7 Jan 2027 6:00 pm Nritya Kalanidhi Dr. Neena Prasad The Music Academy, TTK Road More Info
@@ -195,6 +261,7 @@ More Info
 🗣️ 7 Jan 2027 6:45 pm Trichur Brothers Sri Sath Sangam (Ramanujar Hall) More Info
 💃🏻 7 Jan 2027 7:45 pm Shijith & Parvathy Music Academy Main Hall (T.T.K. Auditorium) More Info
 💃🏻 7 Jan 2027 7:45 pm Shijith Nambiar & Parvathy Menon The Music Academy, TTK Road More Info
+🗣️ 8 Jan 2027 6:00 am Kiranavali Vidyashankar Raghavendra Swamy Temple, Mylapore, Chennai More Info
 💃🏻 8 Jan 2027 9:30 am Shabin Bright The Music Academy, TTK Road More Info
 More Info
 🗣️ 8 Jan 2027 10:00 am Anahita & Apoorva Bharathi Vidyalaya School, Chennai More Info
@@ -204,8 +271,10 @@ More Info
 💃🏻 8 Jan 2027 12:30 pm Pavitra Bhatt The Music Academy, TTK Road More Info
 🗣️ 8 Jan 2027 2:30 pm Kanchana Rajesh Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 💃🏻 8 Jan 2027 3:00 pm Sai Venkat Gangadhar, Sahana Selvaganesh Krishna Gana Sabha, Chennai More Info
+🗣️ 8 Jan 2027 4:00 pm Abhirama Bode, Ranjani Sivakumar My Bungalow, Chennai More Info
 🗣️ 8 Jan 2027 4:00 pm Swarathmika Srikanth Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 💃🏻 8 Jan 2027 5:00 pm Lavanya Sankar & The Abhyasa Ensemble, Sruthy Thampuratty, Jaiwanthi Rajan Rasika Ranjani Sabha, Mylapore, Chennai More Info
+💃🏻 8 Jan 2027 5:00 pm Shakthi Girijaa Sri H, Sahana Venkataraman, Sanjana Narayan TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 🗣️ 8 Jan 2027 5:00 pm Shri Sisters - Madhuvanthi Vijayganesh & Sumedha Vijayganesh Sri Sath Sangam (Ramanujar Hall) More Info
 🗣️ 8 Jan 2027 5:00 pm Shruthi Shankar Kumar Sri Vedanta Desikar Bhavanam More Info
 💃🏻 8 Jan 2027 5:30 pm Amrutha Soundarya YGP Auditorium, T nagar More Info
@@ -222,6 +291,7 @@ More Info
 💃🏻 8 Jan 2027 7:15 pm Srekala Bharath and Thejas Bharat Kalachar, Chennai More Info
 💃🏻 8 Jan 2027 7:45 pm P. S. V. Natyasangham Music Academy Main Hall (T.T.K. Auditorium) More Info
 💃🏻 8 Jan 2027 7:45 pm PSV Natyasangham The Music Academy, TTK Road More Info
+🗣️ 9 Jan 2027 6:00 am Abilash Giriprasad Raghavendra Swamy Temple, Mylapore, Chennai More Info
 💃🏻 9 Jan 2027 9:30 am Shreema Upadhyaya The Music Academy, TTK Road More Info
 More Info
 🗣️ 9 Jan 2027 10:00 am Kalaimamani Dr. O.S. Arun Bharathi Vidyalaya School, Sholinganallur Medavakkam High Road, Perumbakkam More Info
@@ -233,6 +303,8 @@ More Info
 🗣️ 9 Jan 2027 2:30 pm Aditya Sridhar Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 9 Jan 2027 3:30 pm Anahita & Apoorva Shanmukhananda Sangeetha Sabha More Info
 🗣️ 9 Jan 2027 4:00 pm Kruthi (Bhat) Vittal Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🎶 9 Jan 2027 4:00 pm Vishwas Hari, Bhavya Hari My Bungalow, Chennai More Info
+💃🏻 9 Jan 2027 5:00 pm Deepa Anand’s Natya Gurukul, P Manjhari & V. Sree Baala, Sarada G TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 🗣️ 9 Jan 2027 5:00 pm Ghibran YMCA, Royapettah, Chennai More Info
 💃🏻 9 Jan 2027 6:00 pm Parashwanath upadhye Music Academy Main Hall (T.T.K. Auditorium) More Info
 💃🏻 9 Jan 2027 6:00 pm Parshwanath S. Upadhye The Music Academy, TTK Road More Info
@@ -249,10 +321,13 @@ More Info
 💃🏻 9 Jan 2027 7:45 pm Nrityagram The Music Academy, TTK Road More Info
 More Info
 🗣️ 9 Jan 2027 10:30 pm Disciple of Dr Shobhana Chandrasekar, Jayashree Vaidyanathan, Vrindha Parthasarathy, Cotah Sisters YGP Auditorium, T nagar More Info
+🗣️ 10 Jan 2027 6:00 am Charumathi Raghuraman Raghavendra Swamy Temple, Mylapore, Chennai More Info
 🗣️ 10 Jan 2027 8:00 am Vishruthi Girish Mahaperiyava Alayam, Pitchu St., Mylapore More Info
 🗣️ 10 Jan 2027 10:30 am Charulatha Chandrasekar, V Deepika & V Nandhika, Carnatica Brothers, Bharath Narayanan YGP Auditorium, T nagar More Info
 💃🏻 10 Jan 2027 12:15 pm Mridula Sivakumar, Sarath Naik, Avijith Das Krishna Gana Sabha, Chennai More Info
 🗣️ 10 Jan 2027 2:30 pm S. Mahanya shree Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🗣️ 10 Jan 2027 4:00 pm J B Keerthana, Sai Vignesh My Bungalow, Chennai More Info
+💃🏻 10 Jan 2027 5:00 pm Shobana Bhalchandra, Saranya Krishnan, N Rithika TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 🗣️ 10 Jan 2027 6:15 pm Sid Sriram Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
 More Info
 💃🏻 10 Jan 2027 6:30 pm Dr Rajeswari Sainath & Dr Vyshnavi Sainath Prabhu and disciples of Savitha Shreeram and A.V. Manikandan Vani Mahal, Chennai More Info
@@ -261,11 +336,13 @@ More Info
 🗣️ 10 Jan 2027 6:45 pm T. M. Krishna Sri Sath Sangam (Ramanujar Hall) More Info
 💃🏻 10 Jan 2027 7:00 pm jyotsna jagannathan Krishna Gana Sabha, Chennai More Info
 💃🏻 10 Jan 2027 7:15 pm Mahathi Kannan Bharat Kalachar, T Nagar, Chennai More Info
+🗣️ 11 Jan 2027 6:00 am Ranjani Sivakumar Raghavendra Swamy Temple, Mylapore, Chennai More Info
 🗣️ 11 Jan 2027 10:00 am Amritha Murali Bharathi Vidyalaya School, Chennai More Info
 🎶 11 Jan 2027 2:30 pm Srijith Poosaria Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 💃🏻 11 Jan 2027 3:00 pm Usha RK Ensemble, Sharanya Balaji Krishna Gana Sabha, Chennai More Info
 🗣️ 11 Jan 2027 3:30 pm Ashwath Narayanan Bharathi Vidyalaya Hr Sec School, Perumbakkam More Info
 🗣️ 11 Jan 2027 4:00 pm Smt. S. M. Vilasini Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+💃🏻 11 Jan 2027 5:00 pm Aishwarya Ramachandran, Shruthe Raammohan, K Shivaani TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 11 Jan 2027 5:00 pm Padma S Raghavan, Bhavna W Ravi, Navya Nair Rasika Ranjani Sabha, Mylapore, Chennai More Info
 💃🏻 11 Jan 2027 5:30 pm Disciple of Priyadarshini Govind, Rukshikaa Elankumaran, Prabhavathi Suresh YGP Auditorium, T nagar More Info
 🗣️ 11 Jan 2027 6:15 pm MUDIKONDAN RAMESH & R SOWMYA Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
@@ -273,12 +350,14 @@ More Info
 🗣️ 11 Jan 2027 6:30 pm K S Vishnudev Venus Colony, Chennai More Info
 💃🏻 11 Jan 2027 6:30 pm Students of Kala Darsana Vani Mahal, Chennai More Info
 🗣️ 11 Jan 2027 7:00 pm Mahesh Kale Kamarajar Arangam, Chennai More Info
+🗣️ 12 Jan 2027 6:00 am Yaso Ponnudurai Raghavendra Swamy Temple, Mylapore, Chennai More Info
 🗣️ 12 Jan 2027 2:30 pm Nikhil Shankar Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 💃🏻 12 Jan 2027 3:00 pm Shruthipriya Vignesh, Srinidhi Raghavan Krishna Gana Sabha, Chennai More Info
 🗣️ 12 Jan 2027 4:00 pm Jayasree Vaidyanathan Kamarajar Arangam, Chennai More Info
 🗣️ 12 Jan 2027 4:00 pm Shakthi Muralidaran Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 🗣️ 12 Jan 2027 4:30 pm Vishruthi Girish Arkay Convention Center, Mylapore, Chennai - 04 More Info
 💃🏻 12 Jan 2027 5:00 pm Anushya Hariharan, KM Vedha Mrithika, Manasvini K R Rasika Ranjani Sabha, Mylapore, Chennai More Info
+💃🏻 12 Jan 2027 5:00 pm Trinethra Mahesh, Nithya Sripathy, Nidhi & Neha TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 12 Jan 2027 5:30 pm Disciple of Dr Himaja Atulkumar, Lakshmi Ramaswamy, Jahnavi YGP Auditorium, T nagar More Info
 🗣️ 12 Jan 2027 6:15 pm CHARUMATHI RAGHURAM Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
 🎻 12 Jan 2027 6:15 pm Charumathi Raghuraman Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
@@ -288,12 +367,14 @@ More Info
 💃🏻 12 Jan 2027 6:30 pm Studnets of Sri Sai Nrithyalaya Vani Mahal, Chennai More Info
 💃🏻 12 Jan 2027 7:00 pm Deepa Raghavan Krishna Gana Sabha, Chennai More Info
 🗣️ 12 Jan 2027 7:00 pm Unnikrishnan and Uthara Kamarajar Arangam, Chennai More Info
+🗣️ 13 Jan 2027 6:00 am Sikkil C.Gurucharan Raghavendra Swamy Temple, Mylapore, Chennai More Info
 🗣️ 13 Jan 2027 2:30 pm V. U. M. Ayshwarya Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 💃🏻 13 Jan 2027 3:00 pm Smrithi K Vishwanath, Sandhya Easwar Krishna Gana Sabha, Chennai More Info
 🗣️ 13 Jan 2027 3:30 pm Ramakrishnan Murthy Bharathi Vidyalaya School, Chennai More Info
 🗣️ 13 Jan 2027 4:00 pm Soorya Gayathri Kamarajar Arangam, Chennai More Info
 🎶 13 Jan 2027 4:00 pm Thirumanur Brothers Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
 💃🏻 13 Jan 2027 5:00 pm Keerthana Subrahmanian, M Lakshmipriya Raja, Abhinaya V Rasika Ranjani Sabha, Mylapore, Chennai More Info
+💃🏻 13 Jan 2027 5:00 pm Students of Praveena Vadapalli Nrityopachara, Hyderabad, Varsha Jayaraman, Jananie Mogan TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 13 Jan 2027 5:30 pm Disciple of Himaja Atul Kumar, Sindhu Shyam, M Oviya YGP Auditorium, T nagar More Info
 🗣️ 13 Jan 2027 6:15 pm Gayathri Venkataraghavan Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
 More Info
@@ -302,9 +383,11 @@ More Info
 🗣️ 13 Jan 2027 6:30 pm Sudha Ragunathan RK Convention Centre, ECR, Chennai More Info
 💃🏻 13 Jan 2027 7:00 pm Divya Shiva Sundar & K Sarveshan Krishna Gana Sabha, Chennai More Info
 🗣️ 13 Jan 2027 7:00 pm Trichur Brothers Kamarajar Arangam, Chennai More Info
+🗣️ 14 Jan 2027 6:00 am Sid Sriram Raghavendra Swamy Temple, Mylapore, Chennai More Info
 💃🏻 14 Jan 2027 3:00 pm Saipriya Senthilvasan, Sowjanya Suresh Krishna Gana Sabha, Chennai More Info
 🗣️ 14 Jan 2027 4:00 pm Nithyasree Mahadevan Kamarajar Arangam, Chennai More Info
 💃🏻 14 Jan 2027 5:00 pm Ranganayaki VijayaRaghavan, Malavika Nair, Ambili Menon Rasika Ranjani Sabha, Mylapore, Chennai More Info
+💃🏻 14 Jan 2027 5:00 pm Sajilal K Narayanan, Shreeja Kishore, Kavya Suresh TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 14 Jan 2027 5:30 pm Pravarthika Balaji YGP Auditorium, T nagar More Info
 💃🏻 14 Jan 2027 7:00 pm Amrita Lahiri Krishna Gana Sabha, Chennai More Info
 🗣️ 14 Jan 2027 7:00 pm RajheshVaidhya Kamaraj Memorial Hall, Chennai More Info
@@ -315,6 +398,7 @@ More Info
 🗣️ 15 Jan 2027 6:00 am RajheshVaidhya Raghavendra Swamy Temple, Mylapore More Info
 💃🏻 15 Jan 2027 12:15 pm Jagyaseni Chatterjee, Kavya Ganesh, Riha Giri Krishna Gana Sabha, Chennai More Info
 🗣️ 15 Jan 2027 4:00 pm Ranjani Gayatri Kamarajar Arangam, Chennai More Info
+💃🏻 15 Jan 2027 5:00 pm Vanishree Ravishankar & Nakshtra ensemble, Pravarthika Balaji, Lasya Vinodkumar TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 15 Jan 2027 5:30 pm Aparajitha YGP Auditorium, T nagar More Info
 💃🏻 15 Jan 2027 7:00 pm Sathvikaa Shankar Krishna Gana Sabha, Chennai More Info
 💃🏻 15 Jan 2027 7:00 pm Students of Dr.Padma Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai -42 More Info
@@ -323,6 +407,7 @@ More Info
 💃🏻 16 Jan 2027 12:15 pm Sathvika Ranganathan, Pooja & Samiksha, Divya Nayar Krishna Gana Sabha, Chennai More Info
 🗣️ 16 Jan 2027 4:00 pm Sivasri Tejasvi Surya Kamarajar Arangam, Chennai More Info
 🗣️ 16 Jan 2027 4:00 pm Vishruthi Girish Ragasudha Hall Mylapore,Chennai More Info
+💃🏻 16 Jan 2027 5:00 pm students of sri saraswathi gana nilayam trust, Roshni Pendyala, V. Narayani TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 16 Jan 2027 7:00 pm Pavitra Bhat Krishna Gana Sabha, Chennai More Info
 🗣️ 16 Jan 2027 7:00 pm Ranjani Gayatri Kamarajar Arangam, Chennai More Info
 💃🏻 16 Jan 2027 7:00 pm Smt Srekala Bharath & Tejas Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai -42 More Info
@@ -330,18 +415,35 @@ More Info
 🗣️ 17 Jan 2027 11:00 am Nandagovindam Bhajans Kamarajar Arangam, Chennai More Info
 💃🏻 17 Jan 2027 12:15 pm Apoorva Jayaraman, Ravali Mylavarapu, Pragnya Thamire Krishna Gana Sabha, Chennai More Info
 🗣️ 17 Jan 2027 4:00 pm Sid Sriram Kamarajar Arangam, Chennai More Info
+💃🏻 17 Jan 2027 5:00 pm Dr Vaishnavi Poorna, Archana Mahesh, K Kavya Rasika Ranjani Sabha, Mylapore, Chennai More Info
+💃🏻 17 Jan 2027 5:00 pm Lalitha Ganapathi Sri Noopurlaya, Sahana Bharadwaj, Smrithi Sridhar TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 17 Jan 2027 7:00 pm Disciples of "Thiruveezhimishalai Kanaka Krishna Prashanth" Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai -42 More Info
 💃🏻 17 Jan 2027 7:00 pm Divya Ravi Krishna Gana Sabha, Chennai More Info
+💃🏻 18 Jan 2027 5:00 pm Dr Archana Narayanamurthy, Parur M. S. Ananthashree, Lavanya Karthikeyan Rasika Ranjani Sabha, Mylapore, Chennai More Info
+💃🏻 18 Jan 2027 5:00 pm Dr. Thushara Srinivasan, Santhya Subramaniam, Bhairavi Venkatesan TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 🗣️ 18 Jan 2027 5:00 pm K. Gayathri Bharatiya Vidya Bhavan, East Mada Street, Mylapore, Chennai 600 004 More Info
 💃🏻 18 Jan 2027 7:00 pm Smt Parvathi Ravi Ghantasala & Ensemble Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai -42 More Info
+💃🏻 19 Jan 2027 5:00 pm disciples of Ranjana Vinodkumar Sri Kalakshi school of dance, Latha B & B Vimala Devi, Harshini R TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
+💃🏻 19 Jan 2027 5:00 pm Kavya Muralidharan, Lavanya Krishna, Nivedha Harish Rasika Ranjani Sabha, Mylapore, Chennai More Info
 💃🏻 19 Jan 2027 7:00 pm Students of Smt Abirami Vilvaraj Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai -42 More Info
+💃🏻 20 Jan 2027 5:00 pm Jahnavi K & Sughi Praarthana M, Sahaana Sukumar, Varsha Rajkumar TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
+💃🏻 20 Jan 2027 5:00 pm Nityanjali School of Dance & Music, Hemavathy Kalaiarasan, Soumya Tilak Rasika Ranjani Sabha, Mylapore, Chennai More Info
 💃🏻 20 Jan 2027 7:00 pm Smt T M Sridevi and Students of Tvarita Silambam Mylapore Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai -42 More Info
+💃🏻 21 Jan 2027 5:00 pm Janane Sethunarayanan, Ananya Bharadwaj, Janani Narayanan Rasika Ranjani Sabha, Mylapore, Chennai More Info
+💃🏻 21 Jan 2027 5:00 pm Kavitha Charles & Group Shree Kavithalaya, Ramya Priya R D, Beulin AS TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 21 Jan 2027 7:00 pm Students of Shri S Murugesh Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai -42 More Info
+💃🏻 22 Jan 2027 5:00 pm Deepthi Ravichandran, Ragini C Iyer, Sakshi Ashok Rasika Ranjani Sabha, Mylapore, Chennai More Info
+💃🏻 22 Jan 2027 5:00 pm Dr. Sahana Selvaganesh, Varshini Ganesh, M Akshaya TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 22 Jan 2027 7:00 pm Students of Smt Sheela Unnikrishnan, Sridevi Nrithyalaya Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai -42 More Info
 🗣️ 23 Jan 2027 4:15 pm J B Keerthana Tag Centre, Chennai More Info
+💃🏻 23 Jan 2027 5:00 pm Kavya Kameshwari CS & Manasvini Bhaskar, Padmasri Kalamandir, Vaidehi Harish Rasika Ranjani Sabha, Mylapore, Chennai More Info
+💃🏻 23 Jan 2027 5:00 pm Maitri Vittal Prasad & Sanjana Chandrasekaran, Dr. Gayathri Chandrashekar, Prerna Srivathsan TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 23 Jan 2027 7:00 pm Students of Smt LATHA ARAVINDAN, PREMALAYA NATIYANIKETAN Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai -42 More Info
+💃🏻 24 Jan 2027 5:00 pm Gayathri Rajaji, M. Idihashini, Srishti Raja Rasika Ranjani Sabha, Mylapore, Chennai More Info
+💃🏻 24 Jan 2027 5:00 pm Students of Premalaya Natyaniketan, Dr. Saishree Anchana Rajeswaran, Anushaa Girish TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
 💃🏻 24 Jan 2027 7:00 pm Students of Smt H N Nandhini Suresh Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai -42 More Info
-Showing all 297 upcoming events.
+💃🏻 25 Jan 2027 5:00 pm Shruthipriya Vignesh, Sai Smrithi Suresh, Dhayanand R TAG Dakshinamurthy Hall, P.S High School, Mylapore, Chennai More Info
+Showing all 397 upcoming events.
 All programs are subject to change. Please verify details with the respective organizers. Refer to our terms of use for more information.
 ⌛Past Events
 Date
@@ -2597,6 +2699,36 @@ More Info
 💃🏻 31 Dec 2026 7:15 pm Dr. Sheela Unnikrishnan YGP Auditorium More Info
 💃🏻 31 Dec 2026 7:30 pm Parvathi Ravi Ghantasala Ethiraj Kalyana Mandapam More Info
 🕉️ 31 Dec 2026 10:00 pm Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
+💃🏻 1 Jan 2027 9:00 am Vaishnavi Srinivasan Ethiraj Kalyana Mandapam More Info
+🎻 1 Jan 2027 9:15 am Mysore M. Nagaraj Music Academy Main Hall (T.T.K. Auditorium) More Info
+🗣️ 1 Jan 2027 9:30 am Sanjay Subrahmanyan Sundareswarar Hall (RR Sabha), Chennai More Info
+More Info
+🗣️ 1 Jan 2027 10:00 am Uma Kumar Sri Durga Lakshmi Saraswathi Temple More Info
+🗣️ 1 Jan 2027 10:30 am Ganesh & Kumaresh Bharat Kalachar, T Nagar, Chennai More Info
+🗣️ 1 Jan 2027 12:00 pm Sriranjani Haran Sri Durga Lakshmi Saraswathi Temple More Info
+🗣️ 1 Jan 2027 2:00 pm Adiitya Sridhar YGP Auditorium, T nagar More Info
+🗣️ 1 Jan 2027 2:00 pm Vaishnavi Venkat Sri Durga Lakshmi Saraswathi Temple More Info
+🗣️ 1 Jan 2027 2:30 pm C. Ramakrishna Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🗣️ 1 Jan 2027 3:00 pm Bhuvanaja Iyengar Sri Durga Lakshmi Saraswathi Temple More Info
+🎶 1 Jan 2027 3:30 pm Vishakha Hari Narada Gana Sabha - Main Hall More Info
+🗣️ 1 Jan 2027 4:00 pm Dr. Gayathri Girish Vidya Bharathi Kalyana Mandapam More Info
+🗣️ 1 Jan 2027 4:00 pm Dr. NITHYASREE MAHADEVAN, Dr. GAYATHRI GIRISH Vidya Bharathi Kalyana Mandapam, Chennai More Info
+🗣️ 1 Jan 2027 4:00 pm Krishna Ramarathinam Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🗣️ 1 Jan 2027 4:00 pm Palghat Dr R Ramprasad Krishna Gana Sabha, Chennai More Info
+🗣️ 1 Jan 2027 4:00 pm S. Subhalakshmi & S. Sornalatha, R. ASHWATHNARAYANAN, Ashwath Narayanan, AKKARAI SISTERS The Mylapore Fine Arts Club, Chennai More Info
+🗣️ 1 Jan 2027 4:30 pm R. P. Shravan Sri Durga Lakshmi Saraswathi Temple More Info
+💃🏻 1 Jan 2027 5:00 pm Sriya Prabhu Srinivas, Hansini Ramachandran, Shirisha Shashank Rasika Ranjani Sabha, Mylapore, Chennai More Info
+🗣️ 1 Jan 2027 5:30 pm Giridharan YGP Auditorium, T nagar More Info
+🕉️ 1 Jan 2027 6:00 pm Kadayanallur K. S. Rajagopal Das Bhagavathar Sri Durga Lakshmi Saraswathi Temple More Info
+🗣️ 1 Jan 2027 6:15 pm Sikkil C.Gurucharan Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
+More Info
+🗣️ 1 Jan 2027 6:30 pm Dr. Nithyashri Mahadevan Vidya Bharathi Kalyana Mandapam More Info
+💃🏻 1 Jan 2027 6:30 pm Dr. Padma Subrahmanyam Narada Gana Sabha - Main Hall More Info
+🗣️ 1 Jan 2027 6:30 pm Nirmala Rajasekar, J A Jayanth Vani Mahal, Chennai More Info
+💃🏻 1 Jan 2027 6:30 pm Padma Subrahmanyam Narada Gana Sabha, Chennai More Info
+💃🏻 1 Jan 2027 7:00 pm 50 students of Guru Krishnakumari Narendran, Aishwarya Ananth Karthik Bharatiya Vidya Bhavan, Mylapore, Chennai More Info
+💃🏻 1 Jan 2027 7:00 pm Parshwanath Upadhye Krishna Gana Sabha, Chennai More Info
+💃🏻 1 Jan 2027 7:00 pm Students - Sridevi Nrithyalaya Ethiraj Kalyana Mandapam More Info
 🗣️ 6 Dec 2026 4:30 pm Anmol Shankar Ragasudha Hall More Info
 🗣️ 6 Dec 2026 4:30 pm Dr. K. Krishnakumar & Binny Krishnakumar Bharatiya Vidya Bhavan (Main Auditorium) More Info
 🗣️ 6 Dec 2026 4:45 pm Bharat Sundar, Dr S Sowmya Youth Hostel Auditorium, Hamsadwani, Indra Nagar, Chennai More Info
@@ -4338,12 +4470,42 @@ More Info
 💃🏻 31 Dec 2026 7:15 pm Dr. Sheela Unnikrishnan YGP Auditorium More Info
 💃🏻 31 Dec 2026 7:30 pm Parvathi Ravi Ghantasala Ethiraj Kalyana Mandapam More Info
 🕉️ 31 Dec 2026 10:00 pm Brahmasri Vittaldas Jayakrishna Deekshithar Mahara Krishna Gana Sabha (Dr.Nalli GanaVihar) More Info
-Showing 2068 past events.
+💃🏻 1 Jan 2027 9:00 am Vaishnavi Srinivasan Ethiraj Kalyana Mandapam More Info
+🎻 1 Jan 2027 9:15 am Mysore M. Nagaraj Music Academy Main Hall (T.T.K. Auditorium) More Info
+🗣️ 1 Jan 2027 9:30 am Sanjay Subrahmanyan Sundareswarar Hall (RR Sabha), Chennai More Info
+More Info
+🗣️ 1 Jan 2027 10:00 am Uma Kumar Sri Durga Lakshmi Saraswathi Temple More Info
+🗣️ 1 Jan 2027 10:30 am Ganesh & Kumaresh Bharat Kalachar, T Nagar, Chennai More Info
+🗣️ 1 Jan 2027 12:00 pm Sriranjani Haran Sri Durga Lakshmi Saraswathi Temple More Info
+🗣️ 1 Jan 2027 2:00 pm Adiitya Sridhar YGP Auditorium, T nagar More Info
+🗣️ 1 Jan 2027 2:00 pm Vaishnavi Venkat Sri Durga Lakshmi Saraswathi Temple More Info
+🗣️ 1 Jan 2027 2:30 pm C. Ramakrishna Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🗣️ 1 Jan 2027 3:00 pm Bhuvanaja Iyengar Sri Durga Lakshmi Saraswathi Temple More Info
+🎶 1 Jan 2027 3:30 pm Vishakha Hari Narada Gana Sabha - Main Hall More Info
+🗣️ 1 Jan 2027 4:00 pm Dr. Gayathri Girish Vidya Bharathi Kalyana Mandapam More Info
+🗣️ 1 Jan 2027 4:00 pm Dr. NITHYASREE MAHADEVAN, Dr. GAYATHRI GIRISH Vidya Bharathi Kalyana Mandapam, Chennai More Info
+🗣️ 1 Jan 2027 4:00 pm Krishna Ramarathinam Sri Ganapathi Sachchidananda Ashram Hall (A/c) More Info
+🗣️ 1 Jan 2027 4:00 pm Palghat Dr R Ramprasad Krishna Gana Sabha, Chennai More Info
+🗣️ 1 Jan 2027 4:00 pm S. Subhalakshmi & S. Sornalatha, R. ASHWATHNARAYANAN, Ashwath Narayanan, AKKARAI SISTERS The Mylapore Fine Arts Club, Chennai More Info
+🗣️ 1 Jan 2027 4:30 pm R. P. Shravan Sri Durga Lakshmi Saraswathi Temple More Info
+💃🏻 1 Jan 2027 5:00 pm Sriya Prabhu Srinivas, Hansini Ramachandran, Shirisha Shashank Rasika Ranjani Sabha, Mylapore, Chennai More Info
+🗣️ 1 Jan 2027 5:30 pm Giridharan YGP Auditorium, T nagar More Info
+🕉️ 1 Jan 2027 6:00 pm Kadayanallur K. S. Rajagopal Das Bhagavathar Sri Durga Lakshmi Saraswathi Temple More Info
+🗣️ 1 Jan 2027 6:15 pm Sikkil C.Gurucharan Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery, Chennai More Info
+More Info
+🗣️ 1 Jan 2027 6:30 pm Dr. Nithyashri Mahadevan Vidya Bharathi Kalyana Mandapam More Info
+💃🏻 1 Jan 2027 6:30 pm Dr. Padma Subrahmanyam Narada Gana Sabha - Main Hall More Info
+🗣️ 1 Jan 2027 6:30 pm Nirmala Rajasekar, J A Jayanth Vani Mahal, Chennai More Info
+💃🏻 1 Jan 2027 6:30 pm Padma Subrahmanyam Narada Gana Sabha, Chennai More Info
+💃🏻 1 Jan 2027 7:00 pm 50 students of Guru Krishnakumari Narendran, Aishwarya Ananth Karthik Bharatiya Vidya Bhavan, Mylapore, Chennai More Info
+💃🏻 1 Jan 2027 7:00 pm Parshwanath Upadhye Krishna Gana Sabha, Chennai More Info
+💃🏻 1 Jan 2027 7:00 pm Students - Sridevi Nrithyalaya Ethiraj Kalyana Mandapam More Info
+Showing 2096 past events.
 Top artists this season:
-Brahmasri Vittaldas Jayakrishna Deekshithar Mahara 21Ramakrishnan Murthy 20Dr. U. Ve. Venkatesh 18Amritha Murali 17Sandeep Narayan 17K. Bharat Sundar 16Kunnakudi M. Balamuralikrishna 15Sikkil C.Gurucharan 15Ashwath Narayanan 15Ramana Balachandran 14Trichur Brothers 14Vignesh Ishwar 14
+Brahmasri Vittaldas Jayakrishna Deekshithar Mahara 21Ramakrishnan Murthy 20Dr. U. Ve. Venkatesh 19Amritha Murali 17Sandeep Narayan 17Sikkil C.Gurucharan 16K. Bharat Sundar 16Kunnakudi M. Balamuralikrishna 15Trichur Brothers 15Ashwath Narayanan 15Ramana Balachandran 14Vignesh Ishwar 14
 Top locations this season:
-Bharatiya Vidya Bhavan (Main Auditorium) 88Music Academy Main Hall (T.T.K. Auditorium) 86Krishna Gana Sabha (Dr.Nalli GanaVihar) 84Arkay Convention Center 75Ragasudha Hall 72Narada Gana Sabha, Chennai 62Narada Gana Sabha - Main Hall 60Sri Ganapathi Sachchidananda Ashram Hall (A/c) 58Krishna Gana Sabha, Chennai 57Ethiraj Kalyana Mandapam 47The Music Academy 45RR Sabha-Kamakoti Triveni Sri Chandrasekharendra Saraswathi Swami Hall 43
+Bharatiya Vidya Bhavan (Main Auditorium) 91Krishna Gana Sabha (Dr.Nalli GanaVihar) 87Music Academy Main Hall (T.T.K. Auditorium) 86Ragasudha Hall 75Arkay Convention Center 74Narada Gana Sabha, Chennai 62Narada Gana Sabha - Main Hall 61Sri Ganapathi Sachchidananda Ashram Hall (A/c) 60Krishna Gana Sabha, Chennai 57Bharatiya Vidya Bhavan - Mini Hall 47Ethiraj Kalyana Mandapam 47The Music Academy 45
 Top dates this season:
-2026-12-19 Sat 1272026-12-26 Sat 1082026-12-20 Sun 1012026-12-24 Thu 882026-12-25 Fri 862026-12-23 Wed 842026-12-21 Mon 832026-12-22 Tue 812026-12-27 Sun 802026-12-29 Tue 792026-12-31 Thu 752026-12-30 Wed 74
-Viewing 297 Past 2068 Total 2365
+2026-12-19 Sat 1272026-12-26 Sat 1082027-01-02 Sat 1032026-12-20 Sun 1012026-12-24 Thu 882026-12-25 Fri 862026-12-23 Wed 842026-12-21 Mon 832026-12-22 Tue 812026-12-27 Sun 802026-12-29 Tue 792026-12-31 Thu 75
+Viewing 397 Past 2096 Total 2493
 Types

@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi/sabhas
-# fetched 2027-01-01T22:50Z
+# fetched 2027-01-02T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -94,12 +94,12 @@ Mylapore · 62 programmes
 KF
 Kartik Fine Arts
 Main Hall · 60 programmes
+CA
+Charsur Arts Foundation
+Teynampet · 58 programmes
 NG
 Narada Gana Sabha
 Chennai · 48 programmes
-CA
-Charsur Arts Foundation
-Teynampet · 45 programmes
 S
 Swaminathan
 Chennai · 38 programmes
@@ -117,7 +117,7 @@ Carnatica
 Thiruvanmiyur · 28 programmes
 AC
 Abbas Cultural
-Chennai · 16 programmes
+Chennai · 18 programmes
 SA
 M.S. Subbulakshmi Arangam
 Tharamani · 15 programmes

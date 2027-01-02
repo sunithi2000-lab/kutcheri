@@ -1,5 +1,5 @@
 # https://ragaflow.com/season/2026/organizers
-# fetched 2027-01-01T22:50Z
+# fetched 2027-01-02T19:31Z
 Skip to main content
 ragaflow
 Search for any Carnatic music raga or song
@@ -8,7 +8,7 @@ Raga
 Song
 Composer
 Chennai December Season 2026-2027
-2,671 concerts · 64 organizers ·
+2,714 concerts · 71 organizers ·
 Margazhi Sabha Canteen
 The season’s ragas as a menu
 Days
@@ -23,13 +23,13 @@ Anujan Broadcasts
 Mylapore · 15 Dec to 31 Dec
 34
 Asthika Samajam
-Alwarpet · 2 Jan to 15 Jan · 1 today
+Alwarpet · 2 Jan to 15 Jan · 2 today
 18
 Beachville Coffee Roasters
 Alwarpet · 21 Dec to 26 Dec
 6
 Bharat Kalachar
-T. Nagar · 14 Dec to 17 Jan · 3 today
+T. Nagar · 14 Dec to 17 Jan · 4 today
 47
 Bharatiya Vidya Bhavan
 Mylapore · 20 Nov to 1 Jan
@@ -52,6 +52,9 @@ Neelankarai · 9 Jan to 14 Jan
 Chennaiyil Thiruvaiyaru
 Teynampet · 21 Dec to 27 Dec
 41
+Chrompet Margazhi Festival
+Chrompet · 3 Jan · 2 today
+2
 GanaMandir Fine Arts
 T. Nagar · 24 Dec
 1
@@ -94,6 +97,9 @@ T. Nagar · 13 Dec to 3 Jan · 1 today
 Kutcheri Labs by VoxGuru
 Nungambakkam · 9 Jan
 1
+Lalgudi Trust
+Mylapore · 2 Jan
+7
 Lasya
 Thoraipakkam · 16 Dec to 30 Dec
 24
@@ -107,8 +113,11 @@ Maarga
 T. Nagar · Alwarpet · 24 Dec to 31 Dec
 54
 Madhuradhwani
-Mylapore · 1 Dec to 12 Jan · 7 today
+Mylapore · 1 Dec to 12 Jan · 6 today
 135
+Maha Periyava Anushtana Kendram
+Nanganallur · 3 Jan · 1 today
+1
 Margazhi Maha Utsavam
 Adyar · 1 Dec to 11 Dec
 22
@@ -118,6 +127,9 @@ Mylapore · 26 Dec to 30 Dec
 Meenakshi Sundararajan Group of Institutions
 Kodambakkam · 14 Dec to 20 Dec
 14
+MGM Healthcare
+Raja Annamalaipuram · Adyar · 2 Jan to 8 Jan · 2 today
+5
 Mudhra
 T. Nagar · 1 Dec to 27 Dec
 27
@@ -134,7 +146,7 @@ Naadhabrahmam
 Nanganallur · 19 Dec to 25 Dec
 6
 Nada Sudha
-Velachery · 19 Dec to 13 Jan · 6 today
+Velachery · 19 Dec to 13 Jan · 5 today
 120
 Sri Nandalala Religious Trust
 Mylapore · 28 Dec to 14 Jan · 1 today
@@ -146,11 +158,14 @@ OMR Margazhi Festival
 Sholinganallur · 17 Dec to 20 Dec
 7
 Sri Parthasarathy Swami Sabha
-Mylapore · Alwarpet · 2 Dec to 5 Jan · 5 today
+Mylapore · Alwarpet · 2 Dec to 5 Jan · 1 today
 156
 Pāri Washington
 Royapettah · 26 Dec
 1
+Sri Rama Bhaktha Jana Samajam
+Virugambakkam · 26 Dec to 4 Jan
+9
 RASA (Ramana Sunritya Aalaya)
 Thiruvanmiyur · 28 Dec to 4 Jan · 1 today
 9
@@ -163,6 +178,9 @@ Alwarpet · 12 Dec to 21 Dec
 Rotary Club of Madras Coromandel
 Royapettah · 3 Dec
 1
+Sadguru Krupa
+Mylapore · 3 Jan · 4 today
+4
 Sanjay Sabha Live
 Raja Annamalaipuram · Taramani · 24 Dec to 28 Dec
 3
@@ -178,6 +196,9 @@ Valasaravakkam · 23 Dec to 1 Jan
 Sree Sathsanga Papanasam Sivan Karnataka Sangeetha Sabha
 Madipakkam · 2 Jan to 10 Jan · 1 today
 12
+Srimathi Rajalakshmi Academy of Music
+Mandaveli · 1 Jan to 4 Jan · 1 today
+5
 Srothovaham
 Mylapore · 5 Dec to 13 Dec
 18
@@ -203,8 +224,8 @@ TTVV Trust
 Teynampet · Mylapore · 23 Dec to 1 Jan
 12
 VVS Foundation
-Mylapore · 16 Dec to 15 Jan · 1 today
-31
+Mylapore · 16 Dec to 15 Jan · 2 today
+41
 YADA
 West Mambalam · Mylapore · 20 Dec to 25 Dec
 7

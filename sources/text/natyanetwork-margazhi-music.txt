@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi?day=all&type=music
-# fetched 2027-01-01T22:50Z
+# fetched 2027-01-02T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -51,13 +51,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 1077 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 1092 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 225
 Music
-775
+790
 Everything
-1077
+1092
 Sabhas
 Artists
 Add your programme
@@ -132,8 +132,8 @@ Sri Parthasarathy Swami Sabha
 Mylapore Fine Arts Club (Regd)
 Brahma Gana Sabha
 Kartik Fine Arts
-Narada Gana Sabha
 Charsur Arts Foundation
+Narada Gana Sabha
 Swaminathan
 Nada Sudha
 Anujan Broadcasts and Sri Dayaa Trust
@@ -173,7 +173,7 @@ All areas
 Alwarpet (70)
 Ambattur (1)
 Bengaluru (1)
-Chennai (226)
+Chennai (228)
 Chennai - 600004 (2)
 Chennai -42 (11)
 ECR (6)
@@ -188,7 +188,7 @@ Nanganallur (1)
 Royapettah (1)
 T-Nagar (1)
 T. Nagar (228)
-Teynampet (47)
+Teynampet (60)
 Tharamani (18)
 Thiruvanmiyur (19)
 Triplicane (1)
@@ -213,6 +213,7 @@ A.S.Murali
 Abhangavalli Natya Ranjani A Devotional Journey of bhakthi through Natya and Marathi Abhangs
 Abhinaya V, Keerthana Subrahmanian & M Lakshmipriya Raja
 Abhirama Bode
+Abhirama Bode - Vocal
 Abhishek Raghuram
 Abhishek Raghuram - Vocal
 Abhishek Raghuram and S S Shashank
@@ -313,6 +314,7 @@ Bhargavi Venkatram - Vocal
 Bhavajan Kumar
 Bhavajan Kumar - Bharatanatyam
 Bhavya Hari
+Bhavya Hari - Vocal
 Bhavya Kumaran
 C R Vaidyanathan
 C.S. Keshava Chandra
@@ -323,6 +325,7 @@ Carnatica Brothers - Vocal
 Carnatica Brothers (K.N.Shashikiran & P. Ganesh)
 Chaitrra Sairam
 Charulatha Chandrasekar
+Charulatha Chandrasekar - Veena
 Charulatha Chandrasekar for Anandha Margazhi
 Charumathi Raghuram - Violin
 Charumathi Raghuraman
@@ -424,6 +427,7 @@ Embar Kannan & L Ramakrishnan
 ER Anirudh
 Faculty & Students of Kalakshetra
 Flowing with it Mahati Kannan
+Flute Dr B Vijayagopal - Flute
 Flute J A Jayant
 G Narendra
 G Ramanathan
@@ -461,6 +465,7 @@ Inauguration & Keynote Address - Dr Sandhya Purecha.
 Indira Kadambi
 Injikudi E M Subramaniam
 Isai Payanam – Classical meets Film – Dr. Charulatha Mani
+J B Keerthana - Vocal
 J B Sruthi Sagar
 J B Sruthi Sagar - Flute
 J.A. Jayant
@@ -730,6 +735,7 @@ Ranjani and Gayatri - Vocal
 Ranjani Gayatri
 Ranjani Radha V - Online watch
 Ranjani Radha V for Anandha Margazhi
+Ranjani Sivakumar - Vocal
 Rasika Sivakumar (USA)
 Rathna Prabha
 Ratikant Mohapatra
@@ -752,6 +758,7 @@ S Adityanarayanan and Sruti Sarathy
 S Mahathi
 S Roshini
 S Srivathsan
+S Srivathsan - Vocal
 S Svanica
 S Swaminathan
 S V Shekher and Troupe
@@ -770,6 +777,7 @@ S.Ve. Shekher
 Sahaana Sukumar
 Sahana Bharadwaj
 Sai Vignesh
+Sai Vignesh - Vocal
 Sai Vignesh & Kavya Muralidharan
 Saikripa Prasanna & Jayanthi Subramaniam
 Saila Sudha Dance Academy presents Azhagan Murugan
@@ -859,6 +867,7 @@ Sivasri Skandaprasad
 Sivasri Tejasvi Surya
 Sivasri Tejasvi Surya - Namasankeerthanam
 SM Vilasini - Vocal
+Smruthi Bhaskar - Nadaswaram
 Smt Parvathi Ravi Ghantasala & Ensemble
 Smt Srekala Bharath & Tejas
 Smt T M Sridevi and Students of Tvarita Silambam Mylapore
@@ -911,6 +920,7 @@ Surya Gayatri and Party
 Suvali Giridaran
 Swarathmika Srikant
 Swarathmika Srikanth
+Sweta Balasubramanian - Vocal
 T V S Mahadevan - Vocal
 T.V. Varadarajen & Team
 T.V.S. Mahadevan
@@ -959,6 +969,7 @@ Varshini Ganesh
 Vasudha Ravi
 Vasudha Ravi - Vocal
 Veena Venkatramani
+Veena Venkatramani - Veena
 Venkatanagarajan
 Vidhun Kumar
 Vidushi Amritha Murali, Vidvan Bharat Sundar, Dr K Gayatri, Vidvan Rithvik Raja, Dr Aishwarya Shankar
@@ -993,6 +1004,7 @@ Vishnudev K S
 Vishruthi Girish
 Vishruthii Girish
 Vishwas Hari
+Vishwas Hari - Mandolin
 Viswas Hari
 Vittal Ramamurthy
 Vittal Rangan
@@ -1019,9 +1031,29 @@ Search
 Next up
 Free entry only
 10:30 am
-in 5 h 57 min
-Rishabh Ranganathan and Viswas Hari
+in 9 h 16 min
+Shishir Kumar
 Bharat Kalachar · T. Nagar · Free
+2:00 pm
+in 12 h 46 min
+Vishruthii Girish
+Bharat Kalachar · T. Nagar · Free
+3:30 pm
+in 14 h 16 min
+Anirudh Subramaniam
+Live4You · Egmore
+4:00 pm
+in 14 h 46 min
+NJ Nandini
+Sri Krishna Gana Sabha · T. Nagar
+4:00 pm
+in 14 h 46 min
+Gokul Chandramouli - Vocal
+Charsur Arts Foundation · Teynampet
+4:30 pm
+in 15 h 16 min
+Sikkil Gurucharan and Party
+Bharat Kalachar · T. Nagar
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -1145,9 +1177,9 @@ Sun
 Jan 24
 Mon
 Jan 25
-All music 775
-Vocal 419
-Instrumental 107
+All music 790
+Vocal 427
+Instrumental 112
 Harikatha & Namasankeerthanam 40
 Lec-dems & talks 2
 Light & Fusion 8
@@ -1155,7 +1187,7 @@ Concert (type not listed) 61
 Students' music performance 2
 Devotional music 2
 The whole season
-775 CONCERTS FOUND
+790 CONCERTS FOUND
 Free
 Ticketed
 SUN 15 NOV
@@ -6857,12 +6889,28 @@ Roshini Fine Arts
 Dr.MGR Janki College Auditorium A/C. Adyar, Chennai
 Ticketed
 MON 4 JAN
+4:00 pm
+Music
+Smruthi Bhaskar - Nadaswaram
+INSTRUMENTAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
+Ticketed
+MON 4 JAN
 6:15 pm
 Music
 T V S Mahadevan - Vocal
 VOCAL
 Nada Sudha
 Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+MON 4 JAN
+6:15 pm
+Music
+Sweta Balasubramanian - Vocal
+VOCAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
 Ticketed
 MON 4 JAN
 6:30 pm
@@ -6881,6 +6929,14 @@ Nada Sudha
 Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
 Ticketed
 TUE 5 JAN
+6:15 pm
+Music
+Flute Dr B Vijayagopal - Flute
+INSTRUMENTAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
+Ticketed
+TUE 5 JAN
 6:30 pm
 Music
 Harish Sivaramakrishnan
@@ -6897,12 +6953,28 @@ Vani Mahal, Chennai
 Ticketed
 TB
 WED 6 JAN
+4:00 pm
+Music
+Veena Venkatramani - Veena
+INSTRUMENTAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
+Ticketed
+WED 6 JAN
 6:15 pm
 Music
 Akkarai Sisters - Vocal
 VOCAL
 Nada Sudha
 Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+WED 6 JAN
+6:15 pm
+Music
+Spoorthi Rao - Vocal
+VOCAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
 Ticketed
 WED 6 JAN
 6:30 pm
@@ -6913,12 +6985,36 @@ Vani Mahal, Chennai
 Ticketed
 TB
 THU 7 JAN
+4:00 pm
+Music
+S Srivathsan - Vocal
+VOCAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
+Ticketed
+THU 7 JAN
 6:15 pm
 Music
 Sriranjani Tapasya Santhanagopalan - Vocal
 VOCAL
 Nada Sudha
 Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+THU 7 JAN
+6:15 pm
+Music
+Charulatha Chandrasekar - Veena
+INSTRUMENTAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
+Ticketed
+FRI 8 JAN
+4:00 pm
+Music
+Abhirama Bode - Vocal
+VOCAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
 Ticketed
 FRI 8 JAN
 6:15 pm
@@ -6927,6 +7023,14 @@ Ramakrishnan Murthy - Vocal
 VOCAL
 Nada Sudha
 Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+FRI 8 JAN
+6:15 pm
+Music
+Ranjani Sivakumar - Vocal
+VOCAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
 Ticketed
 SAT 9 JAN
 10:30 am
@@ -6944,6 +7048,14 @@ VOCAL
 Bharat Kalachar
 Sri YGP Auditorium, T. NagarFree
 SAT 9 JAN
+4:00 pm
+Music
+Vishwas Hari - Mandolin
+INSTRUMENTAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
+Ticketed
+SAT 9 JAN
 6:00 pm
 Music
 Prathibha Sarathy and Vandana Krishnamoorthy
@@ -6952,12 +7064,27 @@ Kutcheri Labs by Voxguru
 Alliance Francaise, Chennai
 Ticketed
 SAT 9 JAN
+6:00 pm
+Music
+SPB Classics - Cine Musical Nite
+Abbas Cultural
+Kamarajar Arangam, Chennai
+Ticketed
+SAT 9 JAN
 6:15 pm
 Music
 Sandeep Narayan - Vocal
 VOCAL
 Nada Sudha
 Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+SAT 9 JAN
+6:15 pm
+Music
+Bhavya Hari - Vocal
+VOCAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
 Ticketed
 SAT 9 JAN
 6:30 pm
@@ -6998,6 +7125,14 @@ VOCAL
 Bharat Kalachar
 Sri YGP Auditorium, T. NagarFree
 SUN 10 JAN
+4:00 pm
+Music
+J B Keerthana - Vocal
+VOCAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
+Ticketed
+SUN 10 JAN
 4:30 pm
 Music
 Carnatica Brothers
@@ -7011,6 +7146,14 @@ Sid Sriram - Vocal
 VOCAL
 Nada Sudha
 Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
+Ticketed
+SUN 10 JAN
+6:15 pm
+Music
+Sai Vignesh - Vocal
+VOCAL
+Charsur Arts Foundation
+My Bungalow, Teynampet
 Ticketed
 SUN 10 JAN
 6:30 pm
@@ -7028,6 +7171,13 @@ Abbas Cultural
 Kamarajar Arangam, Chennai
 Ticketed
 TV
+MON 11 JAN
+4:00 pm
+Music
+Classical Concert
+Abbas Cultural
+Kamarajar Arangam, Chennai
+Ticketed
 MON 11 JAN
 6:15 pm
 Music

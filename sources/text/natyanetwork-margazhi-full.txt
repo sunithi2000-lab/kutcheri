@@ -1,5 +1,5 @@
 # https://natyanetwork.com/margazhi
-# fetched 2027-01-01T22:50Z
+# fetched 2027-01-02T19:31Z
 NatyaNetwork
 THE GLOBAL HOME OF
 INDIAN CLASSICAL DANCE
@@ -47,13 +47,13 @@ Create Your Profile
 Search the December Season
 THE SPIRIT OF DECEMBER
 December Season Schedule 2026
-Every concert from Chennai’s sabhas — 1077 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
+Every concert from Chennai’s sabhas — 1092 concerts from 43 sabhas so far, more as they publish. Find your artists, venues and timings in one place.
 Dance
 225
 Music
-775
+790
 Everything
-1077
+1092
 Sabhas
 Artists
 Add your programme
@@ -128,8 +128,8 @@ Sri Parthasarathy Swami Sabha
 Mylapore Fine Arts Club (Regd)
 Brahma Gana Sabha
 Kartik Fine Arts
-Narada Gana Sabha
 Charsur Arts Foundation
+Narada Gana Sabha
 Swaminathan
 Nada Sudha
 Anujan Broadcasts and Sri Dayaa Trust
@@ -169,7 +169,7 @@ All areas
 Alwarpet (70)
 Ambattur (1)
 Bengaluru (1)
-Chennai (226)
+Chennai (228)
 Chennai - 600004 (2)
 Chennai -42 (11)
 ECR (6)
@@ -184,7 +184,7 @@ Nanganallur (1)
 Royapettah (1)
 T-Nagar (1)
 T. Nagar (228)
-Teynampet (47)
+Teynampet (60)
 Tharamani (18)
 Thiruvanmiyur (19)
 Triplicane (1)
@@ -209,6 +209,7 @@ A.S.Murali
 Abhangavalli Natya Ranjani A Devotional Journey of bhakthi through Natya and Marathi Abhangs
 Abhinaya V, Keerthana Subrahmanian & M Lakshmipriya Raja
 Abhirama Bode
+Abhirama Bode - Vocal
 Abhishek Raghuram
 Abhishek Raghuram - Vocal
 Abhishek Raghuram and S S Shashank
@@ -309,6 +310,7 @@ Bhargavi Venkatram - Vocal
 Bhavajan Kumar
 Bhavajan Kumar - Bharatanatyam
 Bhavya Hari
+Bhavya Hari - Vocal
 Bhavya Kumaran
 C R Vaidyanathan
 C.S. Keshava Chandra
@@ -319,6 +321,7 @@ Carnatica Brothers - Vocal
 Carnatica Brothers (K.N.Shashikiran & P. Ganesh)
 Chaitrra Sairam
 Charulatha Chandrasekar
+Charulatha Chandrasekar - Veena
 Charulatha Chandrasekar for Anandha Margazhi
 Charumathi Raghuram - Violin
 Charumathi Raghuraman
@@ -420,6 +423,7 @@ Embar Kannan & L Ramakrishnan
 ER Anirudh
 Faculty & Students of Kalakshetra
 Flowing with it Mahati Kannan
+Flute Dr B Vijayagopal - Flute
 Flute J A Jayant
 G Narendra
 G Ramanathan
@@ -457,6 +461,7 @@ Inauguration & Keynote Address - Dr Sandhya Purecha.
 Indira Kadambi
 Injikudi E M Subramaniam
 Isai Payanam – Classical meets Film – Dr. Charulatha Mani
+J B Keerthana - Vocal
 J B Sruthi Sagar
 J B Sruthi Sagar - Flute
 J.A. Jayant
@@ -726,6 +731,7 @@ Ranjani and Gayatri - Vocal
 Ranjani Gayatri
 Ranjani Radha V - Online watch
 Ranjani Radha V for Anandha Margazhi
+Ranjani Sivakumar - Vocal
 Rasika Sivakumar (USA)
 Rathna Prabha
 Ratikant Mohapatra
@@ -748,6 +754,7 @@ S Adityanarayanan and Sruti Sarathy
 S Mahathi
 S Roshini
 S Srivathsan
+S Srivathsan - Vocal
 S Svanica
 S Swaminathan
 S V Shekher and Troupe
@@ -766,6 +773,7 @@ S.Ve. Shekher
 Sahaana Sukumar
 Sahana Bharadwaj
 Sai Vignesh
+Sai Vignesh - Vocal
 Sai Vignesh & Kavya Muralidharan
 Saikripa Prasanna & Jayanthi Subramaniam
 Saila Sudha Dance Academy presents Azhagan Murugan
@@ -855,6 +863,7 @@ Sivasri Skandaprasad
 Sivasri Tejasvi Surya
 Sivasri Tejasvi Surya - Namasankeerthanam
 SM Vilasini - Vocal
+Smruthi Bhaskar - Nadaswaram
 Smt Parvathi Ravi Ghantasala & Ensemble
 Smt Srekala Bharath & Tejas
 Smt T M Sridevi and Students of Tvarita Silambam Mylapore
@@ -907,6 +916,7 @@ Surya Gayatri and Party
 Suvali Giridaran
 Swarathmika Srikant
 Swarathmika Srikanth
+Sweta Balasubramanian - Vocal
 T V S Mahadevan - Vocal
 T.V. Varadarajen & Team
 T.V.S. Mahadevan
@@ -955,6 +965,7 @@ Varshini Ganesh
 Vasudha Ravi
 Vasudha Ravi - Vocal
 Veena Venkatramani
+Veena Venkatramani - Veena
 Venkatanagarajan
 Vidhun Kumar
 Vidushi Amritha Murali, Vidvan Bharat Sundar, Dr K Gayatri, Vidvan Rithvik Raja, Dr Aishwarya Shankar
@@ -989,6 +1000,7 @@ Vishnudev K S
 Vishruthi Girish
 Vishruthii Girish
 Vishwas Hari
+Vishwas Hari - Mandolin
 Viswas Hari
 Vittal Ramamurthy
 Vittal Rangan
@@ -1015,9 +1027,29 @@ Search
 Next up
 Free entry only
 10:30 am
-in 5 h 54 min
-Rishabh Ranganathan and Viswas Hari
+in 9 h 13 min
+Shishir Kumar
 Bharat Kalachar · T. Nagar · Free
+10:30 am
+in 9 h 13 min
+Sangeetha Mummoorthigal - Tamil Drama
+Sri Thyaga Brahma Gana Sabha · Chennai
+2:00 pm
+in 12 h 43 min
+Vishruthii Girish
+Bharat Kalachar · T. Nagar · Free
+3:30 pm
+in 14 h 13 min
+Anirudh Subramaniam
+Live4You · Egmore
+4:00 pm
+in 14 h 43 min
+NJ Nandini
+Sri Krishna Gana Sabha · T. Nagar
+4:00 pm
+in 14 h 43 min
+Gokul Chandramouli - Vocal
+Charsur Arts Foundation · Teynampet
 Want a website of your own?
 Eight designs made for dance, so people, search engines and AI assistants find you. From ₹7,999.
 See the designs
@@ -1141,86 +1173,59 @@ Sun
 Jan 24
 Mon
 Jan 25
-Saturday, 2 January
-21 CONCERTS FOUND
+Sunday, 3 January
+18 CONCERTS FOUND
 Free
 Ticketed
 10:30 am
 Music
-Rishabh Ranganathan and Viswas Hari
-LIGHT & FUSION
+Shishir Kumar
+SAXOPHONE
 Bharat Kalachar
 Sri YGP Auditorium, T. NagarFree
-RR
-1:00 pm
-Dance
-Kaavya Ravi Shankar
-BHARATANATYAM · GROUP
-Disciple of Meenakshi Ganesan
-Jyothirgamaya
-Museum Theatre, EgmoreFree
+SK
+10:30 am
+Other
+Sangeetha Mummoorthigal - Tamil Drama
+DRAMA
+Sri Thyaga Brahma Gana Sabha
+Vani Mahal, Chennai
+Ticketed
 2:00 pm
 Music
-Rasika Sivakumar (USA)
+Vishruthii Girish
 VOCAL
 Bharat Kalachar
 Sri YGP Auditorium, T. NagarFree
-RS
+VG
 3:30 pm
 Music
-Anahita and Apoorva
+Anirudh Subramaniam
 VOCAL
 Live4You
 Museum Theatre, Egmore
 Ticketed
 4:00 pm
 Music
-Akkarai Sisters Subhalakshmi & Sornalatha
-VIOLIN DUET
-with Special Thavil · Mridangam · Ghatam
+NJ Nandini
+VOCALS
+with Violin · Mridangam · Kanjira
 Sri Krishna Gana Sabha
 Dr. Nalli Gana Vihar, T. Nagar
 Ticketed
-AS
 4:00 pm
 Music
-U Rajesh (Mandolin) and Anil Srinivasan
-PIANO
-Sri Parthasarathy Swami Sabha
-Vidya Bharathi Kalyana Mandapam, Mylapore
-Ticketed
-4:00 pm
-Music
-J.P. Chiranjeevi and J.P. Muthukumar - Nadaswaram
-INSTRUMENTAL
+Gokul Chandramouli - Vocal
+VOCAL
 Charsur Arts Foundation
 My Bungalow, Teynampet
 Ticketed
 4:30 pm
 Music
-R Suryaprakash
-VOCAL
+Sikkil Gurucharan and Party
+LIGHT & FUSION
 Bharat Kalachar
-Sri YGP Auditorium, T. NagarFree
-5:00 pm
-Other
-YAATHIRAI - Drama
-DRAMA
-Mylapore Fine Arts Club (Regd)
-Chennai
-Ticketed
-5:00 pm
-Music
-4 :00 PM
-Mylapore Fine Arts Club (Regd)
-Chennai
-Ticketed
-5:00 pm
-Other
-Presents JAGATHGURU - Drama
-DRAMA
-Mylapore Fine Arts Club (Regd)
-Chennai
+Sri YGP Auditorium, T. Nagar
 Ticketed
 5:00 pm
 Dance
@@ -1228,66 +1233,73 @@ Bharatanatyam
 Brahma Gana Sabha
 Rasika Ranjani Sabha, MylaporeFree
 B
+6:00 pm
+Dance
+Urmila Sathyanarayanan
+BHARATANATYAM · SOLO
+The Music Academy
+Music Academy, TTK Auditorium, Mylapore
+Ticketed
 6:15 pm
 Music
-Bharat Sundar - Vocal
+Ranjani and Gayatri - Vocal
 VOCAL
 Nada Sudha
 Sri Ganapathi Sachchidananda Ashram Hall Baby Nagar, Velachery
 Ticketed
 6:15 pm
 Music
-Vivek Sadasivam
+Swarathmika Srikant
 Charsur Arts Foundation
 My Bungalow, Teynampet
 Ticketed
 6:30 pm
 Music
-Ranjani Gayatri
+Sandeep Narayan
 CARNATIC VOCAL
 Live4You
 Museum Theatre, Egmore
 Ticketed
 6:30 pm
 Music
-Kunnakudi M Balamuralikrishna
-VOCAL
+Abhishek Raghuram and S S Shashank
+INSTRUMENTAL
 Sri Parthasarathy Swami Sabha
-Vidya Bharathi Kalyana Mandapam, Mylapore
+Narada Gana Sabha, Chennai
 Ticketed
 6:30 pm
 Music
-Strings Attached
+Sid Sriram
+VOCAL
 Swaminathan
 Vani Mahal, Chennai
 Ticketed
-6:30 pm
-Dance
-Kaavya Ravi Shankar
-BHARATANATYAM · GROUP
-Disciple of Meenakshi Ganesan
-Gandharva Gana Sabha
-Sathsangam Mandapam, AmbatturFree
-7:00 pm
-Dance
-Kalakshetra Foundation presents ‘Rukmini Kalyanam’
-DANCE DRAMA · GROUP
-Sri Krishna Gana Sabha
-Dr. Nalli Gana Vihar, T. Nagar
-Ticketed
-KF
 7:00 pm
 Music
-Ellame Tamashudan
-Roshini Fine Arts
-Dr.MGR Janki College Auditorium A/C. Adyar, Chennai
-Ticketed
-7:15 pm
-Dance
-Sai Vignesh & Kavya Muralidharan
-DANCE DRAMA · GROUP
+Ramana Balachandran
+VEENAI
 Bharat Kalachar
 Sri YGP Auditorium, T. Nagar
 Ticketed
-SV
+7:00 pm
+Dance
+Lalgudi Trust Presents Maestro Sri Lalgudi Jayaraman’s Dance Ballet – A Grand Revival ‘Jaya Jaya Devi’- choreographed by Guru Rhadha
+BHARATANATYAM · GROUP
+Sri Krishna Gana Sabha
+Dr. Nalli Gana Vihar, T. Nagar
+Ticketed
+7:00 pm
+Music
+Mahabharathatil Mankatha
+Roshini Fine Arts
+Dr.MGR Janki College Auditorium A/C. Adyar, Chennai
+Ticketed
+7:45 pm
+Dance
+Kalakshetra Foundation
+BHARATANATYAM · GROUP
+The Music Academy
+Music Academy, TTK Auditorium, Mylapore
+Ticketed
+KF
 Ask about events

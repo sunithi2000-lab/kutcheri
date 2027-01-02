@@ -1,5 +1,5 @@
 # https://mdnd.in/ViewEvents/Carnatic?ci=101&c=3659&eMode=All&Date=All&mc=8&mcName=Carnatic
-# fetched 2027-01-01T22:50Z
+# fetched 2027-01-02T19:31Z
 Select Language
 English
 Tamil
@@ -10,44 +10,11 @@ Malayalam
 Select Location
 0
 Filter
-Ganesh & Kumaresh | Violin Duet | Bharat Kalachar
-Fri, 1st Jan 2027 | 10:30 AM
-Ticketed | Offline
-Carnatic Vocal Concert by Adiitya Sridhar
-Fri, 1st Jan 2027 | 2:00 PM
-Free | Offline
-Carnatic Vocal Concert by Palghat Dr R Ramprasad
-Fri, 1st Jan 2027 | 4:00 PM
-Ticketed | Offline
-4.00 PM Dr. GAYATHRI GIRISH (Vocal) | 6.30 PM Dr. NITHYASREE MAHADEVAN (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Fri, 1st Jan 2027 | 4:00 PM
-Ticketed | Offline
-R. ASHWATHNARAYANAN - Vocal | 4 :00 PM | AKKARAI SISTERS - Vocal | 6:30 PM | Mylapore Fine Arts Club
-Fri, 1st Jan 2027 | 4:00 PM
-Ticketed | Offline
-Carnatic Vocal Concert by Giridharan
-Fri, 1st Jan 2027 | 5:30 PM
-Free | Offline
-Carnatic Vocal Concert by Vanitha Suresh
-Fri, 1st Jan 2027 | 6:00 AM
-Free | Offline
-SIKKIL GURUCHARAN - Vocal | Nada Sudha
-Fri, 1st Jan 2027 | 6:15 PM
-Ticketed | Offline
-Carnatic Veena by Nirmala Rajasekhar and Carnatic Flute by J A Jayanth | Sri Thyaga Brahma Gana Sabha
-Fri, 1st Jan 2027 | 6:30 PM
-Ticketed | Offline
-A S Murali - Vocal | Charsur Arts Foundation
-Fri, 1st Jan 2027 | 6:30 PM
-Ticketed | Offline
-New Year with Sanjay Subrahmanyan | Brahma Gana Sabha
-Fri, 1st Jan 2027 | 9:30 AM
-Ticketed | Offline
-Stage Seating | New Year with Sanjay Subrahmanyan | Brahma Gana Sabha
-Fri, 1st Jan 2027 | 9:30 AM
-Ticketed | Offline
 Carnatic Fusion by Rishabh Ranganathan & Viswas Hari
 Sat, 2nd Jan 2027 | 10:30 AM
+Free | Offline
+Carnatic Vocal Concert by Madurai Shri Sisters (Madhuvanthi & Sumedha) | Arvind Balaji | Mahanya Shree | Anugraha Lakshmanan | Vidya Kalyanaraman | Talk by Dr Chithra Madhavan
+Sat, 2nd Jan 2027 | 11:30 AM
 Free | Offline
 Carnatic Vocal Concert by Rasika Sivakumar
 Sat, 2nd Jan 2027 | 2:00 PM
@@ -65,6 +32,9 @@ Ticketed | Offline
 Sat, 2nd Jan 2027 | 4:00 PM
 Ticketed | Offline
 Carnatic Vocal Concert by R Suryaprakash
+Sat, 2nd Jan 2027 | 4:30 PM
+Free | Offline
+Carnatic Vocal Concert by Vidya Kalyanaraman Vocal
 Sat, 2nd Jan 2027 | 4:30 PM
 Free | Offline
 Carnatic Vocal Concert by Sandeep Narayan
@@ -87,6 +57,9 @@ Sat, 2nd Jan 2027 | 6:30 PM
 Free | Offline
 Carnatic Veena Concert by Rajhesh Vaidhya
 Sat, 2nd Jan 2027 | 7:00 AM
+Free | Offline
+Carnatic Vocal by Taarun Ganesh, Sreeranjane Kaushik, Kamala Deepthi, Pattabhirama Pandit | Carnatic Veena by Vaishnavi Muddam
+Sun, 3rd Jan 2027 | 10:00 AM
 Free | Offline
 Carnatic Saxophone by Shishir Kumar & Guitar by Vignesh Shankar
 Sun, 3rd Jan 2027 | 10:30 AM
@@ -127,8 +100,17 @@ Ticketed | Offline
 Carnatic Vocal by Sid Sriram | Sri Thyaga Brahma Gana Sabha
 Sun, 3rd Jan 2027 | 6:30 PM
 Ticketed | Offline
+MEMORIES THAT BLOOM
+Sun, 3rd Jan 2027 | 6:30 PM
+Free | Offline
 Ramana Balachandhran | Veena | Bharat Kalachar
 Sun, 3rd Jan 2027 | 7:00 PM
+Ticketed | Offline
+Carnatic Vocal by Rishabh Rajesh, Srinidhi Pennathur, Srikrupa S, Nachikethan Vivek Srinivasan | Carnatic Veena by Jayashree Arvind
+Mon, 4th Jan 2027 | 10:00 AM
+Free | Offline
+4 PM Smruthi Bhaskar - Nadaswaram | 6.15 PM Sweta Balasubramanian - Vocal | Charsur Arts Foundation
+Mon, 4th Jan 2027 | 4:00 PM
 Ticketed | Offline
 Carnatic Vocal Concert by Bhargavi Balasubramaniam
 Mon, 4th Jan 2027 | 6:00 AM
@@ -136,10 +118,19 @@ Free | Offline
 T V S Mahadevan - Vocal | Nada Sudha
 Mon, 4th Jan 2027 | 6:15 PM
 Ticketed | Offline
+Talk by Ravi Rajagopal
+Mon, 4th Jan 2027 | 6:30 PM
+Free | Offline
+Carnatic Vocal by Mahati Sudhagar, Preethi & Mahathi, Sriranjani Haran, Pathangi Brothers (Dathre & Dhruv), Ashok Subramaniam
+Tue, 5th Jan 2027 | 10:00 AM
+Free | Offline
 Carnatic Vocal Concert by Jayashree Vaidyanathan
 Tue, 5th Jan 2027 | 6:00 AM
 Free | Offline
 SANDEEP NARAYAN - Vocal | Nada Sudha
+Tue, 5th Jan 2027 | 6:15 PM
+Ticketed | Offline
+Flute Dr B Vijayagopal - Flute | Charsur Arts Foundation
 Tue, 5th Jan 2027 | 6:15 PM
 Ticketed | Offline
 Carnatic Vocal by Harish Sivaramakrishnan | Sri Parthasarathy Swami Sabha
@@ -151,6 +142,15 @@ Free | Offline
 Carnatic Vocal Concert by OS Arun
 Tue, 5th Jan 2027 | 6:30 PM
 Free | Offline
+LecDem by Dr Sriram Parasuram
+Tue, 5th Jan 2027 | 6:30 PM
+Free | Offline
+Carnatic Violin Duet by Gyandev Pappu & Saketh Pantulu | Carnatic Vocal by V Lavanya | S R Eshwar | R Suryaprakash
+Wed, 6th Jan 2027 | 10:00 AM
+Free | Offline
+4 PM Veena Venkatramani - Veena | 6.15 PM Spoorthi Rao - Vocal | Charsur Arts Foundation
+Wed, 6th Jan 2027 | 4:00 PM
+Ticketed | Offline
 Carnatic Vocal Concert by Shruthi Shankar Kumar
 Wed, 6th Jan 2027 | 5:00 PM
 Free | Offline
@@ -159,6 +159,12 @@ Wed, 6th Jan 2027 | 6:00 AM
 Free | Offline
 Akkarai Sisters - Vocal | Nada Sudha
 Wed, 6th Jan 2027 | 6:15 PM
+Ticketed | Offline
+Carnatic Vocal by Mathan and party | Ashwat Subbaraman | Krithika Natarajan | Carnatic Violin by Delhi Sunder Rajan
+Thu, 7th Jan 2027 | 10:00 AM
+Free | Offline
+4 PM S Srivathsan - Vocal | 6.15 PM Charulatha Chandrasekar - Veena | Charsur Arts Foundation
+Thu, 7th Jan 2027 | 4:00 PM
 Ticketed | Offline
 Carnatic Vocal Concert by V.K. Manimaran
 Thu, 7th Jan 2027 | 6:00 AM
@@ -175,6 +181,9 @@ Free | Offline
 Carnatic Vocal Concert by Anahita & Apoorva
 Fri, 8th Jan 2027 | 10:00 AM
 Free | Offline
+4 PM Abhirama Bode - Vocal | 6.15 PM Ranjani Sivakumar - Vocal | Charsur Arts Foundation
+Fri, 8th Jan 2027 | 4:00 PM
+Ticketed | Offline
 Carnatic Vocal Concert by Shruthi Shankar Kumar
 Fri, 8th Jan 2027 | 5:00 PM
 Free | Offline
@@ -199,6 +208,9 @@ Free | Offline
 Carnatic Vocal Concert by Anahita & Apoorva
 Sat, 9th Jan 2027 | 3:30 PM
 Free | Offline
+4 PM Vishwas Hari - Mandolin | 6.15 PM Bhavya Hari - Vocal | Charsur Arts Foundation
+Sat, 9th Jan 2027 | 4:00 PM
+Ticketed | Offline
 Carnatic Vocal Concert by Abilash Giriprasad
 Sat, 9th Jan 2027 | 6:00 AM
 Free | Offline
@@ -220,6 +232,9 @@ Free | Offline
 Carnatic Veena Concert by Charulatha Chandrasekar | Carnatic Vocal by Bharath Narayanan | Deepika & V Nandhika | Carnatica Brothers
 Sun, 10th Jan 2027 | 10:30 AM
 Free | Offline
+4 PM J B Keerthana - Vocal | 6.15 PM Sai Vignesh - Vocal | Charsur Arts Foundation
+Sun, 10th Jan 2027 | 4:00 PM
+Ticketed | Offline
 Carnatic Violin Concert by Charumathi Raghuraman
 Sun, 10th Jan 2027 | 6:00 AM
 Free | Offline
@@ -238,6 +253,9 @@ Free | Offline
 Carnatic Vocal Concert by Ashwath Narayanan
 Mon, 11th Jan 2027 | 3:30 PM
 Free | Offline
+Classical Concert by Jayasree Vaidyanathan | Abbas Cultural
+Mon, 11th Jan 2027 | 4:00 PM
+Ticketed | Offline
 Carnatic Vocal Concert by Ranjani Sivakumar Siddareddy
 Mon, 11th Jan 2027 | 6:00 AM
 Free | Offline
@@ -247,9 +265,6 @@ Ticketed | Offline
 Carnatic Vocal Concert by KS Vishnudev
 Mon, 11th Jan 2027 | 6:30 PM
 Free | Offline
-Classical Concert by Jayasree Vaidyanathan | Abbas Cultural
-Tue, 12th Jan 2027 | 4:00 PM
-Ticketed | Offline
 Carnatic Vocal Concert by Vishruthi Girish
 Tue, 12th Jan 2027 | 4:30 PM
 Free | Offline

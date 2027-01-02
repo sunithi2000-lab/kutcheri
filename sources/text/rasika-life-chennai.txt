@@ -1,27 +1,27 @@
 # https://rasika.life/events/chennai
-# fetched 2027-01-01T22:50Z
+# fetched 2027-01-02T19:31Z
 Skip to main content
 Open menu
 Concerts in Chennai
 All upcoming
-(87)
-, 87 concerts
+(76)
+, 76 concerts
 Today
-(11)
-, 11 concerts
+(9)
+, 9 concerts
 This weekend
-(20)
-, 20 concerts
+(9)
+, 9 concerts
 This week
-(20)
-, 20 concerts
+(9)
+, 9 concerts
 All cities
 Chennai
-(87)
-, 87 concerts
+(76)
+, 76 concerts
 Bengaluru
-(39)
-, 39 concerts
+(37)
+, 37 concerts
 San Jose
 (23)
 , 23 concerts
@@ -35,62 +35,6 @@ Free only
 (off)
 List
 WhatsApp text
-Sat, 2 Jan(11)
-, 11 events
-6:00 am IST
-Vocal: Sandeep Narayan
-Ekaantha Sangeetha Seva
-Sandeep Narayan
-Ticketed
-10:30 am IST
-Carnatic Fusion by Rishabh Ranganathan & Viswas Hari
-YGP Auditorium
-Rishabh Ranganathan (violin), Vishwas Hari (guitar)
-Free
-2:00 pm IST
-Carnatic Vocal Concert by Rasika Sivakumar
-YGP Auditorium
-Rasika Sivakumar (vocal)
-Free
-3:30 pm IST
-Carnatic Vocal Concert by Anahita and Apoorva | Live4You
-Egmore Museum Theatre
-Anahita (vocal), Apoorva (vocal)
-Ticketed
-4:00 pm IST
-4.00 PM U RAJESH (Mandolin) and Anil Srinivasan (Piano) | 6.30 PM Kunnakudi M Balamuralikrishna (Vocal) | SRI PARTHASARATHY SWAMI SABHA
-Vidya Bharathi Kalyana Mandapam
-U Rajesh (mandolin), Anil Srinivasan (piano), Kunnakudi M. Balamurali Krishna
-Ticketed
-4:00 pm IST
-Carnatic Violin Duet by Akkarai Sisters S Subhalakshmi & S Sornalatha
-Krishna Gana Sabha
-Subhalakshmi (violin), S Sornalatha (violin), Arjun Kumar (mridangam), N. Guruprasad (ghatam) and 2 more
-Ticketed
-4:30 pm IST
-Carnatic Vocal Concert by R Suryaprakash
-YGP Auditorium
-R Suryaprakash (vocal)
-Free
-6:30 pm IST
-Nandalala Cultural Centre
-Dr. M Narmadha (violin), Punnur Arvind Kaushik (mridangam), J Ramadas (ghatam)
-Free
-6:30 pm IST
-Ranjani Gayatri | Carnatic Vocal | Live4You
-Museum Theatre
-Ranjani (vocal), Gayatri (vocal), Ranjani & Gayatri
-Ticketed
-7:00 pm IST
-Kalakshetra Foundation Presents Rukmini Kalyanam
-Krishna Gana Sabha
-Kalakshetra Foundation (dance drama)
-Ticketed
-7:15 pm IST
-Sai Vignesh & Kavya Muralidharan | Dance Drama | Bharat Kalachar
-Bharat Kalachar
-Sai Vignesh (dance), Kavya Muralidharan (dance)
-Ticketed
 Sun, 3 Jan(9)
 , 9 events
 10:30 am IST
@@ -508,8 +452,7 @@ Fri, Jan
 no concerts
 2
 Sat, Jan
-11
-concerts
+no concerts
 3
 Sun, Jan
 9

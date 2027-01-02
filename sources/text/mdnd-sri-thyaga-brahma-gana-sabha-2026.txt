@@ -1,5 +1,5 @@
 # https://mdnd.in/SeasonTickets/OrganizerLandingPage?ci=101&r_id=2302
-# fetched 2027-01-01T22:50Z
+# fetched 2027-01-02T19:31Z
 Select Language
 English
 Tamil
@@ -14,12 +14,7 @@ Individual Tickets
 Events are grouped by date.
 Filter & search events
 ▼
-17 days shown
-1 January 2027
-Friday
-Carnatic Veena by Nirmala Rajasekhar and Carnatic Flute by J A Jayanth | Sri Thyaga Brahma Gana Sabha
-Vani Mahal, Chennai
-6:30 PM
+16 days shown
 2 January 2027
 Saturday
 Strings Attached by Dr. Jayanthi Kumaresh & R. Kumaresh | Sri Thyaga Brahma Gana Sabha

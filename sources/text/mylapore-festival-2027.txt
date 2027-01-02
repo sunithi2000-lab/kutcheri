@@ -1,6 +1,8 @@
 # https://mylaporefestival.in/2027/
-# fetched 2027-01-01T22:50Z
+# fetched 2027-01-02T19:31Z
 About
+Events
+Souvenirs
 Contact
 Sundaram Finance
 Mylapore Festival 2027
@@ -33,7 +35,7 @@ For Children
 Workshops and contests - to learn and appreciate young.
 Read More
 Temple Concerts
-Young musicians perform in a temple zone. Without amplification.
+Young musicians perform in a temple zone.
 Read More
 Bazaar
 Members of Self Help Groups display and sell utility, colourful stuff. Very Indian.
@@ -56,6 +58,9 @@ Read More
 Food Street
 A line of stalls offer Indian snacks and food, prepared hot, served fast.
 Read More
+Photowalk
+The village of Mylapore.
+View
 Photo Gallery
 Visual record of all the action.
 View
